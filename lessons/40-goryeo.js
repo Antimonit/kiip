@@ -40,7 +40,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "장 당빌의 동아시아 지도 — 한반도 동쪽 바다에 적힌 ‘COREE’에 빨간색 동그라미가 그려져 있음"
+   "text": "장 당빌의 동아시아 지도",
+   "image": "figures/40-goryeo/danville-map.jpg",
+   "alt": "한반도 동쪽 바다에 적힌 ‘COREE’에 빨간색 동그라미가 그려져 있음"
   },
   {
    "type": "heading",
@@ -429,7 +431,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "후삼국 시대 — 한반도 지도에 고려, 후백제, 신라의 영역이 색으로 나뉘어 있음(황해, 동해)"
+   "text": "후삼국 시대",
+   "image": "figures/40-goryeo/later-three-kingdoms.jpg",
+   "alt": "한반도 지도에 고려, 후백제, 신라의 영역이 색으로 나뉘어 있음(황해, 동해)"
   },
   {
    "type": "heading",
@@ -903,7 +907,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "고려궁터 — 강화도로 도읍을 옮긴 후 1234년에 세운 궁궐과 관아가 있던 곳이다. 지금 남아 있는 건물은 조선 후기에 복원한 것이다."
+   "text": "고려궁터 — 강화도로 도읍을 옮긴 후 1234년에 세운 궁궐과 관아가 있던 곳이다. 지금 남아 있는 건물은 조선 후기에 복원한 것이다.",
+   "image": "figures/40-goryeo/goryeo-palace-site.jpg"
   },
   {
    "type": "section",
@@ -1159,7 +1164,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "왕건의 청동상"
+   "text": "왕건의 청동상",
+   "image": "figures/40-goryeo/wang-geon-statue.jpg"
   },
   {
    "type": "section",
@@ -1322,7 +1328,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "고려의 대외무역 — 지도: 거란(요), 여진, 고려, 일본, 황해, 동해; 서경, 개경, 벽란도, 동경, 합포, 탐라, 우산, 덩저우, 밍저우. 화살표와 함께 적힌 물품: ‘금, 은, 인삼, 종이, 화문석, 부채’, ‘약재, 자기, 비단, 차, 향료, 책, 악기’"
+   "text": "고려의 대외무역",
+   "image": "figures/40-goryeo/trade-map.jpg",
+   "alt": "지도: 거란(요), 여진, 고려, 일본, 황해, 동해; 서경, 개경, 벽란도, 동경, 합포, 탐라, 우산, 덩저우, 밍저우. 화살표와 함께 적힌 물품: ‘금, 은, 인삼, 종이, 화문석, 부채’, ‘약재, 자기, 비단, 차, 향료, 책, 악기’"
   },
   {
    "type": "heading",
@@ -1688,11 +1696,14 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "고려의 상감 청자 — 구름과 학 무늬를 새긴 청자 매병"
+   "text": "고려의 상감 청자",
+   "image": "figures/40-goryeo/celadon.jpg",
+   "alt": "구름과 학 무늬를 새긴 청자 매병"
   },
   {
    "type": "figure",
-   "text": "팔관회 모습(상상도)"
+   "text": "팔관회 모습(상상도)",
+   "image": "figures/40-goryeo/palgwanhoe.jpg"
   },
   {
    "type": "section",
@@ -1898,7 +1909,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "『직지심체요절』과 박병선"
+   "text": "『직지심체요절』과 박병선",
+   "image": "figures/40-goryeo/jikji.jpg"
   },
   {
    "type": "section",
@@ -2205,22 +2217,11 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     "철릭"
-    ],
-    [
-     "설렁탕"
-    ],
-    [
-     "소주"
-    ]
-   ]
-  },
-  {
    "type": "figure",
-   "text": "철릭, 설렁탕, 소주 사진 세 장"
+   "text": "철릭 · 설렁탕 · 소주",
+   "image": "figures/40-goryeo/cheollik-seolleongtang-soju.jpg",
+   "alt": "철릭, 설렁탕, 소주 사진 세 장",
+   "wide": true
   },
   {
    "type": "paragraph",
@@ -4855,7 +4856,7 @@ KIIP.chapter({
    "why": "The margin terms on p. 209 are set beside the article each belongs to: 신하 and 계승 with the first, 태조, 권장, 문신 and 무신 with the second. 후삼국 시대 in that margin is a map with no definition, and is set as a figure."
   },
   {
-   "why": "The maps and photographs on pp. 208-211 are not reproduced; their captions are, and the place names and goods printed on the 대외무역 map on p. 210 are listed in its caption."
+   "why": "The maps and photographs on pp. 208-211 are cut from the photographs of the pages. The three photographs on p. 211 are one picture, with their captions run together under it."
   },
   {
    "why": "The review gaps on p. 211 are blank in the book and left blank here."

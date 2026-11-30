@@ -17,7 +17,8 @@ CHAPTER = dict(
                   "지도입니다.",
                   "Below is a map of East Asia made by Jean D’Anville, a "
                   "French mapmaker of the eighteenth century."),
-        FIGURE("장 당빌의 동아시아 지도 — 한반도 동쪽 바다에 적힌 ‘COREE’에 빨간색 동그라미가 그려져 있음"),
+        FIGURE("장 당빌의 동아시아 지도", image="danville-map.jpg",
+               alt="한반도 동쪽 바다에 적힌 ‘COREE’에 빨간색 동그라미가 그려져 있음"),
         HEADING(4, "01 왼쪽 지도의 빨간색 동그라미 부분이 한국을 {가리키는|가리키다} 이름입니다. "
                    "COREE를 어떻게 읽을 수 있습니까?",
                 translation="The part ringed in red on the map on the left "
@@ -68,7 +69,8 @@ CHAPTER = dict(
                   "이름을 고려로 바꾸었다(918년). 이것은 고구려를 {계승}한다는 의미를 {띤다|띠다}. 이후 "
                   "고려는 후백제와 {치열한|치열하다} 전쟁을 {벌였는데|벌이다}, 결국 신라의 {항복}을 받은 "
                   "뒤(935년) 후백제를 {공격하여|공격하다} 후삼국을 {통일하였다|통일하다}(936년)."),
-        FIGURE("후삼국 시대 — 한반도 지도에 고려, 후백제, 신라의 영역이 색으로 나뉘어 있음(황해, 동해)"),
+        FIGURE("후삼국 시대", image="later-three-kingdoms.jpg",
+               alt="한반도 지도에 고려, 후백제, 신라의 영역이 색으로 나뉘어 있음(황해, 동해)"),
 
         HEADING(2, "고려의 발전과 변화", translation=
                 "The development of 고려 and its changes" "\n\n"
@@ -116,8 +118,7 @@ CHAPTER = dict(
                   "과정에서 이성계 등 새로운 군인 세력이 {성장하였다|성장하다}. 이성계는 {당시} 혼란스럽던 "
                   "사회를 바꾸기를 원했던 사람들과 힘을 합쳐 고려를 {멸망시키고|멸망시키다} 조선을 "
                   "세웠다(1392년)."),
-        FIGURE("고려궁터 — 강화도로 도읍을 옮긴 후 1234년에 세운 궁궐과 관아가 있던 곳이다. 지금 남아 "
-               "있는 건물은 조선 후기에 복원한 것이다."),
+        FIGURE("고려궁터 — 강화도로 도읍을 옮긴 후 1234년에 세운 궁궐과 관아가 있던 곳이다. 지금 남아 있는 건물은 조선 후기에 복원한 것이다.", image="goryeo-palace-site.jpg"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "왕건 청동상이 가진 비밀", translation=
@@ -147,7 +148,7 @@ CHAPTER = dict(
                   "나서 조선 시대가 되자 왕건의 동상에게 {제사}를 지내는 것이 {유교}의 {예절}에 맞지 "
                   "않는다고 생각하여 청동상을 땅속에 {묻어|묻다} 두었다. 이후 수백 년의 시간이 지나면서 "
                   "금이 {벗겨지고|벗겨지다} 옷도 {썩어버린|썩다} 것이다."),
-        FIGURE("왕건의 청동상"),
+        FIGURE("왕건의 청동상", image="wang-geon-statue.jpg"),
 
         SECTION("part", "02 고려 시대 사람들은 어떻게 살았을까?"),
         HEADING(2, "고려와 다른 나라의 관계", translation=
@@ -171,9 +172,8 @@ CHAPTER = dict(
                   "{사고파는|사고팔다} 등 국제적인 {무역항}으로 {널리} 알려졌다. 당시 아라비아 상인들을 "
                   "통해 고려가 ‘코리아’라는 이름으로 세계에 알려졌다. 이후에 한반도에 다른 나라가 세워져도 "
                   "외국에서는 ‘고려’라는 이름으로 기억할 정도였다."),
-        FIGURE("고려의 대외무역 — 지도: 거란(요), 여진, 고려, 일본, 황해, 동해; 서경, 개경, 벽란도, "
-               "동경, 합포, 탐라, 우산, 덩저우, 밍저우. 화살표와 함께 적힌 물품: ‘금, 은, 인삼, 종이, "
-               "화문석, 부채’, ‘약재, 자기, 비단, 차, 향료, 책, 악기’"),
+        FIGURE("고려의 대외무역", image="trade-map.jpg",
+               alt="지도: 거란(요), 여진, 고려, 일본, 황해, 동해; 서경, 개경, 벽란도, 동경, 합포, 탐라, 우산, 덩저우, 밍저우. 화살표와 함께 적힌 물품: ‘금, 은, 인삼, 종이, 화문석, 부채’, ‘약재, 자기, 비단, 차, 향료, 책, 악기’"),
 
         HEADING(2, "고려의 사회 모습", translation=
                 "What 고려 society was like" "\n\n"
@@ -216,8 +216,9 @@ CHAPTER = dict(
         PARAGRAPH("고려 시대에는 남편 1명과 부인 1명이 {결합하는|결합하다} {일부일처}가 일반적으로 자리를 "
                   "잡았다. 또한, 가족 내에서 남녀가 거의 비슷한 수준으로 권리를 {누렸다는|누리다} 점에서 "
                   "{상당히} {진보적}이었다는 {평가}를 받기도 한다."),
-        FIGURE("고려의 상감 청자 — 구름과 학 무늬를 새긴 청자 매병"),
-        FIGURE("팔관회 모습(상상도)"),
+        FIGURE("고려의 상감 청자", image="celadon.jpg",
+               alt="구름과 학 무늬를 새긴 청자 매병"),
+        FIGURE("팔관회 모습(상상도)", image="palgwanhoe.jpg"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "세계 최초의 금속활자로 찍은 책 『직지심체요절』", translation=
@@ -246,7 +247,7 @@ CHAPTER = dict(
                   "금속활자로 찍은 책(1377년)이라는 것을 {공식적}으로 {인정받게|인정받다} 되었다. 이것은 "
                   "독일의 구텐베르크가 {발명한|발명하다} 금속활자로 찍은 책보다 78년이나 {앞선|앞서다} "
                   "것이다."),
-        FIGURE("『직지심체요절』과 박병선"),
+        FIGURE("『직지심체요절』과 박병선", image="jikji.jpg"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 고려는 어떻게 발전했을까?"),
@@ -289,8 +290,8 @@ CHAPTER = dict(
                   "술을 만드는 방법이 몽골을 통해 {전파되어|전파되다} 오늘날에 이르고 있다. 한편, "
                   "{벼슬아치}(벼슬을 하는 사람)나 {장사치}(장사를 하는 사람)처럼 {말끝}에 직업을 나타내는 "
                   "‘치’도 몽골어에서 {유래하였다|유래하다}."),
-        LABELS("철릭", "설렁탕", "소주"),
-        FIGURE("철릭, 설렁탕, 소주 사진 세 장"),
+        FIGURE("철릭 · 설렁탕 · 소주", image="cheollik-seolleongtang-soju.jpg",
+               alt="철릭, 설렁탕, 소주 사진 세 장", wide=True),
         PARAGRAPH("★ 자신의 고향 나라의 {풍속}이나 옷, 음식 등에서 다른 나라로부터 "
                   "{전래된|전래되다} 것은 무엇인지 이야기해 봅시다.",
                   "Talk about what, among the customs, clothes, food and so "
@@ -1039,9 +1040,9 @@ CHAPTER = dict(
         "to: 신하 and 계승 with the first, 태조, 권장, 문신 and 무신 with the "
         "second. 후삼국 시대 in that margin is a map with no definition, and "
         "is set as a figure.",
-        "The maps and photographs on pp. 208-211 are not reproduced; their "
-        "captions are, and the place names and goods printed on the 대외무역 "
-        "map on p. 210 are listed in its caption.",
+        "The maps and photographs on pp. 208-211 are cut from the "
+        "photographs of the pages. The three photographs on p. 211 are one "
+        "picture, with their captions run together under it.",
         "The review gaps on p. 211 are blank in the book and left blank here.",
     ],
 )
