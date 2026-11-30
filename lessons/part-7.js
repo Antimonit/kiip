@@ -38,7 +38,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "사다리 — 위의 다섯 칸에서 내려오는 세로줄 다섯 개와 그 사이를 잇는 가로줄들. 줄을 따라 내려가면 아래의 다섯 칸 가운데 하나에 닿는다."
+   "text": "사다리",
+   "image": "figures/part-7/ladder.jpg",
+   "alt": "위의 다섯 칸에서 내려오는 세로줄 다섯 개와 그 사이를 잇는 가로줄들. 줄을 따라 내려가면 아래의 다섯 칸 가운데 하나에 닿는다.",
+   "wide": true
   },
   {
    "type": "table",
@@ -130,7 +133,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "우표 두 장 (대한민국 KOREA 2008, 250) — 왼쪽은 곰과 호랑이 앞에 선 사람, 오른쪽은 꽃 사이에 아이를 가운데 두고 선 남녀"
+   "text": "우표 두 장 (대한민국 KOREA 2008, 250)",
+   "image": "figures/part-7/stamps.jpg",
+   "alt": "왼쪽은 곰과 호랑이 앞에 선 사람, 오른쪽은 꽃 사이에 아이를 가운데 두고 선 남녀"
   },
   {
    "type": "paragraph",
@@ -216,11 +221,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "앙부일구(해시계) — 다리가 달린 오목한 솥 모양의 기구"
+   "text": "앙부일구(해시계)",
+   "image": "figures/part-7/angbuilgu.jpg",
+   "alt": "다리가 달린 오목한 솥 모양의 기구"
   },
   {
    "type": "figure",
-   "text": "측우기(비의 양을 재는 기구) — 測雨臺라고 새긴 돌 받침 위에 놓인 원통"
+   "text": "측우기(비의 양을 재는 기구)",
+   "image": "figures/part-7/cheugugi.jpg",
+   "alt": "測雨臺라고 새긴 돌 받침 위에 놓인 원통"
   },
   {
    "type": "bullet",
@@ -320,7 +329,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "비파형 동검 — 날이 비파 모양으로 불룩한 청동 검 두 자루"
+   "text": "비파형 동검",
+   "image": "figures/part-7/bronze-daggers.jpg",
+   "alt": "날이 비파 모양으로 불룩한 청동 검 두 자루"
   },
   {
    "type": "heading",
@@ -329,7 +340,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "금동 연가 7년명 여래 입상 — 큰 광배를 등지고 선 금빛 불상"
+   "text": "금동 연가 7년명 여래 입상",
+   "image": "figures/part-7/gilt-bronze-buddha.jpg",
+   "alt": "큰 광배를 등지고 선 금빛 불상"
   },
   {
    "type": "heading",
@@ -338,7 +351,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "부여 정림사지 5층 석탑 — 절터에 선 다섯 층 돌탑"
+   "text": "부여 정림사지 5층 석탑",
+   "image": "figures/part-7/jeongnimsaji-pagoda.jpg",
+   "alt": "절터에 선 다섯 층 돌탑"
   },
   {
    "type": "heading",
@@ -347,7 +362,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "첨성대 — 돌을 병 모양으로 쌓아 올린 탑"
+   "text": "첨성대",
+   "image": "figures/part-7/cheomseongdae.jpg",
+   "alt": "돌을 병 모양으로 쌓아 올린 탑"
   },
   {
    "type": "heading",
@@ -356,7 +373,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "불국사 — 돌계단과 석축 위에 선 절 건물"
+   "text": "불국사",
+   "image": "figures/part-7/bulguksa.jpg",
+   "alt": "돌계단과 석축 위에 선 절 건물"
   },
   {
    "type": "heading",
@@ -365,7 +384,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "영광탑 — 다섯 층 벽돌탑"
+   "text": "영광탑",
+   "image": "figures/part-7/yeonggwangtap.jpg",
+   "alt": "다섯 층 벽돌탑"
   },
   {
    "type": "heading",
@@ -374,11 +395,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "영주 부석사 무량수전 — 기와지붕을 얹은 나무 건물"
+   "text": "영주 부석사 무량수전",
+   "image": "figures/part-7/muryangsujeon.jpg",
+   "alt": "기와지붕을 얹은 나무 건물"
   },
   {
    "type": "figure",
-   "text": "팔만대장경판 — 글자를 빽빽이 새긴 나무판"
+   "text": "팔만대장경판",
+   "image": "figures/part-7/tripitaka-woodblock.jpg",
+   "alt": "글자를 빽빽이 새긴 나무판"
   },
   {
    "type": "heading",
@@ -387,11 +412,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "삼강행실도 — 그림과 글이 실린 책장과 三綱行實이라 쓴 표지"
+   "text": "삼강행실도",
+   "image": "figures/part-7/samgang-haengsildo.jpg",
+   "alt": "그림과 글이 실린 책장과 三綱行實이라 쓴 표지"
   },
   {
    "type": "figure",
-   "text": "자격루 — 전시실에 복원해 놓은 물시계"
+   "text": "자격루",
+   "image": "figures/part-7/jagyeongnu.jpg",
+   "alt": "전시실에 복원해 놓은 물시계"
   },
   {
    "type": "section",
@@ -400,7 +429,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "고조선의 문화 범위 — 만주와 한반도 북부를 칠한 지도. 비파형 동검과 탁자식 고인돌이 나온 곳을 기호로 표시함"
+   "text": "고조선의 문화 범위",
+   "image": "figures/part-7/map-gojoseon.jpg",
+   "alt": "만주와 한반도 북부를 칠한 지도. 비파형 동검과 탁자식 고인돌이 나온 곳을 기호로 표시함"
   },
   {
    "type": "labels",
@@ -445,7 +476,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "4세기 삼국의 상황 — 백제가 한반도 중서부와 남서부를 넓게 차지한 지도"
+   "text": "4세기 삼국의 상황",
+   "image": "figures/part-7/map-4c.jpg",
+   "alt": "백제가 한반도 중서부와 남서부를 넓게 차지한 지도"
   },
   {
    "type": "labels",
@@ -475,7 +508,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "5세기 삼국의 상황 — 고구려가 한반도 중부까지 내려온 지도"
+   "text": "5세기 삼국의 상황",
+   "image": "figures/part-7/map-5c.jpg",
+   "alt": "고구려가 한반도 중부까지 내려온 지도"
   },
   {
    "type": "labels",
@@ -505,7 +540,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "6세기 삼국의 상황 — 신라가 동해안을 따라 북쪽으로, 또 한반도 중부로 넓어진 지도"
+   "text": "6세기 삼국의 상황",
+   "image": "figures/part-7/map-6c.jpg",
+   "alt": "신라가 동해안을 따라 북쪽으로, 또 한반도 중부로 넓어진 지도"
   },
   {
    "type": "labels",
@@ -532,7 +569,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "후삼국 시대 — 한반도를 셋으로 나눈 지도"
+   "text": "후삼국 시대",
+   "image": "figures/part-7/map-later-three-kingdoms.jpg",
+   "alt": "한반도를 셋으로 나눈 지도"
   },
   {
    "type": "labels",
@@ -556,7 +595,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "통일 신라와 발해 — 북쪽의 발해와 남쪽의 신라를 나누어 칠한 지도"
+   "text": "통일 신라와 발해",
+   "image": "figures/part-7/map-unified-silla-balhae.jpg",
+   "alt": "북쪽의 발해와 남쪽의 신라를 나누어 칠한 지도"
   },
   {
    "type": "labels",
@@ -580,7 +621,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "고려 시대 — 고려와 그 둘레의 나라, 바다 건너의 항구를 표시한 지도"
+   "text": "고려 시대",
+   "image": "figures/part-7/map-goryeo.jpg",
+   "alt": "고려와 그 둘레의 나라, 바다 건너의 항구를 표시한 지도"
   },
   {
    "type": "labels",
@@ -634,7 +677,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "조선 시대 — 여덟 도를 나누어 칠한 지도"
+   "text": "조선 시대",
+   "image": "figures/part-7/map-joseon.jpg",
+   "alt": "여덟 도를 나누어 칠한 지도"
   },
   {
    "type": "labels",
@@ -670,7 +715,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "현대 — 한반도의 도를 나누어 칠한 지도"
+   "text": "현대",
+   "image": "figures/part-7/map-modern.jpg",
+   "alt": "한반도의 도를 나누어 칠한 지도"
   },
   {
    "type": "labels",
@@ -808,7 +855,7 @@ KIIP.chapter({
    "why": "제7편's closing spread runs pp. 228-231. It has no crossword."
   },
   {
-   "why": "The ladder game of 대단원 정리 is not reproduced. Its five boxes above and five boxes below are set as two rows, in the order the page prints them from left to right; which lower box each upper one leads to is what the ladder decides, so a box does not belong to the one set over it here. The boxes (가) to (마) are left open, as on the page."
+   "why": "The ladder game of 대단원 정리 is shown as it is printed, boxes and all. Its five boxes above and five boxes below are also set as two rows, in the order the page prints them from left to right; which lower box each upper one leads to is what the ladder decides, so a box does not belong to the one set over it there. The boxes (가) to (마) are left open, as on the page."
   },
   {
    "why": "The tables of 대단원 정리 print each cell's points as bullets; they are joined here with a slash, as a cell holds one run of text."
@@ -817,7 +864,7 @@ KIIP.chapter({
    "why": "The answers to the 종합 평가 are mine — worked out from the chapters, since 정답보기 is not photographed."
   },
   {
-   "why": "The photographs on p. 230 and the maps on p. 231 are not reproduced. Each is set as its printed caption with a description of mine after the dash, and a map is followed by the names printed on it. The river names on the 고조선 map and the city names on the 현대 map are too small in the photographs to read and are left out."
+   "why": "The pictures on pp. 229-231 are cut from the photographs of the pages, each under its printed caption, and a map is followed by the names printed on it. The river names on the 고조선 map and the city names on the 현대 map are too small in the photographs to read."
   }
  ],
  "slug": "part-7",
