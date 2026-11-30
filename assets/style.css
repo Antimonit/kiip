@@ -44,9 +44,9 @@
   --anno-gloss: light-dark(#e2dbf1, #332c52);
   --anno-gloss-hover: light-dark(#d0c6e8, #443a69);
   --anno-gloss-ink: light-dark(#5b4c9c, #b6a9e8);
-  --aside: light-dark(#f1eff6, #1f1e26);
-  --aside-chip: #6f62a8;
-  --aside-ink: light-dark(#574a8c, #b3a9df);
+  --aside: light-dark(#ecf2f9, #1a2029);
+  --aside-chip: #3f6fa8;
+  --aside-ink: light-dark(#34608f, #9fc0e6);
 
   /* The eight 편, in the colours the book gives them on its contents pages
      (read off the photographs, so near rather than exact). The book sets
