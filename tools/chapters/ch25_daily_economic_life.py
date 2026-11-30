@@ -371,6 +371,10 @@ CHAPTER = dict(
             notes=["The margin gloss reads 공적인 이익을 목적하는 하는, with 하는 "
                    "twice over. That is the book's own slip; it stands as "
                    "printed."],
+            characters=[("公", "공", "public — as in 공무원, 공기업"),
+                        ("共", "공", "together — as in 공동, 공통"),
+                        ("料", "료", "a charge, material — as in 무료, 재료"),
+                        ("金", "금", "money, gold — as in 세금, 현금")],
         ),
         "상당히": dict(
             hanja="相當히", meaning="considerably, quite",

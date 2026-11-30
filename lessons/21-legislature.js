@@ -2755,7 +2755,28 @@ KIIP.chapter({
    "headword": "법안 통과",
    "hanja": "法案通過",
    "meaning": "the passing of a bill",
-   "characters": [],
+   "characters": [
+    {
+     "char": "法",
+     "reading": "법",
+     "gloss": "law — as in 법률, 헌법"
+    },
+    {
+     "char": "案",
+     "reading": "안",
+     "gloss": "a proposal, a draft — as in 예산안, 제안"
+    },
+    {
+     "char": "通",
+     "reading": "통",
+     "gloss": "to pass through — as in 교통, 통신"
+    },
+    {
+     "char": "過",
+     "reading": "과",
+     "gloss": "to go past — as in 과거, 과정"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

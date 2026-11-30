@@ -441,6 +441,9 @@ CHAPTER = dict(
             hanja="國籍法", meaning="the Nationality Act",
             notes=["Sets out what makes someone a Korean national. Amended "
                    "in December 2018 to require the national oath."],
+            characters=[("國", "국", "country — as in 국가, 국민"),
+                        ("籍", "적", "a register — as in 호적, 본적"),
+                        ("法", "법", "law — as in 법률, 헌법")],
         ),
         "분명하다": dict(
             hanja="分明하다", meaning="to be clear, evident",

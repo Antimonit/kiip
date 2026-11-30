@@ -491,6 +491,12 @@ CHAPTER = dict(
         "소비자기본법": dict(
             hanja="消費者基本法",
             meaning="the Framework Act on Consumers",
+            characters=[("消", "소", "to use up, to vanish — as in 소비, 소화"),
+                        ("費", "비", "to spend, a cost — as in 비용, 교통비"),
+                        ("者", "자", "a person — as in 근로자, 노동자"),
+                        ("基", "기", "base — as in 기초, 기준"),
+                        ("本", "본", "root, origin — as in 본인, 자본"),
+                        ("法", "법", "law — as in 법률, 헌법")],
         ),
         "누리다": dict(meaning="to enjoy, to have the benefit of"),
         "상담": dict(

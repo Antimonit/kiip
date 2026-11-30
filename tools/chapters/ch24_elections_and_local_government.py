@@ -253,6 +253,11 @@ CHAPTER = dict(
             notes=["Lowered from nineteen to eighteen by the amendment to the "
                    "공직선거법 passed in December 2019 — in time for the 2020 "
                    "general election whose seat count chapter 21 prints."],
+            characters=[("選", "선", "to choose — as in 선출, 선택"),
+                        ("擧", "거", "to raise, to put forward — as in 선거"),
+                        ("權", "권", "a right — as in 권리, 인권"),
+                        ("年", "연/년", "year — as in 작년, 청소년"),
+                        ("齡", "령", "age — as in 고령")],
         ),
         "만 18세": dict(
             meaning="eighteen years of age (full count)",

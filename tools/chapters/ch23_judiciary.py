@@ -539,6 +539,9 @@ CHAPTER = dict(
         ),
         "재판부": dict(
             hanja="裁判部", meaning="the bench, the court hearing a case",
+            characters=[("裁", "재", "to judge, to cut — as in 재판, 중재"),
+                        ("判", "판", "to decide — as in 판결, 판사"),
+                        ("部", "부", "a section, a department — as in 행정부, 부분")],
         ),
         "허가": dict(
             hanja="許可", meaning="permission, a licence",
@@ -572,6 +575,8 @@ CHAPTER = dict(
             hanja="家事", meaning="family matters; housework",
             notes=["Same word as the 가사 “housework” of chapter 2, read here "
                    "in its legal sense."],
+            characters=[("家", "가", "house, family — as in 가족, 가정"),
+                        ("事", "사", "a matter, an affair — as in 사건, 행사")],
         ),
         "층간 소음": dict(
             hanja="層間騷音", meaning="noise between floors",

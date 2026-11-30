@@ -1267,7 +1267,18 @@ KIIP.chapter({
    "headword": "장려",
    "hanja": "獎勵",
    "meaning": "encouragement/promotion",
-   "characters": [],
+   "characters": [
+    {
+     "char": "獎",
+     "reading": "장",
+     "gloss": "to encourage, to reward — as in 장학금 “scholarship”"
+    },
+    {
+     "char": "勵",
+     "reading": "려",
+     "gloss": "to urge on — as in 격려 “encouragement”"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -1275,7 +1286,18 @@ KIIP.chapter({
    "headword": "권장",
    "hanja": "勸奬",
    "meaning": "recommendation/encouragement",
-   "characters": [],
+   "characters": [
+    {
+     "char": "勸",
+     "reading": "권",
+     "gloss": "to recommend — as in 권유, 권고"
+    },
+    {
+     "char": "奬",
+     "reading": "장",
+     "gloss": "to encourage — as in 장려, 장학금"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -1475,7 +1497,23 @@ KIIP.chapter({
    "headword": "통신망",
    "hanja": "通信網",
    "meaning": "communication network/a network or system that connects things to each other",
-   "characters": [],
+   "characters": [
+    {
+     "char": "通",
+     "reading": "통",
+     "gloss": "to pass through — as in 교통, 통과"
+    },
+    {
+     "char": "信",
+     "reading": "신",
+     "gloss": "a message, to trust — as in 신호, 신용"
+    },
+    {
+     "char": "網",
+     "reading": "망",
+     "gloss": "a net — as in 교통망, 연결망"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

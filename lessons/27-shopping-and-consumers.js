@@ -2442,7 +2442,38 @@ KIIP.chapter({
    "headword": "소비자기본법",
    "hanja": "消費者基本法",
    "meaning": "the Framework Act on Consumers",
-   "characters": [],
+   "characters": [
+    {
+     "char": "消",
+     "reading": "소",
+     "gloss": "to use up, to vanish — as in 소비, 소화"
+    },
+    {
+     "char": "費",
+     "reading": "비",
+     "gloss": "to spend, a cost — as in 비용, 교통비"
+    },
+    {
+     "char": "者",
+     "reading": "자",
+     "gloss": "a person — as in 근로자, 노동자"
+    },
+    {
+     "char": "基",
+     "reading": "기",
+     "gloss": "base — as in 기초, 기준"
+    },
+    {
+     "char": "本",
+     "reading": "본",
+     "gloss": "root, origin — as in 본인, 자본"
+    },
+    {
+     "char": "法",
+     "reading": "법",
+     "gloss": "law — as in 법률, 헌법"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

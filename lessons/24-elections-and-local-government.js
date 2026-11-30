@@ -1204,7 +1204,33 @@ KIIP.chapter({
    "headword": "선거권연령",
    "hanja": "選擧權年齡",
    "meaning": "the voting age",
-   "characters": [],
+   "characters": [
+    {
+     "char": "選",
+     "reading": "선",
+     "gloss": "to choose — as in 선출, 선택"
+    },
+    {
+     "char": "擧",
+     "reading": "거",
+     "gloss": "to raise, to put forward — as in 선거"
+    },
+    {
+     "char": "權",
+     "reading": "권",
+     "gloss": "a right — as in 권리, 인권"
+    },
+    {
+     "char": "年",
+     "reading": "연/년",
+     "gloss": "year — as in 작년, 청소년"
+    },
+    {
+     "char": "齡",
+     "reading": "령",
+     "gloss": "age — as in 고령"
+    }
+   ],
    "notes": [
     "Lowered from nineteen to eighteen by the amendment to the 공직선거법 passed in December 2019 — in time for the 2020 general election whose seat count chapter 21 prints."
    ],

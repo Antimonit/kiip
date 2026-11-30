@@ -890,6 +890,8 @@ CHAPTER = dict(
         "김구": dict(
             hanja="金九",
             meaning="김구 (1876–1949), leader of the Provisional Government",
+            characters=[("金", "김/금", "gold; read 김 as the surname Kim"),
+                        ("九", "구", "nine")],
         ),
         "대한민국 임시 정부": dict(
             hanja="大韓民國臨時政府",

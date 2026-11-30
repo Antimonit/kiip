@@ -173,10 +173,15 @@ CHAPTER = dict(
         "연령": dict(
             hanja="年齡",
             meaning="\"age\" (formal/written word, more formal than 나이)",
+            characters=[("年", "연/년", "year — as in 작년 “last year”, 청소년"),
+                        ("齡", "령", "age — as in 고령 “old age”, 고령화")],
         ),
         "산업화": dict(
             hanja="産業化",
             meaning="\"industrialization\"",
+            characters=[("産", "산", "to produce — as in 생산, 출산"),
+                        ("業", "업", "work, business — as in 직업, 기업"),
+                        ("化", "화", "to become, -isation — as in 변화, 고령화")],
         ),
         "전후": dict(
             meaning="literally \"before-after\" — \"around/approximately\"",
@@ -205,23 +210,34 @@ CHAPTER = dict(
             hanja="紐帶關係",
             meaning="\"bond/tie\" — a relationship connecting or uniting two or "
                 "more things/people.",
+            characters=[("紐", "유/뉴", "a cord, a tie"),
+                        ("帶", "대", "a belt, a band — as in 휴대 “carrying”, 연대"),
+                        ("關", "관", "to connect — as in 관련, 관심"),
+                        ("係", "계", "to tie, relation — as in 계장")],
         ),
         "제삿날": dict(
             hanja="祭祀날",
             meaning="\"ancestral memorial day\" — a day when descendants "
                 "remember the day an ancestor passed away and prepare food "
                 "to offer to that ancestor.",
+            characters=[("祭", "제", "a rite, an offering — as in 제사, 축제"),
+                        ("祀", "사", "a rite to the ancestors — as in 제사")],
         ),
         "유교": dict(
             hanja="儒敎",
             meaning="\"Confucianism\" — a Chinese school of thought originating "
                 "from Confucius, which greatly influenced China, Korea, "
                 "Japan, etc.",
+            characters=[("儒", "유", "a scholar — as in 유학 “Confucian learning”"),
+                        ("敎", "교", "teaching, religion — as in 교육, 종교, 불교")],
         ),
         "효 사상": dict(
             hanja="孝思想",
             meaning="\"filial piety\" — the belief that it's important for "
                 "children to serve/care for their parents well.",
+            characters=[("孝", "효", "filial duty — as in 효도, 효자"),
+                        ("思", "사", "to think — as in 사고 “thinking”, 의사"),
+                        ("想", "상", "thought — as in 상상, 예상")],
         ),
         "간": dict(
             meaning="between / amongst",

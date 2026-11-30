@@ -2093,7 +2093,28 @@ KIIP.chapter({
    "headword": "공공 요금",
    "hanja": "公共料金",
    "meaning": "public charges, utility charges",
-   "characters": [],
+   "characters": [
+    {
+     "char": "公",
+     "reading": "공",
+     "gloss": "public — as in 공무원, 공기업"
+    },
+    {
+     "char": "共",
+     "reading": "공",
+     "gloss": "together — as in 공동, 공통"
+    },
+    {
+     "char": "料",
+     "reading": "료",
+     "gloss": "a charge, material — as in 무료, 재료"
+    },
+    {
+     "char": "金",
+     "reading": "금",
+     "gloss": "money, gold — as in 세금, 현금"
+    }
+   ],
    "notes": [
     "The margin gloss reads 공적인 이익을 목적하는 하는, with 하는 twice over. That is the book's own slip; it stands as printed."
    ],

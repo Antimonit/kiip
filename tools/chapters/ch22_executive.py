@@ -378,6 +378,10 @@ CHAPTER = dict(
             hanja="大統領制", meaning="a presidential system",
             notes=["Set against 의원내각제, the parliamentary system the aside "
                    "on p. 120 describes."],
+            characters=[("大", "대", "great — as in 대학, 확대"),
+                        ("統", "통", "to lead, to unite — as in 통일, 전통"),
+                        ("領", "령", "to command — as in 영토, 요령"),
+                        ("制", "제", "a system — as in 제도, 의원내각제")],
         ),
         "채택": dict(
             hanja="採擇", meaning="adoption, to adopt",
@@ -413,7 +417,10 @@ CHAPTER = dict(
             notes=["The people vote for the president themselves, not through "
                    "electors — what the 1987 movement won."],
         ),
-        "선출": dict(hanja="選出", meaning="to be elected"),
+        "선출": dict(hanja="選出", meaning="to be elected",
+            characters=[("選", "선", "to choose — as in 선거, 선택"),
+                        ("出", "출", "to come out — as in 출구, 수출")],
+        ),
         "임기": dict(
             hanja="任期", meaning="a term of office",
             characters=[("任", "임", "duty — as in 임명, 책임"),

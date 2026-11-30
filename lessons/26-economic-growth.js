@@ -2002,7 +2002,18 @@ KIIP.chapter({
    "headword": "수입",
    "hanja": "輸入",
    "meaning": "import",
-   "characters": [],
+   "characters": [
+    {
+     "char": "輸",
+     "reading": "수",
+     "gloss": "to carry, to transport — as in 수출, 운수"
+    },
+    {
+     "char": "入",
+     "reading": "입",
+     "gloss": "to go in — as in 입구, 입학"
+    }
+   ],
    "notes": [
     "Not the 수입 “income” (收入) — same sound, different characters. Here it is goods coming in."
    ],
@@ -2905,7 +2916,28 @@ KIIP.chapter({
    "headword": "첨단 제품",
    "hanja": "尖端製品",
    "meaning": "an advanced product",
-   "characters": [],
+   "characters": [
+    {
+     "char": "尖",
+     "reading": "첨",
+     "gloss": "sharp, pointed"
+    },
+    {
+     "char": "端",
+     "reading": "단",
+     "gloss": "an end, a tip — as in 단말기"
+    },
+    {
+     "char": "製",
+     "reading": "제",
+     "gloss": "to make — as in 제조, 제작"
+    },
+    {
+     "char": "品",
+     "reading": "품",
+     "gloss": "goods — as in 상품, 식품"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -2964,7 +2996,38 @@ KIIP.chapter({
    "headword": "자유무역협정",
    "hanja": "自由貿易協定",
    "meaning": "a free trade agreement",
-   "characters": [],
+   "characters": [
+    {
+     "char": "自",
+     "reading": "자",
+     "gloss": "self — as in 자신, 자연"
+    },
+    {
+     "char": "由",
+     "reading": "유",
+     "gloss": "cause, from — as in 이유"
+    },
+    {
+     "char": "貿",
+     "reading": "무",
+     "gloss": "to trade — as in 무역"
+    },
+    {
+     "char": "易",
+     "reading": "역",
+     "gloss": "to exchange — as in 무역, 교역"
+    },
+    {
+     "char": "協",
+     "reading": "협",
+     "gloss": "to work together — as in 협력, 협동"
+    },
+    {
+     "char": "定",
+     "reading": "정",
+     "gloss": "to fix, to settle — as in 결정, 규정"
+    }
+   ],
    "notes": [
     "FTA. The book's margin abbreviates it that way. Korea's first was with Chile in 2004."
    ],
@@ -3071,7 +3134,48 @@ KIIP.chapter({
    "headword": "경제협력개발기구",
    "hanja": "經濟協力開發機構",
    "meaning": "the OECD",
-   "characters": [],
+   "characters": [
+    {
+     "char": "經",
+     "reading": "경",
+     "gloss": "to manage — as in 경제, 경영"
+    },
+    {
+     "char": "濟",
+     "reading": "제",
+     "gloss": "to help across, to relieve — as in 경제, 구제"
+    },
+    {
+     "char": "協",
+     "reading": "협",
+     "gloss": "to work together — as in 협정, 협동"
+    },
+    {
+     "char": "力",
+     "reading": "력",
+     "gloss": "strength — as in 노력, 능력"
+    },
+    {
+     "char": "開",
+     "reading": "개",
+     "gloss": "to open — as in 개방, 공개"
+    },
+    {
+     "char": "發",
+     "reading": "발",
+     "gloss": "to set off, to bring out — as in 발전, 출발"
+    },
+    {
+     "char": "機",
+     "reading": "기",
+     "gloss": "a machine, a mechanism — as in 기계, 기관"
+    },
+    {
+     "char": "構",
+     "reading": "구",
+     "gloss": "to build, a structure — as in 구조, 구성"
+    }
+   ],
    "notes": [
     "Korea joined in 1996. The book's margin heads the entry 경제협력기구, one word short of the name."
    ],
@@ -3227,7 +3331,18 @@ KIIP.chapter({
    "headword": "원조",
    "hanja": "援助",
    "meaning": "aid",
-   "characters": [],
+   "characters": [
+    {
+     "char": "援",
+     "reading": "원",
+     "gloss": "to help, to rescue — as in 지원, 후원"
+    },
+    {
+     "char": "助",
+     "reading": "조",
+     "gloss": "to help — as in 보조, 협조"
+    }
+   ],
    "notes": [
     "Korea went from taking aid to giving it — the point the article closes on."
    ],

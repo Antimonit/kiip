@@ -567,7 +567,12 @@ CHAPTER = dict(
             characters=[("通", "통", "to pass through — as in 교통, 통신"),
                         ("過", "과", "to pass — as in 과반수, 과정")],
         ),
-        "법안 통과": dict(hanja="法案通過", meaning="the passing of a bill"),
+        "법안 통과": dict(hanja="法案通過", meaning="the passing of a bill",
+            characters=[("法", "법", "law — as in 법률, 헌법"),
+                        ("案", "안", "a proposal, a draft — as in 예산안, 제안"),
+                        ("通", "통", "to pass through — as in 교통, 통신"),
+                        ("過", "과", "to go past — as in 과거, 과정")],
+        ),
         "살림": dict(
             meaning="housekeeping, running a household",
             notes=["The book glosses 재정 with it: the state's finances "

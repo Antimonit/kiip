@@ -1504,7 +1504,23 @@ KIIP.chapter({
    "headword": "탄력적",
    "hanja": "彈力的",
    "meaning": "flexible/elastic",
-   "characters": [],
+   "characters": [
+    {
+     "char": "彈",
+     "reading": "탄",
+     "gloss": "to spring, to bounce — as in 탄성 “elasticity”"
+    },
+    {
+     "char": "力",
+     "reading": "력",
+     "gloss": "strength — as in 노력, 능력"
+    },
+    {
+     "char": "的",
+     "reading": "적",
+     "gloss": "-ic, -al (makes an adjective) — as in 적극적, 사회적"
+    }
+   ],
    "notes": [],
    "surfaces": [],
    "handwritten": "Flexible"
@@ -1513,7 +1529,18 @@ KIIP.chapter({
    "headword": "교대",
    "hanja": "交代",
    "meaning": "shift / taking turns / alternation",
-   "characters": [],
+   "characters": [
+    {
+     "char": "交",
+     "reading": "교",
+     "gloss": "to cross, to exchange — as in 교통, 교환"
+    },
+    {
+     "char": "代",
+     "reading": "대",
+     "gloss": "in place of, a generation — as in 대신, 세대"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

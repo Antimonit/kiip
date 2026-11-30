@@ -334,6 +334,9 @@ CHAPTER = dict(
         ),
         "벌금형": dict(
             hanja="罰金刑", meaning="a sentence of a fine",
+            characters=[("罰", "벌", "punishment — as in 처벌, 벌칙"),
+                        ("金", "금", "money, gold — as in 요금, 세금"),
+                        ("刑", "형", "a penalty, a sentence — as in 형벌, 징역형")],
         ),
         "절취": dict(
             hanja="竊取", meaning="theft, stealing",

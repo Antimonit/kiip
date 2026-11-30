@@ -286,10 +286,14 @@ CHAPTER = dict(
         "장려": dict(
             hanja="獎勵",
             meaning="encouragement/promotion",
+            characters=[("獎", "장", "to encourage, to reward — as in 장학금 “scholarship”"),
+                        ("勵", "려", "to urge on — as in 격려 “encouragement”")],
         ),
         "권장": dict(
             hanja="勸奬",
             meaning="recommendation/encouragement",
+            characters=[("勸", "권", "to recommend — as in 권유, 권고"),
+                        ("奬", "장", "to encourage — as in 장려, 장학금")],
         ),
         "전광판": dict(
             hanja="電光板",
@@ -390,6 +394,9 @@ CHAPTER = dict(
             hanja="通信網",
             meaning="communication network/a network or system that connects "
                 "things to each other",
+            characters=[("通", "통", "to pass through — as in 교통, 통과"),
+                        ("信", "신", "a message, to trust — as in 신호, 신용"),
+                        ("網", "망", "a net — as in 교통망, 연결망")],
         ),
         "무선": dict(
             meaning="wireless",

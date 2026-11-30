@@ -2236,7 +2236,28 @@ KIIP.chapter({
    "headword": "대통령제",
    "hanja": "大統領制",
    "meaning": "a presidential system",
-   "characters": [],
+   "characters": [
+    {
+     "char": "大",
+     "reading": "대",
+     "gloss": "great — as in 대학, 확대"
+    },
+    {
+     "char": "統",
+     "reading": "통",
+     "gloss": "to lead, to unite — as in 통일, 전통"
+    },
+    {
+     "char": "領",
+     "reading": "령",
+     "gloss": "to command — as in 영토, 요령"
+    },
+    {
+     "char": "制",
+     "reading": "제",
+     "gloss": "a system — as in 제도, 의원내각제"
+    }
+   ],
    "notes": [
     "Set against 의원내각제, the parliamentary system the aside on p. 120 describes."
    ],
@@ -2366,7 +2387,18 @@ KIIP.chapter({
    "headword": "선출",
    "hanja": "選出",
    "meaning": "to be elected",
-   "characters": [],
+   "characters": [
+    {
+     "char": "選",
+     "reading": "선",
+     "gloss": "to choose — as in 선거, 선택"
+    },
+    {
+     "char": "出",
+     "reading": "출",
+     "gloss": "to come out — as in 출구, 수출"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

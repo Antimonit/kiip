@@ -348,10 +348,15 @@ CHAPTER = dict(
         "탄력적": dict(
             hanja="彈力的",
             meaning="flexible/elastic",
+            characters=[("彈", "탄", "to spring, to bounce — as in 탄성 “elasticity”"),
+                        ("力", "력", "strength — as in 노력, 능력"),
+                        ("的", "적", "-ic, -al (makes an adjective) — as in 적극적, 사회적")],
         ),
         "교대": dict(
             hanja="交代",
             meaning="shift / taking turns / alternation",
+            characters=[("交", "교", "to cross, to exchange — as in 교통, 교환"),
+                        ("代", "대", "in place of, a generation — as in 대신, 세대")],
         ),
         "명확하다": dict(
             hanja="明確하다",

@@ -308,6 +308,8 @@ CHAPTER = dict(
             hanja="輸入", meaning="import",
             notes=["Not the 수입 “income” (收入) — same sound, different "
                    "characters. Here it is goods coming in."],
+            characters=[("輸", "수", "to carry, to transport — as in 수출, 운수"),
+                        ("入", "입", "to go in — as in 입구, 입학")],
         ),
         "품목": dict(
             hanja="品目", meaning="an item, a line of goods",
@@ -537,7 +539,12 @@ CHAPTER = dict(
             characters=[("强", "강", "strong — as in 강화, 강조")],
         ),
         "지위": dict(hanja="地位", meaning="standing, status"),
-        "첨단 제품": dict(hanja="尖端製品", meaning="an advanced product"),
+        "첨단 제품": dict(hanja="尖端製品", meaning="an advanced product",
+            characters=[("尖", "첨", "sharp, pointed"),
+                        ("端", "단", "an end, a tip — as in 단말기"),
+                        ("製", "제", "to make — as in 제조, 제작"),
+                        ("品", "품", "goods — as in 상품, 식품")],
+        ),
         "확대": dict(hanja="擴大", meaning="expansion, widening"),
         "시장": dict(
             hanja="市場", meaning="a market",
@@ -556,6 +563,12 @@ CHAPTER = dict(
             hanja="自由貿易協定", meaning="a free trade agreement",
             notes=["FTA. The book's margin abbreviates it that way. Korea's "
                    "first was with Chile in 2004."],
+            characters=[("自", "자", "self — as in 자신, 자연"),
+                        ("由", "유", "cause, from — as in 이유"),
+                        ("貿", "무", "to trade — as in 무역"),
+                        ("易", "역", "to exchange — as in 무역, 교역"),
+                        ("協", "협", "to work together — as in 협력, 협동"),
+                        ("定", "정", "to fix, to settle — as in 결정, 규정")],
         ),
         "추진": dict(
             hanja="推進", meaning="pursuing, driving forward",
@@ -581,6 +594,14 @@ CHAPTER = dict(
             hanja="經濟協力開發機構", meaning="the OECD",
             notes=["Korea joined in 1996. The book's margin heads the entry "
                    "경제협력기구, one word short of the name."],
+            characters=[("經", "경", "to manage — as in 경제, 경영"),
+                        ("濟", "제", "to help across, to relieve — as in 경제, 구제"),
+                        ("協", "협", "to work together — as in 협정, 협동"),
+                        ("力", "력", "strength — as in 노력, 능력"),
+                        ("開", "개", "to open — as in 개방, 공개"),
+                        ("發", "발", "to set off, to bring out — as in 발전, 출발"),
+                        ("機", "기", "a machine, a mechanism — as in 기계, 기관"),
+                        ("構", "구", "to build, a structure — as in 구조, 구성")],
         ),
         "개발원조회의": dict(
             hanja="開發援助會議",
@@ -629,6 +650,8 @@ CHAPTER = dict(
             hanja="援助", meaning="aid",
             notes=["Korea went from taking aid to giving it — the point the "
                    "article closes on."],
+            characters=[("援", "원", "to help, to rescue — as in 지원, 후원"),
+                        ("助", "조", "to help — as in 보조, 협조")],
         ),
         "최초": dict(
             hanja="最初", meaning="the first, the earliest",

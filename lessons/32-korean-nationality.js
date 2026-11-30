@@ -2126,7 +2126,23 @@ KIIP.chapter({
    "headword": "국적법",
    "hanja": "國籍法",
    "meaning": "the Nationality Act",
-   "characters": [],
+   "characters": [
+    {
+     "char": "國",
+     "reading": "국",
+     "gloss": "country — as in 국가, 국민"
+    },
+    {
+     "char": "籍",
+     "reading": "적",
+     "gloss": "a register — as in 호적, 본적"
+    },
+    {
+     "char": "法",
+     "reading": "법",
+     "gloss": "law — as in 법률, 헌법"
+    }
+   ],
    "notes": [
     "Sets out what makes someone a Korean national. Amended in December 2018 to require the national oath."
    ],

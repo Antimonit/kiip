@@ -354,7 +354,12 @@ CHAPTER = dict(
             notes=["Literally money melting and flowing — hence the margin's "
                    "돈이 돌고 도는 것."],
         ),
-        "금융기관": dict(hanja="金融機關", meaning="a financial institution"),
+        "금융기관": dict(hanja="金融機關", meaning="a financial institution",
+            characters=[("金", "금", "money, gold — as in 현금, 세금"),
+                        ("融", "융", "to melt, to flow — as in 융자 “a loan”"),
+                        ("機", "기", "a mechanism, a machine — as in 기계, 기회"),
+                        ("關", "관", "a gate, to connect — as in 관계, 세관")],
+        ),
         "금융 거래": dict(hanja="金融去來", meaning="a financial transaction"),
         "맡다": dict(meaning="to take charge of, to hold for someone"),
         "빌려주다": dict(meaning="to lend"),
@@ -561,6 +566,13 @@ CHAPTER = dict(
             hanja="現金自動入出金機", meaning="a cash machine",
             notes=["Korean names it 현금자동입출금기 in full — the machine that "
                    "takes cash in and pays it out automatically."],
+            characters=[("現", "현", "present, actual — as in 현재, 현금"),
+                        ("金", "금", "money, gold — as in 요금, 세금"),
+                        ("自", "자", "self — as in 자신, 자유"),
+                        ("動", "동", "to move — as in 운동, 활동"),
+                        ("入", "입", "to go in — as in 입구, 수입"),
+                        ("出", "출", "to come out — as in 출구, 수출"),
+                        ("機", "기", "a machine — as in 기계, 세탁기")],
         ),
         "이체": dict(
             hanja="移替", meaning="a transfer between accounts",

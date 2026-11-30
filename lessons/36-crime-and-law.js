@@ -1721,7 +1721,23 @@ KIIP.chapter({
    "headword": "벌금형",
    "hanja": "罰金刑",
    "meaning": "a sentence of a fine",
-   "characters": [],
+   "characters": [
+    {
+     "char": "罰",
+     "reading": "벌",
+     "gloss": "punishment — as in 처벌, 벌칙"
+    },
+    {
+     "char": "金",
+     "reading": "금",
+     "gloss": "money, gold — as in 요금, 세금"
+    },
+    {
+     "char": "刑",
+     "reading": "형",
+     "gloss": "a penalty, a sentence — as in 형벌, 징역형"
+    }
+   ],
    "notes": [],
    "surfaces": [],
    "handwritten": "a monetary penalty"

@@ -383,6 +383,16 @@ CHAPTER = dict(
             hanja="國民餘暇活性化基本法", meaning="the Framework Act on the Promotion of National Leisure",
             notes=["Enacted in 2015. 기본법 is a framework act — one that sets "
                    "the principles other statutes work within."],
+            characters=[("國", "국", "country — as in 국가, 한국"),
+                        ("民", "민", "people — as in 시민, 주민"),
+                        ("餘", "여", "left over, spare — as in 여유"),
+                        ("暇", "가", "free time — as in 휴가"),
+                        ("活", "활", "lively, to live — as in 생활, 활동"),
+                        ("性", "성", "nature, quality — as in 성격, 가능성"),
+                        ("化", "화", "to become, -isation — as in 변화, 산업화"),
+                        ("基", "기", "base — as in 기본, 기초"),
+                        ("本", "본", "root, origin — as in 기본, 본인"),
+                        ("法", "법", "law — as in 법률, 헌법")],
         ),
         "제정": dict(
             hanja="制定", meaning="to enact (a law)",
@@ -606,11 +616,20 @@ CHAPTER = dict(
             notes=["The office once called 동사무소 and then 주민센터. It "
                    "handles residence registration and runs local "
                    "programmes."],
+            characters=[("行", "행", "to carry out — as in 행동, 시행"),
+                        ("政", "정", "government — as in 정부, 정치"),
+                        ("福", "복", "good fortune — as in 행복"),
+                        ("祉", "지", "blessing — as in 복지")],
         ),
         "평생학습관": dict(
             hanja="平生學習館", meaning="a lifelong learning centre",
             notes=["Chapter 12's 평생 학습관 — the local centre where the "
                    "courses are held."],
+            characters=[("平", "평", "level, even — as in 평등, 평일"),
+                        ("生", "생", "life — as in 생활, 인생"),
+                        ("學", "학", "to learn — as in 학교, 학생"),
+                        ("習", "습", "to practise — as in 연습, 복습"),
+                        ("館", "관", "a hall, a building — as in 도서관, 박물관")],
         ),
         "기관": dict(
             hanja="機關", meaning="an institution, an organ",

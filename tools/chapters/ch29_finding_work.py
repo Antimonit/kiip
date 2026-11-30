@@ -442,6 +442,11 @@ CHAPTER = dict(
             hanja="時間選擇制", meaning="selected-hours working",
             notes=["Shorter hours of the worker's own choosing — Korea's name "
                    "for part-time work on regular terms."],
+            characters=[("時", "시", "time — as in 시대, 동시"),
+                        ("間", "간", "between, an interval — as in 기간, 공간"),
+                        ("選", "선", "to choose — as in 선거, 선출"),
+                        ("擇", "택", "to pick — as in 선택, 채택"),
+                        ("制", "제", "a system — as in 제도, 대통령제")],
         ),
         "근무": dict(
             hanja="勤務", meaning="service, working at a job",
@@ -551,6 +556,14 @@ CHAPTER = dict(
             meaning="the Human Resources Development Service of Korea",
             notes=["HRD Korea: it runs the national skills certificates and "
                    "the EPS test that brings E-9 workers to Korea."],
+            characters=[("韓", "한", "Korea — as in 한국, 한글"),
+                        ("國", "국", "country — as in 국가, 국민"),
+                        ("産", "산", "to produce — as in 생산, 산업화"),
+                        ("業", "업", "work, business — as in 직업, 기업"),
+                        ("人", "인", "person — as in 인구, 외국인"),
+                        ("力", "력", "strength — as in 노력, 능력"),
+                        ("公", "공", "public — as in 공무원, 공기업"),
+                        ("團", "단", "a group, a body — as in 단체, 집단")],
         ),
         "전문성": dict(hanja="專門性", meaning="expertise"),
         "자격증": dict(
@@ -599,6 +612,11 @@ CHAPTER = dict(
         "고용노동부": dict(
             hanja="雇傭勞動部",
             meaning="the Ministry of Employment and Labour",
+            characters=[("雇", "고", "to hire — as in 고용, 해고"),
+                        ("傭", "용", "to employ for wages — as in 고용"),
+                        ("勞", "노/로", "to toil — as in 근로, 노력"),
+                        ("動", "동", "to move — as in 운동, 활동"),
+                        ("部", "부", "a department, a ministry — as in 법무부, 행정부")],
         ),
         "외국인 근로자 지원센터": dict(
             hanja="外國人勤勞者支援센터",

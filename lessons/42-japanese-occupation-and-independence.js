@@ -4108,7 +4108,18 @@ KIIP.chapter({
    "headword": "김구",
    "hanja": "金九",
    "meaning": "김구 (1876–1949), leader of the Provisional Government",
-   "characters": [],
+   "characters": [
+    {
+     "char": "金",
+     "reading": "김/금",
+     "gloss": "gold; read 김 as the surname Kim"
+    },
+    {
+     "char": "九",
+     "reading": "구",
+     "gloss": "nine"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

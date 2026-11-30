@@ -2084,7 +2084,33 @@ KIIP.chapter({
    "headword": "시간선택제",
    "hanja": "時間選擇制",
    "meaning": "selected-hours working",
-   "characters": [],
+   "characters": [
+    {
+     "char": "時",
+     "reading": "시",
+     "gloss": "time — as in 시대, 동시"
+    },
+    {
+     "char": "間",
+     "reading": "간",
+     "gloss": "between, an interval — as in 기간, 공간"
+    },
+    {
+     "char": "選",
+     "reading": "선",
+     "gloss": "to choose — as in 선거, 선출"
+    },
+    {
+     "char": "擇",
+     "reading": "택",
+     "gloss": "to pick — as in 선택, 채택"
+    },
+    {
+     "char": "制",
+     "reading": "제",
+     "gloss": "a system — as in 제도, 대통령제"
+    }
+   ],
    "notes": [
     "Shorter hours of the worker's own choosing — Korea's name for part-time work on regular terms."
    ],
@@ -2464,7 +2490,48 @@ KIIP.chapter({
    "headword": "한국산업인력공단",
    "hanja": "韓國産業人力公團",
    "meaning": "the Human Resources Development Service of Korea",
-   "characters": [],
+   "characters": [
+    {
+     "char": "韓",
+     "reading": "한",
+     "gloss": "Korea — as in 한국, 한글"
+    },
+    {
+     "char": "國",
+     "reading": "국",
+     "gloss": "country — as in 국가, 국민"
+    },
+    {
+     "char": "産",
+     "reading": "산",
+     "gloss": "to produce — as in 생산, 산업화"
+    },
+    {
+     "char": "業",
+     "reading": "업",
+     "gloss": "work, business — as in 직업, 기업"
+    },
+    {
+     "char": "人",
+     "reading": "인",
+     "gloss": "person — as in 인구, 외국인"
+    },
+    {
+     "char": "力",
+     "reading": "력",
+     "gloss": "strength — as in 노력, 능력"
+    },
+    {
+     "char": "公",
+     "reading": "공",
+     "gloss": "public — as in 공무원, 공기업"
+    },
+    {
+     "char": "團",
+     "reading": "단",
+     "gloss": "a group, a body — as in 단체, 집단"
+    }
+   ],
    "notes": [
     "HRD Korea: it runs the national skills certificates and the EPS test that brings E-9 workers to Korea."
    ],
@@ -2632,7 +2699,33 @@ KIIP.chapter({
    "headword": "고용노동부",
    "hanja": "雇傭勞動部",
    "meaning": "the Ministry of Employment and Labour",
-   "characters": [],
+   "characters": [
+    {
+     "char": "雇",
+     "reading": "고",
+     "gloss": "to hire — as in 고용, 해고"
+    },
+    {
+     "char": "傭",
+     "reading": "용",
+     "gloss": "to employ for wages — as in 고용"
+    },
+    {
+     "char": "勞",
+     "reading": "노/로",
+     "gloss": "to toil — as in 근로, 노력"
+    },
+    {
+     "char": "動",
+     "reading": "동",
+     "gloss": "to move — as in 운동, 활동"
+    },
+    {
+     "char": "部",
+     "reading": "부",
+     "gloss": "a department, a ministry — as in 법무부, 행정부"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

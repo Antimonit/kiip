@@ -999,7 +999,18 @@ KIIP.chapter({
    "headword": "연령",
    "hanja": "年齡",
    "meaning": "\"age\" (formal/written word, more formal than 나이)",
-   "characters": [],
+   "characters": [
+    {
+     "char": "年",
+     "reading": "연/년",
+     "gloss": "year — as in 작년 “last year”, 청소년"
+    },
+    {
+     "char": "齡",
+     "reading": "령",
+     "gloss": "age — as in 고령 “old age”, 고령화"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -1007,7 +1018,23 @@ KIIP.chapter({
    "headword": "산업화",
    "hanja": "産業化",
    "meaning": "\"industrialization\"",
-   "characters": [],
+   "characters": [
+    {
+     "char": "産",
+     "reading": "산",
+     "gloss": "to produce — as in 생산, 출산"
+    },
+    {
+     "char": "業",
+     "reading": "업",
+     "gloss": "work, business — as in 직업, 기업"
+    },
+    {
+     "char": "化",
+     "reading": "화",
+     "gloss": "to become, -isation — as in 변화, 고령화"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -1070,7 +1097,28 @@ KIIP.chapter({
    "headword": "유대관계",
    "hanja": "紐帶關係",
    "meaning": "\"bond/tie\" — a relationship connecting or uniting two or more things/people.",
-   "characters": [],
+   "characters": [
+    {
+     "char": "紐",
+     "reading": "유/뉴",
+     "gloss": "a cord, a tie"
+    },
+    {
+     "char": "帶",
+     "reading": "대",
+     "gloss": "a belt, a band — as in 휴대 “carrying”, 연대"
+    },
+    {
+     "char": "關",
+     "reading": "관",
+     "gloss": "to connect — as in 관련, 관심"
+    },
+    {
+     "char": "係",
+     "reading": "계",
+     "gloss": "to tie, relation — as in 계장"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -1078,7 +1126,18 @@ KIIP.chapter({
    "headword": "제삿날",
    "hanja": "祭祀날",
    "meaning": "\"ancestral memorial day\" — a day when descendants remember the day an ancestor passed away and prepare food to offer to that ancestor.",
-   "characters": [],
+   "characters": [
+    {
+     "char": "祭",
+     "reading": "제",
+     "gloss": "a rite, an offering — as in 제사, 축제"
+    },
+    {
+     "char": "祀",
+     "reading": "사",
+     "gloss": "a rite to the ancestors — as in 제사"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -1086,7 +1145,18 @@ KIIP.chapter({
    "headword": "유교",
    "hanja": "儒敎",
    "meaning": "\"Confucianism\" — a Chinese school of thought originating from Confucius, which greatly influenced China, Korea, Japan, etc.",
-   "characters": [],
+   "characters": [
+    {
+     "char": "儒",
+     "reading": "유",
+     "gloss": "a scholar — as in 유학 “Confucian learning”"
+    },
+    {
+     "char": "敎",
+     "reading": "교",
+     "gloss": "teaching, religion — as in 교육, 종교, 불교"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -1094,7 +1164,23 @@ KIIP.chapter({
    "headword": "효 사상",
    "hanja": "孝思想",
    "meaning": "\"filial piety\" — the belief that it's important for children to serve/care for their parents well.",
-   "characters": [],
+   "characters": [
+    {
+     "char": "孝",
+     "reading": "효",
+     "gloss": "filial duty — as in 효도, 효자"
+    },
+    {
+     "char": "思",
+     "reading": "사",
+     "gloss": "to think — as in 사고 “thinking”, 의사"
+    },
+    {
+     "char": "想",
+     "reading": "상",
+     "gloss": "thought — as in 상상, 예상"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },

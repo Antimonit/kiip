@@ -2089,7 +2089,58 @@ KIIP.chapter({
    "headword": "국민여가활성화기본법",
    "hanja": "國民餘暇活性化基本法",
    "meaning": "the Framework Act on the Promotion of National Leisure",
-   "characters": [],
+   "characters": [
+    {
+     "char": "國",
+     "reading": "국",
+     "gloss": "country — as in 국가, 한국"
+    },
+    {
+     "char": "民",
+     "reading": "민",
+     "gloss": "people — as in 시민, 주민"
+    },
+    {
+     "char": "餘",
+     "reading": "여",
+     "gloss": "left over, spare — as in 여유"
+    },
+    {
+     "char": "暇",
+     "reading": "가",
+     "gloss": "free time — as in 휴가"
+    },
+    {
+     "char": "活",
+     "reading": "활",
+     "gloss": "lively, to live — as in 생활, 활동"
+    },
+    {
+     "char": "性",
+     "reading": "성",
+     "gloss": "nature, quality — as in 성격, 가능성"
+    },
+    {
+     "char": "化",
+     "reading": "화",
+     "gloss": "to become, -isation — as in 변화, 산업화"
+    },
+    {
+     "char": "基",
+     "reading": "기",
+     "gloss": "base — as in 기본, 기초"
+    },
+    {
+     "char": "本",
+     "reading": "본",
+     "gloss": "root, origin — as in 기본, 본인"
+    },
+    {
+     "char": "法",
+     "reading": "법",
+     "gloss": "law — as in 법률, 헌법"
+    }
+   ],
    "notes": [
     "Enacted in 2015. 기본법 is a framework act — one that sets the principles other statutes work within."
    ],
@@ -2856,7 +2907,28 @@ KIIP.chapter({
    "headword": "행정복지센터",
    "hanja": "行政福祉센터",
    "meaning": "a community service centre",
-   "characters": [],
+   "characters": [
+    {
+     "char": "行",
+     "reading": "행",
+     "gloss": "to carry out — as in 행동, 시행"
+    },
+    {
+     "char": "政",
+     "reading": "정",
+     "gloss": "government — as in 정부, 정치"
+    },
+    {
+     "char": "福",
+     "reading": "복",
+     "gloss": "good fortune — as in 행복"
+    },
+    {
+     "char": "祉",
+     "reading": "지",
+     "gloss": "blessing — as in 복지"
+    }
+   ],
    "notes": [
     "The office once called 동사무소 and then 주민센터. It handles residence registration and runs local programmes."
    ],
@@ -2866,7 +2938,33 @@ KIIP.chapter({
    "headword": "평생학습관",
    "hanja": "平生學習館",
    "meaning": "a lifelong learning centre",
-   "characters": [],
+   "characters": [
+    {
+     "char": "平",
+     "reading": "평",
+     "gloss": "level, even — as in 평등, 평일"
+    },
+    {
+     "char": "生",
+     "reading": "생",
+     "gloss": "life — as in 생활, 인생"
+    },
+    {
+     "char": "學",
+     "reading": "학",
+     "gloss": "to learn — as in 학교, 학생"
+    },
+    {
+     "char": "習",
+     "reading": "습",
+     "gloss": "to practise — as in 연습, 복습"
+    },
+    {
+     "char": "館",
+     "reading": "관",
+     "gloss": "a hall, a building — as in 도서관, 박물관"
+    }
+   ],
    "notes": [
     "Chapter 12's 평생 학습관 — the local centre where the courses are held."
    ],

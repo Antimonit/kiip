@@ -1998,7 +1998,28 @@ KIIP.chapter({
    "headword": "금융기관",
    "hanja": "金融機關",
    "meaning": "a financial institution",
-   "characters": [],
+   "characters": [
+    {
+     "char": "金",
+     "reading": "금",
+     "gloss": "money, gold — as in 현금, 세금"
+    },
+    {
+     "char": "融",
+     "reading": "융",
+     "gloss": "to melt, to flow — as in 융자 “a loan”"
+    },
+    {
+     "char": "機",
+     "reading": "기",
+     "gloss": "a mechanism, a machine — as in 기계, 기회"
+    },
+    {
+     "char": "關",
+     "reading": "관",
+     "gloss": "a gate, to connect — as in 관계, 세관"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -2710,7 +2731,43 @@ KIIP.chapter({
    "headword": "ATM",
    "hanja": "現金自動入出金機",
    "meaning": "a cash machine",
-   "characters": [],
+   "characters": [
+    {
+     "char": "現",
+     "reading": "현",
+     "gloss": "present, actual — as in 현재, 현금"
+    },
+    {
+     "char": "金",
+     "reading": "금",
+     "gloss": "money, gold — as in 요금, 세금"
+    },
+    {
+     "char": "自",
+     "reading": "자",
+     "gloss": "self — as in 자신, 자유"
+    },
+    {
+     "char": "動",
+     "reading": "동",
+     "gloss": "to move — as in 운동, 활동"
+    },
+    {
+     "char": "入",
+     "reading": "입",
+     "gloss": "to go in — as in 입구, 수입"
+    },
+    {
+     "char": "出",
+     "reading": "출",
+     "gloss": "to come out — as in 출구, 수출"
+    },
+    {
+     "char": "機",
+     "reading": "기",
+     "gloss": "a machine — as in 기계, 세탁기"
+    }
+   ],
    "notes": [
     "Korean names it 현금자동입출금기 in full — the machine that takes cash in and pays it out automatically."
    ],

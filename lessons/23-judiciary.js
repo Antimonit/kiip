@@ -2837,7 +2837,23 @@ KIIP.chapter({
    "headword": "재판부",
    "hanja": "裁判部",
    "meaning": "the bench, the court hearing a case",
-   "characters": [],
+   "characters": [
+    {
+     "char": "裁",
+     "reading": "재",
+     "gloss": "to judge, to cut — as in 재판, 중재"
+    },
+    {
+     "char": "判",
+     "reading": "판",
+     "gloss": "to decide — as in 판결, 판사"
+    },
+    {
+     "char": "部",
+     "reading": "부",
+     "gloss": "a section, a department — as in 행정부, 부분"
+    }
+   ],
    "notes": [],
    "surfaces": []
   },
@@ -2940,7 +2956,18 @@ KIIP.chapter({
    "headword": "가사",
    "hanja": "家事",
    "meaning": "family matters; housework",
-   "characters": [],
+   "characters": [
+    {
+     "char": "家",
+     "reading": "가",
+     "gloss": "house, family — as in 가족, 가정"
+    },
+    {
+     "char": "事",
+     "reading": "사",
+     "gloss": "a matter, an affair — as in 사건, 행사"
+    }
+   ],
    "notes": [
     "Same word as the 가사 “housework” of chapter 2, read here in its legal sense."
    ],
