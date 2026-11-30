@@ -432,7 +432,15 @@
          needs something to caption or it reads as a stray sentence. */
       case "figure": {
         var fig = el("figure", "figure");
-        fig.appendChild(el("div", "figure-slot"));
+        if (b.image) {
+            var img = el("img", "figure-img" + (b.wide ? " is-wide" : ""));
+            img.src = b.image;
+            img.alt = b.alt || b.text;
+            img.loading = "lazy";
+            fig.appendChild(img);
+        } else {
+            fig.appendChild(el("div", "figure-slot"));
+        }
         fig.appendChild(el("figcaption", null, b.text));
         host.appendChild(fig);
         return;

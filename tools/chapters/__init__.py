@@ -159,9 +159,23 @@ def VERSE(*lines, **kw):
     return block
 
 
-def FIGURE(caption):
-    """A photo on the page, which is not reproduced."""
-    return {"type": "figure", "text": caption}
+def FIGURE(caption, image=None, alt=None, wide=False):
+    """A photo on the page.
+
+    Most are not reproduced: the caption stands under an empty frame. Where
+    the picture is worth having, `image` names its file under
+    figures/<slug>/, cut from the photograph of the page, and `alt` says
+    what it shows for a reader who cannot see it. `wide` lets a picture
+    that runs across the page, three maps in a row, take the whole column.
+    """
+    block = {"type": "figure", "text": caption}
+    if image:
+        block["image"] = image
+        if alt:
+            block["alt"] = alt
+        if wide:
+            block["wide"] = True
+    return block
 
 
 def _cell(c):

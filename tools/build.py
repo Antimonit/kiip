@@ -997,6 +997,14 @@ def emit_payload(cfg, out):
     """Build one chapter or part page, write it, and say how it went."""
     lesson, unused, unaligned, unpaired, orphaned, empty = build(cfg)
     lesson["slug"] = cfg["slug"]
+    # a picture is named by its file alone; the page needs the way to it,
+    # and a name with no file behind it is a broken picture on the page
+    for b in lesson["blocks"]:
+        if b["type"] == "figure" and b.get("image"):
+            path = "figures/%s/%s" % (cfg["slug"], b["image"])
+            if not os.path.exists(os.path.join(ROOT, path)):
+                sys.exit("%s: no such picture: %s" % (cfg["module"], path))
+            b["image"] = path
     if cfg.get("part"):
         lesson["part"] = True
     write_payload(os.path.join(out, cfg["slug"] + ".js"), "chapter", lesson,

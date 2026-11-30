@@ -16,7 +16,9 @@ CHAPTER = dict(
         PARAGRAPH("다음은 {비파형 동검}과 {고인돌}의 모습입니다.",
                   "Below are a 비파형 동검 (lute-shaped bronze dagger) and a "
                   "고인돌 (dolmen)."),
-        FIGURE("비파형 동검 다섯 자루의 사진 · 받침돌 두 개 위에 덮개돌을 얹은 고인돌의 사진"),
+        FIGURE("비파형 동검", image="dagger.jpg", alt="비파형 동검 다섯 자루의 사진"),
+        FIGURE("고인돌", image="dolmen.jpg",
+               alt="받침돌 두 개 위에 덮개돌을 얹은 고인돌의 사진"),
         HEADING(4, "01 비파형 동검과 고인돌은 각각 어떤 {용도}로 사용되었을까요?",
                 translation="What were the 비파형 동검 and the 고인돌 each "
                             "used for?"),
@@ -193,8 +195,9 @@ CHAPTER = dict(
                   "{물리쳤다|물리치다}. 환웅 부족과 곰을 숭배하는 부족은 결혼을 통해 하나가 되었고, "
                   "단군왕검을 {지배자}로 하는 새로운 부족을 만들었다. 이후 단군왕검은 나라를 세웠는데, "
                   "그 나라가 바로 한국인이 세운 첫 번째 국가인 고조선이다."),
-        FIGURE("고조선의 문화 범위 — 만주와 한반도 지도. 범례: 고조선 관련 문화 범위, 비파형 동검 분포 "
-               "지역, 탁자식 고인돌 분포 지역"),
+        FIGURE("고조선의 문화 범위", image="map.jpg",
+               alt="만주와 한반도 지도. 범례: 고조선 관련 문화 범위, 비파형 동검 분포 지역, "
+                   "탁자식 고인돌 분포 지역"),
 
         HEADING(2, "고조선의 생활 모습", translation=
                 "Life in 고조선" "\n\n"
@@ -232,7 +235,7 @@ CHAPTER = dict(
                   "한국에서는 10월 3일을 {개천절}(‘하늘이 열린 날’이라는 뜻)이라는 {국경일}로 정했다. "
                   "그리고 개천절이 되면 참성단에서 단군왕검에게 제사를 지낸다. 또한, 한국에서 매년 열리는 "
                   "체육대회({전국체전})에 사용되는 불({성화})도 이곳에서 만들고 있다."),
-        FIGURE("강화 참성단"),
+        FIGURE("강화 참성단", image="chamseongdan.jpg"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국 역사는 어떻게 변해 왔을까?"),
@@ -902,9 +905,9 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The photographs of the daggers and the dolmen on p. 200, the map "
-        "on p. 202 and the photograph of 참성단 are not reproduced; the "
-        "map’s caption and legend are.",
+        "The daggers and the dolmen on p. 200, the map on p. 202 and 참성단 "
+        "are cut from the photographs of the pages. The daggers and the "
+        "dolmen carry no caption in the book; theirs name what is shown.",
         "The chronology on p. 201 is three lists side by side, not a table "
         "of rows. It is set here as a table with each entry on the line it "
         "is printed on, so a row is the three columns read across at one "

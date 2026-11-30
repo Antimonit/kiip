@@ -5,7 +5,7 @@ Transcribed from the photos of pp. 204-207. Nothing is written on these
 pages by hand.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, LABELS,
+from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE,
                TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
@@ -128,10 +128,12 @@ CHAPTER = dict(
         PARAGRAPH("신라는 6세기에 크게 발전하였다. {귀족}과 {평민}의 {청년}들로 {구성된|구성되다} "
                   "{화랑도}라는 {조직}을 {바탕}으로 나라의 힘을 {키웠다|키우다}. 그 결과 한강 유역을 "
                   "차지하면서 삼국 {통일}의 {기반}을 {마련하였다|마련하다}."),
-        FIGURE("충주 고구려비(충북 충주) — 글자가 새겨진 돌 비석 사진"),
-        LABELS("4세기: 백제의 전성기", "5세기: 고구려의 전성기", "6세기: 신라의 전성기"),
-        FIGURE("삼국의 영토를 색으로 나타낸 지도 세 장 — 고구려, 백제, 신라, 가야, 탐라 (6세기 지도에는 "
-               "가야가 없다)"),
+        FIGURE("충주 고구려비(충북 충주)", image="stele.jpg",
+               alt="글자가 새겨진 돌 비석 사진"),
+        FIGURE("4세기: 백제의 전성기 · 5세기: 고구려의 전성기 · 6세기: 신라의 전성기",
+               image="three-maps.jpg", wide=True,
+               alt="삼국의 영토를 색으로 나타낸 지도 세 장 — 고구려, 백제, 신라, 가야, 탐라 "
+                   "(6세기 지도에는 가야가 없다)"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "삼국은 왜 한강 유역을 차지하려고 했을까?", translation=
@@ -151,7 +153,8 @@ CHAPTER = dict(
                   "{유리한|유리하다} 지역이다. 이러한 {장점} 때문에 한강 유역은 삼국 시대는 물론 고려, 조선 "
                   "시대에도 매우 중요한 곳으로 {여겨졌다|여겨지다}. 뿐만 아니라 현재 대한민국의 {수도}인 "
                   "서울도 한강 유역에 {자리잡고|자리잡다} 있다."),
-        FIGURE("한강 유역의 삼국 시대 유적지 분포 — 한강 주변의 산성과 고분, 유적 발굴 위치를 표시한 지도"),
+        FIGURE("한강 유역의 삼국 시대 유적지 분포", image="hangang-map.jpg",
+               alt="한강 주변의 산성과 고분, 유적 발굴 위치를 표시한 지도"),
 
         SECTION("part", "02 남북국 시대에는 어떤 나라들이 발전했을까?"),
         HEADING(2, "신라의 삼국 통일", translation=
@@ -217,9 +220,11 @@ CHAPTER = dict(
                   "{받아들이며|받아들이다} 문화를 발전시켰다. 발해 지역에 남아 있는 {불상}과 {석등}, "
                   "{연꽃무늬} {기와} 등을 통해 발해의 수준 높은 불교문화를 {짐작할|짐작하다} 수 있다. 남쪽의 "
                   "통일신라와 북쪽의 발해가 함께 {존재한|존재하다} 시기를 {남북국 시대}라고 한다."),
-        FIGURE("통일 신라와 발해 — 북쪽의 발해와 남쪽의 신라를 색으로 나타낸 지도"),
+        FIGURE("통일 신라와 발해", image="unified-silla-balhae.jpg",
+               alt="북쪽의 발해와 남쪽의 신라를 색으로 나타낸 지도"),
         FIGURE("발해의 기와(위)와 고구려의 기와(아래) — 기와의 제작 기법, 모양 등을 통해 발해 문화가 "
-               "고구려의 문화를 계승하였음을 짐작할 수 있다."),
+               "고구려의 문화를 계승하였음을 짐작할 수 있다.",
+               image="roof-tiles.jpg", alt="연꽃무늬가 새겨진 둥근 기와 사진 두 장"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "남북국은 어떤 나라들을 의미할까?", translation=
@@ -966,17 +971,14 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The three maps on p. 205 are set as their printed captions; the "
-        "maps themselves, the photograph of the 충주 고구려비 and the small map "
-        "of sites in the 한강 basin are not reproduced. The small print on "
-        "the 한강 map is too fine to read in the photographs and is not "
-        "transcribed.",
+        "The pictures on pp. 205-206 are cut from the photographs of the "
+        "pages. The three maps on p. 205 are one picture, with their three "
+        "printed captions run together under it. The small print on the "
+        "한강 map is too fine to read in the photographs.",
         "The 충주 고구려비 note on p. 205 sits in the margin with the glossary "
         "and is set as a glossary row, with a figure line for its "
         "photograph. The roof-tile note on p. 206 is a caption, and is set "
         "as one.",
-        "The map of 통일 신라 and 발해 and the two roof tiles on p. 206 are "
-        "not reproduced; their captions are.",
         "The title of 이야기 나누기 on p. 207 is printed in square brackets, "
         "which are left off here.",
         "The review gaps on p. 207 are blank in the book and left blank here.",

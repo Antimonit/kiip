@@ -888,6 +888,19 @@ table.has-en { table-layout: fixed; width: 100%; }
   opacity: 0.7;
 }
 
+/* a picture cut from the page: no larger than it was photographed, and
+   never wider than the column */
+.figure-img {
+  display: block;
+  max-width: min(100%, 26rem);
+  max-height: 22rem;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
+
+.figure-img.is-wide { max-width: 100%; max-height: none; }
+
 .figure figcaption {
   font-family: var(--ko);
   font-size: calc(0.85rem * var(--aux-scale));

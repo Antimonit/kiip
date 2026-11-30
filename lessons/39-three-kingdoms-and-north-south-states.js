@@ -927,25 +927,16 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "충주 고구려비(충북 충주) — 글자가 새겨진 돌 비석 사진"
-  },
-  {
-   "type": "labels",
-   "items": [
-    [
-     "4세기: 백제의 전성기"
-    ],
-    [
-     "5세기: 고구려의 전성기"
-    ],
-    [
-     "6세기: 신라의 전성기"
-    ]
-   ]
+   "text": "충주 고구려비(충북 충주)",
+   "image": "figures/39-three-kingdoms-and-north-south-states/stele.jpg",
+   "alt": "글자가 새겨진 돌 비석 사진"
   },
   {
    "type": "figure",
-   "text": "삼국의 영토를 색으로 나타낸 지도 세 장 — 고구려, 백제, 신라, 가야, 탐라 (6세기 지도에는 가야가 없다)"
+   "text": "4세기: 백제의 전성기 · 5세기: 고구려의 전성기 · 6세기: 신라의 전성기",
+   "image": "figures/39-three-kingdoms-and-north-south-states/three-maps.jpg",
+   "alt": "삼국의 영토를 색으로 나타낸 지도 세 장 — 고구려, 백제, 신라, 가야, 탐라 (6세기 지도에는 가야가 없다)",
+   "wide": true
   },
   {
    "type": "section",
@@ -1079,7 +1070,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한강 유역의 삼국 시대 유적지 분포 — 한강 주변의 산성과 고분, 유적 발굴 위치를 표시한 지도"
+   "text": "한강 유역의 삼국 시대 유적지 분포",
+   "image": "figures/39-three-kingdoms-and-north-south-states/hangang-map.jpg",
+   "alt": "한강 주변의 산성과 고분, 유적 발굴 위치를 표시한 지도"
   },
   {
    "type": "section",
@@ -1726,11 +1719,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "통일 신라와 발해 — 북쪽의 발해와 남쪽의 신라를 색으로 나타낸 지도"
+   "text": "통일 신라와 발해",
+   "image": "figures/39-three-kingdoms-and-north-south-states/unified-silla-balhae.jpg",
+   "alt": "북쪽의 발해와 남쪽의 신라를 색으로 나타낸 지도"
   },
   {
    "type": "figure",
-   "text": "발해의 기와(위)와 고구려의 기와(아래) — 기와의 제작 기법, 모양 등을 통해 발해 문화가 고구려의 문화를 계승하였음을 짐작할 수 있다."
+   "text": "발해의 기와(위)와 고구려의 기와(아래) — 기와의 제작 기법, 모양 등을 통해 발해 문화가 고구려의 문화를 계승하였음을 짐작할 수 있다.",
+   "image": "figures/39-three-kingdoms-and-north-south-states/roof-tiles.jpg",
+   "alt": "연꽃무늬가 새겨진 둥근 기와 사진 두 장"
   },
   {
    "type": "section",
@@ -4822,13 +4819,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The three maps on p. 205 are set as their printed captions; the maps themselves, the photograph of the 충주 고구려비 and the small map of sites in the 한강 basin are not reproduced. The small print on the 한강 map is too fine to read in the photographs and is not transcribed."
+   "why": "The pictures on pp. 205-206 are cut from the photographs of the pages. The three maps on p. 205 are one picture, with their three printed captions run together under it. The small print on the 한강 map is too fine to read in the photographs."
   },
   {
    "why": "The 충주 고구려비 note on p. 205 sits in the margin with the glossary and is set as a glossary row, with a figure line for its photograph. The roof-tile note on p. 206 is a caption, and is set as one."
-  },
-  {
-   "why": "The map of 통일 신라 and 발해 and the two roof tiles on p. 206 are not reproduced; their captions are."
   },
   {
    "why": "The title of 이야기 나누기 on p. 207 is printed in square brackets, which are left off here."
