@@ -133,6 +133,43 @@ a { color: var(--accent); }
 
 .backlink { display: inline-block; margin-top: 2rem; font-size: 0.85rem; text-decoration: none; }
 
+/* Previous and next chapter. The same two links twice: a quiet line above
+   the title, and a pair of cards with the titles at the foot. */
+.pager { display: flex; justify-content: space-between; gap: 0.75rem; max-width: var(--measure); }
+.pager:empty { display: none; }
+.pager-gap { flex: 1; }
+.pager-link {
+  display: flex; align-items: center; gap: 0.5rem;
+  text-decoration: none; color: var(--ink-soft); min-width: 0;
+}
+.pager-link.is-next { text-align: right; margin-left: auto; }
+.pager-link:hover { color: var(--accent-ink); }
+.pager-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pager-text { display: flex; flex-direction: column; min-width: 0; }
+.pager-way { font-family: var(--ui); }
+.pager-name { font-family: var(--ko); }
+
+.pager-top { margin: -0.5rem 0 1.5rem; font-size: 0.8rem; }
+.pager-top .pager-name { display: none; }
+.pager-top .pager-gap { flex: 0; }
+
+.pager-foot { margin-top: 3rem; }
+.pager-foot .pager-link {
+  flex: 1; padding: 0.8rem 1rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--raised);
+}
+.pager-foot .pager-link.is-next { justify-content: flex-end; }
+.pager-foot .pager-link:hover { border-color: var(--accent); }
+.pager-foot .pager-way {
+  font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.pager-foot .pager-name { font-size: 0.95rem; color: var(--ink); }
+.pager-foot .pager-arrow { color: var(--ink-faint); }
+@media (max-width: 30rem) {
+  .pager-foot { flex-direction: column; }
+}
+
 /* --- index page ---------------------------------------------------- */
 
 .progress {

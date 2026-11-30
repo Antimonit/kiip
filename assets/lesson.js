@@ -25,6 +25,54 @@
   head.appendChild(el("h2", null, lesson.title));
   head.appendChild(el("p", "en", lesson.titleEnglish));
 
+  /* --- previous and next ------------------------------------------ */
+
+  /* The order is the book's: a part's chapters, then its 대단원 마무리,
+     then the next part. Only pages that exist are in it, so a link never
+     leads to a chapter that has not been written up. The row is set twice:
+     small above the title, for stepping through chapters, and with the
+     titles at the foot, where a reader who has finished one wants the
+     next. */
+  (function () {
+    var bySlug = {}, byNumber = {}, order = [];
+    KIIP.all().forEach(function (c) { byNumber[c.number] = c; });
+    KIIP.book().parts.forEach(function (part) {
+      (part.chapters || []).forEach(function (c) {
+        var built = byNumber[c.number];
+        if (built) order.push({ slug: built.slug,
+                                label: built.number + ". " + built.title });
+      });
+      if (part.closing) order.push({ slug: part.closing,
+        label: "제" + part.number + "편 " + part.title + " · 대단원 마무리" });
+    });
+    order.forEach(function (o, i) { bySlug[o.slug] = i; });
+
+    var at = bySlug[lesson.slug];
+    if (at === undefined) return;
+
+    function link(to, cls, arrowFirst) {
+      if (!to) return el("span", "pager-gap");
+      var a = el("a", "pager-link " + cls);
+      a.href = "lesson.html?ch=" + encodeURIComponent(to.slug);
+      a.rel = cls === "is-prev" ? "prev" : "next";
+      var arrow = el("span", "pager-arrow", arrowFirst ? "←" : "→");
+      arrow.setAttribute("aria-hidden", "true");
+      var text = el("span", "pager-text");
+      text.appendChild(el("span", "pager-way",
+                          cls === "is-prev" ? "Previous" : "Next"));
+      text.appendChild(el("span", "pager-name", to.label));
+      a.appendChild(arrowFirst ? arrow : text);
+      a.appendChild(arrowFirst ? text : arrow);
+      return a;
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll(".pager"),
+      function (nav) {
+        nav.appendChild(link(order[at - 1], "is-prev", true));
+        nav.appendChild(link(order[at + 1], "is-next", false));
+      });
+  })();
+
   /* --- annotation buttons ---------------------------------------- */
 
   var buttons = [];

@@ -194,8 +194,24 @@ async function checkChapter(file) {
   const problems = lintDataPurity(file);
 
   try {
+    w.eval(fs.readFileSync(path.join(LESSONS, "manifest.js"), "utf8"));
+    w.eval(fs.readFileSync(path.join(LESSONS, "contents.js"), "utf8"));
     w.eval(fs.readFileSync(path.join(LESSONS, file), "utf8"));
     w.eval(read("assets", "lesson.js"));
+
+    /* previous and next: both rows are filled, and every link in them
+       leads to a page that exists */
+    const pagers = w.document.querySelectorAll(".pager");
+    if (pagers.length !== 2) problems.push("expected two pagers, found " + pagers.length);
+    pagers.forEach(function (nav) {
+      const links = nav.querySelectorAll("a.pager-link");
+      if (!links.length) problems.push("a pager with no links");
+      links.forEach(function (a) {
+        const to = decodeURIComponent(a.getAttribute("href").split("ch=")[1]);
+        if (!fs.existsSync(path.join(LESSONS, to + ".js")))
+          problems.push("pager links to a missing page: " + to);
+      });
+    });
   } catch (e) {
     problems.push("script error: " + e.message);
   }
