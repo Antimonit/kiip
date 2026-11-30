@@ -146,11 +146,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    {
-     "word": "개항",
-     "annotation": "개항"
-    },
-    " 이후 ",
+    "개항 이후 ",
     {
      "word": "근대",
      "annotation": "근대"
@@ -167,11 +163,7 @@ KIIP.chapter({
    "sentences": [
     {
      "spans": [
-      {
-       "word": "개항",
-       "annotation": "개항"
-      },
-      " 이후 ",
+      "개항 이후 ",
       {
        "word": "근대",
        "annotation": "근대"

@@ -41,7 +41,7 @@ CHAPTER = dict(
                             "English. Why might that be?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("{개항} 이후 {근대} 국가 {수립} 노력에 대해 설명할 수 있다.", ordered=True,
+        BULLET("개항 이후 {근대} 국가 {수립} 노력에 대해 설명할 수 있다.", ordered=True,
                translation="Explain the efforts to found a modern state "
                            "after the opening of the ports."),
         BULLET("{일제}의 {식민} {통치}에 {맞선|맞서다} 한국인의 {독립운동}에 대해 설명할 수 있다.",
