@@ -40,7 +40,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "세종대왕 동상 — 받침돌에 ‘세종대왕’이라고 새겨져 있다"
+   "text": "세종대왕 동상",
+   "image": "figures/41-joseon/sejong-statue.jpg",
+   "alt": "받침돌에 ‘세종대왕’이라고 새겨져 있다"
   },
   {
    "type": "heading",
@@ -407,7 +409,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "조선의 지방 행정 조직(8도) — 도마다 색을 달리한 한반도 지도"
+   "text": "조선의 지방 행정 조직(8도)",
+   "image": "figures/41-joseon/eight-provinces.jpg",
+   "alt": "도마다 색을 달리한 한반도 지도"
   },
   {
    "type": "labels",
@@ -759,7 +763,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "호패 여덟 점 (출처: 국립중앙박물관)"
+   "text": "호패 (출처: 국립중앙박물관)",
+   "image": "figures/41-joseon/hopae.jpg",
+   "alt": "호패 여덟 점 (출처: 국립중앙박물관)"
   },
   {
    "type": "section",
@@ -870,7 +876,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "『경국대전』 (출처: 서울역사박물관)"
+   "text": "『경국대전』 (출처: 서울역사박물관)",
+   "image": "figures/41-joseon/gyeongguk-daejeon.jpg"
   },
   {
    "type": "section",
@@ -1210,7 +1217,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "남한산성의 성문과 성벽 사진"
+   "text": "남한산성",
+   "image": "figures/41-joseon/namhansanseong.jpg",
+   "alt": "남한산성의 성문과 성벽 사진"
   },
   {
    "type": "heading",
@@ -1541,7 +1550,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "안동 하회 별신굿 탈놀이 (사진 출처: 〈연합뉴스〉)"
+   "text": "안동 하회 별신굿 탈놀이 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/41-joseon/talnori.jpg"
   },
   {
    "type": "section",
@@ -1783,7 +1793,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "수원 화성과 거중기"
+   "text": "수원 화성과 거중기",
+   "image": "figures/41-joseon/hwaseong-geojunggi.jpg"
   },
   {
    "type": "section",
@@ -2024,7 +2035,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "병풍 앞에서 부채를 든 소리꾼이 서서 소리를 하고 고수가 돗자리에 앉아 북을 치는 그림"
+   "text": "판소리",
+   "image": "figures/41-joseon/pansori.jpg",
+   "alt": "병풍 앞에서 부채를 든 소리꾼이 서서 소리를 하고 고수가 돗자리에 앉아 북을 치는 그림"
   },
   {
    "type": "paragraph",
@@ -4548,10 +4561,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The statue photograph on p. 212, the 호패 and 『경국대전』 photographs on p. 213, the 남한산성, 탈놀이, 수원 화성 and 거중기 photographs on p. 214 and the 판소리 painting on p. 215 are not reproduced; their captions are. The 남한산성 photograph and the painting have none in the book."
+   "why": "The pictures on pp. 212-215 are cut from the photographs of the pages. The statue, the 남한산성 photograph and the 판소리 painting have no caption in the book; theirs name what is shown."
   },
   {
-   "why": "The map of the eight provinces on p. 213 is set as its caption and the names printed on it."
+   "why": "The map of the eight provinces on p. 213 is followed by the names printed on it."
   },
   {
    "why": "The three provisions of the 『경국대전』 on p. 213 are printed with a middle dot before each; they are set as a list."

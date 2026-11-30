@@ -18,7 +18,8 @@ CHAPTER = dict(
         PARAGRAPH("다음은 서울 광화문에 세워져 있는 한 왕의 {동상}입니다.",
                   "Below is the statue of a king that stands at 광화문 in "
                   "Seoul."),
-        FIGURE("세종대왕 동상 — 받침돌에 ‘세종대왕’이라고 새겨져 있다"),
+        FIGURE("세종대왕 동상", image="sejong-statue.jpg",
+               alt="받침돌에 ‘세종대왕’이라고 새겨져 있다"),
         HEADING(4, "01 이 왕은 한국의 어느 {화폐}에 들어 있습니까? 이 왕을 ‘{대왕}’이라고 부르는 "
                    "이유는 무엇일까요?",
                 translation="Which Korean note or coin is this king on? Why "
@@ -65,7 +66,8 @@ CHAPTER = dict(
                   "{구별}(서로 다른 역할 존중), 어른과 아이 사이의 순서(어른을 먼저 {대우}), 친구 "
                   "사이의 믿음 등을 강조하였다. 이러한 내용은 시대가 변하면서 조금씩 달라지기는 했지만 "
                   "오늘날에도 한국에 여전히 영향을 주고 있다."),
-        FIGURE("조선의 지방 행정 조직(8도) — 도마다 색을 달리한 한반도 지도"),
+        FIGURE("조선의 지방 행정 조직(8도)", image="eight-provinces.jpg",
+               alt="도마다 색을 달리한 한반도 지도"),
         LABELS("함길도(함경도)", "평안도", "황해도", "한성", "강원도", "경기도", "충청도",
                "경상도", "전라도"),
 
@@ -110,7 +112,8 @@ CHAPTER = dict(
                   "왕과 관리가 해야 할 일, 세금, 물건 거래, 예절, {군사}, {형벌} 등 생활 {전반}에 "
                   "관한 내용이 {담겨|담기다} 있다. 이 법은 조선이 왕의 말이 아닌 법에 따라 나라를 "
                   "다스리는 {법치국가}임을 보여준다."),
-        FIGURE("호패 여덟 점 (출처: 국립중앙박물관)"),
+        FIGURE("호패 (출처: 국립중앙박물관)", image="hopae.jpg",
+               alt="호패 여덟 점 (출처: 국립중앙박물관)"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "『경국대전』을 통해 살펴본 백성의 삶", translation=
@@ -132,7 +135,7 @@ CHAPTER = dict(
                translation="When a woman who is a 노비 has a child, her "
                            "maternity leave is 90 days. Where necessary her "
                            "husband can apply for maternity leave too."),
-        FIGURE("『경국대전』 (출처: 서울역사박물관)"),
+        FIGURE("『경국대전』 (출처: 서울역사박물관)", image="gyeongguk-daejeon.jpg"),
 
         SECTION("part", "02 조선 후기에는 어떤 변화가 나타났을까?"),
         HEADING(2, "두 차례의 큰 전쟁을 극복한 조선", translation=
@@ -176,7 +179,8 @@ CHAPTER = dict(
                   "한다고 주장하는 학자들과 함께 {학문} 발전에도 {기여하였다|기여하다}. 유네스코 "
                   "{세계유산}의 하나로 뛰어난 {건축물}로 평가 받는 {수원 화성}이 건축된 것도 정조 "
                   "때이다."),
-        FIGURE("남한산성의 성문과 성벽 사진"),
+        FIGURE("남한산성", image="namhansanseong.jpg",
+               alt="남한산성의 성문과 성벽 사진"),
 
         HEADING(2, "조선 후기의 사회와 문화", translation=
                 "Society and culture in late 조선" "\n\n"
@@ -212,7 +216,7 @@ CHAPTER = dict(
                   "이러한 사회 변화는 신분을 없애고 {점차} {평등한|평등하다} 사회로 나아가고자 하는 "
                   "움직임으로 평가받는다. 또한, 양반 문화 중심이었던 조선 {전기}와 달리 조선 후기에는 "
                   "한글 소설, {판소리}, {탈놀이}, {민화} 등 {서민} 문화도 크게 발달하였다."),
-        FIGURE("안동 하회 별신굿 탈놀이 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("안동 하회 별신굿 탈놀이 (사진 출처: 〈연합뉴스〉)", image="talnori.jpg"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "수원 화성의 공사 기간이 대폭 줄어든 이유는?", translation=
@@ -242,7 +246,7 @@ CHAPTER = dict(
                   "{잔치}를 열어 {격려}도 해 주었다. 그러자 일꾼들이 더욱 열심히 화성 건축에 "
                   "참여하였다. 뿐만 아니라 무거운 짐을 들어올리기 위해 {도르래}의 {원리}를 이용한 "
                   "{거중기}를 사용하였는데 이 같은 과학기술도 공사 기간 {단축}에 큰 도움을 주었다."),
-        FIGURE("수원 화성과 거중기"),
+        FIGURE("수원 화성과 거중기", image="hwaseong-geojunggi.jpg"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 조선은 나라의 기틀을 어떻게 마련하였을까?"),
@@ -291,7 +295,8 @@ CHAPTER = dict(
               "taken out and put back in? Am I, a healthy rabbit, to die so "
               "that a sick Dragon King under the sea may live?”"),
         SOURCE("- ‘수궁가’ 중에서 -"),
-        FIGURE("병풍 앞에서 부채를 든 소리꾼이 서서 소리를 하고 고수가 돗자리에 앉아 북을 치는 그림"),
+        FIGURE("판소리", image="pansori.jpg",
+               alt="병풍 앞에서 부채를 든 소리꾼이 서서 소리를 하고 고수가 돗자리에 앉아 북을 치는 그림"),
         PARAGRAPH("판소리는 {소리꾼}이 {고수}(북 치는 사람)의 {장단}에 맞추어 {창}(노래)과 "
                   "{아니리}(말)과 {너름새}(몸짓)를 섞어 이야기를 {엮어|엮다} 가는 음악이다. 또한 "
                   "판소리의 판이란 ‘{씨름판}’, ‘장사판’과 같이 사람이 많이 모인 곳을 가리킨다. 판소리는 "
@@ -988,13 +993,11 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The statue photograph on p. 212, the 호패 and 『경국대전』 photographs "
-        "on p. 213, the 남한산성, 탈놀이, 수원 화성 and 거중기 photographs on "
-        "p. 214 and the 판소리 painting on p. 215 are not reproduced; their "
-        "captions are. The 남한산성 photograph and the painting have none in "
-        "the book.",
-        "The map of the eight provinces on p. 213 is set as its caption and "
-        "the names printed on it.",
+        "The pictures on pp. 212-215 are cut from the photographs of the "
+        "pages. The statue, the 남한산성 photograph and the 판소리 painting "
+        "have no caption in the book; theirs name what is shown.",
+        "The map of the eight provinces on p. 213 is followed by the names "
+        "printed on it.",
         "The three provisions of the 『경국대전』 on p. 213 are printed with a "
         "middle dot before each; they are set as a list.",
         "The 수궁가 passage on p. 215 is set by speaker, three lines, where "
