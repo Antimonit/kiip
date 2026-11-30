@@ -40,7 +40,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "독립신문 1면 사진 — 제호는 오른쪽에서 왼쪽으로 ‘독닙신문’, 본문은 한글 세로쓰기"
+   "text": "독립신문 1면",
+   "image": "figures/42-japanese-occupation-and-independence/dongnip-sinmun.jpg",
+   "alt": "독립신문 1면 사진 — 제호는 오른쪽에서 왼쪽으로 ‘독닙신문’, 본문은 한글 세로쓰기"
   },
   {
    "type": "verse",
@@ -469,7 +471,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "척화비(서울 마포) — 낱말 풀이에 딸린 비석 사진"
+   "text": "척화비(서울 마포)",
+   "image": "figures/42-japanese-occupation-and-independence/cheokhwabi.jpg",
+   "alt": "낱말 풀이에 딸린 비석 사진"
   },
   {
    "type": "heading",
@@ -974,11 +978,14 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "독립문(서울 서대문구)"
+   "text": "독립문(서울 서대문구)",
+   "image": "figures/42-japanese-occupation-and-independence/dongnimmun.jpg"
   },
   {
    "type": "figure",
-   "text": "만민 공동회 — 낱말 풀이에 딸린 흑백 사진, 깃대 아래 모인 군중"
+   "text": "만민 공동회",
+   "image": "figures/42-japanese-occupation-and-independence/manmin-gongdonghoe.jpg",
+   "alt": "낱말 풀이에 딸린 흑백 사진, 깃대 아래 모인 군중"
   },
   {
    "type": "section",
@@ -1095,7 +1102,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "황궁우(왼쪽)와 환구단(오른쪽)"
+   "text": "황궁우(왼쪽)와 환구단(오른쪽)",
+   "image": "figures/42-japanese-occupation-and-independence/hwanggungu-hwangudan.jpg"
   },
   {
    "type": "section",
@@ -1441,11 +1449,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "일본으로 보낼 쌀을 쌓아 놓은 군산항"
+   "text": "일본으로 보낼 쌀을 쌓아 놓은 군산항",
+   "image": "figures/42-japanese-occupation-and-independence/gunsan-port.jpg"
   },
   {
    "type": "figure",
-   "text": "평화의 소녀상 — 일본군 ‘위안부’ 문제에 대한 진상 규명과 책임 이행 등을 촉구하며 곳곳에 조각상이 세워졌다."
+   "text": "평화의 소녀상 — 일본군 ‘위안부’ 문제에 대한 진상 규명과 책임 이행 등을 촉구하며 곳곳에 조각상이 세워졌다.",
+   "image": "figures/42-japanese-occupation-and-independence/statue-of-peace.jpg"
   },
   {
    "type": "heading",
@@ -1747,7 +1757,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "김구(1876~1949) — 낱말 풀이에 딸린 인물 사진"
+   "text": "김구(1876~1949)",
+   "image": "figures/42-japanese-occupation-and-independence/kim-gu.jpg",
+   "alt": "낱말 풀이에 딸린 인물 사진"
   },
   {
    "type": "section",
@@ -1885,7 +1897,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "대한민국 임시 정부에서 활동한 인물들(1921년)"
+   "text": "대한민국 임시 정부에서 활동한 인물들(1921년)",
+   "image": "figures/42-japanese-occupation-and-independence/provisional-government.jpg"
   },
   {
    "type": "section",
@@ -4903,10 +4916,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The photograph of 독립신문 on p. 216 is not reproduced. The passage printed over it on a slip of paper is set as a quotation."
+   "why": "The pictures on pp. 216-218 are cut from the photographs of the pages. The passage printed on a slip of paper over 독립신문 is also set as a quotation."
   },
   {
-   "why": "The margin photographs — 척화비 and 만민 공동회 on p. 217, 군산항 and 김구 on p. 218 — and the photographs of 독립문, 환구단, the 평화의 소녀상 and the Provisional Government are not reproduced; their captions are. 만민 공동회 and 김구 have no caption of their own beyond the glossary row they stand under."
+   "why": "만민 공동회 and 김구 have no caption of their own beyond the glossary row they stand under."
   },
   {
    "why": "개항 is printed once in the margin of p. 217, beside the second article, though the first article marks the word too; it is set with the first."

@@ -20,7 +20,8 @@ CHAPTER = dict(
                   "The material below is a newspaper made in 1896 by 서재필 "
                   "and other intellectuals (people who had studied a great "
                   "deal) of the day."),
-        FIGURE("독립신문 1면 사진 — 제호는 오른쪽에서 왼쪽으로 ‘독닙신문’, 본문은 한글 세로쓰기"),
+        FIGURE("독립신문 1면", image="dongnip-sinmun.jpg",
+               alt="독립신문 1면 사진 — 제호는 오른쪽에서 왼쪽으로 ‘독닙신문’, 본문은 한글 세로쓰기"),
         VERSE("정부에서 하는 일을 {백성}에게 전할 것이요, 백성의 일을 정부에 전할 것이니, 만일 백성이 "
               "정부 일을 자세히 알고, 정부에서 백성의 일을 자세히 알면, 서로에게 "
               "{유익한|유익하다} 일만 있을 것이요, {불평하는|불평하다} 마음과 {의심}하는 생각이 "
@@ -80,7 +81,8 @@ CHAPTER = dict(
         PARAGRAPH("흥선 대원군이 {물러난|물러나다} 뒤 조선에 변화의 바람이 불었다. 마침 일본이 조선에 "
                   "나라의 문을 열 것을 요구하였고, 조선은 {강화도 조약}(1876년)을 통해 {개항}을 "
                   "하였다."),
-        FIGURE("척화비(서울 마포) — 낱말 풀이에 딸린 비석 사진"),
+        FIGURE("척화비(서울 마포)", image="cheokhwabi.jpg",
+               alt="낱말 풀이에 딸린 비석 사진"),
 
         HEADING(2, "근대 국가 수립을 위한 노력과 일본의 침략", translation=
                 "Efforts to found a modern state, and Japan’s aggression" "\n\n"
@@ -131,8 +133,9 @@ CHAPTER = dict(
                   "1905년 일본은 {대한 제국}의 {외교권}을 가져가는 {조약}을 {강제}로 {맺게|맺다} "
                   "했고, 대한 제국의 정치에 {간섭하였다|간섭하다}. 한국인들은 {의병}을 일으켜 일본의 "
                   "침략에 맞서 싸웠지만 결국 1910년 {주권}을 {빼앗기고|빼앗기다} 말았다."),
-        FIGURE("독립문(서울 서대문구)"),
-        FIGURE("만민 공동회 — 낱말 풀이에 딸린 흑백 사진, 깃대 아래 모인 군중"),
+        FIGURE("독립문(서울 서대문구)", image="dongnimmun.jpg"),
+        FIGURE("만민 공동회", image="manmin-gongdonghoe.jpg",
+               alt="낱말 풀이에 딸린 흑백 사진, 깃대 아래 모인 군중"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "조선, {황제} 국가로 {거듭나다}", translation=
@@ -150,7 +153,7 @@ CHAPTER = dict(
                   "{제사}를 지내는 {환구단}(황제가 하늘에 제사를 지내는 {제단})을 짓고 이곳에서 황제의 "
                   "자리에 올랐다. {일제 강점기}에 환구단은 없어졌고 그 자리에 조선 호텔이 들어서 오늘날 "
                   "{황궁우}(환구단의 {부속} 건물)만 남아 있다."),
-        FIGURE("황궁우(왼쪽)와 환구단(오른쪽)"),
+        FIGURE("황궁우(왼쪽)와 환구단(오른쪽)", image="hwanggungu-hwangudan.jpg"),
 
         SECTION("part", "02 한국인은 독립운동을 어떻게 펼쳐 나갔을까?"),
         HEADING(2, "일제(일본 제국)의 강압 통치", translation=
@@ -188,9 +191,8 @@ CHAPTER = dict(
                   "{물자}가 {부족해지자|부족해지다} 일본은 한국의 많은 청년을 끌고 가 공장이나 "
                   "{탄광}에서 일을 시켰고 {전쟁터}에 {병사}로 보내기도 했다. 또한, 일부 한국 여성들을 "
                   "{속이거나|속이다} 강제로 끌고 가서 일본군 ‘{위안부}’로 삼는 일도 있었다."),
-        FIGURE("일본으로 보낼 쌀을 쌓아 놓은 군산항"),
-        FIGURE("평화의 소녀상 — 일본군 ‘위안부’ 문제에 대한 진상 규명과 책임 이행 등을 촉구하며 곳곳에 "
-               "조각상이 세워졌다."),
+        FIGURE("일본으로 보낼 쌀을 쌓아 놓은 군산항", image="gunsan-port.jpg"),
+        FIGURE("평화의 소녀상 — 일본군 ‘위안부’ 문제에 대한 진상 규명과 책임 이행 등을 촉구하며 곳곳에 조각상이 세워졌다.", image="statue-of-peace.jpg"),
 
         HEADING(2, "일제에 맞서 싸운 한국인의 독립운동", translation=
                 "The independence movement of the Koreans who fought 일제" "\n\n"
@@ -227,7 +229,8 @@ CHAPTER = dict(
         PARAGRAPH("국내에서는 {언론}, 교육, 경제 활동을 통해 한국인의 {실력}을 키우고자 하였다. 이처럼 "
                   "{국내외}에서 계속된 독립운동은 한국이 독립하는 데 큰 도움이 되었다. 마침내 1945년 "
                   "8월 15일 한국은 주권을 되찾았다."),
-        FIGURE("김구(1876~1949) — 낱말 풀이에 딸린 인물 사진"),
+        FIGURE("김구(1876~1949)", image="kim-gu.jpg",
+               alt="낱말 풀이에 딸린 인물 사진"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "일제 강점기 독립운동을 이끈 대한민국 임시 정부", translation=
@@ -249,7 +252,7 @@ CHAPTER = dict(
                   "도움을 주었다. 그리고 일본의 침략 사실과 한국 역사를 알리기 위해 책을 "
                   "{펴내고|펴내다} 세계 {곳곳}에 {외교관}을 보내 한국 독립의 {필요성}과 의지를 "
                   "보여주었다."),
-        FIGURE("대한민국 임시 정부에서 활동한 인물들(1921년)"),
+        FIGURE("대한민국 임시 정부에서 활동한 인물들(1921년)", image="provisional-government.jpg"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 근대 국가 수립을 위해 어떤 노력을 펼쳤을까?"),
@@ -1134,13 +1137,11 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The photograph of 독립신문 on p. 216 is not reproduced. The passage "
-        "printed over it on a slip of paper is set as a quotation.",
-        "The margin photographs — 척화비 and 만민 공동회 on p. 217, 군산항 "
-        "and 김구 on p. 218 — and the photographs of 독립문, 환구단, the "
-        "평화의 소녀상 and the Provisional Government are not reproduced; "
-        "their captions are. 만민 공동회 and 김구 have no caption of their "
-        "own beyond the glossary row they stand under.",
+        "The pictures on pp. 216-218 are cut from the photographs of the "
+        "pages. The passage printed on a slip of paper over 독립신문 is also "
+        "set as a quotation.",
+        "만민 공동회 and 김구 have no caption of their own beyond the "
+        "glossary row they stand under.",
         "개항 is printed once in the margin of p. 217, beside the second "
         "article, though the first article marks the word too; it is set "
         "with the first.",
