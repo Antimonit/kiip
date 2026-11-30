@@ -18,7 +18,8 @@ CHAPTER = dict(
                   "Below are the statue of a certain figure that stands at "
                   "the Gwanghwamun crossroads in Seoul, and a model of the "
                   "ship he commanded."),
-        FIGURE("갑옷을 입고 칼을 짚고 선 장군의 동상 사진 · 지붕을 덮은 배의 모형 사진"),
+        FIGURE("동상과 배의 모형", image="statue-and-ship.jpg",
+               alt="갑옷을 입고 칼을 짚고 선 장군의 동상 사진 · 지붕을 덮은 배의 모형 사진"),
         HEADING(4, "01 이 인물의 직업은 무엇이었을까요? 그가 지휘했던 배는 어떤 동물의 모양을 "
                    "{본떠|본뜨다} 만든 것일까요?",
                 translation="What was this figure’s occupation? The ship he "
@@ -56,7 +57,7 @@ CHAPTER = dict(
                   "{척하며|척하다} 수나라 군대를 평양 가까이로 {끌어들였다|끌어들이다}. 수나라 군대가 "
                   "{살수}(청천강)의 가운데를 건너갈 때까지 기다리던 고구려군은 미리 막아 두었던 강의 "
                   "{둑}을 {한꺼번에} {터뜨려|터뜨리다} 수나라 군대를 크게 {물리쳤다|물리치다}."),
-        FIGURE("살수 대첩(민족 기록화, 전쟁 기념관)"),
+        FIGURE("살수 대첩(민족 기록화, 전쟁 기념관)", image="salsu.jpg"),
 
         HEADING(2, "외교로 나라를 구한 고려의 서희", translation=
                 "서희 of 고려, who saved the country by diplomacy" "\n\n"
@@ -78,7 +79,7 @@ CHAPTER = dict(
                   "{앞두고|앞두다} 있어서 고려 {침략}에 온 힘을 {쏟을|쏟다} 수 없다는 것을 알고 "
                   "있었다. 서희는 싸우지 않고도 {외교}를 통해 전쟁을 {막아냈고|막아내다} {오히려} "
                   "{압록강} 동쪽 땅까지 {차지할|차지하다} 수 있었다."),
-        FIGURE("거란의 침입과 서희의 외교 담판으로 얻은 지역 (지도)"),
+        FIGURE("거란의 침입과 서희의 외교 담판으로 얻은 지역 (지도)", image="seo-hui-map.jpg"),
         LABELS("거란(요)", "여진", "고려", "서희의 외교 담판으로 얻은 지역", "흥화진", "용주",
                "철주", "통주", "귀주", "곽주", "서희의 외교 담판 (993)",
                "강감찬의 귀주 대첩 (1019)"),
@@ -118,7 +119,7 @@ CHAPTER = dict(
                   "전투를 모두 승리로 이끌었다. 이순신의 {활약}은 임진왜란 당시 조선에게 "
                   "{불리했던|불리하다} 전쟁 분위기를 바꾸고 {마침내} 일본군이 "
                   "{물러나도록|물러나다} 하는데 큰 역할을 하였다."),
-        FIGURE("거북선(복원 모형)"),
+        FIGURE("거북선(복원 모형)", image="geobukseon.jpg"),
 
         SECTION("part", "02 한국 역사에서 여성들은 어떤 활동을 했을까?"),
         HEADING(2, "조선을 대표하는 여성 시인, 허난설헌", translation=
@@ -142,8 +143,8 @@ CHAPTER = dict(
                   "등으로 마음의 병을 얻은 허난설헌은 27세에 {세상을 떠났다|세상을 떠나다}. 이후 "
                   "누나의 재능을 {아까워한|아까워하다} 허균은 누나의 시를 모아 책으로 만들었다. "
                   "그녀의 시는 중국과 일본에서 높은 {평가}를 받고 큰 인기를 얻었다."),
-        FIGURE("허난설헌 초상"),
-        FIGURE("『난설헌집』(오죽헌 시립 박물관) — 허난설헌의 시를 모아 만든 책이다."),
+        FIGURE("허난설헌 초상", image="heo-nanseolheon.jpg"),
+        FIGURE("『난설헌집』(오죽헌 시립 박물관) — 허난설헌의 시를 모아 만든 책이다.", image="nanseolheon-jip.jpg"),
 
         HEADING(2, "재산을 모아 제주도 백성을 구한 상인, 김만덕", translation=
                 "김만덕, the merchant who built a fortune and saved the people "
@@ -173,7 +174,8 @@ CHAPTER = dict(
                   "{금강산}에 가보고 싶습니다.”라고 답했고 정조의 도움으로 소원을 "
                   "{이루었다|이루다}. 지금도 제주도에서는 ‘{만덕상}’을 만들어 김만덕처럼 {선행}을 "
                   "많이 {베푼|베풀다} 사람들에게 {해마다} 상을 주고 있다."),
-        FIGURE("김만덕의 선행을 기념하는 행사 포스터 — ‘김만덕주간 나눔 큰잔치’"),
+        FIGURE("김만덕의 선행을 기념하는 행사 포스터", image="kim-mandeok-poster.jpg",
+               alt="‘김만덕주간 나눔 큰잔치’"),
 
         HEADING(2, "3·1 운동 당시 한국의 독립을 외친 독립운동가, 유관순", translation=
                 "유관순, the independence activist who cried out for Korea’s "
@@ -200,7 +202,7 @@ CHAPTER = dict(
                   "우리를 재판할 {자격}이 없다.” 이후 유관순은 {서대문 형무소}에서 "
                   "{갇혀|갇히다} 있으면서도 만세 운동을 {펼치다가|펼치다} 일본 경찰의 {폭행}과 "
                   "{영양 부족}으로 19세의 나이에 죽음을 {맞이하였다|맞이하다}."),
-        FIGURE("유관순 — 서대문 형무소에 갇혀 있을 때의 모습"),
+        FIGURE("유관순 — 서대문 형무소에 갇혀 있을 때의 모습", image="yu-gwansun.jpg"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 국가를 위기에서 구한 사람들에는 누가 있을까?"),
@@ -230,7 +232,7 @@ CHAPTER = dict(
                 "steadily educated, was a woman of great learning. After her "
                 "marriage she brought her children up admirably, and 이이 is "
                 "one of them."),
-        FIGURE("천원 · 오천원 · 만원 · 오만원 지폐"),
+        FIGURE("천원 · 오천원 · 만원 · 오만원 지폐", image="banknotes.jpg", wide=True),
         PARAGRAPH("한국의 {지폐}에 {등장하는|등장하다} 인물은 각각 {이황}(1,000원권), "
                   "{이이}(5,000원권), {세종}(10,000원권), {신사임당}(50,000원권)이다. 이황과 "
                   "이이는 조선의 뛰어난 {학자}로 {유학}의 {발달}에 {기여하였다|기여하다}. 세종은 "
@@ -910,12 +912,10 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The two photographs on p. 220 carry no caption; they are described, "
-        "not reproduced.",
-        "The painting, the map and the turtle ship on p. 221, the portrait, "
-        "the book, the poster and the photograph on p. 222 and the four "
-        "banknotes on p. 223 are not reproduced; their captions are. The "
-        "words printed on the map are set as labels.",
+        "The pictures on pp. 220-223 are cut from the photographs of the "
+        "pages. The two photographs on p. 220 are one picture and carry no "
+        "caption in the book. The words printed on the map on p. 221 are "
+        "also set as labels.",
         "The exchange between 서희 and the 거란 general, printed in small type "
         "beside the article on p. 221, is set line by line after it.",
         "On p. 222 허난설헌 초상 and 유관순 are printed in the margin with the "

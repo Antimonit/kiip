@@ -60,7 +60,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "갑옷을 입고 칼을 짚고 선 장군의 동상 사진 · 지붕을 덮은 배의 모형 사진"
+   "text": "동상과 배의 모형",
+   "image": "figures/43-historical-figures/statue-and-ship.jpg",
+   "alt": "갑옷을 입고 칼을 짚고 선 장군의 동상 사진 · 지붕을 덮은 배의 모형 사진"
   },
   {
    "type": "heading",
@@ -371,7 +373,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "살수 대첩(민족 기록화, 전쟁 기념관)"
+   "text": "살수 대첩(민족 기록화, 전쟁 기념관)",
+   "image": "figures/43-historical-figures/salsu.jpg"
   },
   {
    "type": "heading",
@@ -588,7 +591,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "거란의 침입과 서희의 외교 담판으로 얻은 지역 (지도)"
+   "text": "거란의 침입과 서희의 외교 담판으로 얻은 지역 (지도)",
+   "image": "figures/43-historical-figures/seo-hui-map.jpg"
   },
   {
    "type": "labels",
@@ -967,7 +971,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "거북선(복원 모형)"
+   "text": "거북선(복원 모형)",
+   "image": "figures/43-historical-figures/geobukseon.jpg"
   },
   {
    "type": "section",
@@ -1164,11 +1169,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "허난설헌 초상"
+   "text": "허난설헌 초상",
+   "image": "figures/43-historical-figures/heo-nanseolheon.jpg"
   },
   {
    "type": "figure",
-   "text": "『난설헌집』(오죽헌 시립 박물관) — 허난설헌의 시를 모아 만든 책이다."
+   "text": "『난설헌집』(오죽헌 시립 박물관) — 허난설헌의 시를 모아 만든 책이다.",
+   "image": "figures/43-historical-figures/nanseolheon-jip.jpg"
   },
   {
    "type": "heading",
@@ -1412,7 +1419,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "김만덕의 선행을 기념하는 행사 포스터 — ‘김만덕주간 나눔 큰잔치’"
+   "text": "김만덕의 선행을 기념하는 행사 포스터",
+   "image": "figures/43-historical-figures/kim-mandeok-poster.jpg",
+   "alt": "‘김만덕주간 나눔 큰잔치’"
   },
   {
    "type": "heading",
@@ -1652,7 +1661,8 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "유관순 — 서대문 형무소에 갇혀 있을 때의 모습"
+   "text": "유관순 — 서대문 형무소에 갇혀 있을 때의 모습",
+   "image": "figures/43-historical-figures/yu-gwansun.jpg"
   },
   {
    "type": "section",
@@ -1736,7 +1746,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "천원 · 오천원 · 만원 · 오만원 지폐"
+   "text": "천원 · 오천원 · 만원 · 오만원 지폐",
+   "image": "figures/43-historical-figures/banknotes.jpg",
+   "wide": true
   },
   {
    "type": "paragraph",
@@ -4053,10 +4065,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The two photographs on p. 220 carry no caption; they are described, not reproduced."
-  },
-  {
-   "why": "The painting, the map and the turtle ship on p. 221, the portrait, the book, the poster and the photograph on p. 222 and the four banknotes on p. 223 are not reproduced; their captions are. The words printed on the map are set as labels."
+   "why": "The pictures on pp. 220-223 are cut from the photographs of the pages. The two photographs on p. 220 are one picture and carry no caption in the book. The words printed on the map on p. 221 are also set as labels."
   },
   {
    "why": "The exchange between 서희 and the 거란 general, printed in small type beside the article on p. 221, is set line by line after it."
