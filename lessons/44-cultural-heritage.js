@@ -60,7 +60,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "절에서 스님과 세 사람이 방석에 앉아 참선하는 그림"
+   "text": "절에서 참선하는 모습",
+   "image": "figures/44-cultural-heritage/seon-meditation.jpg",
+   "alt": "절에서 스님과 세 사람이 방석에 앉아 참선하는 그림"
   },
   {
    "type": "heading",
@@ -78,7 +80,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "가정에서 두 사람이 제사상을 차리는 그림"
+   "text": "가정에서 제사 지내는 모습",
+   "image": "figures/44-cultural-heritage/jesa.jpg",
+   "alt": "가정에서 두 사람이 제사상을 차리는 그림"
   },
   {
    "type": "heading",
@@ -423,27 +427,33 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "통일 신라의 불국사 (경상북도 경주)"
+   "text": "통일 신라의 불국사 (경상북도 경주)",
+   "image": "figures/44-cultural-heritage/bulguksa.jpg"
   },
   {
    "type": "figure",
-   "text": "고구려의 금동 연가 7년명 여래 입상 (국립 중앙 박물관)"
+   "text": "고구려의 금동 연가 7년명 여래 입상 (국립 중앙 박물관)",
+   "image": "figures/44-cultural-heritage/gilt-bronze-buddha.jpg"
   },
   {
    "type": "figure",
-   "text": "백제의 부여 정림사지 5층 석탑 (충청남도 부여)"
+   "text": "백제의 부여 정림사지 5층 석탑 (충청남도 부여)",
+   "image": "figures/44-cultural-heritage/jeongnimsaji-pagoda.jpg"
   },
   {
    "type": "figure",
-   "text": "신라의 경주 분황사 모전석탑 (경상북도 경주)"
+   "text": "신라의 경주 분황사 모전석탑 (경상북도 경주)",
+   "image": "figures/44-cultural-heritage/bunhwangsa-pagoda.jpg"
   },
   {
    "type": "figure",
-   "text": "발해의 영광탑 (중국 지린성)"
+   "text": "발해의 영광탑 (중국 지린성)",
+   "image": "figures/44-cultural-heritage/yeonggwangtap.jpg"
   },
   {
    "type": "figure",
-   "text": "고려의 부석사 무량수전 (경상북도 영주)"
+   "text": "고려의 부석사 무량수전 (경상북도 영주)",
+   "image": "figures/44-cultural-heritage/muryangsujeon.jpg"
   },
   {
    "type": "heading",
@@ -673,11 +683,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "『삼강행실도』 — 조선 시대에 한국과 중국의 충신, 효자 등의 이야기를 모아 놓은 책"
+   "text": "『삼강행실도』 — 조선 시대에 한국과 중국의 충신, 효자 등의 이야기를 모아 놓은 책",
+   "image": "figures/44-cultural-heritage/samgang-haengsildo.jpg"
   },
   {
    "type": "figure",
-   "text": "성균관 — 조선 시대 유교(유학)를 가르치던 최고의 교육 기관"
+   "text": "성균관 — 조선 시대 유교(유학)를 가르치던 최고의 교육 기관",
+   "image": "figures/44-cultural-heritage/seonggyungwan.jpg"
   },
   {
    "type": "section",
@@ -999,15 +1011,18 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "첨성대(경상북도 경주) — 현재까지 남아 있는 동양에서 가장 오래된 천문대"
+   "text": "첨성대(경상북도 경주) — 현재까지 남아 있는 동양에서 가장 오래된 천문대",
+   "image": "figures/44-cultural-heritage/cheomseongdae.jpg"
   },
   {
    "type": "figure",
-   "text": "무구정광대다라니경(불교 중앙 박물관) — 8세기 중반에 만든 것으로, 신라의 발달된 목판 인쇄술과 종이 만드는 기술을 보여 준다."
+   "text": "무구정광대다라니경(불교 중앙 박물관) — 8세기 중반에 만든 것으로, 신라의 발달된 목판 인쇄술과 종이 만드는 기술을 보여 준다.",
+   "image": "figures/44-cultural-heritage/dharani-sutra.jpg"
   },
   {
    "type": "figure",
-   "text": "팔만대장경판 — 몽골의 침입을 부처님의 힘으로 물리치기 위해 만든 것으로, 유네스코 세계 기록유산의 하나이다."
+   "text": "팔만대장경판 — 몽골의 침입을 부처님의 힘으로 물리치기 위해 만든 것으로, 유네스코 세계 기록유산의 하나이다.",
+   "image": "figures/44-cultural-heritage/tripitaka-woodblock.jpg"
   },
   {
    "type": "heading",
@@ -1361,15 +1376,18 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "측우기 — 원통형의 그릇에 빗물을 받아 강우량을 측정하는 기구로 세계 최초로 제작되었다."
+   "text": "측우기 — 원통형의 그릇에 빗물을 받아 강우량을 측정하는 기구로 세계 최초로 제작되었다.",
+   "image": "figures/44-cultural-heritage/cheugugi.jpg"
   },
   {
    "type": "figure",
-   "text": "앙부일구 — 눈금의 기울기와 가로, 세로 눈금의 간격을 보면 태양의 움직임을 알 수 있다."
+   "text": "앙부일구 — 눈금의 기울기와 가로, 세로 눈금의 간격을 보면 태양의 움직임을 알 수 있다.",
+   "image": "figures/44-cultural-heritage/angbuilgu.jpg"
   },
   {
    "type": "figure",
-   "text": "자격루 — 물의 흐름을 이용하여 종, 북, 징을 쳐서 자동으로 시간을 알려 주었다."
+   "text": "자격루 — 물의 흐름을 이용하여 종, 북, 징을 쳐서 자동으로 시간을 알려 주었다.",
+   "image": "figures/44-cultural-heritage/jagyeongnu.jpg"
   },
   {
    "type": "section",
@@ -1749,7 +1767,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "2019년에 유네스코 세계유산에 등재된 서원 9곳 중 병산서원과 필암서원의 모습 — 서원의 위치를 표시한 지도와 사진 두 장"
+   "text": "2019년에 유네스코 세계유산에 등재된 서원 9곳 중 병산서원과 필암서원의 모습",
+   "image": "figures/44-cultural-heritage/seowon-map.jpg",
+   "alt": "서원의 위치를 표시한 지도와 사진 두 장"
   },
   {
    "type": "labels",
@@ -4047,10 +4067,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The photographs on pp. 225-226 are not reproduced; their captions are. Where a caption has a name in bold and a line of description under it, the two are joined here with a dash."
+   "why": "The pictures on pp. 224-227 are cut from the photographs of the pages. Where a caption has a name in bold and a line of description under it, the two are joined here with a dash. The two drawings on p. 224 have no caption in the book."
   },
   {
-   "why": "The map of the nine 서원 on p. 227 is set as its caption and the nine names printed on it; the province names on the map (충남, 전북, 전남, 경북, 경남, 제주도) are left out."
+   "why": "The map of the nine 서원 on p. 227 is followed by the nine names printed on it."
   },
   {
    "why": "The review gaps on p. 227 are blank in the book and left blank here."

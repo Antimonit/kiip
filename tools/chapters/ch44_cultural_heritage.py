@@ -16,11 +16,13 @@ CHAPTER = dict(
         PARAGRAPH("다음은 {절}에서 {참선하는|참선하다} 모습과 가정에서 {제사} 지내는 모습입니다.",
                   "Below are people sitting in meditation at a temple and a "
                   "family holding an ancestral rite at home."),
-        FIGURE("절에서 스님과 세 사람이 방석에 앉아 참선하는 그림"),
+        FIGURE("절에서 참선하는 모습", image="seon-meditation.jpg",
+               alt="절에서 스님과 세 사람이 방석에 앉아 참선하는 그림"),
         HEADING(4, "01 각 그림은 무엇을 하는 모습입니까? 각각 어느 {종교}와 관련이 있을까요?",
                 translation="What is being done in each picture? Which "
                             "religion does each have to do with?"),
-        FIGURE("가정에서 두 사람이 제사상을 차리는 그림"),
+        FIGURE("가정에서 제사 지내는 모습", image="jesa.jpg",
+               alt="가정에서 두 사람이 제사상을 차리는 그림"),
         HEADING(4, "02 그림 속의 모습과 같은 것을 해 보았거나 본 적이 있습니까? 어떤 느낌이 들었습니까?",
                 translation="Have you ever done, or seen, anything like what "
                             "is in the pictures? How did it feel?"),
@@ -54,12 +56,12 @@ CHAPTER = dict(
                   "종교를 {넘어서서|넘어서다} {학문}과 음악, {공예}, {건축} 등 여러 문화에 {영향}을 "
                   "주었다. 불교 관련 문화유산에는 {탑}, 절, {불상} 등이 있다. 불교는 {통일 신라}와 "
                   "{발해}는 {물론} 고려 시대에도 크게 {발달하였다|발달하다}."),
-        FIGURE("통일 신라의 불국사 (경상북도 경주)"),
-        FIGURE("고구려의 금동 연가 7년명 여래 입상 (국립 중앙 박물관)"),
-        FIGURE("백제의 부여 정림사지 5층 석탑 (충청남도 부여)"),
-        FIGURE("신라의 경주 분황사 모전석탑 (경상북도 경주)"),
-        FIGURE("발해의 영광탑 (중국 지린성)"),
-        FIGURE("고려의 부석사 무량수전 (경상북도 영주)"),
+        FIGURE("통일 신라의 불국사 (경상북도 경주)", image="bulguksa.jpg"),
+        FIGURE("고구려의 금동 연가 7년명 여래 입상 (국립 중앙 박물관)", image="gilt-bronze-buddha.jpg"),
+        FIGURE("백제의 부여 정림사지 5층 석탑 (충청남도 부여)", image="jeongnimsaji-pagoda.jpg"),
+        FIGURE("신라의 경주 분황사 모전석탑 (경상북도 경주)", image="bunhwangsa-pagoda.jpg"),
+        FIGURE("발해의 영광탑 (중국 지린성)", image="yeonggwangtap.jpg"),
+        FIGURE("고려의 부석사 무량수전 (경상북도 영주)", image="muryangsujeon.jpg"),
 
         HEADING(2, "유교 문화가 발전하다", translation=
                 "Confucian culture develops" "\n\n"
@@ -82,8 +84,8 @@ CHAPTER = dict(
                   "나라에 {충성하고|충성하다}, 부모와 {웃어른}을 {공경하며|공경하다}, 남녀 간에 {도리}를 "
                   "지키게 하였고, 성인식, 결혼식, {장례식}, 제사를 지낼 때 유교의 {예법}을 "
                   "{따르게|따르다} 하였다."),
-        FIGURE("『삼강행실도』 — 조선 시대에 한국과 중국의 충신, 효자 등의 이야기를 모아 놓은 책"),
-        FIGURE("성균관 — 조선 시대 유교(유학)를 가르치던 최고의 교육 기관"),
+        FIGURE("『삼강행실도』 — 조선 시대에 한국과 중국의 충신, 효자 등의 이야기를 모아 놓은 책", image="samgang-haengsildo.jpg"),
+        FIGURE("성균관 — 조선 시대 유교(유학)를 가르치던 최고의 교육 기관", image="seonggyungwan.jpg"),
 
         SECTION("part", "02 과학기술을 알 수 있는 문화유산에는 어떤 것들이 있을까?"),
         HEADING(2, "삼국 시대와 고려 시대의 과학기술", translation=
@@ -114,11 +116,9 @@ CHAPTER = dict(
                   "{이르는|이르다} {규모}와 {보존} 기술도 세계적인 것으로 {인정받고|인정받다} 있다. 고려 "
                   "시대에는 {최무선}을 통해 처음으로 {화약}을 사용한 {무기}도 "
                   "{개발되었다|개발되다}."),
-        FIGURE("첨성대(경상북도 경주) — 현재까지 남아 있는 동양에서 가장 오래된 천문대"),
-        FIGURE("무구정광대다라니경(불교 중앙 박물관) — 8세기 중반에 만든 것으로, 신라의 발달된 목판 "
-               "인쇄술과 종이 만드는 기술을 보여 준다."),
-        FIGURE("팔만대장경판 — 몽골의 침입을 부처님의 힘으로 물리치기 위해 만든 것으로, 유네스코 세계 "
-               "기록유산의 하나이다."),
+        FIGURE("첨성대(경상북도 경주) — 현재까지 남아 있는 동양에서 가장 오래된 천문대", image="cheomseongdae.jpg"),
+        FIGURE("무구정광대다라니경(불교 중앙 박물관) — 8세기 중반에 만든 것으로, 신라의 발달된 목판 인쇄술과 종이 만드는 기술을 보여 준다.", image="dharani-sutra.jpg"),
+        FIGURE("팔만대장경판 — 몽골의 침입을 부처님의 힘으로 물리치기 위해 만든 것으로, 유네스코 세계 기록유산의 하나이다.", image="tripitaka-woodblock.jpg"),
 
         HEADING(2, "조선 시대의 과학기술", translation=
                 "Science and technology in the 조선 period" "\n\n"
@@ -150,9 +150,9 @@ CHAPTER = dict(
         PARAGRAPH("한편, 조선 {후기}에는 {동서양}의 건축 기술을 사용하여 {수원 화성}을 "
                   "{건립하였는데|건립하다}, 이때 {거중기}를 사용해 {공사} 기간을 {훨씬} {줄일|줄이다} 수 "
                   "있었다."),
-        FIGURE("측우기 — 원통형의 그릇에 빗물을 받아 강우량을 측정하는 기구로 세계 최초로 제작되었다."),
-        FIGURE("앙부일구 — 눈금의 기울기와 가로, 세로 눈금의 간격을 보면 태양의 움직임을 알 수 있다."),
-        FIGURE("자격루 — 물의 흐름을 이용하여 종, 북, 징을 쳐서 자동으로 시간을 알려 주었다."),
+        FIGURE("측우기 — 원통형의 그릇에 빗물을 받아 강우량을 측정하는 기구로 세계 최초로 제작되었다.", image="cheugugi.jpg"),
+        FIGURE("앙부일구 — 눈금의 기울기와 가로, 세로 눈금의 간격을 보면 태양의 움직임을 알 수 있다.", image="angbuilgu.jpg"),
+        FIGURE("자격루 — 물의 흐름을 이용하여 종, 북, 징을 쳐서 자동으로 시간을 알려 주었다.", image="jagyeongnu.jpg"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 불교와 유교 관련 문화유산에는 어떤 것들이 있을까?"),
@@ -196,8 +196,8 @@ CHAPTER = dict(
                   "{보편적} {가치}를 {지향하기|지향하다} 위해 노력했던 {세계사적} {중요성}을 "
                   "{인정받아|인정받다} 유네스코 {세계기록유산}에 {선정되기도|선정되다} 하였다. 2024년 현재 "
                   "한국은 유네스코 세계유산 16개, 세계기록유산 18개를 가지고 있다."),
-        FIGURE("2019년에 유네스코 세계유산에 등재된 서원 9곳 중 병산서원과 필암서원의 모습 — 서원의 위치를 "
-               "표시한 지도와 사진 두 장"),
+        FIGURE("2019년에 유네스코 세계유산에 등재된 서원 9곳 중 병산서원과 필암서원의 모습", image="seowon-map.jpg",
+               alt="서원의 위치를 표시한 지도와 사진 두 장"),
         LABELS("영주 소수서원", "안동 도산서원", "병산서원 경북 안동", "논산 돈암서원", "정읍 무성서원",
                "함양 남계서원", "달성 도동서원", "경주 옥산서원", "필암서원 전남 장성"),
         PARAGRAPH("★ 자신의 고향 나라에서 유네스코 세계유산이나 세계기록유산에 등재된 것이 있다면 소개하는 "
@@ -870,12 +870,12 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The photographs on pp. 225-226 are not reproduced; their captions "
-        "are. Where a caption has a name in bold and a line of description "
-        "under it, the two are joined here with a dash.",
-        "The map of the nine 서원 on p. 227 is set as its caption and the "
-        "nine names printed on it; the province names on the map (충남, 전북, "
-        "전남, 경북, 경남, 제주도) are left out.",
+        "The pictures on pp. 224-227 are cut from the photographs of the "
+        "pages. Where a caption has a name in bold and a line of description "
+        "under it, the two are joined here with a dash. The two drawings on "
+        "p. 224 have no caption in the book.",
+        "The map of the nine 서원 on p. 227 is followed by the nine names "
+        "printed on it.",
         "The review gaps on p. 227 are blank in the book and left blank here.",
     ],
 )
