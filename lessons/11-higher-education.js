@@ -545,6 +545,12 @@ KIIP.chapter({
    "text": "02 한국의 고등 교육 기관에는 어떤 것이 있을까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "고등 교육 기관 유형",
+   "titleTranslation": "Kinds of higher-education institution"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -572,12 +578,6 @@ KIIP.chapter({
      "translation": "a business that produces goods"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "고등 교육 기관 유형",
-   "titleTranslation": "Kinds of higher-education institution"
   },
   {
    "type": "paragraph",

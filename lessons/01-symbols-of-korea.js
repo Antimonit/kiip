@@ -584,6 +584,12 @@ KIIP.chapter({
    "text": "02 한국의 국화와 문자는 무엇일까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "한국의 국화",
+   "titleTranslation": "Korea's national flower"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -603,12 +609,6 @@ KIIP.chapter({
      "translation": "what the state gives to honour (praise publicly) a person who has done great service (effort and toil) for the country or society"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "한국의 국화",
-   "titleTranslation": "Korea's national flower"
   },
   {
    "type": "paragraph",
@@ -699,6 +699,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "한국의 문자",
+   "titleTranslation": "Korea's script"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -739,12 +745,6 @@ KIIP.chapter({
      "translation": "not knowing how to read or write"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "한국의 문자",
-   "titleTranslation": "Korea's script"
   },
   {
    "type": "paragraph",

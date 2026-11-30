@@ -28,16 +28,6 @@ CHAPTER = dict(
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["심화", "국민",
               "4. 대한민국 국민을 위한 복지", "사회보험"]]),
         SECTION("part", "01 출산과 보육을 지원하는 제도에는 무엇이 있을까?"),
-        GLOSSARY(("국민행복카드", "임신확인서를 가지고 가까운 은행에 가도 되고 인터넷이나 전화로도 발급받을 수 있다.",
-              "국민행복카드",
-                  dict(en="One can take a certificate of pregnancy to a nearby bank, or have the card issued online or by telephone.")),
-              ("산전", "아이를 낳기 전", "산전",
-               dict(en="before a child is born")),
-              ("임산부 교육프로그램", "모유 수유 교실, 임산부 체조 교실, 출산 준비 교실, 아기 마사지 교실 등",
-              "임산부 교육프로그램",
-               dict(en="breastfeeding classes, exercise classes for expectant mothers, childbirth preparation classes, baby massage classes and so on")),
-              ("보육", "아이를 보살피고 돌봄", "보육",
-               dict(en="looking after and caring for a child"))),
         HEADING(2, "출산을 지원하는 제도", translation="Systems that Support Childbirth" "\n\n"
           "Korea supports the costs needed for pregnancy, childbirth, "
           "and childcare in order to encourage childbirth and reduce "
@@ -56,6 +46,16 @@ CHAPTER = dict(
           "support funds or childbirth congratulatory money, and "
           "detailed information can be found by inquiring at the city "
           "hall, district office, or county office."),
+        GLOSSARY(("국민행복카드", "임신확인서를 가지고 가까운 은행에 가도 되고 인터넷이나 전화로도 발급받을 수 있다.",
+              "국민행복카드",
+                  dict(en="One can take a certificate of pregnancy to a nearby bank, or have the card issued online or by telephone.")),
+              ("산전", "아이를 낳기 전", "산전",
+               dict(en="before a child is born")),
+              ("임산부 교육프로그램", "모유 수유 교실, 임산부 체조 교실, 출산 준비 교실, 아기 마사지 교실 등",
+              "임산부 교육프로그램",
+               dict(en="breastfeeding classes, exercise classes for expectant mothers, childbirth preparation classes, baby massage classes and so on")),
+              ("보육", "아이를 보살피고 돌봄", "보육",
+               dict(en="looking after and caring for a child"))),
         PARAGRAPH("한국은 출산을 {장려하}고 {양육}에 대한 {경제}적 부담을 줄여주기 위해 임신, 출산, 양육에 필요한 "
           "비용을 지원하고 있다. 임신을 하게 되면 정부에서 임산부의 건강 관리와 출산에 필요한 비용의 일부를 "
           "‘국민행복카드’를 통해 지원한다."),

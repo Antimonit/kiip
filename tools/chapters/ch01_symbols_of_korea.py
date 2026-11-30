@@ -77,18 +77,19 @@ CHAPTER = dict(
               "세종대왕이 훈민정음(한글)을 반포한 것을 기념하고, 한글의 연구·보급을 장려하기 위하여 정한 날"]]),
         LABELS("경축일 및 평일", "{조기 깃발}", "{조의}(弔意)를 표하는 날", "> 조의금"),
         SECTION("part", "02 한국의 국화와 문자는 무엇일까?"),
+        HEADING(2, "한국의 국화"),
         GLOSSARY(("권위", "사회적으로 인정을 받고 영향력을 끼칠 수 있는 힘", "권위",
                   dict(en="the power to be recognised by society and to have influence over it")),
               ("훈장", "국가나 사회에 공로(노력과 수고)가 큰 사람에게 국가에서 표창(널리 알려 칭찬)하기 위하여 주는 것",
               "훈장",
                dict(en="what the state gives to honour (praise publicly) a person who has done great service (effort and toil) for the country or society"))),
-        HEADING(2, "한국의 국화"),
         PARAGRAPH("한국을 {상징하|상징하다}는 꽃은 무궁화이다. 무궁화는 '영원히 피고 또 피어서 지지 않는 꽃'이라는 "
           "뜻을 담고 있다."),
         PARAGRAPH("실제로 무궁화는 보통 7월에서 10월 사이에 매일 꽃을 피우는데 나무 하나에서 약 2천여 개의 꽃송이가 "
           "핀다. 무궁화는 오래전부터 나라를 상징하는 꽃으로 사랑받아 왔다. 무궁화와 태극기 모양을 기초로 하여 "
           "국가의 권위를 상징하는 국가 문장이 만들어졌으며 나라의 중요한 문서, 훈장, 대통령 표창장, 여권 등에 "
           "활용되고 있다."),
+        HEADING(2, "한국의 문자"),
         GLOSSARY(("발음기관", "말의 소리를 내는 데 쓰이는 몸의 부분", "발음기관",
                   dict(en="the parts of the body used to make the sounds of speech")),
               ("훈민정음", "백성을 가르치는 바른 소리", "훈민정음",
@@ -97,7 +98,6 @@ CHAPTER = dict(
                dict(en="a book that explains by giving examples")),
               ("문맹", "글을 읽거나 쓸 줄 모름", "문맹",
                dict(en="not knowing how to read or write"))),
-        HEADING(2, "한국의 문자"),
         PARAGRAPH("대한민국 {고유}{문자}인 한글은 1443년 조선의 세종대왕이 만들었다. 한글의 자음은 혀, 목, 입술 "
           "등 발음기관의 모양을, 모음은 하늘(•), 땅(ㅡ), 사람(ㅣ)의 모양을 {본떠|본뜨다} 만들었다."),
         PARAGRAPH("자음(14개)과 모음(10개) 모두 24개의 문자를 {조합}하여 모든 글자를 만들 수 있다. 글자를 "

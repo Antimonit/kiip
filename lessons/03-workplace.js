@@ -109,6 +109,12 @@ KIIP.chapter({
    "text": "01 한국인은 어떤 일터에서 일할까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "한국인들이 선호하는 일터",
+   "titleTranslation": "Workplaces Koreans prefer"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -160,12 +166,6 @@ KIIP.chapter({
      "translation": "the money a person who works steadily at a workplace receives in return for the work"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "한국인들이 선호하는 일터",
-   "titleTranslation": "Workplaces Koreans prefer"
   },
   {
    "type": "paragraph",
@@ -335,6 +335,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "여성의 경제 활동",
+   "titleTranslation": "Women's Economic Activity"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -362,12 +368,6 @@ KIIP.chapter({
      "translation": "a plan of action the government has decided on to solve a public problem"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "여성의 경제 활동",
-   "titleTranslation": "Women's Economic Activity"
   },
   {
    "type": "paragraph",
@@ -622,6 +622,12 @@ KIIP.chapter({
    "text": "02 한국인의 직장 생활은 어떤 모습일까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "직장 근무 시간과 근무 유형",
+   "titleTranslation": "Working hours and kinds of work"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -649,12 +655,6 @@ KIIP.chapter({
      "translation": "several people sharing a task and taking it on in turn"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "직장 근무 시간과 근무 유형",
-   "titleTranslation": "Working hours and kinds of work"
   },
   {
    "type": "paragraph",
@@ -767,6 +767,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "직장 문화",
+   "titleTranslation": "The culture of the workplace"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -794,12 +800,6 @@ KIIP.chapter({
      "translation": "short for “Work and Life Balance”, the balance between work and life"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "직장 문화",
-   "titleTranslation": "The culture of the workplace"
   },
   {
    "type": "paragraph",

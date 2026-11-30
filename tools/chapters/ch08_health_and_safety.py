@@ -134,26 +134,6 @@ CHAPTER = dict(
           "해야 한다. 2019년 7월 16일부터 한국에 6개월 이상 체류하면 지역 가입자에 해당되어 자동으로 "
           "건강보험에 가입되고 건강 보험료를 납부하게 된다."),
         SECTION("part", "02 안전한 생활을 위해서는 어떻게 해야 할까?"),
-        GLOSSARY(("재난", "뜻밖에 일어난 재앙과 고난", "재난",
-                  dict(en="calamity and hardship that come unexpectedly")),
-              ("대비", "앞으로 일어날지 모르는 어떠한 일에 적절히 행동하기 위하여 미리 준비함", "대비",
-               dict(en="preparing in advance so as to act properly when something that may happen does happen")),
-              ("원전", "원자력발전소, 핵분열이나 핵융합 같은 원자력 에너지를 이용하여 전기를 생산해내는 발전소이다", "원전"
-              ,
-               dict(en="a nuclear power station: a power station that produces electricity from nuclear energy such as fission or fusion")),
-              ("안전사고", "안전 교육의 부족, 또는 부주의로 일어나는 사고", "안전사고",
-               dict(en="an accident caused by a lack of safety training, or by carelessness")),
-              ("매뉴얼",
-              "직무를 수행하는 데 필요한 작업상의 지식이나 작업진행 방법 등에 관한 기본적인 사항을 체계적으로 정리한 것",
-              "매뉴얼",
-               dict(en="the basic knowledge of a job and of how its work proceeds, set out systematically")),
-              ("대응", "어떤 일이나 사태에 맞추어 태도나 행동을 취함", "대응",
-               dict(en="taking an attitude or action that fits a matter or situation")),
-              ("긴급신고전화", "범죄 112        재난 119        민원 110        감염병 1339",
-              "긴급신고전화",
-               dict(en="crime 112 · disaster 119 · civil complaints 110 · infectious disease 1339")),
-              ("해롭다", "나쁜 점이 있다", "해롭다",
-               dict(en="to have something bad about it"))),
         HEADING(2, "안전한 생활을 위한 방법", translation="Ways to Stay Safe in Daily Life"
           "\n\n" "Korea prepares for various disasters centered around the "
           "Ministry of the Interior and Safety (행정안전부), which "
@@ -184,6 +164,26 @@ CHAPTER = dict(
           "you can report or suggest it through 'Safety Sinmungo' "
           "(안전신문고) on the National Sinmungo (국민신문고) website, "
           "preventing accidents in advance."),
+        GLOSSARY(("재난", "뜻밖에 일어난 재앙과 고난", "재난",
+                  dict(en="calamity and hardship that come unexpectedly")),
+              ("대비", "앞으로 일어날지 모르는 어떠한 일에 적절히 행동하기 위하여 미리 준비함", "대비",
+               dict(en="preparing in advance so as to act properly when something that may happen does happen")),
+              ("원전", "원자력발전소, 핵분열이나 핵융합 같은 원자력 에너지를 이용하여 전기를 생산해내는 발전소이다", "원전"
+              ,
+               dict(en="a nuclear power station: a power station that produces electricity from nuclear energy such as fission or fusion")),
+              ("안전사고", "안전 교육의 부족, 또는 부주의로 일어나는 사고", "안전사고",
+               dict(en="an accident caused by a lack of safety training, or by carelessness")),
+              ("매뉴얼",
+              "직무를 수행하는 데 필요한 작업상의 지식이나 작업진행 방법 등에 관한 기본적인 사항을 체계적으로 정리한 것",
+              "매뉴얼",
+               dict(en="the basic knowledge of a job and of how its work proceeds, set out systematically")),
+              ("대응", "어떤 일이나 사태에 맞추어 태도나 행동을 취함", "대응",
+               dict(en="taking an attitude or action that fits a matter or situation")),
+              ("긴급신고전화", "범죄 112        재난 119        민원 110        감염병 1339",
+              "긴급신고전화",
+               dict(en="crime 112 · disaster 119 · civil complaints 110 · infectious disease 1339")),
+              ("해롭다", "나쁜 점이 있다", "해롭다",
+               dict(en="to have something bad about it"))),
         PARAGRAPH("한국은 국가 재난 관리를 담당하는 {행정안전부}를 중심으로 중앙 {부처}·{지방 자치 단체}·공공 기관이 "
           "다양한 재난에 대비하고 있다. 매년 1회 모든 재난 관리 책임 기관 및 국민이 참여하는 「{재난 대응 "
           "안전 한국 훈련}」을 실시하는데 학교, 유치원 등과 같은 교육 기관에서도 지진 {대피}, 화재 대피 "

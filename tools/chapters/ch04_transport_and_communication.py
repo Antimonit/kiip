@@ -25,10 +25,6 @@ CHAPTER = dict(
               "46. 수도권 47. 경상 지역 48. 전라 지역 49. 충청 지역 50. 강원, 제주 지역",
               "지역별 특징, 관광 명소와 축제"]]),
         SECTION("part", "01 한국에서 많이 이용하는 교통수단은 무엇일까?"),
-        GLOSSARY(("고속버스", "고속도로에서 고속으로 주행하기에 알맞도록 제작된 대형 버스", None, "express",
-                  dict(en="a large bus built for travelling at high speed on the expressway")),
-              ("시외버스", "도시 밖 특정 지역까지 운행하는 버스", None, "intercity",
-               dict(en="a bus that runs to a particular place outside the city"))),
         HEADING(2, "교통수단의 종류", translation="Types of Transportation" "\n\n"
           "\"Korea has a variety of well-developed public "
           "transportation options. For nearby trips, people mainly "
@@ -48,6 +44,10 @@ CHAPTER = dict(
           "use private cars besides public transit, but making good "
           "use of public transportation lets you travel conveniently "
           "at low cost.\""),
+        GLOSSARY(("고속버스", "고속도로에서 고속으로 주행하기에 알맞도록 제작된 대형 버스", None, "express",
+                  dict(en="a large bus built for travelling at high speed on the expressway")),
+              ("시외버스", "도시 밖 특정 지역까지 운행하는 버스", None, "intercity",
+               dict(en="a bus that runs to a particular place outside the city"))),
         PARAGRAPH("한국에는 다양한 대중교통수단이 {발달해|발달하다} 있다. 가까운 곳으로 이동할 때는 주로 버스, 지하철, "
           "택시 등을 이용하는데 이용 요금은 현금이나 교통카드로 {지불한다|지불하다}. 일정한 금액을 교통카드에 "
           "충전해서 사용하거나 신용카드 또는 휴대 전화에 교통카드 기능을 포함해서 사용하면 요금을 할인받을 수 "
@@ -57,14 +57,6 @@ CHAPTER = dict(
           "교통수단으로 고속철도(KTX·SRT), 새마을호, 무궁화호 등이 있다. 특히 고속철도는 빠른 속도로 "
           "전국을 2시간대 {생활권}으로 연결시키는 교통수단이다. 물론 대중교통수단 외에 {자가용}을 이용하는 "
           "사람들도 많지만, 대중교통을 잘 활용하면 적은 비용으로 편리하게 이동할 수 있다."),
-        GLOSSARY(("장려", "좋은 일에 힘쓰도록 북돋아 줌", "장려",
-                  dict(en="encouraging people to work at something good")),
-              ("권장", "바람직한 일을 하도록 권하고 격려함", "권장",
-               dict(en="recommending and encouraging something desirable")),
-              ("전광판", "그림이나 문자가 나타나도록 만든 판", "전광판",
-               dict(en="a board made to display pictures or text")),
-              ("혼잡", "여럿이 한데 뒤섞이어 어수선함", "혼잡",
-               dict(en="many things mixed up together in disorder"))),
         HEADING(2, "대중교통 이용을 장려하는 제도", translation=
           "Systems that encourage the use of public transportation" "\n\n"
           "\"In Korea, systems such as the transfer discount system, "
@@ -87,6 +79,14 @@ CHAPTER = dict(
           "Within cities, the center lane or the outermost lane of "
           "the road is often designated as the bus-only lane, while "
           "on highways, lane 1 is operated as the bus-only lane.\""),
+        GLOSSARY(("장려", "좋은 일에 힘쓰도록 북돋아 줌", "장려",
+                  dict(en="encouraging people to work at something good")),
+              ("권장", "바람직한 일을 하도록 권하고 격려함", "권장",
+               dict(en="recommending and encouraging something desirable")),
+              ("전광판", "그림이나 문자가 나타나도록 만든 판", "전광판",
+               dict(en="a board made to display pictures or text")),
+              ("혼잡", "여럿이 한데 뒤섞이어 어수선함", "혼잡",
+               dict(en="many things mixed up together in disorder"))),
         PARAGRAPH("한국에서는 대중교통 이용을 권장하기 위해 환승 할인 {제도}, 버스 도착 안내 서비스, 버스 "
           "{전용} {차로제}와 같은 제도를 시행하고 있다."),
         PARAGRAPH("환승 할인 제도란 다른 교통수단으로 갈아탈 때 요금을 할인해 주는 제도이다. 이동 중에 교통수단을 "
@@ -111,12 +111,6 @@ CHAPTER = dict(
           "자전거의 이름은 ‘따릉이’(서울), ‘타슈’(대전), ‘누비자’(창원), ‘온누리’(순천), ‘타랑께’(광주), ‘어울림’(세종), ‘여수랑’(여수) 등으로 다양하다. 누리집이나 앱으로 예약해서 이용하거나 "
           "대여소에 가서 직접 이용권을 구매한 뒤 바로 이용할 수 있다."),
         SECTION("part", "02 한국에서 많이 사용하는 통신수단은 무엇일까?"),
-        GLOSSARY(("특송", "빠른 시간 안에 물건을 배달함", "특송",
-                  dict(en="delivering goods within a short time")),
-              ("소화물", "열차나 버스 등을 통해 운반하는 대체로 작고 가벼운 물품", "소화물",
-               dict(en="goods, mostly small and light, carried by train, bus and the like")),
-              ("보급", "많은 사람들에게 골고루 미치게 하여 누리게 함", "보급",
-               dict(en="spreading something evenly to many people so that they can enjoy it"))),
         HEADING(2, "통신수단의 종류와 이용", translation=
           "Types and use of communication methods" "\n\n"
           "\"In Korea, people mainly exchange information with those "
@@ -138,6 +132,12 @@ CHAPTER = dict(
           "possible to freely exchange not only voice calls and video "
           "calls but also photos and videos, and to quickly search "
           "for various information.\""),
+        GLOSSARY(("특송", "빠른 시간 안에 물건을 배달함", "특송",
+                  dict(en="delivering goods within a short time")),
+              ("소화물", "열차나 버스 등을 통해 운반하는 대체로 작고 가벼운 물품", "소화물",
+               dict(en="goods, mostly small and light, carried by train, bus and the like")),
+              ("보급", "많은 사람들에게 골고루 미치게 하여 누리게 함", "보급",
+               dict(en="spreading something evenly to many people so that they can enjoy it"))),
         PARAGRAPH("한국에서는 주로 우편, 전화, 인터넷 등을 통해 멀리 떨어져 있는 사람과 정보를 주고받는다. 우체국을 "
           "통해 편지나 물건을 국내나 해외에 보낼 수 있고, 우체국 외에도 택배{업체}나 편의점을 통해 택배 "
           "서비스를 이용할 수 있다. 택배보다 가격은 비싸지만 오토바이나 지하철을 이용하여 당일 배송을 해 주는 "
@@ -148,16 +148,6 @@ CHAPTER = dict(
           "널리 보급되면서 음성 통화나 영상 통화는 물론 사진, 동영상 등도 자유롭게 주고받을 수 있고 다양한 "
           "정보를 {신속하게|신속하다} 검색할 수 있게 되었다."),
         FIGURE("편의점에서도 택배 서비스를 신청할 수 있다."),
-        GLOSSARY(("통신망", "서로 연결시켜 주는 조직이나 체계", "통신망",
-                  dict(en="an organisation or system that connects one to another")),
-              ("무선", "전선을 사용하지 않고 전자기파를 이용하여 주고받는 통신 방식", "무선",
-               dict(en="a way of communicating that uses electromagnetic waves, without wires")),
-              ("플랫폼", "누구나 다양하고 방대한 정보를 쉽게 활용할 수 있도록 제공 하는 기반 서비스", "플랫폼",
-               dict(en="a base service that lets anyone make easy use of wide and varied information")),
-              ("활성화", "기능이나 활동이 활발함", "활성화",
-               dict(en="a function or activity being lively")),
-              ("쟁점", "서로 다투는 중심이 되는 점", "쟁점",
-               dict(en="the point at the centre of a dispute"))),
         HEADING(3, "인터넷을 통한 정보 교환", translation=
           "Information exchange through the internet" "\n\n"
           "\"The internet is a vast communication network connecting "
@@ -180,6 +170,16 @@ CHAPTER = dict(
           "organizing issues currently drawing social attention, or "
           "sharing interesting and useful information about specific "
           "fields.\""),
+        GLOSSARY(("통신망", "서로 연결시켜 주는 조직이나 체계", "통신망",
+                  dict(en="an organisation or system that connects one to another")),
+              ("무선", "전선을 사용하지 않고 전자기파를 이용하여 주고받는 통신 방식", "무선",
+               dict(en="a way of communicating that uses electromagnetic waves, without wires")),
+              ("플랫폼", "누구나 다양하고 방대한 정보를 쉽게 활용할 수 있도록 제공 하는 기반 서비스", "플랫폼",
+               dict(en="a base service that lets anyone make easy use of wide and varied information")),
+              ("활성화", "기능이나 활동이 활발함", "활성화",
+               dict(en="a function or activity being lively")),
+              ("쟁점", "서로 다투는 중심이 되는 점", "쟁점",
+               dict(en="the point at the centre of a dispute"))),
         PARAGRAPH("인터넷은 전 세계의 컴퓨터가 서로 연결되어 정보를 교환할 수 있는 {거대한|거대하다} 통신망으로 한국의 "
           "무선 인터넷(5G, LTE), 공공 와이파이(WiFi) 속도는 세계 최고 수준이다. {공공 기관}이나 "
           "{개별 가정}에 인터넷이 잘 {보급}되어 있는 편이며 버스나 지하철, 사람들이 많이 모이는 장소에서도 "

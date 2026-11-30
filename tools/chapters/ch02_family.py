@@ -32,13 +32,13 @@ CHAPTER = dict(
               ["4인 가구", 17.0],
               ["5인 이상 가구", 5.4]]),
         FIGURE("가구 유형별 비율(통계청, 2018) 핵가족과 1인 가구의 비율이 높다."),
+        HEADING(4, "가족 형태의 변화"),
         GLOSSARY(("연령", "나이", "연령",
                   dict(en="age")),
               ("산업화",
               "생산 활동의 분업화(일을 나누어서 함)와 기계화(기계사용)로 제조(제품 생산)와 서비스 산업의 비율이 "
               "높아지는 현상", "산업화",
                dict(en="the rise in the share of manufacturing (making products) and service industries, brought about by the division of labour (splitting up work) and mechanisation (use of machines) in production"))),
-        HEADING(4, "가족 형태의 변화"),
         PARAGRAPH("한국에서 결혼은 보통 30세 {전후}에 많이 하는 편인데, 최근 들어 30대 {중후반} 정도에 하는 "
           "경우가 늘어나 결혼하는 연령이 점점 높아지고 있다. 과거에는 결혼 후에도 부모와 같이 사는 {자녀}가 "
           "많아 {조부모}, 부모, 자녀 등 여러 세대의 가족이 같이 모여 사는 {확대가족|확대 가족} 형태가 " "일반적이었다."),
@@ -47,6 +47,7 @@ CHAPTER = dict(
           "미혼 자녀가 함께 사는 핵가족의 모습을 주로 볼 수 있다. 또한 공부나 일 등을 하는 과정에서 결혼을 "
           "하지 않거나, 결혼을 하더라도 자녀를 낳지 않고 살겠다는 사람들이 늘어나면서 1인 가구나 부부만 사는 "
           "비율이 증가하고 있다."),
+        HEADING(4, "가족 문화의 특징"),
         GLOSSARY(("유대관계", "둘 이상을 서로 연결하거나 결합하는 관계", "유대관계",
                   dict(en="a relationship that links or binds two or more together")),
               ("제삿날", "조상이 돌아가신 날을 기억하며 음식을 차려 조상에게 드리는 날", "제삿날",
@@ -55,7 +56,6 @@ CHAPTER = dict(
                dict(en="a Chinese system of thought that began with Confucius and has had great influence on China, Korea, Japan and elsewhere")),
               ("효 사상", "자식이 부모를 잘 섬기는 것을 중요하게 생각하는 것", "효 사상",
                dict(en="holding it important that children serve their parents well"))),
-        HEADING(4, "가족 문화의 특징"),
         PARAGRAPH("한국인은 개인의 행복뿐만 아니라 가족 {간}의 유대관계를 중요하게 생각한다. 그래서 명절, 조상의 "
           "제삿날, 가족(부모)의 생일, 어버이날 등이 되면 멀리 떨어져 있던 가족들도 한자리에 모이는 경우가 " "많다."),
         PARAGRAPH("전통적인 한국의 가족은 유교, 효 사상 등의 영향으로 가족 구성원 간의 서열이나 역할을 명확하게 "
@@ -83,48 +83,14 @@ CHAPTER = dict(
           "크기의 집을 찾는 사람이 늘고 있고 대형마트나 편의점에서는 혼자서 간단히 먹을 수 있는 간편식 매출이 "
           "급증하였다. 작은 크기의 가전제품도 많아졌을 뿐 아니라, 가전제품 사는 것 자체를 번거로워 하는 1인 "
           "가구를 위해 가전제품을 빌려주는 서비스도 늘어나고 있다."),
-        SECTION("review", "주요 내용정리"),
-        HEADING(3, "01 한국의 가족은 어떤 특징을 가지고 있을까?"),
-        BULLET("과거에는 결혼 후에도 부모와 같이 사는 경우가 많아 여러 세대의 가족이 같이 모여 사는 (   ) 형태가 " "많았다."),
-        BULLET("( 산업화 ) 이후로 ( 공부 )나 ( 취업 )을 위해 부모와 떨어져 생활하는 자녀들이 많아졌으며, "
-          "결혼한 이후에 부모와 함께 사는 경우도 크게 줄어 요즘은 대부분 ( 핵가족 )형태가 많다."),
-        HEADING(3, "02 한국의 가족과 친척은 서로를 어떻게 부를까?"),
-        BULLET("한국에서는 가족과 친척을 ( 호칭  )로 표시한다."),
-        BULLET("남편과 아내는 촌수를 (   )."),
-        BULLET("부모와 자녀 관계는 (   ), 형제·자매 관계는 (   ) 이다."),
-        BULLET("형제자매의 자녀와 내 자녀의 관계는 (   ) 이다."),
-        SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국의 가족에서 ‘우리’와 ‘식구’의 의미는?", translation=
-          "What do ‘우리’ and ‘식구’ mean in the Korean family?" "\n\n"
-          "‘우리’ is an expression that points to ‘you and I’ together, and it "
-          "carries the sense that the person one is speaking with is thought "
-          "of as being that close." "\n\n"
-          "So when Koreans speak to someone else about their own family they "
-          "use ‘우리’ a great deal — ‘our mother’, ‘our husband’, ‘our "
-          "children’." "\n\n"
-          "식구 is also used in place of 가족, and it means those who eat "
-          "their rice at the same table. That is why Koreans often say "
-          "“Let’s eat together sometime”, which is also a way of saying "
-          "they would like to be as close as family."),
-        PARAGRAPH("‘우리’는 ‘나와 당신’을 함께 가리키는 표현으로 나와 이야기를 나누는 상대방을 그만큼 가깝게 생각한다는 "
-          "의미가 들어 있다."),
-        PARAGRAPH("그래서 한국 사람들은 자신의 가족을 다른 사람에게 이야기할 때 ‘우리 엄마’, ‘우리 남편’, ‘우리 "
-          "애들’과 같이 ‘우리’라는 표현을 많이 사용한다."),
-        PARAGRAPH("또한 가족 대신에 {식구}라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 "
-          "뜻이다. 그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 "
-          "{친밀하게|친밀하다} 지내고 싶다는 표현이기도 하다."),
-        MARGIN("{집단주의} / {개인주의}"),
-        PARAGRAPH("★ 위의 {사례}처럼 {자신}의 고향에서 가족과 관련된 {특색} 있는 표현과 그 의미를 소개해 봅시다.",
-          "As in the examples above, introduce a distinctive expression to do "
-          "with family from your home town, and what it means."),
         SECTION("part", "02 한국의 가족과 친척은 서로를 어떻게 부를까?"),
+        HEADING(2, "가족 관계 호칭"),
         GLOSSARY(("호칭", "서로 부름", "호칭",
                   dict(en="what people call each other")),
               ("지칭", "어떤 대상을 가리켜 말함", "지칭",
                dict(en="pointing to something and speaking of it")),
               ("양성평등", "여성과 남성을 차별하지 않고 동등하게 대우함", "양성평등",
                dict(en="treating women and men equally, without discrimination"))),
-        HEADING(2, "가족 관계 호칭"),
         PARAGRAPH("한국에서는 가족 관계에서 서로를 부르는 호칭이 있다. 부부 간에는 주로 ‘여보’, ‘당신’이라고 부르거나 "
           "아이가 있을 경우 아이의 이름을 사용하여 ‘OO아빠’, ‘OO엄마’라고 부르기도 한다. 배우자의 부모님은 "
           "‘아버님’, ‘어머님’이라고 부르는데, 다른 사람 앞에서 배우자의 부모님을 지칭할 때는 아내는 남편의 "
@@ -168,6 +134,40 @@ CHAPTER = dict(
               ["남동생의 아내", "동서"],
               ["여동생", "아가씨"],
               ["여동생의 남편", "시매부 또는 고모부"]]),
+        SECTION("review", "주요 내용정리"),
+        HEADING(3, "01 한국의 가족은 어떤 특징을 가지고 있을까?"),
+        BULLET("과거에는 결혼 후에도 부모와 같이 사는 경우가 많아 여러 세대의 가족이 같이 모여 사는 (   ) 형태가 " "많았다."),
+        BULLET("( 산업화 ) 이후로 ( 공부 )나 ( 취업 )을 위해 부모와 떨어져 생활하는 자녀들이 많아졌으며, "
+          "결혼한 이후에 부모와 함께 사는 경우도 크게 줄어 요즘은 대부분 ( 핵가족 )형태가 많다."),
+        HEADING(3, "02 한국의 가족과 친척은 서로를 어떻게 부를까?"),
+        BULLET("한국에서는 가족과 친척을 ( 호칭  )로 표시한다."),
+        BULLET("남편과 아내는 촌수를 (   )."),
+        BULLET("부모와 자녀 관계는 (   ), 형제·자매 관계는 (   ) 이다."),
+        BULLET("형제자매의 자녀와 내 자녀의 관계는 (   ) 이다."),
+        SECTION("discuss", "이야기 나누기"),
+        HEADING(3, "한국의 가족에서 ‘우리’와 ‘식구’의 의미는?", translation=
+          "What do ‘우리’ and ‘식구’ mean in the Korean family?" "\n\n"
+          "‘우리’ is an expression that points to ‘you and I’ together, and it "
+          "carries the sense that the person one is speaking with is thought "
+          "of as being that close." "\n\n"
+          "So when Koreans speak to someone else about their own family they "
+          "use ‘우리’ a great deal — ‘our mother’, ‘our husband’, ‘our "
+          "children’." "\n\n"
+          "식구 is also used in place of 가족, and it means those who eat "
+          "their rice at the same table. That is why Koreans often say "
+          "“Let’s eat together sometime”, which is also a way of saying "
+          "they would like to be as close as family."),
+        PARAGRAPH("‘우리’는 ‘나와 당신’을 함께 가리키는 표현으로 나와 이야기를 나누는 상대방을 그만큼 가깝게 생각한다는 "
+          "의미가 들어 있다."),
+        PARAGRAPH("그래서 한국 사람들은 자신의 가족을 다른 사람에게 이야기할 때 ‘우리 엄마’, ‘우리 남편’, ‘우리 "
+          "애들’과 같이 ‘우리’라는 표현을 많이 사용한다."),
+        PARAGRAPH("또한 가족 대신에 {식구}라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 "
+          "뜻이다. 그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 "
+          "{친밀하게|친밀하다} 지내고 싶다는 표현이기도 하다."),
+        MARGIN("{집단주의} / {개인주의}"),
+        PARAGRAPH("★ 위의 {사례}처럼 {자신}의 고향에서 가족과 관련된 {특색} 있는 표현과 그 의미를 소개해 봅시다.",
+          "As in the examples above, introduce a distinctive expression to do "
+          "with family from your home town, and what it means."),
     ],
     annotations={
         "연령": dict(
@@ -293,9 +293,10 @@ CHAPTER = dict(
         "양성평등": dict(
             hanja="兩性平等",
             meaning="\"gender equality\"",
-            characters=[("兩", None, "both/two"), ("性", None, "sex/gender"), (
-                "平", None, "equal/flat"), ("等", None, "rank/grade")],
-            notes=["Hanja breakdown:"],
+            characters=[("兩", "양", "both, two — as in 양쪽 “both sides”, 양국"),
+                        ("性", "성", "sex, nature — as in 여성, 남성, 성격"),
+                        ("平", "평", "level, even — as in 평화, 평일"),
+                        ("等", "등", "rank, equal — as in 등급, 고등")],
         ),
         "촌수": dict(
             hanja="寸數",

@@ -720,6 +720,12 @@ KIIP.chapter({
    "text": "02 안전한 생활을 위해서는 어떻게 해야 할까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "안전한 생활을 위한 방법",
+   "titleTranslation": "Ways to Stay Safe in Daily Life"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -787,12 +793,6 @@ KIIP.chapter({
      "translation": "to have something bad about it"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "안전한 생활을 위한 방법",
-   "titleTranslation": "Ways to Stay Safe in Daily Life"
   },
   {
    "type": "paragraph",

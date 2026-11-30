@@ -86,13 +86,13 @@ CHAPTER = dict(
           "공간의 제약 없이 평생 학습을 가까이에서 누릴 수 있도록 전국 평생 교육 강좌 및 기관 정보뿐만 아니라 "
           "온라인을 통한 학습이 가능하도록 양질의 온라인 교육 콘텐츠를 제공한다."),
         SECTION("part", "02 이주민을 위한 교육에는 무엇이 있을까?"),
+        HEADING(2, "이주민 적응과 정착을 지원하는 교육"),
         GLOSSARY(("사회통합정보망",
               "사회통합프로그램, 국제결혼 안내 프로그램, 결혼 이민자 조기 적응 프로그램 등에 대하여 자세하게 안내하고 "
               "있으며, 누리집을 통해 원하는 교육과정에 직접 참여 신청을 할 수 있다. 누리집 "
               "접속(www.socinet.go.kr) → 회원가입 → 프로그램 참여 신청, 각종 평가 신청", None,
               "(soci-net)",
                   dict(en="It gives detailed guidance on the Social Integration Programme, the International Marriage Guidance Programme, the Early Adaptation Programme for marriage migrants and others, and one can apply through the website to take part in the course one wants. Go to the website (www.socinet.go.kr) → sign up → apply to take part in a programme or to sit an evaluation"))),
-        HEADING(2, "이주민 적응과 정착을 지원하는 교육"),
         PARAGRAPH("이주민의 한국 사회 적응을 돕기 위한 교육 서비스도 확대되고 있다. 대표적으로는 이민자 조기 적응 "
           "프로그램과 사회통합프로그램(KIIP)이 있다. 이민자 조기 적응 프로그램은 국제 결혼을 통해 처음 "
           "입국하는 새내기 결혼 이민자를 대상으로 기초 생활 정보, 상호 문화 이해(부부 교육), 체류 절차 등 "

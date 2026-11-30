@@ -95,6 +95,12 @@ KIIP.chapter({
    "text": "01 한국에서 많이 이용하는 교통수단은 무엇일까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "교통수단의 종류",
+   "titleTranslation": "Types of Transportation"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -114,12 +120,6 @@ KIIP.chapter({
      "translation": "a bus that runs to a particular place outside the city"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "교통수단의 종류",
-   "titleTranslation": "Types of Transportation"
   },
   {
    "type": "paragraph",
@@ -248,6 +248,20 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "대중교통 이용을 장려하는 제도",
+   "spans": [
+    "대중교통 이용을 ",
+    {
+     "word": "장려",
+     "annotation": "장려"
+    },
+    "하는 제도"
+   ],
+   "titleTranslation": "Systems that encourage the use of public transportation"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -283,20 +297,6 @@ KIIP.chapter({
      "translation": "many things mixed up together in disorder"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "대중교통 이용을 장려하는 제도",
-   "spans": [
-    "대중교통 이용을 ",
-    {
-     "word": "장려",
-     "annotation": "장려"
-    },
-    "하는 제도"
-   ],
-   "titleTranslation": "Systems that encourage the use of public transportation"
   },
   {
    "type": "paragraph",
@@ -490,6 +490,12 @@ KIIP.chapter({
    "text": "02 한국에서 많이 사용하는 통신수단은 무엇일까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "통신수단의 종류와 이용",
+   "titleTranslation": "Types and use of communication methods"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -517,12 +523,6 @@ KIIP.chapter({
      "translation": "spreading something evenly to many people so that they can enjoy it"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "통신수단의 종류와 이용",
-   "titleTranslation": "Types and use of communication methods"
   },
   {
    "type": "paragraph",
@@ -649,6 +649,12 @@ KIIP.chapter({
    "text": "편의점에서도 택배 서비스를 신청할 수 있다."
   },
   {
+   "type": "heading",
+   "level": 3,
+   "text": "인터넷을 통한 정보 교환",
+   "titleTranslation": "Information exchange through the internet"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -692,12 +698,6 @@ KIIP.chapter({
      "translation": "the point at the centre of a dispute"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 3,
-   "text": "인터넷을 통한 정보 교환",
-   "titleTranslation": "Information exchange through the internet"
   },
   {
    "type": "paragraph",

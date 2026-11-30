@@ -103,6 +103,12 @@ KIIP.chapter({
    "text": "01 출산과 보육을 지원하는 제도에는 무엇이 있을까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "출산을 지원하는 제도",
+   "titleTranslation": "Systems that Support Childbirth"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -138,12 +144,6 @@ KIIP.chapter({
      "translation": "looking after and caring for a child"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "출산을 지원하는 제도",
-   "titleTranslation": "Systems that Support Childbirth"
   },
   {
    "type": "paragraph",

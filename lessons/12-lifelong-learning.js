@@ -447,6 +447,12 @@ KIIP.chapter({
    "text": "02 이주민을 위한 교육에는 무엇이 있을까?"
   },
   {
+   "type": "heading",
+   "level": 2,
+   "text": "이주민 적응과 정착을 지원하는 교육",
+   "titleTranslation": "Education that helps migrants settle in"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -458,12 +464,6 @@ KIIP.chapter({
      "translation": "It gives detailed guidance on the Social Integration Programme, the International Marriage Guidance Programme, the Early Adaptation Programme for marriage migrants and others, and one can apply through the website to take part in the course one wants. Go to the website (www.socinet.go.kr) → sign up → apply to take part in a programme or to sit an evaluation"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "이주민 적응과 정착을 지원하는 교육",
-   "titleTranslation": "Education that helps migrants settle in"
   },
   {
    "type": "paragraph",

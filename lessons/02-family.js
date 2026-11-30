@@ -121,6 +121,12 @@ KIIP.chapter({
    "text": "가구 유형별 비율(통계청, 2018) 핵가족과 1인 가구의 비율이 높다."
   },
   {
+   "type": "heading",
+   "level": 4,
+   "text": "가족 형태의 변화",
+   "titleTranslation": "How the shape of the family changed"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -140,12 +146,6 @@ KIIP.chapter({
      "translation": "the rise in the share of manufacturing (making products) and service industries, brought about by the division of labour (splitting up work) and mechanisation (use of machines) in production"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 4,
-   "text": "가족 형태의 변화",
-   "titleTranslation": "How the shape of the family changed"
   },
   {
    "type": "paragraph",
@@ -266,6 +266,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "heading",
+   "level": 4,
+   "text": "가족 문화의 특징",
+   "titleTranslation": "What marks the culture of the family"
+  },
+  {
    "type": "glossary",
    "entries": [
     {
@@ -301,12 +307,6 @@ KIIP.chapter({
      "translation": "holding it important that children serve their parents well"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 4,
-   "text": "가족 문화의 특징",
-   "titleTranslation": "What marks the culture of the family"
   },
   {
    "type": "paragraph",
@@ -454,238 +454,14 @@ KIIP.chapter({
   },
   {
    "type": "section",
-   "kind": "review",
-   "text": "주요 내용정리"
-  },
-  {
-   "type": "heading",
-   "level": 3,
-   "text": "01 한국의 가족은 어떤 특징을 가지고 있을까?"
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "과거에는 결혼 후에도 부모와 같이 사는 경우가 많아 여러 세대의 가족이 같이 모여 사는 ",
-    {
-     "blank": ""
-    },
-    " 형태가 많았다."
-   ]
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    {
-     "blank": "산업화"
-    },
-    " 이후로 ",
-    {
-     "blank": "공부"
-    },
-    "나 ",
-    {
-     "blank": "취업"
-    },
-    "을 위해 부모와 떨어져 생활하는 자녀들이 많아졌으며, 결혼한 이후에 부모와 함께 사는 경우도 크게 줄어 요즘은 대부분 ",
-    {
-     "blank": "핵가족"
-    },
-    "형태가 많다."
-   ]
-  },
-  {
-   "type": "heading",
-   "level": 3,
-   "text": "02 한국의 가족과 친척은 서로를 어떻게 부를까?"
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "한국에서는 가족과 친척을 ",
-    {
-     "blank": ""
-    },
-    "로 표시한다."
-   ]
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "남편과 아내는 촌수를 ",
-    {
-     "blank": ""
-    },
-    "."
-   ]
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "부모와 자녀 관계는 ",
-    {
-     "blank": ""
-    },
-    ", 형제·자매 관계는 ",
-    {
-     "blank": ""
-    },
-    " 이다."
-   ]
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "형제자매의 자녀와 내 자녀의 관계는 ",
-    {
-     "blank": ""
-    },
-    " 이다."
-   ]
-  },
-  {
-   "type": "section",
-   "kind": "discuss",
-   "text": "이야기 나누기",
-   "topic": "한국의 가족에서 ‘우리’와 ‘식구’의 의미는?",
-   "titleTranslation": "What do ‘우리’ and ‘식구’ mean in the Korean family?"
-  },
-  {
-   "type": "paragraph",
-   "spans": [
-    "‘우리’는 ‘나와 당신’을 함께 가리키는 표현으로 나와 이야기를 나누는 상대방을 그만큼 가깝게 생각한다는 의미가 들어 있다."
-   ],
-   "translation": "‘우리’ is an expression that points to ‘you and I’ together, and it carries the sense that the person one is speaking with is thought of as being that close.",
-   "sentences": [
-    {
-     "spans": [
-      "‘우리’는 ‘나와 당신’을 함께 가리키는 표현으로 나와 이야기를 나누는 상대방을 그만큼 가깝게 생각한다는 의미가 들어 있다."
-     ],
-     "translation": "‘우리’ is an expression that points to ‘you and I’ together, and it carries the sense that the person one is speaking with is thought of as being that close."
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "spans": [
-    "그래서 한국 사람들은 자신의 가족을 다른 사람에게 이야기할 때 ‘우리 엄마’, ‘우리 남편’, ‘우리 애들’과 같이 ‘우리’라는 표현을 많이 사용한다."
-   ],
-   "translation": "So when Koreans speak to someone else about their own family they use ‘우리’ a great deal — ‘our mother’, ‘our husband’, ‘our children’.",
-   "sentences": [
-    {
-     "spans": [
-      "그래서 한국 사람들은 자신의 가족을 다른 사람에게 이야기할 때 ‘우리 엄마’, ‘우리 남편’, ‘우리 애들’과 같이 ‘우리’라는 표현을 많이 사용한다."
-     ],
-     "translation": "So when Koreans speak to someone else about their own family they use ‘우리’ a great deal — ‘our mother’, ‘our husband’, ‘our children’."
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "spans": [
-    "또한 가족 대신에 ",
-    {
-     "word": "식구",
-     "annotation": "식구"
-    },
-    "라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 뜻이다. 그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 ",
-    {
-     "word": "친밀하게",
-     "annotation": "친밀하다"
-    },
-    " 지내고 싶다는 표현이기도 하다."
-   ],
-   "translation": "식구 is also used in place of 가족, and it means those who eat their rice at the same table. That is why Koreans often say “Let’s eat together sometime”, which is also a way of saying they would like to be as close as family.",
-   "sentences": [
-    {
-     "spans": [
-      "또한 가족 대신에 ",
-      {
-       "word": "식구",
-       "annotation": "식구"
-      },
-      "라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 뜻이다. "
-     ],
-     "translation": "식구 is also used in place of 가족, and it means those who eat their rice at the same table."
-    },
-    {
-     "spans": [
-      "그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 ",
-      {
-       "word": "친밀하게",
-       "annotation": "친밀하다"
-      },
-      " 지내고 싶다는 표현이기도 하다."
-     ],
-     "translation": "That is why Koreans often say “Let’s eat together sometime”, which is also a way of saying they would like to be as close as family."
-    }
-   ]
-  },
-  {
-   "type": "margin",
-   "items": [
-    [
-     {
-      "word": "집단주의",
-      "annotation": "집단주의"
-     },
-     " / ",
-     {
-      "word": "개인주의",
-      "annotation": "개인주의"
-     }
-    ]
-   ]
-  },
-  {
-   "type": "paragraph",
-   "spans": [
-    "★ 위의 ",
-    {
-     "word": "사례",
-     "annotation": "사례"
-    },
-    "처럼 ",
-    {
-     "word": "자신",
-     "annotation": "자신"
-    },
-    "의 고향에서 가족과 관련된 ",
-    {
-     "word": "특색",
-     "annotation": "특색"
-    },
-    " 있는 표현과 그 의미를 소개해 봅시다."
-   ],
-   "translation": "As in the examples above, introduce a distinctive expression to do with family from your home town, and what it means.",
-   "role": "prompt",
-   "sentences": [
-    {
-     "spans": [
-      "★ 위의 ",
-      {
-       "word": "사례",
-       "annotation": "사례"
-      },
-      "처럼 ",
-      {
-       "word": "자신",
-       "annotation": "자신"
-      },
-      "의 고향에서 가족과 관련된 ",
-      {
-       "word": "특색",
-       "annotation": "특색"
-      },
-      " 있는 표현과 그 의미를 소개해 봅시다."
-     ],
-     "translation": "As in the examples above, introduce a distinctive expression to do with family from your home town, and what it means."
-    }
-   ]
-  },
-  {
-   "type": "section",
    "kind": "part",
    "text": "02 한국의 가족과 친척은 서로를 어떻게 부를까?"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "가족 관계 호칭",
+   "titleTranslation": "What family members call one another"
   },
   {
    "type": "glossary",
@@ -715,12 +491,6 @@ KIIP.chapter({
      "translation": "treating women and men equally, without discrimination"
     }
    ]
-  },
-  {
-   "type": "heading",
-   "level": 2,
-   "text": "가족 관계 호칭",
-   "titleTranslation": "What family members call one another"
   },
   {
    "type": "paragraph",
@@ -991,6 +761,236 @@ KIIP.chapter({
      "여동생의 남편",
      "시매부 또는 고모부"
     ]
+   ]
+  },
+  {
+   "type": "section",
+   "kind": "review",
+   "text": "주요 내용정리"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "01 한국의 가족은 어떤 특징을 가지고 있을까?"
+  },
+  {
+   "type": "bullet",
+   "spans": [
+    "과거에는 결혼 후에도 부모와 같이 사는 경우가 많아 여러 세대의 가족이 같이 모여 사는 ",
+    {
+     "blank": ""
+    },
+    " 형태가 많았다."
+   ]
+  },
+  {
+   "type": "bullet",
+   "spans": [
+    {
+     "blank": "산업화"
+    },
+    " 이후로 ",
+    {
+     "blank": "공부"
+    },
+    "나 ",
+    {
+     "blank": "취업"
+    },
+    "을 위해 부모와 떨어져 생활하는 자녀들이 많아졌으며, 결혼한 이후에 부모와 함께 사는 경우도 크게 줄어 요즘은 대부분 ",
+    {
+     "blank": "핵가족"
+    },
+    "형태가 많다."
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "02 한국의 가족과 친척은 서로를 어떻게 부를까?"
+  },
+  {
+   "type": "bullet",
+   "spans": [
+    "한국에서는 가족과 친척을 ",
+    {
+     "blank": ""
+    },
+    "로 표시한다."
+   ]
+  },
+  {
+   "type": "bullet",
+   "spans": [
+    "남편과 아내는 촌수를 ",
+    {
+     "blank": ""
+    },
+    "."
+   ]
+  },
+  {
+   "type": "bullet",
+   "spans": [
+    "부모와 자녀 관계는 ",
+    {
+     "blank": ""
+    },
+    ", 형제·자매 관계는 ",
+    {
+     "blank": ""
+    },
+    " 이다."
+   ]
+  },
+  {
+   "type": "bullet",
+   "spans": [
+    "형제자매의 자녀와 내 자녀의 관계는 ",
+    {
+     "blank": ""
+    },
+    " 이다."
+   ]
+  },
+  {
+   "type": "section",
+   "kind": "discuss",
+   "text": "이야기 나누기",
+   "topic": "한국의 가족에서 ‘우리’와 ‘식구’의 의미는?",
+   "titleTranslation": "What do ‘우리’ and ‘식구’ mean in the Korean family?"
+  },
+  {
+   "type": "paragraph",
+   "spans": [
+    "‘우리’는 ‘나와 당신’을 함께 가리키는 표현으로 나와 이야기를 나누는 상대방을 그만큼 가깝게 생각한다는 의미가 들어 있다."
+   ],
+   "translation": "‘우리’ is an expression that points to ‘you and I’ together, and it carries the sense that the person one is speaking with is thought of as being that close.",
+   "sentences": [
+    {
+     "spans": [
+      "‘우리’는 ‘나와 당신’을 함께 가리키는 표현으로 나와 이야기를 나누는 상대방을 그만큼 가깝게 생각한다는 의미가 들어 있다."
+     ],
+     "translation": "‘우리’ is an expression that points to ‘you and I’ together, and it carries the sense that the person one is speaking with is thought of as being that close."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "spans": [
+    "그래서 한국 사람들은 자신의 가족을 다른 사람에게 이야기할 때 ‘우리 엄마’, ‘우리 남편’, ‘우리 애들’과 같이 ‘우리’라는 표현을 많이 사용한다."
+   ],
+   "translation": "So when Koreans speak to someone else about their own family they use ‘우리’ a great deal — ‘our mother’, ‘our husband’, ‘our children’.",
+   "sentences": [
+    {
+     "spans": [
+      "그래서 한국 사람들은 자신의 가족을 다른 사람에게 이야기할 때 ‘우리 엄마’, ‘우리 남편’, ‘우리 애들’과 같이 ‘우리’라는 표현을 많이 사용한다."
+     ],
+     "translation": "So when Koreans speak to someone else about their own family they use ‘우리’ a great deal — ‘our mother’, ‘our husband’, ‘our children’."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "spans": [
+    "또한 가족 대신에 ",
+    {
+     "word": "식구",
+     "annotation": "식구"
+    },
+    "라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 뜻이다. 그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 ",
+    {
+     "word": "친밀하게",
+     "annotation": "친밀하다"
+    },
+    " 지내고 싶다는 표현이기도 하다."
+   ],
+   "translation": "식구 is also used in place of 가족, and it means those who eat their rice at the same table. That is why Koreans often say “Let’s eat together sometime”, which is also a way of saying they would like to be as close as family.",
+   "sentences": [
+    {
+     "spans": [
+      "또한 가족 대신에 ",
+      {
+       "word": "식구",
+       "annotation": "식구"
+      },
+      "라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 뜻이다. "
+     ],
+     "translation": "식구 is also used in place of 가족, and it means those who eat their rice at the same table."
+    },
+    {
+     "spans": [
+      "그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 ",
+      {
+       "word": "친밀하게",
+       "annotation": "친밀하다"
+      },
+      " 지내고 싶다는 표현이기도 하다."
+     ],
+     "translation": "That is why Koreans often say “Let’s eat together sometime”, which is also a way of saying they would like to be as close as family."
+    }
+   ]
+  },
+  {
+   "type": "margin",
+   "items": [
+    [
+     {
+      "word": "집단주의",
+      "annotation": "집단주의"
+     },
+     " / ",
+     {
+      "word": "개인주의",
+      "annotation": "개인주의"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "paragraph",
+   "spans": [
+    "★ 위의 ",
+    {
+     "word": "사례",
+     "annotation": "사례"
+    },
+    "처럼 ",
+    {
+     "word": "자신",
+     "annotation": "자신"
+    },
+    "의 고향에서 가족과 관련된 ",
+    {
+     "word": "특색",
+     "annotation": "특색"
+    },
+    " 있는 표현과 그 의미를 소개해 봅시다."
+   ],
+   "translation": "As in the examples above, introduce a distinctive expression to do with family from your home town, and what it means.",
+   "role": "prompt",
+   "sentences": [
+    {
+     "spans": [
+      "★ 위의 ",
+      {
+       "word": "사례",
+       "annotation": "사례"
+      },
+      "처럼 ",
+      {
+       "word": "자신",
+       "annotation": "자신"
+      },
+      "의 고향에서 가족과 관련된 ",
+      {
+       "word": "특색",
+       "annotation": "특색"
+      },
+      " 있는 표현과 그 의미를 소개해 봅시다."
+     ],
+     "translation": "As in the examples above, introduce a distinctive expression to do with family from your home town, and what it means."
+    }
    ]
   }
  ],
@@ -1309,24 +1309,26 @@ KIIP.chapter({
    "characters": [
     {
      "char": "兩",
-     "gloss": "both/two"
+     "reading": "양",
+     "gloss": "both, two — as in 양쪽 “both sides”, 양국"
     },
     {
      "char": "性",
-     "gloss": "sex/gender"
+     "reading": "성",
+     "gloss": "sex, nature — as in 여성, 남성, 성격"
     },
     {
      "char": "平",
-     "gloss": "equal/flat"
+     "reading": "평",
+     "gloss": "level, even — as in 평화, 평일"
     },
     {
      "char": "等",
-     "gloss": "rank/grade"
+     "reading": "등",
+     "gloss": "rank, equal — as in 등급, 고등"
     }
    ],
-   "notes": [
-    "Hanja breakdown:"
-   ],
+   "notes": [],
    "surfaces": []
   },
   "촌수": {

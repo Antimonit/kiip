@@ -97,6 +97,7 @@ CHAPTER = dict(
           "개발하여 보급하고 있으며 교육부와 각 시도 교육청에서 매년 ‘이중 언어 말하기 대회’를 개최하고 있다."),
         FIGURE("이중 언어 말하기 대회"),
         SECTION("part", "02 한국의 고등 교육 기관에는 어떤 것이 있을까?"),
+        HEADING(2, "고등 교육 기관 유형"),
         GLOSSARY(("학위",
               "어떤 부문의 학문을 전문적으로 익히고 공부하여 일정한 수준에 오른 사람에게 대학에서 주는 자격. 학사, "
               "석사, 박사가 있다.",
@@ -105,7 +106,6 @@ CHAPTER = dict(
                dict(en="the study of language, literature, history, philosophy and so on")),
               ("산업체", "생산하는 업체",
                dict(en="a business that produces goods"))),
-        HEADING(2, "고등 교육 기관 유형"),
         PARAGRAPH("한국의 고등 교육 기관으로는 대학교와 대학원이 있다. 대학교에서는 학사 학위를, 대학원에서는 석사 학위와 "
           "박사학위를 받을 수 있다."),
         PARAGRAPH("대학교에는 4년제 종합대학교, 교육대학교, 전문대학교, 방송통신대학교, 사이버대학교, 기술대학교 등이 "
