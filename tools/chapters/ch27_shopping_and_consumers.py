@@ -15,6 +15,12 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 볼 수 있는 여러 가지 {시장}의 모습입니다."),
+        FIGURE("한국에서 볼 수 있는 여러 가지 시장의 모습", image="markets.jpg", wide=True,
+               alt="Four photographs: a covered traditional market lane lined "
+                   "with fruit and vegetable stalls, a shopper pushing a red "
+                   "trolley down a hypermarket aisle, a hand pointing a remote "
+                   "control at a wall of television shopping screens, and a "
+                   "hand holding a smartphone open on a shopping app"),
         LABELS("전통 시장", "대형 마트", "텔레비전 홈쇼핑", "온라인 쇼핑"),
         HEADING(4, "01 사진 중에서 자신이 한국에서 이용해 본 시장은 어디입니까?"),
         HEADING(4, "02 자신이 가장 자주 이용하는 시장과 그 이유는 무엇입니까?"),
@@ -48,8 +54,13 @@ CHAPTER = dict(
                   "열리는 {3일장}, 5일에 한 번씩 열리는 {5일장}과 같은 {정기 시장}도 아직 남아 "
                   "있다. 정기 시장에서는 그 지역의 {특산품}이나 {상인}이 직접 키운 농산물 등을 "
                   "사고 팔 수 있다."),
-        FIGURE("백화점"),
-        FIGURE("편의점"),
+        FIGURE("백화점", image="department-store.jpg",
+               alt="A bright department-store floor with displays of goods "
+                   "under rows of ceiling lights and a long service counter"),
+        FIGURE("편의점", image="convenience-store.jpg",
+               alt="The inside of a convenience store: a counter with a "
+                   "member of staff on the left and aisles of shelves stocked "
+                   "with snacks"),
 
         HEADING(2, "텔레비전 홈쇼핑과 온라인 쇼핑"),
         PARAGRAPH("{정보 통신} 기술이 {발달}하면서 텔레비전 {홈쇼핑}과 {온라인 쇼핑} 비중이 늘고 "
@@ -59,9 +70,17 @@ CHAPTER = dict(
                   "식료품, {생활물품}을 주문하는 사람들이 많아졌다. 홈쇼핑이나 온라인 쇼핑을 "
                   "이용할 때는 {물품}을 직접 볼 수 없으므로 먼저 {구매}한 사람들의 {상품평} 등을 "
                   "{참고}하는 것이 좋다."),
-        FIGURE("모바일쇼핑 거래액 (통계청, 온라인 쇼핑 동향(2020.7)) — 2019년 7월 7조 2,146억 "
-               "원에서 2020년 7월 8조 7,833억 원으로 21.7% 늘었다"),
-        FIGURE("오프라인·온라인 쇼핑 현황 (통계청, 2019)"),
+        FIGURE("모바일쇼핑 거래액 (통계청, 온라인 쇼핑 동향(2020.7))",
+               image="mobile-sales.jpg",
+               alt="An infographic of mobile shopping sales: two phones, the "
+                   "July 2019 one marked 7조 2,146억 원 and the larger July "
+                   "2020 one 8조 7,833억 원, with an arrow between them "
+                   "marked 21.7%"),
+        FIGURE("오프라인-온라인 쇼핑 현황 (통계청, 2019)", image="shopping-trend.jpg",
+               wide=True,
+               alt="A line chart of yearly growth in shopping, 2017 to 2019: "
+                   "online 13.2%, 15.9% and 14.2%; all shopping 6.2%, 6.8% "
+                   "and 4.8%; offline 3.0%, 1.9% and -0.9%"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "지역사랑 상품권을 아시나요?", translation=
@@ -80,7 +99,12 @@ CHAPTER = dict(
                   "기본적으로 0.5~10% 정도 {할인}을 받을 수 있고 명절에는 {추가} 할인도 받을 수 "
                   "있다. 전통 시장뿐만 아니라 {주유소}, 식당, {서점}, {학원} 등 가맹점 {스티커}가 "
                   "붙어 있는 곳이라면 어디에서든 {현금}처럼 사용이 가능하다."),
-        FIGURE("지역사랑상품권 홍보물 — ‘마음은 ⊕, 부담은 ⊖, 지역경제는 ⊕, 상생의 가치를 ⊗’"),
+        FIGURE("지역사랑상품권 홍보물", image="voucher-poster.jpg",
+               alt="A poster for the local gift certificate that reads as a "
+                   "sum: 마음은 ÷ (share your heart), 부담은 − (lighten the "
+                   "burden), 지역경제는 + (add to the local economy), "
+                   "상생의가치를 × (multiply the value of living together), "
+                   "= 지역사랑상품권"),
 
         SECTION("part", "02 소비자의 권리와 책임에는 어떤 것이 있을까?"),
         HEADING(2, "소비자가 보호 받을 권리"),
@@ -102,7 +126,10 @@ CHAPTER = dict(
                   "도움을 받을 수 있다. 이들 기관은 {생산자}와 소비자 중 누구에게 책임이 있는지 "
                   "{밝혀|밝히다} 주고 생산자의 잘못일 경우 적절한 보상이 이루어지도록 소비자를 "
                   "도와준다."),
-        FIGURE("한국소비자원 누리집 (http://www.kca.go.kr)"),
+        FIGURE("한국소비자원 누리집 (http://www.kca.go.kr)", image="kca-website.jpg",
+               alt="The home page of the Korea Consumer Agency, its banner "
+                   "reading 소비생활에 가치와 신뢰를 더하여 국민의 삶의 질 "
+                   "향상에 기여합니다, above panels of links"),
 
         HEADING(2, "소비자의 책임"),
         GLOSSARY(("유통기한", "상품이 사람들 사이에 안전하게 거래될 수 있는 기한", "유통기한",
@@ -117,7 +144,12 @@ CHAPTER = dict(
         PARAGRAPH("또한 제품의 사용 {설명서} 및 {주의 사항}을 반드시 읽어 보고 상품을 안전하게 "
                   "사용해야 한다. {소비}에 필요한 {지식}과 정보를 얻기 위해 노력해야 하며, 자원을 "
                   "{절약}하고 환경을 보호하는 {현명}한 소비 생활을 해야 한다."),
-        FIGURE("소비자의 책임"),
+        FIGURE("소비자의 책임", image="consumer-tree.jpg",
+               alt="A cartoon tree whose trunk reads 소비자의 책임, with four "
+                   "scenes in its branches: children calling 안전! over a toy "
+                   "car, a boy comparing 가격 and 품질 at a shelf, a father "
+                   "with shopping saying 과소비 NO!, and a girl putting "
+                   "packaging into recycling bins"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "소비 과정에서 피해를 입었을 때는?",
@@ -130,19 +162,23 @@ CHAPTER = dict(
         BULLET("전화: 1372 + 통화버튼 누르고 안내에 따라 상담", level=2,
           translation="By telephone: dial 1372, press call, and follow the "
                       "instructions to speak to an adviser."),
-        BULLET("인터넷: 1372소비자상담센터(www.1372.go.kr) 접속하여 인터넷상담 클릭", level=2,
+        BULLET("인터넷:1372소비자상담센터(www.1372.go.kr) 접속하여 인터넷상담 클릭", level=2,
           translation="Online: go to the 1372 consumer advice centre "
                       "(www.1372.go.kr) and click online advice."),
         BULLET("한국말을 잘 못하는 사람",
           translation="If your Korean is not good"),
-        BULLET("{다누리콜센터}(1577-1366)로 전화 → 상담원의 통역 → 1372 소비자 상담센터에 연락",
+        BULLET("{다누리콜센터}(1577-1366)로 전화→상담원의 통역→1372 소비자 상담센터에 연락",
                level=2,
                translation="Ring the Danuri call centre (1577-1366) → the "
                            "adviser interprets → they contact the 1372 "
                            "consumer advice centre."),
-        FIGURE("한국소비자원, 소비자상담 절차 — 소비자가 1372 소비자상담센터(한국소비자원, 10개 "
-               "소비자단체, 17개 광역시도 지방자치단체)에 상담을 신청하고, 피해구제는 "
-               "한국소비자원으로 이관된다"),
+        FIGURE("한국소비자원, 소비자상담 절차", image="counselling-steps.jpg", wide=True,
+               alt="A flow diagram: the consumer applies for advice (by "
+                   "telephone, online or in person) to the 1372 소비자상담 "
+                   "센터 — 한국소비자원, 10개 소비자단체 and 17개 광역시도 "
+                   "지방자치단체 together — which gives advice and information "
+                   "back, and passes cases for redress on to the Korea "
+                   "Consumer Agency"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 어디에서 장을 보면 될까?"),
@@ -160,7 +196,7 @@ CHAPTER = dict(
                "반드시 확인해야 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "소비자 스스로 안전과 권리 지키기", translation=
+        HEADING(3, "[소비자 스스로 안전과 권리 지키기]", translation=
           "Consumers looking after their own safety and rights" "\n\n"
           "To look after their own safety and rights, consumers should "
           "examine price and quality carefully before buying goods. And the "
@@ -174,7 +210,7 @@ CHAPTER = dict(
         TABLE(["제조물 책임법", "리콜 제도", "의무표시제"],
               [["상품에 대한 책임을 제조업체가 지게 하는 법",
                 "생산자가 소비자에게 상품의 문제를 알려주고, 그 상품을 수리·교환해 주는 제도",
-                "원산지 표시, 유통 기한, 영양 성분 표시 등 소비자 안전 등에 중요한 표시를 반드시 "
+                "원산지 표시, 유통기한, 영양 성분 표시 등 소비자 안전 등에 중요한 표시를 반드시 "
                 "하게 하는 제도"]]),
         PARAGRAPH("★ 자신의 고향 나라에서는 소비자를 보호하는 제도가 무엇이 있는지 이야기해 "
                   "봅시다.",
@@ -582,10 +618,15 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "Two figures on p. 145 are not reproduced: the 모바일쇼핑 거래액 graphic, "
-        "whose two totals are in its caption instead, and the "
-        "오프라인·온라인 쇼핑 현황 line chart, whose series are too small to read "
-        "off the photograph.",
+        "The book prints no caption under the four 생각해 봅시다 photos on "
+        "p. 144 as a set, only a label under each, nor under the poster in "
+        "the p. 145 알아두면 좋아요. The captions 한국에서 볼 수 있는 여러 가지 "
+        "시장의 모습 and 지역사랑상품권 홍보물 are written here, from the line "
+        "above the photos and from the poster itself.",
+        "The two graphs on p. 145, 모바일쇼핑 거래액 and 오프라인-온라인 쇼핑 "
+        "현황, are shown as the pictures from the page rather than redrawn; "
+        "their values are given in the description of each. The second "
+        "caption is printed with a hyphen, 오프라인-온라인, and is set so.",
         "The three consumer-protection arrangements of 이야기 나누기 are printed "
         "as a table with the names as its header, which is how they are set "
         "here.",

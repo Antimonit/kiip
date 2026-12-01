@@ -25,6 +25,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국에서 볼 수 있는 여러 가지 시장의 모습",
+   "image": "figures/27-shopping-and-consumers/markets.jpg",
+   "alt": "Four photographs: a covered traditional market lane lined with fruit and vegetable stalls, a shopper pushing a red trolley down a hypermarket aisle, a hand pointing a remote control at a wall of television shopping screens, and a hand holding a smartphone open on a shopping app",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -517,11 +524,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "백화점"
+   "text": "백화점",
+   "image": "figures/27-shopping-and-consumers/department-store.jpg",
+   "alt": "A bright department-store floor with displays of goods under rows of ceiling lights and a long service counter"
   },
   {
    "type": "figure",
-   "text": "편의점"
+   "text": "편의점",
+   "image": "figures/27-shopping-and-consumers/convenience-store.jpg",
+   "alt": "The inside of a convenience store: a counter with a member of staff on the left and aisles of shelves stocked with snacks"
   },
   {
    "type": "heading",
@@ -688,11 +699,16 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "모바일쇼핑 거래액 (통계청, 온라인 쇼핑 동향(2020.7)) — 2019년 7월 7조 2,146억 원에서 2020년 7월 8조 7,833억 원으로 21.7% 늘었다"
+   "text": "모바일쇼핑 거래액 (통계청, 온라인 쇼핑 동향(2020.7))",
+   "image": "figures/27-shopping-and-consumers/mobile-sales.jpg",
+   "alt": "An infographic of mobile shopping sales: two phones, the July 2019 one marked 7조 2,146억 원 and the larger July 2020 one 8조 7,833억 원, with an arrow between them marked 21.7%"
   },
   {
    "type": "figure",
-   "text": "오프라인·온라인 쇼핑 현황 (통계청, 2019)"
+   "text": "오프라인-온라인 쇼핑 현황 (통계청, 2019)",
+   "image": "figures/27-shopping-and-consumers/shopping-trend.jpg",
+   "alt": "A line chart of yearly growth in shopping, 2017 to 2019: online 13.2%, 15.9% and 14.2%; all shopping 6.2%, 6.8% and 4.8%; offline 3.0%, 1.9% and -0.9%",
+   "wide": true
   },
   {
    "type": "section",
@@ -878,7 +894,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "지역사랑상품권 홍보물 — ‘마음은 ⊕, 부담은 ⊖, 지역경제는 ⊕, 상생의 가치를 ⊗’"
+   "text": "지역사랑상품권 홍보물",
+   "image": "figures/27-shopping-and-consumers/voucher-poster.jpg",
+   "alt": "A poster for the local gift certificate that reads as a sum: 마음은 ÷ (share your heart), 부담은 − (lighten the burden), 지역경제는 + (add to the local economy), 상생의가치를 × (multiply the value of living together), = 지역사랑상품권"
   },
   {
    "type": "section",
@@ -1144,7 +1162,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국소비자원 누리집 (http://www.kca.go.kr)"
+   "text": "한국소비자원 누리집 (http://www.kca.go.kr)",
+   "image": "figures/27-shopping-and-consumers/kca-website.jpg",
+   "alt": "The home page of the Korea Consumer Agency, its banner reading 소비생활에 가치와 신뢰를 더하여 국민의 삶의 질 향상에 기여합니다, above panels of links"
   },
   {
    "type": "heading",
@@ -1342,7 +1362,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "소비자의 책임"
+   "text": "소비자의 책임",
+   "image": "figures/27-shopping-and-consumers/consumer-tree.jpg",
+   "alt": "A cartoon tree whose trunk reads 소비자의 책임, with four scenes in its branches: children calling 안전! over a toy car, a boy comparing 가격 and 품질 at a shelf, a father with shopping saying 과소비 NO!, and a girl putting packaging into recycling bins"
   },
   {
    "type": "section",
@@ -1391,14 +1413,14 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "인터넷: 1372소비자상담센터(www.1372.go.kr) 접속하여 인터넷상담 클릭"
+    "인터넷:1372소비자상담센터(www.1372.go.kr) 접속하여 인터넷상담 클릭"
    ],
    "translation": "Online: go to the 1372 consumer advice centre (www.1372.go.kr) and click online advice.",
    "level": 2,
    "sentences": [
     {
      "spans": [
-      "인터넷: 1372소비자상담센터(www.1372.go.kr) 접속하여 인터넷상담 클릭"
+      "인터넷:1372소비자상담센터(www.1372.go.kr) 접속하여 인터넷상담 클릭"
      ],
      "translation": "Online: go to the 1372 consumer advice centre (www.1372.go.kr) and click online advice."
     }
@@ -1426,7 +1448,7 @@ KIIP.chapter({
      "word": "다누리콜센터",
      "annotation": "다누리콜센터"
     },
-    "(1577-1366)로 전화 → 상담원의 통역 → 1372 소비자 상담센터에 연락"
+    "(1577-1366)로 전화→상담원의 통역→1372 소비자 상담센터에 연락"
    ],
    "translation": "Ring the Danuri call centre (1577-1366) → the adviser interprets → they contact the 1372 consumer advice centre.",
    "level": 2,
@@ -1437,7 +1459,7 @@ KIIP.chapter({
        "word": "다누리콜센터",
        "annotation": "다누리콜센터"
       },
-      "(1577-1366)로 전화 → 상담원의 통역 → 1372 소비자 상담센터에 연락"
+      "(1577-1366)로 전화→상담원의 통역→1372 소비자 상담센터에 연락"
      ],
      "translation": "Ring the Danuri call centre (1577-1366) → the adviser interprets → they contact the 1372 consumer advice centre."
     }
@@ -1445,7 +1467,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국소비자원, 소비자상담 절차 — 소비자가 1372 소비자상담센터(한국소비자원, 10개 소비자단체, 17개 광역시도 지방자치단체)에 상담을 신청하고, 피해구제는 한국소비자원으로 이관된다"
+   "text": "한국소비자원, 소비자상담 절차",
+   "image": "figures/27-shopping-and-consumers/counselling-steps.jpg",
+   "alt": "A flow diagram: the consumer applies for advice (by telephone, online or in person) to the 1372 소비자상담 센터 — 한국소비자원, 10개 소비자단체 and 17개 광역시도 지방자치단체 together — which gives advice and information back, and passes cases for redress on to the Korea Consumer Agency",
+   "wide": true
   },
   {
    "type": "section",
@@ -1527,7 +1552,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "소비자 스스로 안전과 권리 지키기",
+   "topic": "[소비자 스스로 안전과 권리 지키기]",
    "titleTranslation": "Consumers looking after their own safety and rights"
   },
   {
@@ -1598,7 +1623,7 @@ KIIP.chapter({
     [
      "상품에 대한 책임을 제조업체가 지게 하는 법",
      "생산자가 소비자에게 상품의 문제를 알려주고, 그 상품을 수리·교환해 주는 제도",
-     "원산지 표시, 유통 기한, 영양 성분 표시 등 소비자 안전 등에 중요한 표시를 반드시 하게 하는 제도"
+     "원산지 표시, 유통기한, 영양 성분 표시 등 소비자 안전 등에 중요한 표시를 반드시 하게 하는 제도"
     ]
    ]
   },
@@ -2799,7 +2824,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "Two figures on p. 145 are not reproduced: the 모바일쇼핑 거래액 graphic, whose two totals are in its caption instead, and the 오프라인·온라인 쇼핑 현황 line chart, whose series are too small to read off the photograph."
+   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 144 as a set, only a label under each, nor under the poster in the p. 145 알아두면 좋아요. The captions 한국에서 볼 수 있는 여러 가지 시장의 모습 and 지역사랑상품권 홍보물 are written here, from the line above the photos and from the poster itself."
+  },
+  {
+   "why": "The two graphs on p. 145, 모바일쇼핑 거래액 and 오프라인-온라인 쇼핑 현황, are shown as the pictures from the page rather than redrawn; their values are given in the description of each. The second caption is printed with a hyphen, 오프라인-온라인, and is set so."
   },
   {
    "why": "The three consumer-protection arrangements of 이야기 나누기 are printed as a table with the names as its header, which is how they are set here."
