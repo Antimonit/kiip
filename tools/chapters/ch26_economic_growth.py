@@ -14,6 +14,12 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 세계 여러 나라로 {수출}하는 한국의 주요 {품목}입니다."),
+        FIGURE("세계 여러 나라로 수출하는 한국의 주요 품목", image="warmup.jpg", wide=True,
+               alt="Four photographs, each labelled: a flat-screen television "
+                   "showing two footballers, two smartphones lying on a table, "
+                   "rows of new cars parked on a quay by the sea seen from "
+                   "above, and sheets of dried laver tied in a bundle on a "
+                   "wooden board"),
         LABELS("TV 디스플레이", "스마트폰", "자동차", "김"),
         HEADING(4, "01 한국에서 {생산}한 물건 중 어떤 것을 사용해 봤습니까?"),
         HEADING(4, "02 사용해 본 한국 {제품}이나 {식품}의 특징(장·단점)은 무엇입니까?"),
@@ -47,15 +53,15 @@ CHAPTER = dict(
                   "{복구}하고 잘 사는 나라를 만들기 위해 {힘썼다|힘쓰다}."),
         PARAGRAPH("한국은 경제 성장을 위해 특히 {수출}에 많은 노력을 {기울였다|기울이다}. "
                   "1950~60년대에는 옷, 신발, 가방, {가발} 등을 주로 수출하였고, 1970년대 기계, "
-                  "배, {철강} 등에 이어 1980년대부터는 자동차, 전기, {전자 제품} 등의 수출이 "
+                  "배, {철강} 등에 이어 1980년대부터는 자동차, 전기·{전자 제품} 등의 수출이 "
                   "크게 늘었다. 1990~2010년대를 지나면서 {반도체}, 휴대폰, {신소재} 등으로 수출 "
                   "{품목}을 늘렸고, 더 {나아가|나아가다} 드라마나 노래와 같은 문화 {콘텐츠}, "
                   "{의료} 서비스 등의 분야에서도 수출을 많이 하고 있다."),
         PARAGRAPH("1997년 한국의 {외환 위기}, 2008년 세계적인 {금융 위기}로 한때 어려움을 겪기도 "
                   "했지만 결국 이를 {극복}하였다. 과거에 매우 가난했던 한국이 지금처럼 {눈부신} "
                   "성장을 한 것을 가리켜 사람들은 ‘{한강의 기적}’이라고 부른다. 1953년 "
-                  "67달러였던 한국의 1인당 {국민 소득}은 2019년 31,400달러를 "
-                  "{넘어섰다|넘어서다}."),
+                  "67달러였던 한국의 1인당 {국민 소득}은 2023년 33,745달러로 대폭 "
+                  "증가하였다."),
 
         HEADING(2, "경제 성장에서 사람이 중요한 역할을 하다"),
         GLOSSARY(("교육열", "교육에 대한 열정", "교육열",
@@ -91,8 +97,14 @@ CHAPTER = dict(
                   "{도맡았다|도맡다}. 이들의 월급은 한국으로 보내져 가족의 {생계비}와 {학비}로 "
                   "쓰였고 국가의 경제 성장에도 큰 도움이 되었다."),
         SOURCE("[출처: 김육훈(2011). 살아있는 한국 근현대사 교과서.]"),
-        FIGURE("독일로 떠나는 광부들"),
-        FIGURE("독일 병원의 한국인 간호사들"),
+        FIGURE("독일 광산의 한국인 광부들", image="miners.jpg",
+               alt="An old black-and-white group photograph of Korean miners "
+                   "in work clothes and caps, standing and sitting in front of "
+                   "a pithead shed on a hillside"),
+        FIGURE("독일 병원의 한국인 간호사들", image="nurses.jpg",
+               alt="An old black-and-white photograph of five smiling Korean "
+                   "nurses in caps and white aprons, arm in arm in front of a "
+                   "building signed Krupp-Krankenanstalten"),
 
         SECTION("part", "02 한국은 세계 여러 나라와 어떻게 교류하고 있을까?"),
         HEADING(2, "무역 강국이 된 한국"),
@@ -106,8 +118,8 @@ CHAPTER = dict(
                  ("관세", "수출되거나 수입되는 물건에 매겨지는 세금", "관세",
                   dict(en="a tax charged on goods that are exported or imported"))),
         PARAGRAPH("한국의 수출과 {수입}을 {합친|합치다} {무역} {규모}는 지난 2011년 세계 9번째로 "
-                  "1조 달러를 넘어선 이후로 {꾸준히} {상위권}을 유지하고 있다. 2019년에도 "
-                  "{수출액} 5,424억 달러, {수입액} 5,302억 달러를 {기록}하였다."),
+                  "1조 달러를 넘어선 이후로 {꾸준히} {상위권}을 유지하고 있다. 2023년에도 "
+                  "{수출액} 약 6,327억 달러, {수입액} 약 6,427억 달러를 {기록}하였다."),
         PARAGRAPH("한국은 {무역 강국}의 {지위}를 유지하기 위해 {첨단 제품}의 수출을 계속 "
                   "{확대}하고 있다. 또한, 한국 제품을 수출할 해외 {시장}을 {확보}하고 경제의 "
                   "{경쟁력}을 {강화}하기 위해 여러 나라와의 {자유무역협정}(FTA)을 {추진}해 왔다. "
@@ -117,17 +129,17 @@ CHAPTER = dict(
                   "{기여}할 수 있다."),
         TABLE(["수출상품", "수입상품"],
               [["반도체", "원유"],
-               ["자동차", "천연가스"],
-               ["석유제품", "석유제품"],
-               ["선박", "석탄"],
-               ["평판디스플레이 및 센서", "컴퓨터"]]),
-        FIGURE("한국 주요 수출입품 (2019)"),
+               ["자동차", "반도체"],
+               ["석유제품", "천연가스"],
+               ["자동차부품", "정밀화학원료"],
+               ["합성수지", "석유제품"]]),
+        FIGURE("한국 주요 수출입품 (2023)"),
 
         HEADING(2, "한강의 기적, 이제는 나눔으로"),
         GLOSSARY(("경제협력기구(OECD)", "세계 경제의 발전과 인류의 복지 증진을 위한 경제 기구",
                   "경제협력개발기구",
                   dict(en="an economic body for the development of the world economy and the welfare of humankind")),
-                 ("저개발 국가", "경제 성장이 정도가 낮은 나라", "저개발 국가",
+                 ("저개발 국가", "경제 성장의 정도가 낮은 나라", "저개발 국가",
                   dict(en="a country with a low level of economic growth")),
                  ("원조", "물건이나 돈 등으로 도와줌", "원조",
                   dict(en="helping with goods, money and the like"))),
@@ -136,7 +148,7 @@ CHAPTER = dict(
                   "{기반} 위에서 꾸준히 성장을 {거듭해|거듭하다} 온 결과, 이제 {경제 강국}이 된 "
                   "한국은 다른 나라의 경제 성장을 도와주는 역할에 참여하고 있다."),
         PARAGRAPH("한국은 2009년에 {경제협력개발기구}(OECD)의 {개발원조회의}(DAC)에 {가입}한 후 "
-                  "{저개발 국가}의 경제 성장을 지원하고 있다. 또한, {한국국제협력단}(KOICA)과 "
+                  "{저개발국가|저개발 국가}의 경제 성장을 지원하고 있다. 또한, {한국국제협력단}(KOICA)과 "
                   "{대외경제협력기금}(EDCF)을 중심으로 경제 상황이 어려운 나라의 {보건}, 교육, "
                   "{위생}, 교통 환경을 {개선}하고, 물이나 에너지 {부족} 등과 관련된 문제가 "
                   "{해소}될 수 있도록 돕고 있다. 이러한 노력에 대해 해외에서는 한국이 과거에 "
@@ -161,7 +173,10 @@ CHAPTER = dict(
                   "코로나19 관련 {인도적} 지원을 {요청}해 왔다. 이에 한국은 피해 상황이 "
                   "{심각}하고, 보건 {체계}가 어려운 나라 중심으로 생산된 {진단키트}와 마스크 등 "
                   "{방역물품}을 지원하기도 하였다."),
-        FIGURE("에티오피아에 방역물품을 기증하는 모습"),
+        FIGURE("에티오피아에 방역물품을 기증하는 모습", image="ethiopia.jpg",
+               alt="Masked officials in suits standing in a row outside a "
+                   "building, holding up placards beside a lectern with a "
+                   "round emblem, at a handover of disease-control supplies"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국 경제는 어떻게 성장해 왔을까?"),
@@ -177,7 +192,7 @@ CHAPTER = dict(
                "나라라는 평가를 받는다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국의 세계 수출시장 점유율 1위 제품에는 무엇이 있을까?", translation=
+        HEADING(3, "[한국의 세계 수출시장 점유율 1위 제품에는 무엇이 있을까?]", translation=
           "Which Korean products lead the world export market?" "\n\n"
           "As of 2018 Korea held first place in the world export market in "
           "63 product lines in all, which puts it thirteenth in the world. "
@@ -208,10 +223,10 @@ CHAPTER = dict(
                ["섬유제품", 5],
                ["가죽·고무·신발·여행용품", 4]]),
         SOURCE("[출처] 한국무역협회, 국제무역통상연구원(2020)"),
-        PARAGRAPH("★ 자신의 고향 나라에서 한국으로 수출하거나 수입하는 제품에 대해 이야기해 "
-                  "봅시다.",
-          "Talk about the products your home country exports to Korea or "
-          "imports from it."),
+        PARAGRAPH("★ 자신의 고향 나라에서 한국으로 수출하거나 한국에서 자신의 고향으로 "
+                  "수입하는 제품에 대해 이야기해 봅시다.",
+          "Talk about the products your home country exports to Korea, or "
+          "that your home country imports from Korea."),
     ],
 
     english={
@@ -226,8 +241,8 @@ CHAPTER = dict(
                 "Exports above all were where Korea put its effort for the "
                 "sake of growth. In the 1950s and 60s it exported chiefly "
                 "clothes, shoes, bags and wigs; machinery, ships and steel "
-                "followed in the 1970s; and from the 1980s exports of cars, "
-                "electrical goods and electronics rose sharply. Through the "
+                "followed in the 1970s; and from the 1980s exports of cars "
+                "and of electrical and electronic goods rose sharply. Through the "
                 "1990s and 2000s it added semiconductors, mobile telephones "
                 "and new materials to the list, and further still it now "
                 "exports a great deal in fields such as cultural content — "
@@ -237,8 +252,8 @@ CHAPTER = dict(
                 "financial crisis of 2008 brought hard times for a while, but "
                 "it came through them in the end. People call the dazzling "
                 "growth of a country once so poor the miracle on the Han. "
-                "Korea's income per head, 67 dollars in 1953, passed 31,400 "
-                "dollars in 2019.",
+                "Korea's income per head, 67 dollars in 1953, rose sharply to "
+                "33,745 dollars in 2023.",
             ],
         ),
         "경제 성장에서 사람이 중요한 역할을 하다": dict(
@@ -262,8 +277,8 @@ CHAPTER = dict(
             paragraphs=[
                 "Korea's trade — exports and imports together — passed a "
                 "trillion dollars in 2011, ninth in the world, and has stayed "
-                "near the top ever since. 2019 saw exports of 542.4 billion "
-                "dollars and imports of 530.2 billion.",
+                "near the top ever since. 2023 too saw exports of some 632.7 "
+                "billion dollars and imports of some 642.7 billion.",
 
                 "To hold its standing as a trading power Korea keeps widening "
                 "its exports of advanced products. It has also pursued free "
@@ -422,7 +437,6 @@ CHAPTER = dict(
             notes=["1인당 국민 소득 is income per head — the figure the page "
                    "quotes."],
         ),
-        "넘어서다": dict(meaning="to pass, to exceed"),
         "요인": dict(
             hanja="要因", meaning="a factor, a cause",
             characters=[("要", "요", "necessary — as in 중요, 요소"),
@@ -755,6 +769,11 @@ CHAPTER = dict(
         "of 경제협력개발기구, which is how the article itself writes it. Both "
         "stand as printed, and the entry is filed under the full name.",
         "The review gaps on p. 143 are blank in the book and left blank here.",
+        "The book prints no caption under the four 생각해 봅시다 photos on "
+        "p. 140, only their labels, nor under the two photographs in the "
+        "p. 141 알아두면 좋아요. The captions 세계 여러 나라로 수출하는 한국의 "
+        "주요 품목, 독일 광산의 한국인 광부들 and 독일 병원의 한국인 간호사들 "
+        "are mine.",
         "The two charts of 이야기 나누기 are read off the page; the world rank "
         "printed inside each bar of the first is folded into its label.",
     ],

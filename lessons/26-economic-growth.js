@@ -30,6 +30,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "세계 여러 나라로 수출하는 한국의 주요 품목",
+   "image": "figures/26-economic-growth/warmup.jpg",
+   "alt": "Four photographs, each labelled: a flat-screen television showing two footballers, two smartphones lying on a table, rows of new cars parked on a quay by the sea seen from above, and sheets of dried laver tied in a bundle on a wooden board",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -303,7 +310,7 @@ KIIP.chapter({
      "word": "철강",
      "annotation": "철강"
     },
-    " 등에 이어 1980년대부터는 자동차, 전기, ",
+    " 등에 이어 1980년대부터는 자동차, 전기·",
     {
      "word": "전자 제품",
      "annotation": "전자 제품"
@@ -340,7 +347,7 @@ KIIP.chapter({
     },
     " 서비스 등의 분야에서도 수출을 많이 하고 있다."
    ],
-   "translation": "Exports above all were where Korea put its effort for the sake of growth. In the 1950s and 60s it exported chiefly clothes, shoes, bags and wigs; machinery, ships and steel followed in the 1970s; and from the 1980s exports of cars, electrical goods and electronics rose sharply. Through the 1990s and 2000s it added semiconductors, mobile telephones and new materials to the list, and further still it now exports a great deal in fields such as cultural content — drama and music — and medical services.",
+   "translation": "Exports above all were where Korea put its effort for the sake of growth. In the 1950s and 60s it exported chiefly clothes, shoes, bags and wigs; machinery, ships and steel followed in the 1970s; and from the 1980s exports of cars and of electrical and electronic goods rose sharply. Through the 1990s and 2000s it added semiconductors, mobile telephones and new materials to the list, and further still it now exports a great deal in fields such as cultural content — drama and music — and medical services.",
    "sentences": [
     {
      "spans": [
@@ -370,14 +377,14 @@ KIIP.chapter({
        "word": "철강",
        "annotation": "철강"
       },
-      " 등에 이어 1980년대부터는 자동차, 전기, ",
+      " 등에 이어 1980년대부터는 자동차, 전기·",
       {
        "word": "전자 제품",
        "annotation": "전자 제품"
       },
       " 등의 수출이 크게 늘었다. "
      ],
-     "translation": "In the 1950s and 60s it exported chiefly clothes, shoes, bags and wigs; machinery, ships and steel followed in the 1970s; and from the 1980s exports of cars, electrical goods and electronics rose sharply."
+     "translation": "In the 1950s and 60s it exported chiefly clothes, shoes, bags and wigs; machinery, ships and steel followed in the 1970s; and from the 1980s exports of cars and of electrical and electronic goods rose sharply."
     },
     {
      "spans": [
@@ -450,14 +457,9 @@ KIIP.chapter({
      "word": "국민 소득",
      "annotation": "국민 소득"
     },
-    "은 2019년 31,400달러를 ",
-    {
-     "word": "넘어섰다",
-     "annotation": "넘어서다"
-    },
-    "."
+    "은 2023년 33,745달러로 대폭 증가하였다."
    ],
-   "translation": "Korea's foreign-exchange crisis of 1997 and the world financial crisis of 2008 brought hard times for a while, but it came through them in the end. People call the dazzling growth of a country once so poor the miracle on the Han. Korea's income per head, 67 dollars in 1953, passed 31,400 dollars in 2019.",
+   "translation": "Korea's foreign-exchange crisis of 1997 and the world financial crisis of 2008 brought hard times for a while, but it came through them in the end. People call the dazzling growth of a country once so poor the miracle on the Han. Korea's income per head, 67 dollars in 1953, rose sharply to 33,745 dollars in 2023.",
    "sentences": [
     {
      "spans": [
@@ -503,14 +505,9 @@ KIIP.chapter({
        "word": "국민 소득",
        "annotation": "국민 소득"
       },
-      "은 2019년 31,400달러를 ",
-      {
-       "word": "넘어섰다",
-       "annotation": "넘어서다"
-      },
-      "."
+      "은 2023년 33,745달러로 대폭 증가하였다."
      ],
-     "translation": "Korea's income per head, 67 dollars in 1953, passed 31,400 dollars in 2019."
+     "translation": "Korea's income per head, 67 dollars in 1953, rose sharply to 33,745 dollars in 2023."
     }
    ]
   },
@@ -891,11 +888,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "독일로 떠나는 광부들"
+   "text": "독일 광산의 한국인 광부들",
+   "image": "figures/26-economic-growth/miners.jpg",
+   "alt": "An old black-and-white group photograph of Korean miners in work clothes and caps, standing and sitting in front of a pithead shed on a hillside"
   },
   {
    "type": "figure",
-   "text": "독일 병원의 한국인 간호사들"
+   "text": "독일 병원의 한국인 간호사들",
+   "image": "figures/26-economic-growth/nurses.jpg",
+   "alt": "An old black-and-white photograph of five smiling Korean nurses in caps and white aprons, arm in arm in front of a building signed Krupp-Krankenanstalten"
   },
   {
    "type": "section",
@@ -978,24 +979,24 @@ KIIP.chapter({
      "word": "상위권",
      "annotation": "상위권"
     },
-    "을 유지하고 있다. 2019년에도 ",
+    "을 유지하고 있다. 2023년에도 ",
     {
      "word": "수출액",
      "annotation": "수출액"
     },
-    " 5,424억 달러, ",
+    " 약 6,327억 달러, ",
     {
      "word": "수입액",
      "annotation": "수입액"
     },
-    " 5,302억 달러를 ",
+    " 약 6,427억 달러를 ",
     {
      "word": "기록",
      "annotation": "기록"
     },
     "하였다."
    ],
-   "translation": "Korea's trade — exports and imports together — passed a trillion dollars in 2011, ninth in the world, and has stayed near the top ever since. 2019 saw exports of 542.4 billion dollars and imports of 530.2 billion.",
+   "translation": "Korea's trade — exports and imports together — passed a trillion dollars in 2011, ninth in the world, and has stayed near the top ever since. 2023 too saw exports of some 632.7 billion dollars and imports of some 642.7 billion.",
    "sentences": [
     {
      "spans": [
@@ -1035,24 +1036,24 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "2019년에도 ",
+      "2023년에도 ",
       {
        "word": "수출액",
        "annotation": "수출액"
       },
-      " 5,424억 달러, ",
+      " 약 6,327억 달러, ",
       {
        "word": "수입액",
        "annotation": "수입액"
       },
-      " 5,302억 달러를 ",
+      " 약 6,427억 달러를 ",
       {
        "word": "기록",
        "annotation": "기록"
       },
       "하였다."
      ],
-     "translation": "2019 saw exports of 542.4 billion dollars and imports of 530.2 billion."
+     "translation": "2023 too saw exports of some 632.7 billion dollars and imports of some 642.7 billion."
     }
    ]
   },
@@ -1232,25 +1233,25 @@ KIIP.chapter({
     ],
     [
      "자동차",
-     "천연가스"
+     "반도체"
     ],
     [
      "석유제품",
+     "천연가스"
+    ],
+    [
+     "자동차부품",
+     "정밀화학원료"
+    ],
+    [
+     "합성수지",
      "석유제품"
-    ],
-    [
-     "선박",
-     "석탄"
-    ],
-    [
-     "평판디스플레이 및 센서",
-     "컴퓨터"
     ]
    ]
   },
   {
    "type": "figure",
-   "text": "한국 주요 수출입품 (2019)"
+   "text": "한국 주요 수출입품 (2023)"
   },
   {
    "type": "heading",
@@ -1272,7 +1273,7 @@ KIIP.chapter({
     {
      "term": "저개발 국가",
      "definition": [
-      "경제 성장이 정도가 낮은 나라"
+      "경제 성장의 정도가 낮은 나라"
      ],
      "annotation": "저개발 국가",
      "translation": "a country with a low level of economic growth"
@@ -1378,7 +1379,7 @@ KIIP.chapter({
     },
     "한 후 ",
     {
-     "word": "저개발 국가",
+     "word": "저개발국가",
      "annotation": "저개발 국가"
     },
     "의 경제 성장을 지원하고 있다. 또한, ",
@@ -1449,7 +1450,7 @@ KIIP.chapter({
       },
       "한 후 ",
       {
-       "word": "저개발 국가",
+       "word": "저개발국가",
        "annotation": "저개발 국가"
       },
       "의 경제 성장을 지원하고 있다. "
@@ -1697,7 +1698,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "에티오피아에 방역물품을 기증하는 모습"
+   "text": "에티오피아에 방역물품을 기증하는 모습",
+   "image": "figures/26-economic-growth/ethiopia.jpg",
+   "alt": "Masked officials in suits standing in a row outside a building, holding up placards beside a lectern with a round emblem, at a handover of disease-control supplies"
   },
   {
    "type": "section",
@@ -1776,7 +1779,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국의 세계 수출시장 점유율 1위 제품에는 무엇이 있을까?",
+   "topic": "[한국의 세계 수출시장 점유율 1위 제품에는 무엇이 있을까?]",
    "titleTranslation": "Which Korean products lead the world export market?"
   },
   {
@@ -1964,16 +1967,16 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "★ 자신의 고향 나라에서 한국으로 수출하거나 수입하는 제품에 대해 이야기해 봅시다."
+    "★ 자신의 고향 나라에서 한국으로 수출하거나 한국에서 자신의 고향으로 수입하는 제품에 대해 이야기해 봅시다."
    ],
-   "translation": "Talk about the products your home country exports to Korea or imports from it.",
+   "translation": "Talk about the products your home country exports to Korea, or that your home country imports from Korea.",
    "role": "prompt",
    "sentences": [
     {
      "spans": [
-      "★ 자신의 고향 나라에서 한국으로 수출하거나 수입하는 제품에 대해 이야기해 봅시다."
+      "★ 자신의 고향 나라에서 한국으로 수출하거나 한국에서 자신의 고향으로 수입하는 제품에 대해 이야기해 봅시다."
      ],
-     "translation": "Talk about the products your home country exports to Korea or imports from it."
+     "translation": "Talk about the products your home country exports to Korea, or that your home country imports from Korea."
     }
    ]
   }
@@ -2422,14 +2425,6 @@ KIIP.chapter({
    "notes": [
     "1인당 국민 소득 is income per head — the figure the page quotes."
    ],
-   "surfaces": []
-  },
-  "넘어서다": {
-   "headword": "넘어서다",
-   "hanja": null,
-   "meaning": "to pass, to exceed",
-   "characters": [],
-   "notes": [],
    "surfaces": []
   },
   "요인": {
@@ -3700,6 +3695,9 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 143 are blank in the book and left blank here."
+  },
+  {
+   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 140, only their labels, nor under the two photographs in the p. 141 알아두면 좋아요. The captions 세계 여러 나라로 수출하는 한국의 주요 품목, 독일 광산의 한국인 광부들 and 독일 병원의 한국인 간호사들 are mine."
   },
   {
    "why": "The two charts of 이야기 나누기 are read off the page; the world rank printed inside each bar of the first is folded into its label."
