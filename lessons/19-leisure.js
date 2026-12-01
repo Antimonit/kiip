@@ -30,6 +30,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국인이 여가 시간에 즐기는 주요 활동",
+   "image": "figures/19-leisure/warmup.jpg",
+   "alt": "Four photographs: a family on a sofa watching television from behind, cinema-goers in red seats seen from above, two hikers with rucksacks and poles on a rocky woodland path, and two older men playing badminton in a park",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -373,7 +380,7 @@ KIIP.chapter({
      "word": "문화체육관광부",
      "annotation": "문화체육관광부"
     },
-    "의 ‘2018 국민여가활동 조사’에 따르면 한국인의 ",
+    "의 ‘2022 국민여가활동 조사’에 따르면 한국인의 ",
     {
      "word": "평일",
      "annotation": "평일"
@@ -383,7 +390,7 @@ KIIP.chapter({
      "word": "휴일",
      "annotation": "휴일"
     },
-    " 여가 시간이 예전에 비해 증가하였고, ",
+    " 여가 시간이 꾸준히 증가하는 추세이며, ",
     {
      "word": "월평균",
      "annotation": "월평균"
@@ -398,9 +405,9 @@ KIIP.chapter({
      "word": "상승",
      "annotation": "상승"
     },
-    "한 것으로 나타났다. 이는 과거보다 여가를 더 중요하게 여기고 있음을 보여준다."
+    "하고 있는 것으로 나타났다. 이는 과거보다 여가를 더 중요하게 여기고 있음을 보여준다."
    ],
-   "translation": "By the Ministry of Culture, Sports and Tourism's 2018 survey of national leisure activity, Koreans' leisure time on both working days and holidays has increased against what it was, and monthly spending on leisure has risen as well. That shows leisure being held more important than it was.",
+   "translation": "By the Ministry of Culture, Sports and Tourism's 2022 survey of national leisure activity, Koreans' leisure time on both working days and holidays is on a steady upward trend, and monthly spending on leisure is rising as well. That shows leisure being held more important than it was.",
    "sentences": [
     {
      "spans": [
@@ -408,7 +415,7 @@ KIIP.chapter({
        "word": "문화체육관광부",
        "annotation": "문화체육관광부"
       },
-      "의 ‘2018 국민여가활동 조사’에 따르면 한국인의 ",
+      "의 ‘2022 국민여가활동 조사’에 따르면 한국인의 ",
       {
        "word": "평일",
        "annotation": "평일"
@@ -418,7 +425,7 @@ KIIP.chapter({
        "word": "휴일",
        "annotation": "휴일"
       },
-      " 여가 시간이 예전에 비해 증가하였고, ",
+      " 여가 시간이 꾸준히 증가하는 추세이며, ",
       {
        "word": "월평균",
        "annotation": "월평균"
@@ -433,9 +440,9 @@ KIIP.chapter({
        "word": "상승",
        "annotation": "상승"
       },
-      "한 것으로 나타났다. "
+      "하고 있는 것으로 나타났다. "
      ],
-     "translation": "By the Ministry of Culture, Sports and Tourism's 2018 survey of national leisure activity, Koreans' leisure time on both working days and holidays has increased against what it was, and monthly spending on leisure has risen as well."
+     "translation": "By the Ministry of Culture, Sports and Tourism's 2022 survey of national leisure activity, Koreans' leisure time on both working days and holidays is on a steady upward trend, and monthly spending on leisure is rising as well."
     },
     {
      "spans": [
@@ -757,11 +764,16 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "여가시간 및 여가비용 추이(문화체육관광부, 국민여가활동조사 2018) — 평일과 휴일의 여가 시간, 그리고 월평균 여가 비용이 2006년부터 2018년까지 어떻게 움직였는지를 겹쳐 그린 그래프"
+   "text": "여가시간 및 여가비용 추이(문화체육관광부, 국민여가활동조사(2022))",
+   "image": "figures/19-leisure/leisure-trend.jpg",
+   "alt": "A chart of daily leisure hours and monthly leisure spending, 2006 to 2022: holiday leisure time drifting from 6.5 to 5.5 hours, weekday leisure time from 3.0 to 3.7 hours, and monthly spending, drawn as stacks of banknotes, rising to 176 (thousand won) in 2022",
+   "wide": true
   },
   {
    "type": "figure",
-   "text": "‘슈퍼주니어’의 온라인 콘서트 모습"
+   "text": "‘슈퍼주니어’의 온라인 콘서트 모습",
+   "image": "figures/19-leisure/concert.jpg",
+   "alt": "Super Junior in white suits performing on a stage before a giant screen reading SUPER JUNIOR LIVE, for an online concert"
   },
   {
    "type": "section",
@@ -874,6 +886,12 @@ KIIP.chapter({
      "translation": "Plenty of information and travel photographs can be found on the ‘대한민국 구석구석’ blog, Facebook, Twitter and Instagram as well."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "‘대한민국 구석구석’ 누리집",
+   "image": "figures/19-leisure/visitkorea.jpg",
+   "alt": "A screenshot of the 대한민국 구석구석 website: a search bar, a list of regions, and two rows of travel photographs"
   },
   {
    "type": "section",
@@ -1097,7 +1115,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "수원 평생학습관 누리집"
+   "text": "수원시 평생학습관 누리집",
+   "image": "figures/19-leisure/suwon.jpg",
+   "alt": "The home page of the Suwon lifelong learning centre, with a banner for enrolment in its 2019 second-term courses beside two persimmons, and a blue menu of course lists"
   },
   {
    "type": "heading",
@@ -1243,22 +1263,17 @@ KIIP.chapter({
      "word": "스마트기기",
      "annotation": "스마트기기"
     },
-    "를 활용하여 ",
-    {
-     "word": "웹서핑",
-     "annotation": "웹서핑"
-    },
-    ", ",
+    "를 활용한 ",
     {
      "word": "모바일메신저",
      "annotation": "모바일메신저"
     },
-    ", SNS활동, 게임, 쇼핑, 음악 ",
+    ", ",
     {
-     "word": "감상",
-     "annotation": "감상"
+     "word": "웹서핑",
+     "annotation": "웹서핑"
     },
-    ", 인터넷 방송 시청, ",
+    ", 인터넷 방송 시청, SNS활동, 게임, ",
     {
      "word": "웹툰",
      "annotation": "웹툰"
@@ -1275,7 +1290,7 @@ KIIP.chapter({
     },
     " 방식의 여가활동을 즐기는 사람도 더욱 늘어날 것이다."
    ],
-   "translation": "More people, too, will take their leisure through smart devices — surfing the web, mobile messaging, social networks, games, shopping, listening to music, watching internet broadcasts, reading 웹툰 — and, beyond all that, in making online content themselves.",
+   "translation": "More people, too, will take their leisure through smart devices — mobile messaging, surfing the web, watching internet broadcasts, social networks, games, reading 웹툰 — and, beyond all that, in making online content themselves.",
    "sentences": [
     {
      "spans": [
@@ -1284,22 +1299,17 @@ KIIP.chapter({
        "word": "스마트기기",
        "annotation": "스마트기기"
       },
-      "를 활용하여 ",
-      {
-       "word": "웹서핑",
-       "annotation": "웹서핑"
-      },
-      ", ",
+      "를 활용한 ",
       {
        "word": "모바일메신저",
        "annotation": "모바일메신저"
       },
-      ", SNS활동, 게임, 쇼핑, 음악 ",
+      ", ",
       {
-       "word": "감상",
-       "annotation": "감상"
+       "word": "웹서핑",
+       "annotation": "웹서핑"
       },
-      ", 인터넷 방송 시청, ",
+      ", 인터넷 방송 시청, SNS활동, 게임, ",
       {
        "word": "웹툰",
        "annotation": "웹툰"
@@ -1316,54 +1326,62 @@ KIIP.chapter({
       },
       " 방식의 여가활동을 즐기는 사람도 더욱 늘어날 것이다."
      ],
-     "translation": "More people, too, will take their leisure through smart devices — surfing the web, mobile messaging, social networks, games, shopping, listening to music, watching internet broadcasts, reading 웹툰 — and, beyond all that, in making online content themselves."
+     "translation": "More people, too, will take their leisure through smart devices — mobile messaging, surfing the web, watching internet broadcasts, social networks, games, reading 웹툰 — and, beyond all that, in making online content themselves."
     }
    ]
   },
   {
    "type": "chart",
-   "caption": "스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사 2018)(단위: %) — 스마트 기기 활용자 기준, 복수 응답",
+   "caption": "스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사(2022))(단위: %) — 스마트 기기를 활용한 여가활동 유형, 스마트 기기 활용자(사례수=9,165)",
    "unit": "%",
    "rows": [
     [
-     "웹서핑",
-     31.3
-    ],
-    [
      "모바일 메신저",
-     17.9
+     23.1
     ],
     [
-     "SNS활동",
-     14.6
+     "웹서핑",
+     19.3
+    ],
+    [
+     "인터넷 방송 시청",
+     11.0
+    ],
+    [
+     "SNS 활동",
+     10.0
     ],
     [
      "게임",
-     14.1
+     9.1
     ],
     [
-     "TV시청",
-     4.4
+     "드라마/영화보기",
+     6.2
     ],
     [
-     "쇼핑",
+     "음악 감상",
+     6.0
+    ],
+    [
+     "TV 시청",
      3.9
     ],
     [
-     "음악감상",
-     3.8
+     "웹소설/웹툰 읽기",
+     3.2
     ],
     [
-     "인터넷방송 시청",
-     2.7
+     "쇼핑",
+     2.5
     ],
     [
-     "웹툰 읽기",
-     2.7
+     "사진 촬영",
+     1.4
     ],
     [
-     "웹소설 읽기",
-     2.0
+     "인터넷 강의",
+     1.1
     ]
    ]
   },
@@ -1565,7 +1583,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "2018 국민여가활동조사 ",
+    "2022 국민여가활동조사 ",
     {
      "word": "보고서",
      "annotation": "보고서"
@@ -1590,7 +1608,7 @@ KIIP.chapter({
      "word": "자기만족",
      "annotation": "자기만족"
     },
-    "’, ‘가족과 시간을 함께하기’ 등에 응답한 ",
+    "’, ‘가족과 시간을 함께하기’등에 응답한 ",
     {
      "word": "비율",
      "annotation": "비율"
@@ -1602,11 +1620,11 @@ KIIP.chapter({
     },
     " 높게 나타났다."
    ],
-   "translation": "According to the 2018 National Leisure Activity Survey report, the main purpose of Koreans’ leisure activities turned out to be ‘personal enjoyment’. The proportions answering ‘peace of mind and rest’, ‘relieving stress’, ‘self-satisfaction’ and ‘spending time with the family’ were also generally high.",
+   "translation": "According to the 2022 National Leisure Activity Survey report, the main purpose of Koreans’ leisure activities turned out to be ‘personal enjoyment’. The proportions answering ‘peace of mind and rest’, ‘relieving stress’, ‘self-satisfaction’ and ‘spending time with the family’ were also generally high.",
    "sentences": [
     {
      "spans": [
-      "2018 국민여가활동조사 ",
+      "2022 국민여가활동조사 ",
       {
        "word": "보고서",
        "annotation": "보고서"
@@ -1618,7 +1636,7 @@ KIIP.chapter({
       },
       " 목적은 ‘개인의 즐거움’으로 나타났다. "
      ],
-     "translation": "According to the 2018 National Leisure Activity Survey report, the main purpose of Koreans’ leisure activities turned out to be ‘personal enjoyment’."
+     "translation": "According to the 2022 National Leisure Activity Survey report, the main purpose of Koreans’ leisure activities turned out to be ‘personal enjoyment’."
     },
     {
      "spans": [
@@ -1637,7 +1655,7 @@ KIIP.chapter({
        "word": "자기만족",
        "annotation": "자기만족"
       },
-      "’, ‘가족과 시간을 함께하기’ 등에 응답한 ",
+      "’, ‘가족과 시간을 함께하기’등에 응답한 ",
       {
        "word": "비율",
        "annotation": "비율"
@@ -1682,54 +1700,70 @@ KIIP.chapter({
    "type": "table",
    "header": [
     "여가활동 목적",
-    "2015",
-    "2018"
+    "2020년",
+    "2021년",
+    "2022년"
    ],
    "rows": [
     [
-     "개인의 즐거움",
-     "37.1",
-     "32.5"
+     "개인의 즐거움을 위해",
+     "38.9",
+     "40.6",
+     "37.8"
     ],
     [
-     "마음의 안정과 휴식",
-     "16.9",
-     "18.2"
+     "마음의 안정과 휴식을 위해",
+     "20.1",
+     "20.4",
+     "20.9"
     ],
     [
-     "스트레스 해소",
-     "14.0",
-     "14.7"
+     "스트레스 해소를 위해",
+     "13.9",
+     "12.8",
+     "10.4"
     ],
     [
      "건강을 위해",
-     "10.3",
-     "10.1"
+     "7.5",
+     "7.5",
+     "9.0"
     ],
     [
-     "자기만족",
-     "8.0",
-     "8.8"
-    ],
-    [
-     "대인관계",
+     "자기만족을 위해",
+     "6.3",
      "5.2",
-     "5.1"
+     "8.1"
     ],
     [
-     "가족과 시간을 함께하기",
-     "3.2",
-     "4.7"
+     "시간을 보내기 위해",
+     "4.9",
+     "7.2",
+     "6.1"
     ],
     [
-     "시간을 보내기",
-     "3.0",
-     "3.8"
+     "가족과 시간을 함께하기 위해",
+     "4.1",
+     "2.4",
+     "3.5"
     ],
     [
-     "자기 개발",
-     "2.3",
-     "2.0"
+     "대인 관계 교제를 위해",
+     "2.8",
+     "1.8",
+     "2.3"
+    ],
+    [
+     "자기 개발을 위해",
+     "1.6",
+     "1.9",
+     "1.7"
+    ],
+    [
+     "기타",
+     "0.1",
+     "0.3",
+     "0.0"
     ]
    ]
   },
@@ -3249,27 +3283,6 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "감상": {
-   "headword": "감상",
-   "hanja": "鑑賞",
-   "meaning": "appreciation, listening to or looking at",
-   "characters": [
-    {
-     "char": "鑑",
-     "reading": "감",
-     "gloss": "to examine, a mirror"
-    },
-    {
-     "char": "賞",
-     "reading": "상",
-     "gloss": "to appreciate; a prize — as in 수상, 작품상"
-    }
-   ],
-   "notes": [
-    "음악 감상 “listening to music”, 영화 감상 “watching films” — with attention, not idly. A different 감상(感想) means one's impressions."
-   ],
-   "surfaces": []
-  },
   "웹툰": {
    "headword": "웹툰",
    "hanja": null,
@@ -3554,10 +3567,16 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 여가시간 및 여가비용 추이 figure on p. 101 is not drawn. It layers three series over eight years — leisure hours on working days and on holidays, and monthly cost — and its numbers cannot be read reliably off the photograph, so it is described rather than reproduced with invented values."
+   "why": "The 여가시간 및 여가비용 추이 figure on p. 101 is shown as the picture from the page rather than redrawn. It layers three series over ten survey years, 2006 to 2022 — leisure hours on working days and on holidays, and monthly cost — and the small cost figures cannot be read reliably off the photograph."
   },
   {
-   "why": "The 여가활동 목적 figure on p. 103 gives two years side by side, which one bar chart cannot show, so it is set as a table of 2015 against 2018."
+   "why": "The 여가활동의 목적 figure on p. 103 gives three years side by side, which one bar chart cannot show, so it is set as a table of 2020, 2021 and 2022. The three 기타 values are barely legible on the photograph and are the likeliest reading."
+  },
+  {
+   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 100, only their labels, nor under the website picture in the p. 101 알아두면 좋아요. The captions 한국인이 여가 시간에 즐기는 주요 활동 and ‘대한민국 구석구석’ 누리집 are written here, from the line above the photos and from the box's own text."
+  },
+  {
+   "why": "The p. 101 paragraph says leisure time on working days and holidays is rising steadily, while the 2022 graph beside it shows holiday leisure time lower in 2022 (5.5 hours) than in 2006 (6.5). It is set as printed."
   },
   {
    "why": "The page prints 워라벨 where the standard spelling is 워라밸. It is set as printed."

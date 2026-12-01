@@ -16,6 +16,11 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국인이 {여가} 시간에 즐기는 {주요} 활동입니다."),
+        FIGURE("한국인이 여가 시간에 즐기는 주요 활동", image="warmup.jpg", wide=True,
+               alt="Four photographs: a family on a sofa watching television "
+                   "from behind, cinema-goers in red seats seen from above, two "
+                   "hikers with rucksacks and poles on a rocky woodland path, "
+                   "and two older men playing badminton in a park"),
         LABELS("{텔레비전 시청}", "{영화 관람}", "{등산}", "{배드민턴}"),
         HEADING(4, "01 한국에서 직장 일이나 {가정} 일, 공부 등에서 {벗어난|벗어나다} 자유로운 시간에 "
              "무엇을 합니까?"),
@@ -51,8 +56,8 @@ CHAPTER = dict(
         GLOSSARY(("동호회", "취미나 공통의 관심사, 목표를 가지고 정보를 나누면서 함께 즐기는 "
                         "사람들의 모임", "동호회",
                   dict(en="a gathering of people who share information and enjoy together a hobby, a common interest or a goal"))),
-        PARAGRAPH("{문화체육관광부}의 ‘2018 국민여가활동 조사’에 따르면 한국인의 {평일}과 {휴일} 여가 "
-          "시간이 예전에 비해 증가하였고, {월평균} 여가 {비용} 역시 {상승}한 것으로 나타났다. "
+        PARAGRAPH("{문화체육관광부}의 ‘2022 국민여가활동 조사’에 따르면 한국인의 {평일}과 {휴일} 여가 "
+          "시간이 꾸준히 증가하는 추세이며, {월평균} 여가 {비용} 역시 {상승}하고 있는 것으로 나타났다. "
           "이는 과거보다 여가를 더 중요하게 여기고 있음을 보여준다."),
         PARAGRAPH("한국인이 가장 많이 참여한 여가활동은 {휴식}활동으로 TV 시청, {낮잠}, {산책}, 찜질방 "
           "등이 여기에 해당한다. 또한, 쇼핑, {외식}, 인터넷 {검색}, {1인 미디어}, SNS 등과 같은 "
@@ -64,10 +69,17 @@ CHAPTER = dict(
           "{박물관}·{미술관}에서 {전시회} 관람, {공연장}에서 콘서트, {뮤지컬}, {연극}을 즐기기도 "
           "한다. {코로나19} 이후에는 전시나 공연 온라인 서비스를 통해 관람하는 새로운 {형태}의 "
           "여가문화도 나타났다."),
-        FIGURE("여가시간 및 여가비용 추이(문화체육관광부, 국민여가활동조사 2018) — 평일과 휴일의 "
-            "여가 시간, 그리고 월평균 여가 비용이 2006년부터 2018년까지 어떻게 움직였는지를 "
-            "겹쳐 그린 그래프"),
-        FIGURE("‘슈퍼주니어’의 온라인 콘서트 모습"),
+        FIGURE("여가시간 및 여가비용 추이(문화체육관광부, 국민여가활동조사(2022))",
+               image="leisure-trend.jpg", wide=True,
+               alt="A chart of daily leisure hours and monthly leisure "
+                   "spending, 2006 to 2022: holiday leisure time drifting "
+                   "from 6.5 to 5.5 hours, weekday leisure time from 3.0 to "
+                   "3.7 hours, and monthly spending, drawn as stacks of "
+                   "banknotes, rising to 176 (thousand won) in 2022"),
+        FIGURE("‘슈퍼주니어’의 온라인 콘서트 모습", image="concert.jpg",
+               alt="Super Junior in white suits performing on a stage before "
+                   "a giant screen reading SUPER JUNIOR LIVE, for an online "
+                   "concert"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "여행을 떠나요! 대한민국 구석구석에 대한 여행 정보", translation=
@@ -85,6 +97,9 @@ CHAPTER = dict(
           "누리집에서는 가족과 함께 가는 여행, 휴식과 {회복}이 필요한 여행, 아이들이 좋아하는 "
           "여행 등 주제에 따른 {관광} 코스도 자세히 안내하고 있다. ‘대한민국 구석구석’ 블로그, "
           "페이스북, 트위터, 인스타그램 등에서도 다양한 정보와 여행 사진을 {참고}할 수 있다."),
+        FIGURE("‘대한민국 구석구석’ 누리집", image="visitkorea.jpg",
+               alt="A screenshot of the 대한민국 구석구석 website: a search "
+                   "bar, a list of regions, and two rows of travel photographs"),
 
         SECTION("part", "02 여가활동에는 어떻게 참여할 수 있을까?"),
         HEADING(2, "여가활동 참여하기"),
@@ -105,7 +120,10 @@ CHAPTER = dict(
         PARAGRAPH("학교, 지역, 회사, 인터넷 {커뮤니티} 등에는 다양한 동호회가 있다. 사진, 축구, 미술, "
           "독서 등 자신이 흥미를 가진 분야를 찾아 {가입}하여 다른 사람들과 공통의 {관심사}나 "
           "정보를 나누면서 함께 즐길 수 있다."),
-        FIGURE("수원 평생학습관 누리집"),
+        FIGURE("수원시 평생학습관 누리집", image="suwon.jpg",
+               alt="The home page of the Suwon lifelong learning centre, with "
+                   "a banner for enrolment in its 2019 second-term courses "
+                   "beside two persimmons, and a blue menu of course lists"),
 
         HEADING(2, "변화하는 여가문화"),
         GLOSSARY(("웹툰(WEBTOON)", "웹(WEB)과 카툰(CARTOON)의 합성어로서 인터넷 만화를 지칭함",
@@ -116,14 +134,15 @@ CHAPTER = dict(
           "{지속적}으로 높아짐으로써 {헬스}, 수영, {요가} 등에 대한 {수요}가 계속 늘어날 것이다. "
           "금요일 오후부터 주말을 이용한 국내외 여행이 {일상화}되고, {자연휴양림} 등에서 "
           "{캠핑}을 즐기는 사람도 증가할 것이다."),
-        PARAGRAPH("또한 {스마트기기}를 활용하여 {웹서핑}, {모바일메신저}, SNS활동, 게임, 쇼핑, 음악 "
-          "{감상}, 인터넷 방송 시청, {웹툰} 읽기 등은 물론 직접 온라인 {콘텐츠}를 "
+        PARAGRAPH("또한 {스마트기기}를 활용한 {모바일메신저}, {웹서핑}, 인터넷 방송 시청, SNS활동, "
+          "게임, {웹툰} 읽기 등은 물론 직접 온라인 {콘텐츠}를 "
           "{만들어내는|만들어내다} 방식의 여가활동을 즐기는 사람도 더욱 늘어날 것이다."),
-        CHART("스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사 2018)(단위: %) — "
-              "스마트 기기 활용자 기준, 복수 응답", "%",
-              [("웹서핑", 31.3), ("모바일 메신저", 17.9), ("SNS활동", 14.6),
-               ("게임", 14.1), ("TV시청", 4.4), ("쇼핑", 3.9), ("음악감상", 3.8),
-               ("인터넷방송 시청", 2.7), ("웹툰 읽기", 2.7), ("웹소설 읽기", 2.0)]),
+        CHART("스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사(2022))(단위: %) — "
+              "스마트 기기를 활용한 여가활동 유형, 스마트 기기 활용자(사례수=9,165)", "%",
+              [("모바일 메신저", 23.1), ("웹서핑", 19.3), ("인터넷 방송 시청", 11.0),
+               ("SNS 활동", 10.0), ("게임", 9.1), ("드라마/영화보기", 6.2),
+               ("음악 감상", 6.0), ("TV 시청", 3.9), ("웹소설/웹툰 읽기", 3.2),
+               ("쇼핑", 2.5), ("사진 촬영", 1.4), ("인터넷 강의", 1.1)]),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "문화가 있는 날을 아세요?", translation=
@@ -162,7 +181,7 @@ CHAPTER = dict(
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "한국인의 여가활동의 목적은?", translation=
           "What do Koreans do leisure activities for?" "\n\n"
-          "According to the 2018 National Leisure Activity Survey report, "
+          "According to the 2022 National Leisure Activity Survey report, "
           "the main purpose of Koreans’ leisure activities turned out to be "
           "‘personal enjoyment’. The proportions answering ‘peace of mind "
           "and rest’, ‘relieving stress’, ‘self-satisfaction’ and ‘spending "
@@ -171,22 +190,23 @@ CHAPTER = dict(
           "leisure activities ‘for personal enjoyment’, while among those in "
           "their fifties and above, doing leisure activities ‘for health’ "
           "was found to be more common than in other age groups."),
-        PARAGRAPH("2018 국민여가활동조사 {보고서}에 따르면 한국 국민의 여가활동의 {주된|주되다} 목적은 "
+        PARAGRAPH("2022 국민여가활동조사 {보고서}에 따르면 한국 국민의 여가활동의 {주된|주되다} 목적은 "
           "‘개인의 즐거움’으로 나타났다. 그리고 ‘마음의 {안정}과 휴식’, ‘스트레스 {해소}’, "
-          "‘{자기만족}’, ‘가족과 시간을 함께하기’ 등에 응답한 {비율}도 {대체로} 높게 나타났다."),
+          "‘{자기만족}’, ‘가족과 시간을 함께하기’등에 응답한 {비율}도 {대체로} 높게 나타났다."),
         PARAGRAPH("15–19세, 20대에서는 39% 이상이 ‘개인의 즐거움을 위해’ 여가활동을 하고 있으며, "
           "50대 이상에서는 ‘건강을 위해’ 여가활동을 하는 경우가 다른 {연령대}보다 많은 것으로 "
           "나타났다."),
-        TABLE(["여가활동 목적", "2015", "2018"],
-              [["개인의 즐거움", "37.1", "32.5"],
-               ["마음의 안정과 휴식", "16.9", "18.2"],
-               ["스트레스 해소", "14.0", "14.7"],
-               ["건강을 위해", "10.3", "10.1"],
-               ["자기만족", "8.0", "8.8"],
-               ["대인관계", "5.2", "5.1"],
-               ["가족과 시간을 함께하기", "3.2", "4.7"],
-               ["시간을 보내기", "3.0", "3.8"],
-               ["자기 개발", "2.3", "2.0"]]),
+        TABLE(["여가활동 목적", "2020년", "2021년", "2022년"],
+              [["개인의 즐거움을 위해", "38.9", "40.6", "37.8"],
+               ["마음의 안정과 휴식을 위해", "20.1", "20.4", "20.9"],
+               ["스트레스 해소를 위해", "13.9", "12.8", "10.4"],
+               ["건강을 위해", "7.5", "7.5", "9.0"],
+               ["자기만족을 위해", "6.3", "5.2", "8.1"],
+               ["시간을 보내기 위해", "4.9", "7.2", "6.1"],
+               ["가족과 시간을 함께하기 위해", "4.1", "2.4", "3.5"],
+               ["대인 관계 교제를 위해", "2.8", "1.8", "2.3"],
+               ["자기 개발을 위해", "1.6", "1.9", "1.7"],
+               ["기타", "0.1", "0.3", "0.0"]]),
         PARAGRAPH("★ 자신이 한국에서 즐겨하는 여가활동과 그 목적을 서로 이야기해 봅시다.",
           "Talk with each other about the leisure activities you enjoy in "
           "Korea and what you do them for."),
@@ -213,11 +233,11 @@ CHAPTER = dict(
         "한국의 여가": dict(
             title="Leisure in Korea",
             paragraphs=[
-                "By the Ministry of Culture, Sports and Tourism's 2018 survey "
+                "By the Ministry of Culture, Sports and Tourism's 2022 survey "
                 "of national leisure activity, Koreans' leisure time on both "
-                "working days and holidays has increased against what it was, "
-                "and monthly spending on leisure has risen as well. That "
-                "shows leisure being held more important than it was.",
+                "working days and holidays is on a steady upward trend, and "
+                "monthly spending on leisure is rising as well. That shows "
+                "leisure being held more important than it was.",
 
                 "The leisure activity Koreans took part in most was rest — "
                 "watching television, napping, walking, the 찜질방 and the "
@@ -271,10 +291,9 @@ CHAPTER = dict(
                 "people will camp in the recreational forests and the like.",
 
                 "More people, too, will take their leisure through smart "
-                "devices — surfing the web, mobile messaging, social "
-                "networks, games, shopping, listening to music, watching "
-                "internet broadcasts, reading 웹툰 — and, beyond all that, in "
-                "making online content themselves.",
+                "devices — mobile messaging, surfing the web, watching "
+                "internet broadcasts, social networks, games, reading 웹툰 — "
+                "and, beyond all that, in making online content themselves.",
             ],
         ),
     },
@@ -715,14 +734,6 @@ CHAPTER = dict(
             notes=["In Korea this means KakaoTalk, which nearly everyone "
                    "uses."],
         ),
-        "감상": dict(
-            hanja="鑑賞", meaning="appreciation, listening to or looking at",
-            characters=[("鑑", "감", "to examine, a mirror"),
-                        ("賞", "상", "to appreciate; a prize — as in 수상, 작품상")],
-            notes=["음악 감상 “listening to music”, 영화 감상 “watching films” — "
-                   "with attention, not idly. A different 감상(感想) means "
-                   "one's impressions."],
-        ),
         "웹툰": dict(
             meaning="webtoon",
             notes=["WEB + CARTOON. Korean webtoons scroll vertically on a "
@@ -807,14 +818,24 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The 여가시간 및 여가비용 추이 figure on p. 101 is not drawn. It layers "
-        "three series over eight years — leisure hours on working days and on "
-        "holidays, and monthly cost — and its numbers cannot be read reliably "
-        "off the photograph, so it is described rather than reproduced with "
-        "invented values.",
-        "The 여가활동 목적 figure on p. 103 gives two years side by side, which "
-        "one bar chart cannot show, so it is set as a table of 2015 against "
-        "2018.",
+        "The 여가시간 및 여가비용 추이 figure on p. 101 is shown as the picture "
+        "from the page rather than redrawn. It layers three series over ten "
+        "survey years, 2006 to 2022 — leisure hours on working days and on "
+        "holidays, and monthly cost — and the small cost figures cannot be "
+        "read reliably off the photograph.",
+        "The 여가활동의 목적 figure on p. 103 gives three years side by side, "
+        "which one bar chart cannot show, so it is set as a table of 2020, "
+        "2021 and 2022. The three 기타 values are barely legible on the "
+        "photograph and are the likeliest reading.",
+        "The book prints no caption under the four 생각해 봅시다 photos on "
+        "p. 100, only their labels, nor under the website picture in the "
+        "p. 101 알아두면 좋아요. The captions 한국인이 여가 시간에 즐기는 주요 "
+        "활동 and ‘대한민국 구석구석’ 누리집 are written here, from the line "
+        "above the photos and from the box's own text.",
+        "The p. 101 paragraph says leisure time on working days and holidays "
+        "is rising steadily, while the 2022 graph beside it shows holiday "
+        "leisure time lower in 2022 (5.5 hours) than in 2006 (6.5). It is set "
+        "as printed.",
         "The page prints 워라벨 where the standard spelling is 워라밸. It is "
         "set as printed.",
     ],
