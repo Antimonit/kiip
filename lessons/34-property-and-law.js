@@ -30,7 +30,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "친한 친구가 급하게 돈을 빌려 달라고 하는 그림"
+   "text": "친한 친구가 급하게 돈을 빌려 달라고 하는 그림",
+   "image": "figures/34-property-and-law/warmup.jpg",
+   "alt": "A drawing of two girls: one in blue fidgets with her fingers and asks, a speech bubble showing bundles of banknotes, while the other, in pink, raises a hand to her chin with a startled exclamation mark"
   },
   {
    "type": "source",
@@ -318,7 +320,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "계약은 두 사람의 의사가 일치하면 바로 성립한다."
+   "text": "계약은 두 사람의 의사가 일치하면 바로 성립한다.",
+   "image": "figures/34-property-and-law/handshake.jpg",
+   "alt": "Two men in dark suits shaking hands, seen from the shoulders down"
   },
   {
    "type": "heading",
@@ -664,7 +668,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘24% 넘는 이자? 불법입니다’ 안내 포스터"
+   "text": "‘24% 넘는 이자? 불법입니다’ 안내 포스터",
+   "image": "figures/34-property-and-law/interest.jpg",
+   "alt": "A blue poster headed 24% 넘는 이자? 불법입니다, showing a woman on a bench clutching her head beside a man reading a paper, with a shadowy figure looming behind them"
   },
   {
    "type": "section",
@@ -1149,7 +1155,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘부동산 전자계약은 이렇게!’ 안내 그림"
+   "text": "‘부동산 전자계약은 이렇게!’ 안내 그림",
+   "image": "figures/34-property-and-law/e-contract.jpg",
+   "alt": "A diagram of an electronic property contract in five steps, each a screen: 중개의뢰 (asking an agent), 전자계약서 작성 (drawing up the e-contract), 전자서명 (signing electronically), 실거래·확정일자 자동처리 (the sale report and fixed date done automatically), and 계약서류 보관, 24시간 열람/출력 (the papers kept, to view or print at any hour)",
+   "wide": true
   },
   {
    "type": "source",
@@ -1247,7 +1256,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "공인중개사 자격증"
+   "text": "공인중개사 자격증",
+   "image": "figures/34-property-and-law/licence.jpg",
+   "alt": "A blank licensed estate agent's certificate, headed 공인중개사자격증, with a box for a photograph and a red seal at the foot"
   },
   {
    "type": "section",
@@ -1336,7 +1347,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "해외로 보낼 수 있는 돈에는 한도가 있어요",
+   "topic": "[해외로 보낼 수 있는 돈에는 한도가 있어요]",
    "titleTranslation": "There is a limit on the money that can be sent abroad"
   },
   {
@@ -1544,7 +1555,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘우체국 해외송금’ 안내 포스터"
+   "text": "‘우체국 해외송금’ 안내 포스터",
+   "image": "figures/34-property-and-law/remittance.jpg",
+   "alt": "A poster for the post office's overseas remittance, 인터넷뱅킹으로 편리하고 빠르게 이용하는 우체국 해외송금: a red post office building on a world map, with an aeroplane flying between location pins"
   },
   {
    "type": "paragraph",
@@ -2920,7 +2933,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 생각해 봅시다 illustration on p. 178, the handshake photograph on p. 179, the interest poster on p. 179, the electronic-contract graphic on p. 180, the estate agent’s licence on p. 180 and the post office remittance poster on p. 181 are not reproduced; their captions are."
+   "why": "Only the handshake photograph on p. 179 and the two pictures with a ▲ line under them carry a printed caption. The interest poster on p. 179, the estate agent’s licence on p. 180 and the post office remittance poster on p. 181 print none, so each is captioned here in a few words; the 생각해 봅시다 drawing and the electronic-contract graphic have a short caption of their own, with the printed ▲ line below."
   }
  ],
  "slug": "34-property-and-law"

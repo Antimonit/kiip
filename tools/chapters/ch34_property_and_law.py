@@ -17,7 +17,11 @@ CHAPTER = dict(
         PARAGRAPH("다음은 돈 거래를 할 때 나타날 수 있는 상황입니다.",
                   "Below is a situation that can arise when money changes "
                   "hands."),
-        FIGURE("친한 친구가 급하게 돈을 빌려 달라고 하는 그림"),
+        FIGURE("친한 친구가 급하게 돈을 빌려 달라고 하는 그림", image="warmup.jpg",
+               alt="A drawing of two girls: one in blue fidgets with her "
+                   "fingers and asks, a speech bubble showing bundles of "
+                   "banknotes, while the other, in pink, raises a hand to her "
+                   "chin with a startled exclamation mark"),
         SOURCE("▲ 친한 친구가 급하게 돈을 빌려 달라고 합니다. 친한 친구지만 돈 거래를 하는 것이 "
                "부담스럽기도 합니다."),
         HEADING(4, "01 그림과 같은 일을 직접 경험하거나 주변에서 본 적이 있습니까? 이런 부탁을 받는다면 "
@@ -66,7 +70,9 @@ CHAPTER = dict(
         PARAGRAPH("계약은 사람들의 자유로운 {의사}에 따라 {맺어야|맺다} 한다. 또한 계약 내용이 "
                   "{사회질서}에 {어긋나는|어긋나다} 내용이면 {무효}가 될 수 있다. 즉, 개인의 권리를 "
                   "{침해하거나|침해하다} {범죄}가 될 수 있는 계약은 허용되지 않는다."),
-        FIGURE("계약은 두 사람의 의사가 일치하면 바로 성립한다."),
+        FIGURE("계약은 두 사람의 의사가 일치하면 바로 성립한다.", image="handshake.jpg",
+               alt="Two men in dark suits shaking hands, seen from the "
+                   "shoulders down"),
 
         HEADING(2, "금전 거래를 증명하는 서류", translation=
                 "The papers that prove a money transaction" "\n\n"
@@ -125,7 +131,10 @@ CHAPTER = dict(
                   "두고 있다. 은행이나 {대부업체}(돈을 빌려주는 기업)가 돈을 빌려줄 때 1년에 24%를 넘는 "
                   "이자를 받으면 {불법}으로 {간주되어|간주되다} 법에 따라 처벌을 받을 수 있다. 개인 간에 "
                   "10만원 이상의 돈을 거래할 때도 마찬가지다."),
-        FIGURE("‘24% 넘는 이자? 불법입니다’ 안내 포스터"),
+        FIGURE("‘24% 넘는 이자? 불법입니다’ 안내 포스터", image="interest.jpg",
+               alt="A blue poster headed 24% 넘는 이자? 불법입니다, showing a "
+                   "woman on a bench clutching her head beside a man reading "
+                   "a paper, with a shadowy figure looming behind them"),
 
         SECTION("part", "02 부동산 거래를 할 때 무엇을 알아 두어야 할까?"),
         HEADING(2, "부동산과 등기부 등본", translation=
@@ -194,7 +203,15 @@ CHAPTER = dict(
                   "받아야 한다. 이 경우 임차인은 집주인이 바뀌는 것과 상관없이 최소한 2년 동안 거주할 수 "
                   "있다. 또한 거주하던 집이 {경매} 등으로 팔리는 경우가 생기더라도 원래 {맡겼던|맡기다} "
                   "{보증금}을 다른 사람보다 먼저 {돌려받을|돌려받다} 수 있다."),
-        FIGURE("‘부동산 전자계약은 이렇게!’ 안내 그림"),
+        FIGURE("‘부동산 전자계약은 이렇게!’ 안내 그림", image="e-contract.jpg",
+               wide=True,
+               alt="A diagram of an electronic property contract in five "
+                   "steps, each a screen: 중개의뢰 (asking an agent), "
+                   "전자계약서 작성 (drawing up the e-contract), 전자서명 "
+                   "(signing electronically), 실거래·확정일자 자동처리 (the "
+                   "sale report and fixed date done automatically), and "
+                   "계약서류 보관, 24시간 열람/출력 (the papers kept, to view "
+                   "or print at any hour)"),
         SOURCE("▲ 2017년부터 부동산 거래에서 온라인 계약서 작성이 가능하다."),
 
         SECTION("aside", "알아두면 좋아요"),
@@ -216,7 +233,10 @@ CHAPTER = dict(
                   "경우 6억원 미만인 경우는 0.3~0.6% 사이에서 중개수수료를 낸다. 거래 금액이 그 이상일 "
                   "때는 매매의 경우 거래금액의 0.9%, 임대차의 경우 거래금액의 0.8% 내에서 {협의}를 통해 "
                   "정할 수 있다."),
-        FIGURE("공인중개사 자격증"),
+        FIGURE("공인중개사 자격증", image="licence.jpg",
+               alt="A blank licensed estate agent's certificate, headed "
+                   "공인중개사자격증, with a box for a photograph and a red "
+                   "seal at the foot"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 금전 거래를 할 때 무엇을 알아 두어야 할까?"),
@@ -234,7 +254,7 @@ CHAPTER = dict(
                "쓰는 사람들을 법을 통해 특별히 보호하고 있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "해외로 보낼 수 있는 돈에는 한도가 있어요", translation=
+        HEADING(3, "[해외로 보낼 수 있는 돈에는 한도가 있어요]", translation=
                 "There is a limit on the money that can be sent abroad" "\n\n"
                 "Even for money one has earned oneself in Korea, there is a "
                 "limit on the amount when sending it abroad. With the 2019 "
@@ -264,7 +284,11 @@ CHAPTER = dict(
         PARAGRAPH("해외 송금을 할 때는 {수수료}를 내야 하는데 은행에 따라 대략 5천 원~1만 원 정도 선이며 "
                   "인터넷 은행 등은 시중은행보다 수수료가 낮은 편이다. 노인이나 외국인 등을 "
                   "{우대하는|우대하다} 경우도 많으니 미리 알아보고 송금하는 것이 좋다."),
-        FIGURE("‘우체국 해외송금’ 안내 포스터"),
+        FIGURE("‘우체국 해외송금’ 안내 포스터", image="remittance.jpg",
+               alt="A poster for the post office's overseas remittance, "
+                   "인터넷뱅킹으로 편리하고 빠르게 이용하는 우체국 해외송금: a "
+                   "red post office building on a world map, with an aeroplane "
+                   "flying between location pins"),
         PARAGRAPH("★ 자신의 고향 나라에 송금할 때 주로 사용하는 방법은 무엇이며, 어떤 점이 편리하고 "
                   "불편한지 말해 봅시다.",
                   "What do you mostly use to send money to your home country, "
@@ -663,10 +687,12 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The 생각해 봅시다 illustration on p. 178, the handshake photograph on "
-        "p. 179, the interest poster on p. 179, the electronic-contract "
-        "graphic on p. 180, the estate agent’s licence on p. 180 and the post "
-        "office remittance poster on p. 181 are not reproduced; their "
-        "captions are.",
+        "Only the handshake photograph on p. 179 and the two pictures with a "
+        "▲ line under them carry a printed caption. The interest poster on "
+        "p. 179, the estate agent’s licence on p. 180 and the post office "
+        "remittance poster on p. 181 print none, so each is captioned here "
+        "in a few words; the 생각해 봅시다 drawing and the electronic-contract "
+        "graphic have a short caption of their own, with the printed ▲ line "
+        "below.",
     ],
 )
