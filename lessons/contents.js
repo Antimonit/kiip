@@ -564,7 +564,8 @@ KIIP.contents({
      ],
      "built": true
     }
-   ]
+   ],
+   "closing": "part-8"
   }
  ],
  "back": [
