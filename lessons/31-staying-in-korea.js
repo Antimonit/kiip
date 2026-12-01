@@ -30,7 +30,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "공항 입국심사 줄 · 인천국제공항의 입국심사 창구"
+   "text": "인천국제공항의 창구",
+   "image": "figures/31-staying-in-korea/counters.jpg",
+   "alt": "A long row of airport counters under a steel-trussed roof, numbered D32 and D33, with travellers queuing at them"
   },
   {
    "type": "heading",
@@ -56,6 +58,12 @@ KIIP.chapter({
    "level": 4,
    "text": "02 다른 나라와 한국의 입국심사를 비교해 봤을 때 어떤 공통점이나 차이점이 있다고 생각합니까?",
    "titleTranslation": "Comparing immigration control in Korea with other countries, what do you think they have in common and how do they differ?"
+  },
+  {
+   "type": "figure",
+   "text": "인천국제공항의 개찰구",
+   "image": "figures/31-staying-in-korea/station.jpg",
+   "alt": "A row of metal ticket gates under a blue sign reading 인천국제공항 Incheon Int’l Airport, with a man in a white shirt passing through"
   },
   {
    "type": "source",
@@ -175,7 +183,7 @@ KIIP.chapter({
     {
      "term": "방역",
      "definition": [
-      "전염병 등을 퍼지지 않도록 예방하는 것"
+      "전염병 등을 퍼지지 않도록 예방하는 것."
      ],
      "annotation": "방역",
      "translation": "preventing infectious diseases and the like from spreading"
@@ -322,7 +330,7 @@ KIIP.chapter({
      "word": "이익",
      "annotation": "이익"
     },
-    "을 해칠 가능성이 있다고 판단되는 사람은 입국 허가를 받을 수 없다. 또한 모든 입국자는 2020년 코로나19와 같은 ",
+    "을 해칠 가능성이 있다고 판단되는 사람은 입국 허가를 받을 수 없다. 또한 모든 입국자는 ",
     {
      "word": "감염병",
      "annotation": "감염병"
@@ -332,7 +340,7 @@ KIIP.chapter({
      "word": "진단",
      "annotation": "진단"
     },
-    " 검사를 받고 ",
+    "검사를 받고 ",
     {
      "word": "자가격리",
      "annotation": "자가격리"
@@ -354,7 +362,7 @@ KIIP.chapter({
     },
     "를 따라야 한다."
    ],
-   "translation": "Even holding a visa, one may not be able to enter if one does not pass immigration control. Permission to enter is refused, for instance, to someone suspected of having an infectious disease, to someone who might harm public health such as a drug addict, to someone carrying a dangerous object such as a gun, a knife or explosives, and to someone judged likely to harm the safety or the interests of others in Korea. And where an infectious disease is going round, as with COVID-19 in 2020, everyone entering must take a diagnostic test and follow Korea’s disease-control measures, such as isolating at home or at a facility.",
+   "translation": "Even holding a visa, one may not be able to enter if one does not pass immigration control. Permission to enter is refused, for instance, to someone suspected of having an infectious disease, to someone who might harm public health such as a drug addict, to someone carrying a dangerous object such as a gun, a knife or explosives, and to someone judged likely to harm the safety or the interests of others in Korea. And where an infectious disease is going round, everyone entering must take a diagnostic test and follow Korea’s disease-control measures, such as isolating at home or at a facility.",
    "sentences": [
     {
      "spans": [
@@ -420,7 +428,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "또한 모든 입국자는 2020년 코로나19와 같은 ",
+      "또한 모든 입국자는 ",
       {
        "word": "감염병",
        "annotation": "감염병"
@@ -430,7 +438,7 @@ KIIP.chapter({
        "word": "진단",
        "annotation": "진단"
       },
-      " 검사를 받고 ",
+      "검사를 받고 ",
       {
        "word": "자가격리",
        "annotation": "자가격리"
@@ -452,13 +460,15 @@ KIIP.chapter({
       },
       "를 따라야 한다."
      ],
-     "translation": "And where an infectious disease is going round, as with COVID-19 in 2020, everyone entering must take a diagnostic test and follow Korea’s disease-control measures, such as isolating at home or at a facility."
+     "translation": "And where an infectious disease is going round, everyone entering must take a diagnostic test and follow Korea’s disease-control measures, such as isolating at home or at a facility."
     }
    ]
   },
   {
    "type": "figure",
-   "text": "한국 입국자에 대한 코로나19 선별 진료소 검사 모습"
+   "text": "한국 입국자에 대한 코로나 19 선별 진료소 검사 모습",
+   "image": "figures/31-staying-in-korea/screening.jpg",
+   "alt": "Booths at an airport screening clinic, divided by tall white partitions and folding screens, with large windows behind"
   },
   {
    "type": "heading",
@@ -796,7 +806,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "대한민국 비자 견본 — 번호가 붙은 일곱 항목"
+   "text": "대한민국 비자 견본 — 번호가 붙은 일곱 항목",
+   "image": "figures/31-staying-in-korea/visa.jpg",
+   "alt": "A specimen Korean visa sticker headed VISA, 대한민국, Republic of Korea, stamped 견본 (specimen), with its seven fields numbered 1 to 7",
+   "wide": true
   },
   {
    "type": "source",
@@ -1006,7 +1019,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "외국인주민을 위한 시민교육 장면 (수원시 외국인복지센터)"
+   "text": "외국인주민을 위한 시민교육 장면 (수원시 외국인복지센터)",
+   "image": "figures/31-staying-in-korea/education.jpg",
+   "alt": "Adults seated round tables, drawing and colouring on large paper circles, with a woman in a yellow T-shirt standing among them"
   },
   {
    "type": "heading",
@@ -1190,7 +1205,7 @@ KIIP.chapter({
      "word": "진료비",
      "annotation": "진료비"
     },
-    "를 지원받을 수 있다(2020년 기준). 이를 ",
+    "를 지원받을 수 있다(2023년 기준). 이를 ",
     {
      "word": "긴급의료지원",
      "annotation": "긴급의료지원"
@@ -1207,7 +1222,7 @@ KIIP.chapter({
     },
     "에 신청하여 받을 수 있다."
    ],
-   "translation": "In Korea, where a foreign worker cannot receive medical benefits through Korean health insurance, treatment costs from admission to discharge can be supported up to five million won at a time (as of 2020). This is called the emergency medical support service, and a foreign worker can receive it by applying to a medical institution designated by one of the 17 cities and provinces.",
+   "translation": "In Korea, where a foreign worker cannot receive medical benefits through Korean health insurance, treatment costs from admission to discharge can be supported up to five million won at a time (as of 2023). This is called the emergency medical support service, and a foreign worker can receive it by applying to a medical institution designated by one of the 17 cities and provinces.",
    "sentences": [
     {
      "spans": [
@@ -1226,9 +1241,9 @@ KIIP.chapter({
        "word": "진료비",
        "annotation": "진료비"
       },
-      "를 지원받을 수 있다(2020년 기준). "
+      "를 지원받을 수 있다(2023년 기준). "
      ],
-     "translation": "In Korea, where a foreign worker cannot receive medical benefits through Korean health insurance, treatment costs from admission to discharge can be supported up to five million won at a time (as of 2020)."
+     "translation": "In Korea, where a foreign worker cannot receive medical benefits through Korean health insurance, treatment costs from admission to discharge can be supported up to five million won at a time (as of 2023)."
     },
     {
      "spans": [
@@ -1316,7 +1331,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "여러 나라 방향과 거리를 적은 이정표"
+   "text": "여러 나라 방향과 거리를 적은 이정표",
+   "image": "figures/31-staying-in-korea/signpost.jpg",
+   "alt": "A wooden post against a blue sky hung with painted arrow signs, one reading 7250 Km Baghdad"
   },
   {
    "type": "section",
@@ -1363,7 +1380,7 @@ KIIP.chapter({
     {
      "blank": "90"
     },
-    "일 이내에 관할 출입국·외국인청을 방문하여 외국인으로 등록해야 한다."
+    "일 이내에 관할 출입국 · 외국인청을 방문하여 외국인으로 등록해야 한다."
    ]
   },
   {
@@ -1405,7 +1422,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국에 난민이 더 많이 들어온다면?",
+   "topic": "[한국에 난민이 더 많이 들어온다면?]",
    "titleTranslation": "What if more refugees came to Korea?"
   },
   {
@@ -1584,7 +1601,7 @@ KIIP.chapter({
   },
   {
    "type": "chart",
-   "caption": "2018년 제주에 입국한 예멘인 현황(단위: 명)",
+   "caption": "2018년 제주에 입국한 예멘인 현황",
    "unit": "명",
    "rows": [
     [
@@ -1592,22 +1609,22 @@ KIIP.chapter({
      412
     ],
     [
-     "난민불인정 후 이의신청",
+     "난민 불인정 후 이의신청",
      52
     ],
     [
-     "자진출국",
+     "자진 출국",
      30
     ],
     [
-     "난민인정",
+     "난민 인정",
      2
     ]
    ]
   },
   {
    "type": "chart",
-   "caption": "인도적 체류 중인 예멘인 취업 현황(단위: 명) — 미신고자는 미취업자, 육아, 환자, 미신고 근로자 등",
+   "caption": "인도적 체류 중인 예멘인 취업 현황 — ※ 미신고자는 미취업자, 육아, 환자, 미신고 근로자 등",
    "unit": "명",
    "rows": [
     [
@@ -1635,6 +1652,13 @@ KIIP.chapter({
      1
     ]
    ]
+  },
+  {
+   "type": "figure",
+   "text": "2018년 제주에 입국한 예멘인 현황 · 인도적 체류 중인 예멘인 취업 현황",
+   "image": "figures/31-staying-in-korea/yemen-charts.jpg",
+   "alt": "Two bar charts. Yemenis entering Jeju in 2018: humanitarian leave to stay 412, objection after refusal of refugee status 52, left of their own accord 30, recognised as refugees 2, and an unnumbered bar for other. Work of those with humanitarian leave: not reported 162, shipyards 145, farms 62, fish farms 25, catering 17, fishing boats 1",
+   "wide": true
   },
   {
    "type": "source",
@@ -3070,13 +3094,13 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The two 생각해 봅시다 photographs on p. 166 (an immigration hall and the desks at Incheon airport), the visa specimen on p. 167 and the signpost photograph on p. 168 are not reproduced; their captions and the numbered visa fields are."
+   "why": "The book prints no caption under the two 생각해 봅시다 photographs on p. 166, under the visa specimen on p. 167 or under the signpost on p. 168. The captions here are written for them. The two p. 166 photographs show the counters of an airport hall (D32, D33) and the ticket gates under an 인천국제공항 sign rather than immigration desks themselves; they are captioned for what they show."
   },
   {
-   "why": "The two figures on p. 169 are bar charts of the Yemeni arrivals on Jeju and of what those with humanitarian leave went on to do; both are set as charts."
+   "why": "The two figures on p. 169 are bar charts of the Yemeni arrivals on Jeju and of what those with humanitarian leave went on to do; both are set as charts, and the picture of them is shown as well, since the first has a 기타 bar the book gives no number for (about 65 by its length, the remainder of the 561)."
   },
   {
-   "why": "The review gaps on p. 169 are blank in the book and left blank here. The last of them says 2019년 기준 where the article on p. 168 says 2020년 기준; both are set as printed."
+   "why": "The last review gap on p. 169 says 2019년 기준 where the article on p. 168 says 2023년 기준; both are set as printed."
   }
  ],
  "slug": "31-staying-in-korea"

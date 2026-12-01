@@ -17,7 +17,10 @@ CHAPTER = dict(
         PARAGRAPH("다음은 공항을 통해 한국에 들어올 때 입국심사를 하는 모습입니다.",
                   "Below is what immigration control looks like on entering "
                   "Korea through an airport."),
-        FIGURE("공항 입국심사 줄 · 인천국제공항의 입국심사 창구"),
+        FIGURE("인천국제공항의 창구", image="counters.jpg",
+               alt="A long row of airport counters under a steel-trussed "
+                   "roof, numbered D32 and D33, with travellers queuing at "
+                   "them"),
         HEADING(4, "01 한국 공항의 {입국심사}에서 본인이 받은 질문은 무엇이었습니까? 한국에서 입국심사를 "
                    "받을 때 어떤 {인상}을 받았습니까?",
                 translation="What were you asked at immigration control at a "
@@ -28,6 +31,10 @@ CHAPTER = dict(
                 translation="Comparing immigration control in Korea with "
                             "other countries, what do you think they have in "
                             "common and how do they differ?"),
+        FIGURE("인천국제공항의 개찰구", image="station.jpg",
+               alt="A row of metal ticket gates under a blue sign reading "
+                   "인천국제공항 Incheon Int’l Airport, with a man in a white "
+                   "shirt passing through"),
         SOURCE("※ 입국심사: 다른 나라에 들어가기 전에 공항에서 받는 심사"),
 
         SECTION("goals", "학습목표"),
@@ -59,15 +66,15 @@ CHAPTER = dict(
                 "object such as a gun, a knife or explosives, and to someone "
                 "judged likely to harm the safety or the interests of others "
                 "in Korea. And where an infectious disease is going round, "
-                "as with COVID-19 in 2020, everyone entering must take a "
-                "diagnostic test and follow Korea’s disease-control "
-                "measures, such as isolating at home or at a facility."),
+                "everyone entering must take a diagnostic test and follow "
+                "Korea’s disease-control measures, such as isolating at "
+                "home or at a facility."),
         GLOSSARY(("유효 기간", "어떤 물건을 정상적으로 사용할 수 있는 기간", "유효 기간",
                   dict(en="the period during which a thing can be used normally")),
                  ("공중위생", "다수의 사람들에게 영향을 줄 수 있는 질병을 예방하고 건강을 유지하는 것",
                   "공중위생", "public health",
                   dict(en="preventing diseases that can affect large numbers of people, and keeping them healthy")),
-                 ("방역", "전염병 등을 퍼지지 않도록 예방하는 것", "방역",
+                 ("방역", "전염병 등을 퍼지지 않도록 예방하는 것.", "방역",
                   "prevention of epidemics",
                   dict(en="preventing infectious diseases and the like from spreading"))),
         PARAGRAPH("한국으로 들어오고자 하는 외국인은 {유효 기간}이 남아 있는 {여권}과 비자(VISA)를 "
@@ -78,10 +85,13 @@ CHAPTER = dict(
                   "있다. 예를 들어 {전염병}에 걸린 것으로 {의심되거나|의심되다} {마약} {중독자} 등과 "
                   "같이 {공중위생}을 {해칠|해치다} 수 있는 사람, 총이나 칼, {화약} 등과 같이 위험한 "
                   "물건을 가지고 있는 사람, 한국에서 여러 사람의 안전이나 {이익}을 해칠 가능성이 있다고 "
-                  "판단되는 사람은 입국 허가를 받을 수 없다. 또한 모든 입국자는 2020년 코로나19와 같은 "
-                  "{감염병} 유행 상황에서는 {진단} 검사를 받고 {자가격리}나 {시설격리} 등 한국의 "
+                  "판단되는 사람은 입국 허가를 받을 수 없다. 또한 모든 입국자는 "
+                  "{감염병} 유행 상황에서는 {진단}검사를 받고 {자가격리}나 {시설격리} 등 한국의 "
                   "{방역} {조치}를 따라야 한다."),
-        FIGURE("한국 입국자에 대한 코로나19 선별 진료소 검사 모습"),
+        FIGURE("한국 입국자에 대한 코로나 19 선별 진료소 검사 모습", image="screening.jpg",
+               alt="Booths at an airport screening clinic, divided by tall "
+                   "white partitions and folding screens, with large windows "
+                   "behind"),
 
         HEADING(2, "외국인이 한국에 머무르는 과정", translation=
                 "How a foreigner stays in Korea" "\n\n"
@@ -135,7 +145,10 @@ CHAPTER = dict(
         BULLET("발급지: 비자를 발급한 재외공관에 대한 정보",
                translation="Issued at: which overseas mission issued the "
                            "visa."),
-        FIGURE("대한민국 비자 견본 — 번호가 붙은 일곱 항목"),
+        FIGURE("대한민국 비자 견본 — 번호가 붙은 일곱 항목", image="visa.jpg", wide=True,
+               alt="A specimen Korean visa sticker headed VISA, 대한민국, "
+                   "Republic of Korea, stamped 견본 (specimen), with its "
+                   "seven fields numbered 1 to 7"),
         SOURCE("※ 참고: 2020년 7월부터 대한민국 비자 발급 시 여권에 부착하는 비자 스티커가 비자발급확인서로 "
                "대체되었다. 대한민국 비자포털 누리집(www.visa.go.kr)에 접속하여 여권번호, 성명, "
                "생년월일을 입력하면 즉시 확인 및 출력이 가능하다."),
@@ -174,7 +187,10 @@ CHAPTER = dict(
                   "지방자치단체에서는 {다문화}에 대한 이해를 {증진하기|증진하다} 위해 노력하고 있으며, "
                   "매년 5월 20일을 {세계인의 날}로 정하여 한국인과 재한 외국인이 서로의 문화와 전통을 "
                   "{존중하도록|존중하다} 돕고 있다."),
-        FIGURE("외국인주민을 위한 시민교육 장면 (수원시 외국인복지센터)"),
+        FIGURE("외국인주민을 위한 시민교육 장면 (수원시 외국인복지센터)", image="education.jpg",
+               alt="Adults seated round tables, drawing and colouring on "
+                   "large paper circles, with a woman in a yellow T-shirt "
+                   "standing among them"),
 
         HEADING(2, "외국인의 편리한 생활을 돕기 위한 제도", translation=
                 "The schemes that make life easier for foreigners" "\n\n"
@@ -195,7 +211,7 @@ CHAPTER = dict(
                 "In Korea, where a foreign worker cannot receive medical "
                 "benefits through Korean health insurance, treatment costs "
                 "from admission to discharge can be supported up to five "
-                "million won at a time (as of 2020). This is called the "
+                "million won at a time (as of 2023). This is called the "
                 "emergency medical support service, and a foreign worker can "
                 "receive it by applying to a medical institution designated "
                 "by one of the 17 cities and provinces."),
@@ -213,7 +229,7 @@ CHAPTER = dict(
                   "제공하고 있다."),
         PARAGRAPH("한국에서는 외국인 근로자의 경우 한국의 건강보험 등을 통해 의료 혜택을 받을 수 없는 "
                   "상황에서도 1회 500만원 내에서 {입원}부터 {퇴원}까지 {진료비}를 지원받을 수 "
-                  "있다(2020년 기준). 이를 {긴급의료지원} 서비스라고 하는데 외국인 근로자가 전국 17개 "
+                  "있다(2023년 기준). 이를 {긴급의료지원} 서비스라고 하는데 외국인 근로자가 전국 17개 "
                   "시·도가 {지정한|지정하다} {의료기관}에 신청하여 받을 수 있다."),
         MARGIN("▶ 통역 서비스 제공 상담기관",
                "외국인종합안내센터 1345",
@@ -238,7 +254,9 @@ CHAPTER = dict(
                   "대림동과 신길동을 잇는 ‘영등포 차이나타운’에는 중국에서 온 사람들이 많이 살고 있다. "
                   "경기도 안산에는 원곡동 국경 없는 마을을 중심으로 {고려인}을 비롯한 많은 외국인이 "
                   "거주하고 있다."),
-        FIGURE("여러 나라 방향과 거리를 적은 이정표"),
+        FIGURE("여러 나라 방향과 거리를 적은 이정표", image="signpost.jpg",
+               alt="A wooden post against a blue sky hung with painted arrow "
+                   "signs, one reading 7250 Km Baghdad"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 외국인이 한국에 머무르려면 어떤 절차가 필요할까?"),
@@ -246,7 +264,7 @@ CHAPTER = dict(
                "정부에서 외국인의 입국을 허가하는 증명서인 ( 비자 )를 가지고 있어야 한다."),
         BULLET("관광이나 가족 방문 등을 목적으로 90일 이내로 머무르는 것은 ( 단기 )체류, 유학, "
                "결혼 등을 목적으로 90일을 초과하여 머무르는 것은 ( 장기 )체류라고 한다."),
-        BULLET("장기체류를 위해서는 ( 90 )일 이내에 관할 출입국·외국인청을 방문하여 외국인으로 "
+        BULLET("장기체류를 위해서는 ( 90 )일 이내에 관할 출입국 · 외국인청을 방문하여 외국인으로 "
                "등록해야 한다."),
         HEADING(3, "02 외국인의 정착을 돕는 법에는 어떤 것이 있을까?"),
         BULLET("한국에서는 외국인이 한국 사회에 잘 적응하고 행복한 생활을 할 수 있도록 지원하기 위해 "
@@ -257,7 +275,7 @@ CHAPTER = dict(
                "2019년 기준으로 1회 (        )원 내에서 진료비를 지원받을 수 있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국에 난민이 더 많이 들어온다면?", translation=
+        HEADING(3, "[한국에 난민이 더 많이 들어온다면?]", translation=
                 "What if more refugees came to Korea?" "\n\n"
                 "In 2018 Yemenis came to Jeju in Korea, fleeing the war in "
                 "their own country. Jeju is a place a foreigner can enter "
@@ -283,12 +301,12 @@ CHAPTER = dict(
                   "사회에 {정착하기|정착하다} 위해 노력하였다. 한편, 관광을 위해 만들어 놓은 제주도의 "
                   "{무비자} 입국 제도가 잘못 사용되지 않도록 해야 한다는 {주장}도 있어서 한국 정부가 이와 "
                   "관련한 {대책}을 계속 마련하고 있다."),
-        CHART("2018년 제주에 입국한 예멘인 현황(단위: 명)", "명",
+        CHART("2018년 제주에 입국한 예멘인 현황", "명",
               [["인도적 체류 허가", 412],
-               ["난민불인정 후 이의신청", 52],
-               ["자진출국", 30],
-               ["난민인정", 2]]),
-        CHART("인도적 체류 중인 예멘인 취업 현황(단위: 명) — 미신고자는 미취업자, 육아, 환자, 미신고 "
+               ["난민 불인정 후 이의신청", 52],
+               ["자진 출국", 30],
+               ["난민 인정", 2]]),
+        CHART("인도적 체류 중인 예멘인 취업 현황 — ※ 미신고자는 미취업자, 육아, 환자, 미신고 "
               "근로자 등", "명",
               [["미신고자", 162],
                ["조선소", 145],
@@ -296,6 +314,15 @@ CHAPTER = dict(
                ["양식장", 25],
                ["요식업", 17],
                ["어선", 1]]),
+        FIGURE("2018년 제주에 입국한 예멘인 현황 · 인도적 체류 중인 예멘인 취업 현황",
+               image="yemen-charts.jpg", wide=True,
+               alt="Two bar charts. Yemenis entering Jeju in 2018: "
+                   "humanitarian leave to stay 412, objection after refusal "
+                   "of refugee status 52, left of their own accord 30, "
+                   "recognised as refugees 2, and an unnumbered bar for "
+                   "other. Work of those with humanitarian leave: not "
+                   "reported 162, shipyards 145, farms 62, fish farms 25, "
+                   "catering 17, fishing boats 1"),
         SOURCE("[자료] 법무부"),
         PARAGRAPH("★ 한국 사회에 난민이 많아지면 어떤 변화가 생길까요? 한국 사회의 난민 수용에 대한 본인의 "
                   "생각을 말해 봅시다.",
@@ -717,15 +744,18 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The two 생각해 봅시다 photographs on p. 166 (an immigration hall and "
-        "the desks at Incheon airport), the visa specimen on p. 167 and the "
-        "signpost photograph on p. 168 are not reproduced; their captions and "
-        "the numbered visa fields are.",
+        "The book prints no caption under the two 생각해 봅시다 photographs on "
+        "p. 166, under the visa specimen on p. 167 or under the signpost on "
+        "p. 168. The captions here are written for them. The two p. 166 "
+        "photographs show the counters of an airport hall (D32, D33) and the "
+        "ticket gates under an 인천국제공항 sign rather than immigration desks "
+        "themselves; they are captioned for what they show.",
         "The two figures on p. 169 are bar charts of the Yemeni arrivals on "
         "Jeju and of what those with humanitarian leave went on to do; both "
-        "are set as charts.",
-        "The review gaps on p. 169 are blank in the book and left blank here. "
-        "The last of them says 2019년 기준 where the article on p. 168 says "
-        "2020년 기준; both are set as printed.",
+        "are set as charts, and the picture of them is shown as well, since "
+        "the first has a 기타 bar the book gives no number for (about 65 by "
+        "its length, the remainder of the 561).",
+        "The last review gap on p. 169 says 2019년 기준 where the article on "
+        "p. 168 says 2023년 기준; both are set as printed.",
     ],
 )
