@@ -16,9 +16,14 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{초등학교} 6년", "{중학교} + {고등학교} 3+3년", "고등 — 대학교 + 대학원"),
         PARAGRAPH("다음은 한국에서 볼 수 있는 초등학교와 중학교의 모습입니다."),
-        FIGURE("초등학교 교실의 모습"),
+        FIGURE("초등학교 교실의 모습", image="primary-class.jpg",
+               alt="Primary school pupils at their desks in a classroom lined "
+                   "with bookshelves, smiling towards the teacher, one with "
+                   "her hand up"),
         HEADING(4, "01 각 교실의 모습에서 다른 점은 무엇입니까?"),
-        FIGURE("중학교 교실의 모습"),
+        FIGURE("중학교 교실의 모습", image="middle-class.jpg",
+               alt="Pupils in school uniform blazers and ties writing at "
+                   "their desks in rows"),
         HEADING(4, "02 한국 학교의 모습과 본인 출신국의 학교 모습은 어떤 점이 다릅니까?"),
 
         SECTION("goals", "학습목표"),
@@ -44,17 +49,17 @@ CHAPTER = dict(
           "{무상}으로 제공된다. 이 중, 초등학교 6년과 중학교 3년은 {의무 교육} 기간이다. 교육 "
           "기관은 설립과 운영 주체에 따라 국립(국가), 공립(지방 자치 단체), 사립 학교({법인}이나 "
           "개인)가 있다. 집에서 가까운 학교에 {배정}하는 공립과 달리 국립 또는 사립 교육 기관은 "
-          "학생을 특정 기준을 두어 별도로 선발하거나 {추첨}을 통해 선발한다. 교육 활동은 1년을 "
+          "학생을 특정 기준을 두어별도로 선발하거나 {추첨}을 통해 선발한다. 교육 활동은 1년을 "
           "1학기와 2학기로 나누어 운영하는데 1학기는 3월초, 2학기는 8월말~9월초에 시작한다."),
         TABLE(["학기", "행사명", "내용", "시기"],
-              [[CELL("1학기", down=5), "입학식(시업식)", "새 학년 새 학기가 시작되는 날",
+              [[CELL("1", down=5), "입학식(시업식)", "새 학년 새 학기가 시작되는 날",
                 "3월 첫 평일"],
                ["학교 교육 설명회", "학부모에게 학교 교육 과정을 소개하는 날", "3월"],
                ["현장 체험 학습", "교실에서 벗어나 야외로 나가 수업하는 날", "4월, 10월 등"],
                ["운동회(체육 대회)", "전교생 또는 학년별 체육 대회를 하는 날",
                 "5월 (또는 10월)"],
                ["공개 수업의 날", "학교 수업을 공개하는 날", "학교마다 다름"],
-               [CELL("2학기", down=5), "여름 방학식", "1학기를 마치고 방학을 맞이하는 날",
+               [CELL("2", down=5), "여름 방학식", "1학기를 마치고 방학을 맞이하는 날",
                 "7월 말"],
                ["여름 개학식", "2학기를 시작하는 날", "8월 말, 9월초"],
                ["학습 발표회", "1년 동안 학습한 내용을 발표하는 날", "11월"],
@@ -84,22 +89,33 @@ CHAPTER = dict(
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "외국인 자녀의 학교 입학은 어떻게?", translation=
           "How does a foreigner’s child enrol at school?" "\n\n"
-          "Q Can anyone attend school? Compulsory education for children "
+          "Q. Can anyone attend school? Compulsory education for children "
           "and young people is guaranteed under the Constitution and the UN "
           "Convention on the Rights of the Child, so foreign students and "
           "students who arrived mid-schooling can receive school education "
           "whatever their residence status." "\n\n"
-          "Q What documents should be taken along to enrol? First, a "
+          "Q. What documents should be taken along to enrol? First, a "
           "document proving entry and departure or alien registration (or, "
           "failing that, one confirming residence); second, a document "
           "proving previous education (a graduation certificate or proof of "
-          "attendance, a transcript, and so on)."),
-        PARAGRAPH("Q 누구나 학교에 다닐 수 있나요? — 「{헌법}」과 「UN 아동의 권리에 관한 {협약}」에 "
+          "attendance, a transcript, and so on)." "\n\n"
+          "Q. Which school will the child be assigned to? For primary and "
+          "middle school (compulsory education), the child is assigned first "
+          "to a school with jurisdiction in the school district the home "
+          "belongs to. If you visit a school in your home's school district "
+          "and apply for admission or transfer, the school assesses the "
+          "documents or holds a subject-by-subject placement assessment, and "
+          "admits the child within the vacancies in each year group."),
+        PARAGRAPH("Q. 누구나 학교에 다닐 수 있나요? — {헌법}과 UN 아동의 권리에 관한 {협약}에 "
           "따라 아동·청소년의 의무 교육을 보장하고 있기 때문에 체류 {신분}에 관계없이 외국인 "
           "학생, {중도입국} 학생도 학교 교육을 받을 수 있다."),
-        PARAGRAPH("Q 학교에 입학하려면 어떤 서류를 챙겨가야 하나요? — ① 출입국에 관한 사실이나 외국인 "
+        PARAGRAPH("Q. 학교에 입학하려면 어떤 서류를 챙겨가야 하나요? — ① 출입국에 관한 사실이나 외국인 "
           "등록을 증명할 수 있는 서류(없으면 거주 사실을 확인할 수 있는 서류) ② {학력}을 증명할 "
           "수 있는 서류(졸업 증명서 또는 재학 사실 증명 서류, 성적 증명서 등) 등"),
+        PARAGRAPH("Q. 어떤 학교에 배정되나요? — 초·중학교(의무교육)에 해당하는 경우 거주지가 속하는 "
+          "학군의 관할 학교로 우선 배정됩니다. 거주지 학군 내의 학교를 방문하여 편입학을 신청하면 "
+          "학교에서는 서류심사 또는 교과목별 이수인정평가를 실시하여 학년별 결원범위 내에서 "
+          "편입학을 허용하게 됩니다."),
 
         SECTION("part", "02 한국의 초·중등 교육 기관에는 어떤 것이 있을까?"),
         HEADING(2, "초등학교 입학과 교육 내용"),
@@ -109,7 +125,7 @@ CHAPTER = dict(
               ("예비 소집일", "입학 등록을 하는 날로 취학 통지서를 챙겨가야 한다.",
                "예비 소집일",
                dict(en="the day of enrolment, to which the school entry notice must be brought"))),
-        PARAGRAPH("초등학교는 만 6세부터 다닐 수 있다. {취학 통지서}는 아동이 입학하기 전 해의 12월에 "
+        PARAGRAPH("초등학교는 6세부터 다닐 수 있다. {취학 통지서}는 아동이 입학하기 전 해의 12월에 "
           "지역의 행정복지센터에서 집으로 보내준다. 여기에는 아동이 입학하게 될 집 근처의 학교 "
           "이름과 주소, {예비 소집일}, 입학식에 대한 정보가 담겨있다. 아동의 성장 상태, 학업 "
           "능력 등 {개인차}에 따라 1년 먼저 입학하거나 1년 {연기}할 수도 있다."),
@@ -118,7 +134,10 @@ CHAPTER = dict(
           "학교에서는 학부모에게 각종 교육 정보를 가정 {통신문}이나 {알림장}을 통해 안내한다. "
           "학기가 종료되는 시점에는 학생들의 출석과 {결석} 상황, 교과 학습 발달 상황, 행동 특성 "
           "및 종합 의견 등을 기록하여 학부모에게 {생활 통지표}를 배부한다."),
-        FIGURE("초등학교 입학식"),
+        FIGURE("초등학교 입학식", image="entrance.jpg",
+               alt="A drawing of small children in winter coats with name "
+                   "tags, standing in a schoolyard beside a signboard on their "
+                   "first day at school"),
 
         HEADING(2, "중·고등학교 입학과 교육 내용"),
         GLOSSARY(("배정", "나누어 정함", "배정",
@@ -127,48 +146,46 @@ CHAPTER = dict(
                "실시하는 시험", "검정고시",
                dict(en="an examination held to test whether a person has the knowledge, schooling or skill a qualification requires")),
               ("함양", "능력이나 품성 등을 길러 갖춤", "함양",
-               dict(en="cultivating and acquiring an ability or a quality of character"))),
+               dict(en="cultivating and acquiring an ability or a quality of character")),
+              ("고교학점제", "2024년까지는 부분적으로 도입, 2025년부터는 전체 고등학교에 "
+               "시행될 예정이다.", "고교학점제",
+               dict(en="introduced in part up to 2024, and due to be put into effect in every high school from 2025."))),
         MARGIN("상업 → 은행 취업", "농업"),
         PARAGRAPH("중학교는 크게 일반 중학교와 {특성화} 중학교(체육, 예술, 국제중)로 구분된다. 일반 "
           "중학교에 {진학}하는 경우 보통 집에서 가까운 학교에 {배정}되며 특정 분야의 재능이 있는 "
           "학생을 교육하는 특성화 중학교는 별도의 과정을 거쳐 선발한다. 중학교 교육 과정은 "
           "중학생의 학습과 일상생활에 필요한 기본 능력, {민주} 시민으로서 갖추어야 할 지식과 "
-          "기능 등을 다룬다. 중학교 3년 과정 중 1년은 {자유 학년제}로 운영된다. 이 기간에는 "
+          "기능 등을 다룬다. 중학교 3년 중 한 학기는 {자유학기제}로 운영된다. 이 기간에는 "
           "중간·기말고사를 보지 않고, {토론}·{실습} 위주의 참여형 수업과 직장 체험 활동 같은 "
           "{진로 탐색} 교육을 받도록 한다."),
         PARAGRAPH("중학교를 졸업하거나 {검정고시}와 같이 중학교 학력을 인정받는 시험에 합격한 사람은 "
           "고등학교에 입학할 수 있다. 고등학교는 크게 일반 고등학교와 {특수 목적 고등학교}, "
           "{특성화 고등학교}, {자율형 고등학교} 등으로 구분된다. 고등학교 교육 과정은 중학교 "
           "교육의 성과를 바탕으로 학생의 적성과 소질에 맞는 진로 개척 능력과 세계 시민으로서의 "
-          "{자질}을 {함양}하는 데 중점을 둔다."),
+          "{자질}을 {함양}하는 데 중점을 둔다. 그래서 학생이 진로·적성에 따라 원하는 과목을 "
+          "수강하여 학점을 취득하고, 누적 학점이 기준에 도달한 경우 졸업하는 {고교학점제}가 "
+          "운영되고 있다."),
 
         SECTION("aside", "알아두면 좋아요"),
-        HEADING(3, "온라인으로 만나는 학교, 온라인 개학", translation=
-          "School met online: the online term" "\n\n"
-          "This was an education policy introduced for the first time when "
-          "COVID-19 spread in 2020: teacher and student do not meet face to "
-          "face and lessons are held remotely. It runs in three forms: "
-          "▶ ‘live two-way’, where teacher and student have the lesson over "
-          "a video link; ▶ ‘content-based’, where EBS material or a lesson "
-          "recorded by the teacher is watched; ▶ ‘task-based’, where work "
-          "such as a book report is set. For students with disabilities it "
-          "is tailored to the kind and degree of disability — online "
-          "lessons (braille files, subtitles, assistive devices) and one to "
-          "one home teaching. Multicultural students are offered programmes "
-          "and content for learning Korean and Korean culture, with "
-          "information sent home in several languages. For students from "
-          "low-income households the policy provided loans of smart devices "
-          "and help with data costs, so that every student could take part "
-          "in the online term."),
-        PARAGRAPH("2020년 코로나19 확산으로 인해 처음으로 시행된 교육 정책으로, 교사와 학생이 대면하지 "
-          "않고 {원격}으로 수업을 진행하는 것이다. ▶ 교사와 학생이 화상 연결로 수업하는 ‘실시간 "
-          "{쌍방향}형’ ▶ EBS 콘텐츠나 교사가 녹화한 강의를 보는 ‘콘텐츠 활용형’ ▶ 독후감 등 "
-          "과제를 내주는 ‘과제 수행형’ 3개 유형으로 운영된다. 장애학생들은 장애유형 정도를 "
-          "고려하여 온라인 수업(점역파일, 자막지원, 보조공학기기 지원 등)과 1:1 방문교육 등 "
-          "{맞춤}형으로 실시한다. 다문화 학생들에게는 한국어와 한국문화를 배울 수 있는 프로그램과 "
-          "다문화 콘텐츠를 제공하고 이를 다국어 가정통신문으로 안내한다. 저소득층 학생들에게는 "
-          "스마트기기 {대여}, 통신비를 지원하는 등 모든 학생들이 온라인 개학에 참여할 수 있도록 "
-          "정책을 시행하였다."),
+        HEADING(3, "개인 맞춤형 학습을 지원하는 온라인 학교", translation=
+          "Online schools that support learning tailored to the individual" "\n\n"
+          "An online school is a new kind of school that sets up and offers "
+          "part-time classes; some offices of education are setting them up "
+          "at present, and they are to be expanded step by step. By setting up "
+          "and running subjects that pupils cannot take because their own "
+          "school does not offer them, it lets pupils take a range of classes "
+          "suited to their aptitudes and career paths." "\n\n"
+          "Classes are run as live two-way remote lessons, or held face to "
+          "face according to the nature of the subject, and the latest "
+          "digital technology is to be brought in actively so that lively "
+          "interaction and collaborative lessons can take place online too."),
+        PARAGRAPH("온라인 학교는 시간제 수업을 개설하여 제공하는 새로운 형태의 학교로 현재 일부 "
+          "교육청에서 설립 중에 있으며, 앞으로 점차 확대될 예정이다. 소속 학교에 개설되지 않아 "
+          "학생들이 들을 수 없는 과목들을 개설하여 운영함으로써, 자신의 적성과 진로에 맞는 다양한 "
+          "수업을 들을 수 있도록 한다."),
+        PARAGRAPH("실시간 {쌍방향} {원격} 수업으로 운영하거나 과목의 특성에 따라 대면 수업을 "
+          "진행하기도 하며 최신 디지털 기술을 적극 도입하여 온라인상에서도 활발한 상호작용이나 "
+          "협력 수업이 이루어 질 수 있도록 할 예정이다."),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국 교육 제도의 특징은 무엇일까?"),
@@ -178,12 +195,12 @@ CHAPTER = dict(
         BULLET("각 학년은 1학기와 2학기로 구성되며, 1학기 시작은 매년 (        )월이다."),
         BULLET("교육 기관은 국가에서 설립하여 운영하는 (        ) 학교, 지방자치단체에서 설립하여 "
           "운영하는 (        ) 학교, 개인이나 법인이 설립하여 운영하는 사립 학교로 구분된다."),
-        BULLET("교육 과정은 교과와 (        )으로 구성되며 교육은 교실에서 뿐만 아니라 직접 체험하며 "
-          "효과적으로 학습할 수 있도록 (        )으로도 이루어진다."),
+        BULLET("교육 과정은 교과와 (        ) 으로 구성되며 교육은 교실에서 뿐만 아니라 직접 체험하며 "
+          "효과적으로 학습할 수 있도록 (        ) 으로도 이루어진다."),
         BULLET("(        ) 프로그램은 정규 교육 과정 이외에 학교에서 다양한 형태의 프로그램을 "
           "운영하는 것이다."),
         HEADING(3, "02 한국의 초·중등 교육 기관에는 어떤 것이 있을까?"),
-        BULLET("초등학교 입학은 만 (    )세부터 가능하고, 입학 시기를 조정하고자 할 경우 "
+        BULLET("초등학교 입학은 (    )세부터 가능하고, 입학 시기를 조정하고자 할 경우 "
           "행정복지센터에 미리 신청 서류를 제출해야 한다."),
         BULLET("중학교 3년 과정 중 1년은 중간·기말고사를 보지 않고, 토론·실습 위주의 참여형 수업과 "
           "직장 체험 활동 같은 진로 탐색 교육을 받도록 하는 (        )로 운영된다."),
@@ -191,7 +208,7 @@ CHAPTER = dict(
           "구분된다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국에서도 홈스쿨링을?", translation=
+        HEADING(3, "[한국에서도 홈스쿨링을?]", translation=
           "Home schooling in Korea too?" "\n\n"
           "Home schooling means education at home, through one’s parents or "
           "others, instead of going to school. Some parents take it up "
@@ -212,7 +229,11 @@ CHAPTER = dict(
           "홈스쿨링이 각 아이에게 맞는 수업을 할 수 있는 좋은 방법이 될 수 있기는 하지만, 다른 "
           "{한편}으로 사회적 관계 {형성}에 다소 어려움을 겪거나 아동이 {방치}될 수도 있다는 "
           "점에서 {보완}이 필요하다고 말한다."),
-        PARAGRAPH("★ 홈스쿨링에 대한 본인의 생각(찬성, 반대, 유의점 등)을 이야기해 봅시다.",
+        FIGURE("집에서 부모와 함께 공부하는 아이", image="homeschool.jpg",
+               alt="A young girl counting on her fingers at a table beside a "
+                   "wooden abacus, with a woman leaning over her and counting "
+                   "along"),
+        PARAGRAPH("★ 홈스쿨링에 대한 본인의 생각(찬성, 반대, 유의점 등)을 이야기 해 봅시다.",
           "Talk about what you yourself think of home schooling — for, "
           "against, what to watch out for, and so on."),
     ],
@@ -285,8 +306,8 @@ CHAPTER = dict(
                 "talent in a particular field, selects them through a separate process. "
                 "The middle school curriculum covers the basic abilities that a middle "
                 "school pupil's study and daily life require, and the knowledge and "
-                "skills a democratic citizen should have. One of the three years is run "
-                "as the free-year system. During it there are no mid-term or final "
+                "skills a democratic citizen should have. One semester of the three "
+                "years is run as the free-semester system. During it there are no mid-term or final "
                 "examinations; instead pupils take participatory lessons centred on "
                 "discussion and practical work, and career exploration such as "
                 "workplace experience.",
@@ -298,7 +319,10 @@ CHAPTER = dict(
                 "high school curriculum builds on what was achieved at middle school "
                 "and puts its weight on the ability to open up a career suited to the "
                 "pupil's aptitude and talent, and on cultivating the qualities of a "
-                "global citizen.",
+                "global citizen. So the high school credit system is in place, under "
+                "which pupils take the subjects they want according to their career "
+                "path and aptitude, earn credits, and graduate when their accumulated "
+                "credits reach the required standard.",
             ],
         ),
     },
@@ -566,8 +590,7 @@ CHAPTER = dict(
                         ("信", "신", "message, trust — the same 信 as in 통신, 신용"),
                         ("文", "문", "writing — the same 文 as in 문자, 문맹")],
             notes=["가정 통신문 is the letter home from school — a fixture of Korean "
-                   "parenting, and chapter 10's box notes it is issued in several "
-                   "languages for multicultural families."],
+                   "parenting."],
         ),
         "알림장": dict(
             meaning="the communication book",
@@ -610,14 +633,18 @@ CHAPTER = dict(
             notes=["The people as master, which is also how chapter 1 glosses "
                    "대한민국: 국민 모두가 주인이 되는 나라."],
         ),
-        "자유 학년제": dict(
-            hanja="自由學年制", meaning="the free-year system",
+        "자유학기제": dict(
+            hanja="自由學期制", meaning="the free-semester system",
             characters=[("自", "자", "self — the same 自 as in 자치, 자율"),
                         ("由", "유", "reason, from — as in 이유 “reason”, 자유"),
+                        ("學", "학", "to learn — as in 학교, 학기"),
+                        ("期", "기", "period — the same 期 as in 학기, 연기"),
                         ("制", "제", "system — the same 制 as in 제도, 차로제")],
-            notes=["One of the three middle school years run without mid-term or final "
-                   "examinations, given over to discussion, practical work and career "
-                   "exploration. Introduced to take some weight off the exam ladder."],
+            notes=["One semester of the three middle school years run without mid-term "
+                   "or final examinations, given over to discussion, practical work and "
+                   "career exploration. Introduced to take some weight off the exam "
+                   "ladder. The older printing had 자유 학년제, a whole free year; the "
+                   "new one has a single 학기."],
         ),
         "토론": dict(
             hanja="討論", meaning="discussion, debate",
@@ -670,6 +697,18 @@ CHAPTER = dict(
                    "curriculum and to select pupils, and much argued over in Korea "
                    "for that reason."],
         ),
+        "고교학점제": dict(
+            hanja="高校學點制", meaning="the high school credit system",
+            characters=[("高", "고", "high — the same 高 as in 고등학교, 고령화"),
+                        ("校", "교", "school — the same 校 as in 학교, 교외"),
+                        ("學", "학", "to learn — as in 학교, 학기"),
+                        ("點", "점", "point, mark — the same 點 as in 초점, 쟁점"),
+                        ("制", "제", "system — the same 制 as in 제도, 자유학기제")],
+            notes=["고교 is the short form of 고등학교, and 학점 a credit, as at "
+                   "university. Pupils choose subjects by their career path, earn "
+                   "credits, and graduate once they have enough. The glossary dates it: "
+                   "partial until 2024, every high school from 2025."],
+        ),
         "자질": dict(
             hanja="資質", meaning="qualities, calibre",
             characters=[("資", "자", "resources, capital — as in 자원, 투자"),
@@ -696,21 +735,9 @@ CHAPTER = dict(
             characters=[("雙", "쌍", "pair — as in 쌍둥이 “twins”"),
                         ("方", "방", "direction, way — the same 方 as in 한방, 방법"),
                         ("向", "향", "direction — the same 向 as in 경향, 방향")],
-            notes=["The live video lesson, against the recorded 콘텐츠 활용형 and the "
-                   "assignment-based 과제 수행형."],
-        ),
-        "맞춤": dict(
-            meaning="tailored, made to fit",
-            notes=["Native Korean, from 맞추다 “to fit”. 맞춤형 is the bespoke version "
-                   "of anything — 맞춤 교육, 맞춤형 서비스, and 맞춤옷 for tailored "
-                   "clothes."],
-        ),
-        "대여": dict(
-            hanja="貸與", meaning="lending, hire",
-            characters=[("貸", "대", "to lend — as in 대출 “a loan”, 임대"),
-                        ("與", "여", "to give — the same 與 as in 여건, 기여")],
-            notes=["Met in chapter 4's 무인 대여 시스템 for public bicycles. Here it is "
-                   "smart devices lent to pupils on low incomes."],
+            notes=["실시간 쌍방향 원격 수업 is the live two-way remote lesson: teacher "
+                   "and pupils on a video link at the same time, rather than a recorded "
+                   "lecture."],
         ),
         "홈스쿨링": dict(
             meaning="homeschooling",
@@ -775,11 +802,13 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The 학사 일정 table on p. 59 groups its rows under 1학기 and 2학기 with a merged "
-        "cell down the side. That is set here as a 학기 column repeating the value on "
-        "every row, since a row-spanning cell is not something the table block can "
-        "express.",
-        "The 알아두면 좋아요 on p. 59 is a pair of questions and answers. Each Q and its "
+        "The 학사 일정 table on p. 59 groups its rows under its 학기 column, 1 and 2, "
+        "each a merged cell down the side.",
+        "The 알아두면 좋아요 on p. 59 is three questions and answers. Each Q and its "
         "answer is set as one paragraph, joined by a dash.",
+        "The book prints no caption under the two classroom photos on p. 58 or the "
+        "photo beside the 이야기 나누기 article on p. 61. Those captions are written "
+        "here: the classrooms from the line above the photos, and a description of the "
+        "last photo.",
     ],
 )

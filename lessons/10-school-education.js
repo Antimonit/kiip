@@ -48,7 +48,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "초등학교 교실의 모습"
+   "text": "초등학교 교실의 모습",
+   "image": "figures/10-school-education/primary-class.jpg",
+   "alt": "Primary school pupils at their desks in a classroom lined with bookshelves, smiling towards the teacher, one with her hand up"
   },
   {
    "type": "heading",
@@ -57,7 +59,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "중학교 교실의 모습"
+   "text": "중학교 교실의 모습",
+   "image": "figures/10-school-education/middle-class.jpg",
+   "alt": "Pupils in school uniform blazers and ties writing at their desks in rows"
   },
   {
    "type": "heading",
@@ -185,7 +189,7 @@ KIIP.chapter({
      "word": "배정",
      "annotation": "배정"
     },
-    "하는 공립과 달리 국립 또는 사립 교육 기관은 학생을 특정 기준을 두어 별도로 선발하거나 ",
+    "하는 공립과 달리 국립 또는 사립 교육 기관은 학생을 특정 기준을 두어별도로 선발하거나 ",
     {
      "word": "추첨",
      "annotation": "추첨"
@@ -249,7 +253,7 @@ KIIP.chapter({
        "word": "배정",
        "annotation": "배정"
       },
-      "하는 공립과 달리 국립 또는 사립 교육 기관은 학생을 특정 기준을 두어 별도로 선발하거나 ",
+      "하는 공립과 달리 국립 또는 사립 교육 기관은 학생을 특정 기준을 두어별도로 선발하거나 ",
       {
        "word": "추첨",
        "annotation": "추첨"
@@ -277,7 +281,7 @@ KIIP.chapter({
    "rows": [
     [
      {
-      "text": "1학기",
+      "text": "1",
       "spanDown": 5
      },
      "입학식(시업식)",
@@ -306,7 +310,7 @@ KIIP.chapter({
     ],
     [
      {
-      "text": "2학기",
+      "text": "2",
       "spanDown": 5
      },
      "여름 방학식",
@@ -594,17 +598,17 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "Q 누구나 학교에 다닐 수 있나요? — 「",
+    "Q. 누구나 학교에 다닐 수 있나요? — ",
     {
      "word": "헌법",
      "annotation": "헌법"
     },
-    "」과 「UN 아동의 권리에 관한 ",
+    "과 UN 아동의 권리에 관한 ",
     {
      "word": "협약",
      "annotation": "협약"
     },
-    "」에 따라 아동·청소년의 의무 교육을 보장하고 있기 때문에 체류 ",
+    "에 따라 아동·청소년의 의무 교육을 보장하고 있기 때문에 체류 ",
     {
      "word": "신분",
      "annotation": "신분"
@@ -616,27 +620,33 @@ KIIP.chapter({
     },
     " 학생도 학교 교육을 받을 수 있다."
    ],
-   "translation": "Q Can anyone attend school? Compulsory education for children and young people is guaranteed under the Constitution and the UN Convention on the Rights of the Child, so foreign students and students who arrived mid-schooling can receive school education whatever their residence status.",
+   "translation": "Q. Can anyone attend school? Compulsory education for children and young people is guaranteed under the Constitution and the UN Convention on the Rights of the Child, so foreign students and students who arrived mid-schooling can receive school education whatever their residence status.",
    "sentences": [
     {
      "spans": [
-      "Q 누구나 학교에 다닐 수 있나요? "
+      "Q. "
      ],
-     "translation": "Q Can anyone attend school?"
+     "translation": "Q."
     },
     {
      "spans": [
-      "— 「",
+      "누구나 학교에 다닐 수 있나요? "
+     ],
+     "translation": "Can anyone attend school?"
+    },
+    {
+     "spans": [
+      "— ",
       {
        "word": "헌법",
        "annotation": "헌법"
       },
-      "」과 「UN 아동의 권리에 관한 ",
+      "과 UN 아동의 권리에 관한 ",
       {
        "word": "협약",
        "annotation": "협약"
       },
-      "」에 따라 아동·청소년의 의무 교육을 보장하고 있기 때문에 체류 ",
+      "에 따라 아동·청소년의 의무 교육을 보장하고 있기 때문에 체류 ",
       {
        "word": "신분",
        "annotation": "신분"
@@ -655,20 +665,26 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "Q 학교에 입학하려면 어떤 서류를 챙겨가야 하나요? — ① 출입국에 관한 사실이나 외국인 등록을 증명할 수 있는 서류(없으면 거주 사실을 확인할 수 있는 서류) ② ",
+    "Q. 학교에 입학하려면 어떤 서류를 챙겨가야 하나요? — ① 출입국에 관한 사실이나 외국인 등록을 증명할 수 있는 서류(없으면 거주 사실을 확인할 수 있는 서류) ② ",
     {
      "word": "학력",
      "annotation": "학력"
     },
     "을 증명할 수 있는 서류(졸업 증명서 또는 재학 사실 증명 서류, 성적 증명서 등) 등"
    ],
-   "translation": "Q What documents should be taken along to enrol? First, a document proving entry and departure or alien registration (or, failing that, one confirming residence); second, a document proving previous education (a graduation certificate or proof of attendance, a transcript, and so on).",
+   "translation": "Q. What documents should be taken along to enrol? First, a document proving entry and departure or alien registration (or, failing that, one confirming residence); second, a document proving previous education (a graduation certificate or proof of attendance, a transcript, and so on).",
    "sentences": [
     {
      "spans": [
-      "Q 학교에 입학하려면 어떤 서류를 챙겨가야 하나요? "
+      "Q. "
      ],
-     "translation": "Q What documents should be taken along to enrol?"
+     "translation": "Q."
+    },
+    {
+     "spans": [
+      "학교에 입학하려면 어떤 서류를 챙겨가야 하나요? "
+     ],
+     "translation": "What documents should be taken along to enrol?"
     },
     {
      "spans": [
@@ -680,6 +696,39 @@ KIIP.chapter({
       "을 증명할 수 있는 서류(졸업 증명서 또는 재학 사실 증명 서류, 성적 증명서 등) 등"
      ],
      "translation": "First, a document proving entry and departure or alien registration (or, failing that, one confirming residence); second, a document proving previous education (a graduation certificate or proof of attendance, a transcript, and so on)."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "spans": [
+    "Q. 어떤 학교에 배정되나요? — 초·중학교(의무교육)에 해당하는 경우 거주지가 속하는 학군의 관할 학교로 우선 배정됩니다. 거주지 학군 내의 학교를 방문하여 편입학을 신청하면 학교에서는 서류심사 또는 교과목별 이수인정평가를 실시하여 학년별 결원범위 내에서 편입학을 허용하게 됩니다."
+   ],
+   "translation": "Q. Which school will the child be assigned to? For primary and middle school (compulsory education), the child is assigned first to a school with jurisdiction in the school district the home belongs to. If you visit a school in your home's school district and apply for admission or transfer, the school assesses the documents or holds a subject-by-subject placement assessment, and admits the child within the vacancies in each year group.",
+   "sentences": [
+    {
+     "spans": [
+      "Q. "
+     ],
+     "translation": "Q."
+    },
+    {
+     "spans": [
+      "어떤 학교에 배정되나요? "
+     ],
+     "translation": "Which school will the child be assigned to?"
+    },
+    {
+     "spans": [
+      "— 초·중학교(의무교육)에 해당하는 경우 거주지가 속하는 학군의 관할 학교로 우선 배정됩니다. "
+     ],
+     "translation": "For primary and middle school (compulsory education), the child is assigned first to a school with jurisdiction in the school district the home belongs to."
+    },
+    {
+     "spans": [
+      "거주지 학군 내의 학교를 방문하여 편입학을 신청하면 학교에서는 서류심사 또는 교과목별 이수인정평가를 실시하여 학년별 결원범위 내에서 편입학을 허용하게 됩니다."
+     ],
+     "translation": "If you visit a school in your home's school district and apply for admission or transfer, the school assesses the documents or holds a subject-by-subject placement assessment, and admits the child within the vacancies in each year group."
     }
    ]
   },
@@ -718,7 +767,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "초등학교는 만 6세부터 다닐 수 있다. ",
+    "초등학교는 6세부터 다닐 수 있다. ",
     {
      "word": "취학 통지서",
      "annotation": "취학 통지서"
@@ -744,7 +793,7 @@ KIIP.chapter({
    "sentences": [
     {
      "spans": [
-      "초등학교는 만 6세부터 다닐 수 있다. "
+      "초등학교는 6세부터 다닐 수 있다. "
      ],
      "translation": "Primary school may be attended from the age of six."
     },
@@ -876,7 +925,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "초등학교 입학식"
+   "text": "초등학교 입학식",
+   "image": "figures/10-school-education/entrance.jpg",
+   "alt": "A drawing of small children in winter coats with name tags, standing in a schoolyard beside a signboard on their first day at school"
   },
   {
    "type": "heading",
@@ -910,6 +961,14 @@ KIIP.chapter({
      ],
      "annotation": "함양",
      "translation": "cultivating and acquiring an ability or a quality of character"
+    },
+    {
+     "term": "고교학점제",
+     "definition": [
+      "2024년까지는 부분적으로 도입, 2025년부터는 전체 고등학교에 시행될 예정이다."
+     ],
+     "annotation": "고교학점제",
+     "translation": "introduced in part up to 2024, and due to be put into effect in every high school from 2025."
     }
    ]
   },
@@ -947,10 +1006,10 @@ KIIP.chapter({
      "word": "민주",
      "annotation": "민주"
     },
-    " 시민으로서 갖추어야 할 지식과 기능 등을 다룬다. 중학교 3년 과정 중 1년은 ",
+    " 시민으로서 갖추어야 할 지식과 기능 등을 다룬다. 중학교 3년 중 한 학기는 ",
     {
-     "word": "자유 학년제",
-     "annotation": "자유 학년제"
+     "word": "자유학기제",
+     "annotation": "자유학기제"
     },
     "로 운영된다. 이 기간에는 중간·기말고사를 보지 않고, ",
     {
@@ -969,7 +1028,7 @@ KIIP.chapter({
     },
     " 교육을 받도록 한다."
    ],
-   "translation": "Middle schools divide broadly into ordinary ones and specialised ones — physical education, the arts, international studies. A child going on to an ordinary middle school is usually assigned to the school near home, while a specialised middle school, which educates pupils with a talent in a particular field, selects them through a separate process. The middle school curriculum covers the basic abilities that a middle school pupil's study and daily life require, and the knowledge and skills a democratic citizen should have. One of the three years is run as the free-year system. During it there are no mid-term or final examinations; instead pupils take participatory lessons centred on discussion and practical work, and career exploration such as workplace experience.",
+   "translation": "Middle schools divide broadly into ordinary ones and specialised ones — physical education, the arts, international studies. A child going on to an ordinary middle school is usually assigned to the school near home, while a specialised middle school, which educates pupils with a talent in a particular field, selects them through a separate process. The middle school curriculum covers the basic abilities that a middle school pupil's study and daily life require, and the knowledge and skills a democratic citizen should have. One semester of the three years is run as the free-semester system. During it there are no mid-term or final examinations; instead pupils take participatory lessons centred on discussion and practical work, and career exploration such as workplace experience.",
    "sentences": [
     {
      "spans": [
@@ -1011,14 +1070,14 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "중학교 3년 과정 중 1년은 ",
+      "중학교 3년 중 한 학기는 ",
       {
-       "word": "자유 학년제",
-       "annotation": "자유 학년제"
+       "word": "자유학기제",
+       "annotation": "자유학기제"
       },
       "로 운영된다. "
      ],
-     "translation": "One of the three years is run as the free-year system."
+     "translation": "One semester of the three years is run as the free-semester system."
     },
     {
      "spans": [
@@ -1076,9 +1135,14 @@ KIIP.chapter({
      "word": "함양",
      "annotation": "함양"
     },
-    "하는 데 중점을 둔다."
+    "하는 데 중점을 둔다. 그래서 학생이 진로·적성에 따라 원하는 과목을 수강하여 학점을 취득하고, 누적 학점이 기준에 도달한 경우 졸업하는 ",
+    {
+     "word": "고교학점제",
+     "annotation": "고교학점제"
+    },
+    "가 운영되고 있다."
    ],
-   "translation": "Anyone who has finished middle school, or has passed an examination recognised as equivalent to it such as the qualification examination, may enter high school. High schools divide broadly into ordinary ones, special-purpose ones, specialised ones and autonomous ones. The high school curriculum builds on what was achieved at middle school and puts its weight on the ability to open up a career suited to the pupil's aptitude and talent, and on cultivating the qualities of a global citizen.",
+   "translation": "Anyone who has finished middle school, or has passed an examination recognised as equivalent to it such as the qualification examination, may enter high school. High schools divide broadly into ordinary ones, special-purpose ones, specialised ones and autonomous ones. The high school curriculum builds on what was achieved at middle school and puts its weight on the ability to open up a career suited to the pupil's aptitude and talent, and on cultivating the qualities of a global citizen. So the high school credit system is in place, under which pupils take the subjects they want according to their career path and aptitude, earn credits, and graduate when their accumulated credits reach the required standard.",
    "sentences": [
     {
      "spans": [
@@ -1124,9 +1188,20 @@ KIIP.chapter({
        "word": "함양",
        "annotation": "함양"
       },
-      "하는 데 중점을 둔다."
+      "하는 데 중점을 둔다. "
      ],
      "translation": "The high school curriculum builds on what was achieved at middle school and puts its weight on the ability to open up a career suited to the pupil's aptitude and talent, and on cultivating the qualities of a global citizen."
+    },
+    {
+     "spans": [
+      "그래서 학생이 진로·적성에 따라 원하는 과목을 수강하여 학점을 취득하고, 누적 학점이 기준에 도달한 경우 졸업하는 ",
+      {
+       "word": "고교학점제",
+       "annotation": "고교학점제"
+      },
+      "가 운영되고 있다."
+     ],
+     "translation": "So the high school credit system is in place, under which pupils take the subjects they want according to their career path and aptitude, earn credits, and graduate when their accumulated credits reach the required standard."
     }
    ]
   },
@@ -1134,85 +1209,62 @@ KIIP.chapter({
    "type": "section",
    "kind": "aside",
    "text": "알아두면 좋아요",
-   "topic": "온라인으로 만나는 학교, 온라인 개학",
-   "titleTranslation": "School met online: the online term"
+   "topic": "개인 맞춤형 학습을 지원하는 온라인 학교",
+   "titleTranslation": "Online schools that support learning tailored to the individual"
   },
   {
    "type": "paragraph",
    "spans": [
-    "2020년 코로나19 확산으로 인해 처음으로 시행된 교육 정책으로, 교사와 학생이 대면하지 않고 ",
+    "온라인 학교는 시간제 수업을 개설하여 제공하는 새로운 형태의 학교로 현재 일부 교육청에서 설립 중에 있으며, 앞으로 점차 확대될 예정이다. 소속 학교에 개설되지 않아 학생들이 들을 수 없는 과목들을 개설하여 운영함으로써, 자신의 적성과 진로에 맞는 다양한 수업을 들을 수 있도록 한다."
+   ],
+   "translation": "An online school is a new kind of school that sets up and offers part-time classes; some offices of education are setting them up at present, and they are to be expanded step by step. By setting up and running subjects that pupils cannot take because their own school does not offer them, it lets pupils take a range of classes suited to their aptitudes and career paths.",
+   "sentences": [
     {
-     "word": "원격",
-     "annotation": "원격"
+     "spans": [
+      "온라인 학교는 시간제 수업을 개설하여 제공하는 새로운 형태의 학교로 현재 일부 교육청에서 설립 중에 있으며, 앞으로 점차 확대될 예정이다. "
+     ],
+     "translation": "An online school is a new kind of school that sets up and offers part-time classes; some offices of education are setting them up at present, and they are to be expanded step by step."
     },
-    "으로 수업을 진행하는 것이다. ▶ 교사와 학생이 화상 연결로 수업하는 ‘실시간 ",
+    {
+     "spans": [
+      "소속 학교에 개설되지 않아 학생들이 들을 수 없는 과목들을 개설하여 운영함으로써, 자신의 적성과 진로에 맞는 다양한 수업을 들을 수 있도록 한다."
+     ],
+     "translation": "By setting up and running subjects that pupils cannot take because their own school does not offer them, it lets pupils take a range of classes suited to their aptitudes and career paths."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "spans": [
+    "실시간 ",
     {
      "word": "쌍방향",
      "annotation": "쌍방향"
     },
-    "형’ ▶ EBS 콘텐츠나 교사가 녹화한 강의를 보는 ‘콘텐츠 활용형’ ▶ 독후감 등 과제를 내주는 ‘과제 수행형’ 3개 유형으로 운영된다. 장애학생들은 장애유형 정도를 고려하여 온라인 수업(점역파일, 자막지원, 보조공학기기 지원 등)과 1:1 방문교육 등 ",
+    " ",
     {
-     "word": "맞춤",
-     "annotation": "맞춤"
+     "word": "원격",
+     "annotation": "원격"
     },
-    "형으로 실시한다. 다문화 학생들에게는 한국어와 한국문화를 배울 수 있는 프로그램과 다문화 콘텐츠를 제공하고 이를 다국어 가정통신문으로 안내한다. 저소득층 학생들에게는 스마트기기 ",
-    {
-     "word": "대여",
-     "annotation": "대여"
-    },
-    ", 통신비를 지원하는 등 모든 학생들이 온라인 개학에 참여할 수 있도록 정책을 시행하였다."
+    " 수업으로 운영하거나 과목의 특성에 따라 대면 수업을 진행하기도 하며 최신 디지털 기술을 적극 도입하여 온라인상에서도 활발한 상호작용이나 협력 수업이 이루어 질 수 있도록 할 예정이다."
    ],
-   "translation": "This was an education policy introduced for the first time when COVID-19 spread in 2020: teacher and student do not meet face to face and lessons are held remotely. It runs in three forms: ▶ ‘live two-way’, where teacher and student have the lesson over a video link; ▶ ‘content-based’, where EBS material or a lesson recorded by the teacher is watched; ▶ ‘task-based’, where work such as a book report is set. For students with disabilities it is tailored to the kind and degree of disability — online lessons (braille files, subtitles, assistive devices) and one to one home teaching. Multicultural students are offered programmes and content for learning Korean and Korean culture, with information sent home in several languages. For students from low-income households the policy provided loans of smart devices and help with data costs, so that every student could take part in the online term.",
+   "translation": "Classes are run as live two-way remote lessons, or held face to face according to the nature of the subject, and the latest digital technology is to be brought in actively so that lively interaction and collaborative lessons can take place online too.",
    "sentences": [
     {
      "spans": [
-      "2020년 코로나19 확산으로 인해 처음으로 시행된 교육 정책으로, 교사와 학생이 대면하지 않고 ",
-      {
-       "word": "원격",
-       "annotation": "원격"
-      },
-      "으로 수업을 진행하는 것이다. "
-     ],
-     "translation": "This was an education policy introduced for the first time when COVID-19 spread in 2020: teacher and student do not meet face to face and lessons are held remotely."
-    },
-    {
-     "spans": [
-      "▶ 교사와 학생이 화상 연결로 수업하는 ‘실시간 ",
+      "실시간 ",
       {
        "word": "쌍방향",
        "annotation": "쌍방향"
       },
-      "형’ ▶ EBS 콘텐츠나 교사가 녹화한 강의를 보는 ‘콘텐츠 활용형’ ▶ 독후감 등 과제를 내주는 ‘과제 수행형’ 3개 유형으로 운영된다. "
-     ],
-     "translation": "It runs in three forms: ▶ ‘live two-way’, where teacher and student have the lesson over a video link; ▶ ‘content-based’, where EBS material or a lesson recorded by the teacher is watched; ▶ ‘task-based’, where work such as a book report is set."
-    },
-    {
-     "spans": [
-      "장애학생들은 장애유형 정도를 고려하여 온라인 수업(점역파일, 자막지원, 보조공학기기 지원 등)과 1:1 방문교육 등 ",
+      " ",
       {
-       "word": "맞춤",
-       "annotation": "맞춤"
+       "word": "원격",
+       "annotation": "원격"
       },
-      "형으로 실시한다. "
+      " 수업으로 운영하거나 과목의 특성에 따라 대면 수업을 진행하기도 하며 최신 디지털 기술을 적극 도입하여 온라인상에서도 활발한 상호작용이나 협력 수업이 이루어 질 수 있도록 할 예정이다."
      ],
-     "translation": "For students with disabilities it is tailored to the kind and degree of disability — online lessons (braille files, subtitles, assistive devices) and one to one home teaching."
-    },
-    {
-     "spans": [
-      "다문화 학생들에게는 한국어와 한국문화를 배울 수 있는 프로그램과 다문화 콘텐츠를 제공하고 이를 다국어 가정통신문으로 안내한다. "
-     ],
-     "translation": "Multicultural students are offered programmes and content for learning Korean and Korean culture, with information sent home in several languages."
-    },
-    {
-     "spans": [
-      "저소득층 학생들에게는 스마트기기 ",
-      {
-       "word": "대여",
-       "annotation": "대여"
-      },
-      ", 통신비를 지원하는 등 모든 학생들이 온라인 개학에 참여할 수 있도록 정책을 시행하였다."
-     ],
-     "translation": "For students from low-income households the policy provided loans of smart devices and help with data costs, so that every student could take part in the online term."
+     "translation": "Classes are run as live two-way remote lessons, or held face to face according to the nature of the subject, and the latest digital technology is to be brought in actively so that lively interaction and collaborative lessons can take place online too."
     }
    ]
   },
@@ -1285,11 +1337,11 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    "으로 구성되며 교육은 교실에서 뿐만 아니라 직접 체험하며 효과적으로 학습할 수 있도록 ",
+    " 으로 구성되며 교육은 교실에서 뿐만 아니라 직접 체험하며 효과적으로 학습할 수 있도록 ",
     {
      "blank": ""
     },
-    "으로도 이루어진다."
+    " 으로도 이루어진다."
    ]
   },
   {
@@ -1309,7 +1361,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "초등학교 입학은 만 ",
+    "초등학교 입학은 ",
     {
      "blank": ""
     },
@@ -1336,7 +1388,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국에서도 홈스쿨링을?",
+   "topic": "[한국에서도 홈스쿨링을?]",
    "titleTranslation": "Home schooling in Korea too?"
   },
   {
@@ -1461,16 +1513,22 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "집에서 부모와 함께 공부하는 아이",
+   "image": "figures/10-school-education/homeschool.jpg",
+   "alt": "A young girl counting on her fingers at a table beside a wooden abacus, with a woman leaning over her and counting along"
+  },
+  {
    "type": "paragraph",
    "spans": [
-    "★ 홈스쿨링에 대한 본인의 생각(찬성, 반대, 유의점 등)을 이야기해 봅시다."
+    "★ 홈스쿨링에 대한 본인의 생각(찬성, 반대, 유의점 등)을 이야기 해 봅시다."
    ],
    "translation": "Talk about what you yourself think of home schooling — for, against, what to watch out for, and so on.",
    "role": "prompt",
    "sentences": [
     {
      "spans": [
-      "★ 홈스쿨링에 대한 본인의 생각(찬성, 반대, 유의점 등)을 이야기해 봅시다."
+      "★ 홈스쿨링에 대한 본인의 생각(찬성, 반대, 유의점 등)을 이야기 해 봅시다."
      ],
      "translation": "Talk about what you yourself think of home schooling — for, against, what to watch out for, and so on."
     }
@@ -2281,7 +2339,7 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "가정 통신문 is the letter home from school — a fixture of Korean parenting, and chapter 10's box notes it is issued in several languages for multicultural families."
+    "가정 통신문 is the letter home from school — a fixture of Korean parenting."
    ],
    "surfaces": []
   },
@@ -2400,10 +2458,10 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "자유 학년제": {
-   "headword": "자유 학년제",
-   "hanja": "自由學年制",
-   "meaning": "the free-year system",
+  "자유학기제": {
+   "headword": "자유학기제",
+   "hanja": "自由學期制",
+   "meaning": "the free-semester system",
    "characters": [
     {
      "char": "自",
@@ -2416,13 +2474,23 @@ KIIP.chapter({
      "gloss": "reason, from — as in 이유 “reason”, 자유"
     },
     {
+     "char": "學",
+     "reading": "학",
+     "gloss": "to learn — as in 학교, 학기"
+    },
+    {
+     "char": "期",
+     "reading": "기",
+     "gloss": "period — the same 期 as in 학기, 연기"
+    },
+    {
      "char": "制",
      "reading": "제",
      "gloss": "system — the same 制 as in 제도, 차로제"
     }
    ],
    "notes": [
-    "One of the three middle school years run without mid-term or final examinations, given over to discussion, practical work and career exploration. Introduced to take some weight off the exam ladder."
+    "One semester of the three middle school years run without mid-term or final examinations, given over to discussion, practical work and career exploration. Introduced to take some weight off the exam ladder. The older printing had 자유 학년제, a whole free year; the new one has a single 학기."
    ],
    "surfaces": []
   },
@@ -2581,6 +2649,42 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
+  "고교학점제": {
+   "headword": "고교학점제",
+   "hanja": "高校學點制",
+   "meaning": "the high school credit system",
+   "characters": [
+    {
+     "char": "高",
+     "reading": "고",
+     "gloss": "high — the same 高 as in 고등학교, 고령화"
+    },
+    {
+     "char": "校",
+     "reading": "교",
+     "gloss": "school — the same 校 as in 학교, 교외"
+    },
+    {
+     "char": "學",
+     "reading": "학",
+     "gloss": "to learn — as in 학교, 학기"
+    },
+    {
+     "char": "點",
+     "reading": "점",
+     "gloss": "point, mark — the same 點 as in 초점, 쟁점"
+    },
+    {
+     "char": "制",
+     "reading": "제",
+     "gloss": "system — the same 制 as in 제도, 자유학기제"
+    }
+   ],
+   "notes": [
+    "고교 is the short form of 고등학교, and 학점 a credit, as at university. Pupils choose subjects by their career path, earn credits, and graduate once they have enough. The glossary dates it: partial until 2024, every high school from 2025."
+   ],
+   "surfaces": []
+  },
   "자질": {
    "headword": "자질",
    "hanja": "資質",
@@ -2666,38 +2770,7 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "The live video lesson, against the recorded 콘텐츠 활용형 and the assignment-based 과제 수행형."
-   ],
-   "surfaces": []
-  },
-  "맞춤": {
-   "headword": "맞춤",
-   "hanja": null,
-   "meaning": "tailored, made to fit",
-   "characters": [],
-   "notes": [
-    "Native Korean, from 맞추다 “to fit”. 맞춤형 is the bespoke version of anything — 맞춤 교육, 맞춤형 서비스, and 맞춤옷 for tailored clothes."
-   ],
-   "surfaces": []
-  },
-  "대여": {
-   "headword": "대여",
-   "hanja": "貸與",
-   "meaning": "lending, hire",
-   "characters": [
-    {
-     "char": "貸",
-     "reading": "대",
-     "gloss": "to lend — as in 대출 “a loan”, 임대"
-    },
-    {
-     "char": "與",
-     "reading": "여",
-     "gloss": "to give — the same 與 as in 여건, 기여"
-    }
-   ],
-   "notes": [
-    "Met in chapter 4's 무인 대여 시스템 for public bicycles. Here it is smart devices lent to pupils on low incomes."
+    "실시간 쌍방향 원격 수업 is the live two-way remote lesson: teacher and pupils on a video link at the same time, rather than a recorded lecture."
    ],
    "surfaces": []
   },
@@ -2874,10 +2947,13 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 학사 일정 table on p. 59 groups its rows under 1학기 and 2학기 with a merged cell down the side. That is set here as a 학기 column repeating the value on every row, since a row-spanning cell is not something the table block can express."
+   "why": "The 학사 일정 table on p. 59 groups its rows under its 학기 column, 1 and 2, each a merged cell down the side."
   },
   {
-   "why": "The 알아두면 좋아요 on p. 59 is a pair of questions and answers. Each Q and its answer is set as one paragraph, joined by a dash."
+   "why": "The 알아두면 좋아요 on p. 59 is three questions and answers. Each Q and its answer is set as one paragraph, joined by a dash."
+  },
+  {
+   "why": "The book prints no caption under the two classroom photos on p. 58 or the photo beside the 이야기 나누기 article on p. 61. Those captions are written here: the classrooms from the line above the photos, and a description of the last photo."
   }
  ],
  "slug": "10-school-education"
