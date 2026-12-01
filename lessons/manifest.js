@@ -265,5 +265,11 @@ KIIP.manifest([
   "slug": "44-cultural-heritage",
   "title": "한국의 문화유산",
   "titleEn": "Korea’s cultural heritage"
+ },
+ {
+  "number": 45,
+  "slug": "45-climate-and-terrain",
+  "title": "한국의 기후와 지형",
+  "titleEn": "Korea’s climate and terrain"
  }
 ]);

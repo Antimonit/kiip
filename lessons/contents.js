@@ -512,7 +512,7 @@ KIIP.contents({
       "한국의 기후와 계절은 어떠할까?",
       "한국의 지형은 어떠할까?"
      ],
-     "built": false
+     "built": true
     },
     {
      "number": 46,
