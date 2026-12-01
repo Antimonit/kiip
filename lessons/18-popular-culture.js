@@ -26,7 +26,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "네 컷의 만화 — 친구들이 K-드라마 추천, 영화 개봉, 좋아하는 배우의 굿즈, 프로야구 경기에 대해 이야기하는 장면"
+   "text": "네 컷의 만화 — 친구들이 K-드라마 추천, 영화 개봉, 좋아하는 배우의 굿즈, 프로야구 경기에 대해 이야기하는 장면",
+   "image": "figures/18-popular-culture/warmup.jpg",
+   "alt": "A four-panel comic of school pupils in uniform chatting: one asks a friend to recommend a K-drama to binge over the weekend, two plan to see a newly released film after exams, a boy shows off shoes that are merchandise of his favourite actor, and two talk about their baseball team's win and the highlights on YouTube",
+   "wide": true
   },
   {
    "type": "labels",
@@ -602,7 +605,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "드라마 ‘도깨비’ 포스터"
+   "text": "드라마 ‘도깨비’ 포스터",
+   "image": "figures/18-popular-culture/goblin.jpg",
+   "alt": "The poster for the drama Goblin: five actors in dark and cream clothes posed on and around a sofa against a pale panelled wall, the title 도깨비 written down the right"
   },
   {
    "type": "section",
@@ -832,6 +837,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "PC방의 모습",
+   "image": "figures/18-popular-culture/pc-bang.jpg",
+   "alt": "Young people in hoodies sitting in rows of padded black gaming chairs in front of computer screens in a dim PC room"
+  },
+  {
    "type": "section",
    "kind": "part",
    "text": "02 세계인이 좋아하는 한국 대중문화에는 무엇이 있을까?"
@@ -1029,7 +1040,7 @@ KIIP.chapter({
      "word": "실력",
      "annotation": "실력"
     },
-    "을 꼽을 수 있다. K-POP의 인기는 한국에 대한 ",
+    "을 뽑을 수 있다. K-POP의 인기는 한국에 대한 ",
     {
      "word": "흥미",
      "annotation": "흥미"
@@ -1041,7 +1052,7 @@ KIIP.chapter({
     },
     "으로 이어지면서 한국어와 한국문화를 배우는 외국인이 늘어나고 있다."
    ],
-   "translation": "As Korean singers have gone abroad, the growth of K-POP has become striking. Among the reasons for its popularity one may count the singers' attractive looks and style, lyrics and rhythms exhilarating to sing along to, and outstanding dancing. Its popularity carries over into interest and curiosity about Korea, and the number of foreigners learning Korean and Korean culture is rising.",
+   "translation": "As Korean singers have gone abroad, the growth of K-POP has become striking. Among the reasons for its popularity one may pick out the singers' attractive looks and style, lyrics and rhythms exhilarating to sing along to, and outstanding dancing. Its popularity carries over into interest and curiosity about Korea, and the number of foreigners learning Korean and Korean culture is rising.",
    "sentences": [
     {
      "spans": [
@@ -1096,9 +1107,9 @@ KIIP.chapter({
        "word": "실력",
        "annotation": "실력"
       },
-      "을 꼽을 수 있다. "
+      "을 뽑을 수 있다. "
      ],
-     "translation": "Among the reasons for its popularity one may count the singers' attractive looks and style, lyrics and rhythms exhilarating to sing along to, and outstanding dancing."
+     "translation": "Among the reasons for its popularity one may pick out the singers' attractive looks and style, lyrics and rhythms exhilarating to sing along to, and outstanding dancing."
     },
     {
      "spans": [
@@ -1349,7 +1360,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "2019 빌보드 뮤직 어워드에서 수상한 BTS(방탄소년단) (사진 출처: 〈연합뉴스〉)"
+   "text": "2019 빌보드 뮤직 어워드에서 수상한 BTS(방탄소년단) (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/18-popular-culture/bts.jpg",
+   "alt": "The seven members of BTS in dark suits on a red carpet before a Billboard Music Awards backdrop, holding out their trophies together"
   },
   {
    "type": "section",
@@ -1465,7 +1478,7 @@ KIIP.chapter({
      "word": "수상 소감",
      "annotation": "수상 소감"
     },
-    "은 세계 많은 사람에게 큰 ",
+    "은 세계 많은 사람들에게 큰 ",
     {
      "word": "감동",
      "annotation": "감동"
@@ -1592,7 +1605,7 @@ KIIP.chapter({
        "word": "수상 소감",
        "annotation": "수상 소감"
       },
-      "은 세계 많은 사람에게 큰 ",
+      "은 세계 많은 사람들에게 큰 ",
       {
        "word": "감동",
        "annotation": "감동"
@@ -1602,6 +1615,12 @@ KIIP.chapter({
      "translation": "Bong Joon-ho’s acceptance speech at the American Golden Globes, where the film won Best Foreign Language Film — “once you overcome the one-inch-tall barrier of subtitles, you can see so many more films, and all films are connected” — moved a great many people around the world."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "시상식 무대에 선 영화 ‘기생충’ 팀 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/18-popular-culture/parasite.jpg",
+   "alt": "A dark stage crowded with men in dinner jackets and women in evening dress, one in a long red gown, standing in a curved row at an awards ceremony"
   },
   {
    "type": "section",
@@ -1883,15 +1902,21 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "7번방의 선물(2013)"
+   "text": "7번방의 선물(2013)",
+   "image": "figures/18-popular-culture/miracle.jpg",
+   "alt": "The poster for Miracle in Cell No. 7: grinning men in pink prison uniforms crowded round a small girl, with the title in white"
   },
   {
    "type": "figure",
-   "text": "국제시장(2014)"
+   "text": "국제시장(2014)",
+   "image": "figures/18-popular-culture/ode.jpg",
+   "alt": "The poster for Ode to My Father: a large family posed in front of an old market shop, with the title 국제시장 in white at the foot"
   },
   {
    "type": "figure",
-   "text": "신과 함께(2017)"
+   "text": "신과 함께(2017)",
+   "image": "figures/18-popular-culture/gods.jpg",
+   "alt": "The poster for Along with the Gods: four figures in black and one firefighter standing in a dark, smoky landscape, with the title in white brushstrokes"
   },
   {
    "type": "paragraph",
@@ -3890,10 +3915,13 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The warm-up on p. 96 is a four-panel comic. The speech bubbles are too small to read reliably off the photograph, so the panels are described in one caption and only the four words you wrote beside them — 정주행, 개봉, 굿즈, 프로야구팀 — are set as labels."
+   "why": "The warm-up on p. 96 is a four-panel comic with no caption, shown as one picture. The caption describing the panels is mine, and the four words you wrote beside them — 정주행, 개봉, 굿즈, 프로야구팀 — are set as labels."
   },
   {
-   "why": "The page reads 뛰어난 춤 실력을 뽑을 수 있다 as far as I can make out, which would be a slip for 꼽을; the book writes 꼽을 수 있다 elsewhere, so it is set that way here. Worth checking."
+   "why": "The latest printing reads, clearly, 뛰어난 춤 실력을 뽑을 수 있다, where 꼽을 is the usual word for counting something among reasons. It is set as printed."
+  },
+  {
+   "why": "The photographs of a PC방 on p. 97 and of the 기생충 team on p. 98 carry no caption on the page (the second only its credit), so the captions PC방의 모습 and 시상식 무대에 선 영화 ‘기생충’ 팀 are mine."
   },
   {
    "why": "The 기생충 box says 4개 부분, where 부문 is the word for a category of award. It is set as printed, since it is the book's own slip."

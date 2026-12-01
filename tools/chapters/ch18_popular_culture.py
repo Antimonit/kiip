@@ -17,7 +17,13 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 일상생활에서 나누는 대화의 한 {장면}입니다."),
         FIGURE("네 컷의 만화 — 친구들이 K-드라마 추천, 영화 개봉, 좋아하는 배우의 굿즈, "
-            "프로야구 경기에 대해 이야기하는 장면"),
+            "프로야구 경기에 대해 이야기하는 장면", image="warmup.jpg", wide=True,
+            alt="A four-panel comic of school pupils in uniform chatting: "
+                "one asks a friend to recommend a K-drama to binge over the "
+                "weekend, two plan to see a newly released film after exams, "
+                "a boy shows off shoes that are merchandise of his favourite "
+                "actor, and two talk about their baseball team's win and the "
+                "highlights on YouTube"),
         LABELS("{정주행}", "{개봉}", "{굿즈}", "{프로야구팀}"),
         HEADING(4, "01 자신이 좋아하는 한국의 대중문화는 무엇입니까?"),
         HEADING(4, "02 자신의 고향 나라에서 인기 있는 대중문화는 무엇입니까?"),
@@ -64,7 +70,10 @@ CHAPTER = dict(
           "나라에서 {상영}되고 있다."),
         PARAGRAPH("스포츠에서는 프로 야구와 프로 축구, 프로 농구와 프로 배구가 인기가 높다. 야구와 "
           "축구는 봄부터 가을, 농구와 배구는 가을부터 봄까지 경기가 진행된다."),
-        FIGURE("드라마 ‘도깨비’ 포스터"),
+        FIGURE("드라마 ‘도깨비’ 포스터", image="goblin.jpg",
+               alt="The poster for the drama Goblin: five actors in dark and "
+                   "cream clothes posed on and around a sofa against a pale "
+                   "panelled wall, the title 도깨비 written down the right"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "한국의 ‘방’ 문화를 즐겨보셨나요?", translation=
@@ -91,6 +100,9 @@ CHAPTER = dict(
         PARAGRAPH("최근에는 기술이 발전함에 따라 {실내} 스크린을 {활용}한 야구장이나 {골프연습장}을 "
           "방문하는 사람들도 늘어나고 있다. 그리고 다른 나라에도 이러한 독특한 ‘방’ 문화가 자주 "
           "소개되어 한국을 찾는 외국인에게도 중요한 여행 {코스}가 되고 있다."),
+        FIGURE("PC방의 모습", image="pc-bang.jpg",
+               alt="Young people in hoodies sitting in rows of padded black "
+                   "gaming chairs in front of computer screens in a dim PC room"),
 
         SECTION("part", "02 세계인이 좋아하는 한국 대중문화에는 무엇이 있을까?"),
         HEADING(2, "한류의 시작"),
@@ -109,7 +121,7 @@ CHAPTER = dict(
                   dict(en="a broadcast programme that gives fun and laughter through entertaining content"))),
         PARAGRAPH("한국 가수들이 해외로 {진출}하면서 K-POP(케이팝)의 성장도 눈에 {띈다|띄다}. "
           "K-POP의 인기 {요인}으로는 가수들의 {매력적}인 {외모}와 스타일, 따라 부르기에 신나는 "
-          "{가사}와 {리듬}, {뛰어난|뛰어나다} 춤 {실력}을 꼽을 수 있다. K-POP의 인기는 한국에 "
+          "{가사}와 {리듬}, {뛰어난|뛰어나다} 춤 {실력}을 뽑을 수 있다. K-POP의 인기는 한국에 "
           "대한 {흥미}와 {호기심}으로 이어지면서 한국어와 한국문화를 배우는 외국인이 늘어나고 "
           "있다."),
         PARAGRAPH("한편, 비빔밥, 김치, {떡볶이}, 삼겹살, 불고기 등 여러 종류의 {특색} 있는 한국 음식에 "
@@ -123,7 +135,11 @@ CHAPTER = dict(
           "{영화제}에서 {수상}함으로써 {작품성}도 인정받고 있다. 또한 드라마뿐 아니라 한국의 "
           "{예능 프로그램} 형식이 해외로 수출되었고, {현지} 환경에 맞게 리메이크되어 큰 "
           "{호평}을 받고 있다."),
-        FIGURE("2019 빌보드 뮤직 어워드에서 수상한 BTS(방탄소년단) (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("2019 빌보드 뮤직 어워드에서 수상한 BTS(방탄소년단) (사진 출처: 〈연합뉴스〉)",
+               image="bts.jpg",
+               alt="The seven members of BTS in dark suits on a red carpet "
+                   "before a Billboard Music Awards backdrop, holding out "
+                   "their trophies together"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "제92회 아카데미 영화제 작품상 등 4관왕을 수상한 영화 ‘기생충’", translation=
@@ -147,8 +163,12 @@ CHAPTER = dict(
           "가족의 이야기를 담고 있으며, 작품성과 {대중성}, {예술성}을 골고루 갖추었다는 평가를 "
           "받았다. 한편, 미국 {골든글로브} {시상식}에서 {외국어영화상}을 받은 봉준호 감독의 "
           "“1인치 정도 되는 {자막}의 {장벽}을 넘으면 여러분이 훨씬 더 많은 영화를 볼 수 있으며, "
-          "영화는 모두 {연결}돼 있다”라는 {수상 소감}은 세계 많은 사람에게 큰 {감동}을 전해 "
+          "영화는 모두 {연결}돼 있다”라는 {수상 소감}은 세계 많은 사람들에게 큰 {감동}을 전해 "
           "주었다."),
+        FIGURE("시상식 무대에 선 영화 ‘기생충’ 팀 (사진 출처: 〈연합뉴스〉)", image="parasite.jpg",
+               alt="A dark stage crowded with men in dinner jackets and women "
+                   "in evening dress, one in a long red gown, standing in a "
+                   "curved row at an awards ceremony"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국에는 어떤 대중문화가 있을까?"),
@@ -190,9 +210,18 @@ CHAPTER = dict(
           "‘국제시장’, 부모와 가족을 {소중하게|소중하다} 생각하는 효 문화 및 한국의 {신화} 속 "
           "전통 {신}들의 이야기가 담겨있는 ‘신과 함께–죄와 벌’ 모두 한국인들이 이해하고 "
           "{공감}할 수 있는 {주제}와 가치를 담고 있다."),
-        FIGURE("7번방의 선물(2013)"),
-        FIGURE("국제시장(2014)"),
-        FIGURE("신과 함께(2017)"),
+        FIGURE("7번방의 선물(2013)", image="miracle.jpg",
+               alt="The poster for Miracle in Cell No. 7: grinning men in pink "
+                   "prison uniforms crowded round a small girl, with the title "
+                   "in white"),
+        FIGURE("국제시장(2014)", image="ode.jpg",
+               alt="The poster for Ode to My Father: a large family posed in "
+                   "front of an old market shop, with the title 국제시장 in "
+                   "white at the foot"),
+        FIGURE("신과 함께(2017)", image="gods.jpg",
+               alt="The poster for Along with the Gods: four figures in black "
+                   "and one firefighter standing in a dark, smoky landscape, "
+                   "with the title in white brushstrokes"),
         PARAGRAPH("★ 자신의 고향 나라에서 인기 있었던 영화를 소개해 봅시다.",
           "Introduce a film that was popular in your home country."),
     ],
@@ -259,7 +288,7 @@ CHAPTER = dict(
             paragraphs=[
                 "As Korean singers have gone abroad, the growth of K-POP has "
                 "become striking. Among the reasons for its popularity one "
-                "may count the singers' attractive looks and style, lyrics "
+                "may pick out the singers' attractive looks and style, lyrics "
                 "and rhythms exhilarating to sing along to, and outstanding "
                 "dancing. Its popularity carries over into interest and "
                 "curiosity about Korea, and the number of foreigners learning "
@@ -866,13 +895,16 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The warm-up on p. 96 is a four-panel comic. The speech bubbles are "
-        "too small to read reliably off the photograph, so the panels are "
-        "described in one caption and only the four words you wrote beside "
-        "them — 정주행, 개봉, 굿즈, 프로야구팀 — are set as labels.",
-        "The page reads 뛰어난 춤 실력을 뽑을 수 있다 as far as I can make out, "
-        "which would be a slip for 꼽을; the book writes 꼽을 수 있다 elsewhere, "
-        "so it is set that way here. Worth checking.",
+        "The warm-up on p. 96 is a four-panel comic with no caption, shown as "
+        "one picture. The caption describing the panels is mine, and the four "
+        "words you wrote beside them — 정주행, 개봉, 굿즈, 프로야구팀 — are set "
+        "as labels.",
+        "The latest printing reads, clearly, 뛰어난 춤 실력을 뽑을 수 있다, "
+        "where 꼽을 is the usual word for counting something among reasons. "
+        "It is set as printed.",
+        "The photographs of a PC방 on p. 97 and of the 기생충 team on p. 98 "
+        "carry no caption on the page (the second only its credit), so the "
+        "captions PC방의 모습 and 시상식 무대에 선 영화 ‘기생충’ 팀 are mine.",
         "The 기생충 box says 4개 부분, where 부문 is the word for a category of "
         "award. It is set as printed, since it is the book's own slip.",
     ],
