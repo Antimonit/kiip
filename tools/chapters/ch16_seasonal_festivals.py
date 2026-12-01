@@ -16,6 +16,21 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 세계 여러 나라의 대표적인 {명절} 모습입니다."),
+        FIGURE("한국 추석", image="chuseok.jpg",
+               alt="Hands holding out a white dish of dark half-moon rice "
+                   "cakes laid on pine needles, over the skirt of a blue and "
+                   "violet hanbok"),
+        FIGURE("필리핀 만성절", image="philippines.jpg",
+               alt="Families sitting on the grass among rows of white crosses "
+                   "in a cemetery, many of the graves decorated with small "
+                   "Philippine flags"),
+        FIGURE("미국 추수감사절", image="thanksgiving.jpg",
+               alt="A roast turkey on a laden table with mashed potatoes, "
+                   "sauces, cranberry sauce, juice and pumpkins, among autumn "
+                   "leaves"),
+        FIGURE("중국 중추절", image="mid-autumn.jpg",
+               alt="A large round red lantern standing lit on a red base in "
+                   "the dark"),
         LABELS("{한국 추석}", "{필리핀 만성절}", "{미국 추수감사절}", "{중국 중추절}"),
         HEADING(4, "01 자신의 고향 나라의 대표적인 명절은 무엇입니까?"),
         HEADING(4, "02 한국에서 설날이나 추석을 보내면서 기억에 남는 일은 무엇입니까?"),
@@ -48,7 +63,7 @@ CHAPTER = dict(
           "포함하여 3일을 쉰다. 설날은 한 해를 시작하면서 건강과 {풍요}를 {기원}하는 한국 "
           "최대 명절 중 하나이다."),
         PARAGRAPH("설날에는 조상에게 감사하는 마음을 담아 {차례}를 지낸다. 또한, 조상의 {산소}를 찾아 "
-          "{성묘}를 하거나 {봉안당}, {추모 공원} 등을 방문하기도 한다. 설날 아침에는 부모님이나 "
+          "{성묘}를 하거나 {봉안당}, {추모공원} 등을 방문하기도 한다. 설날 아침에는 부모님이나 "
           "{조부모}님 등 집안의 {윗사람}에게 {세배}를 하며 건강과 장수를 기원한다. 세배를 "
           "받은 윗사람은 자녀나 {손주} 등 {아랫사람}에게 새해에도 잘 지내라고 {덕담}을 하며 "
           "아이들에게는 {세뱃돈}을 준다."),
@@ -56,7 +71,10 @@ CHAPTER = dict(
         PARAGRAPH("요즘은 설 {연휴}를 보내는 모습도 바뀌고 있다. 여전히 설이 되면 멀리 떨어져 있던 "
           "가족이 모여 함께 시간을 보내는 모습이 일반적이지만, 최근에는 연휴를 이용해 "
           "{국내외} 여행을 떠나는 사람도 늘고 있다."),
-        FIGURE("세배하는 모습"),
+        FIGURE("세배하는 모습", image="sebae.jpg",
+               alt="Two children in hanbok bowing deeply on their knees "
+                   "before a grandmother and grandfather in hanbok, who sit "
+                   "smiling on the floor"),
 
         HEADING(2, "설날의 대표적인 음식과 놀이"),
         GLOSSARY(("장수", "건강하게 오래 사는 것", "장수",
@@ -65,7 +83,10 @@ CHAPTER = dict(
           "{썰어|썰다} 끓인 것으로 설날의 대표적인 음식이다. 흰 가래떡은 건강과 {장수}를 "
           "{상징}하며, 떡국 한 그릇을 먹으면 나이도 한 살 더 먹는다는 의미가 담겨 있다. 그리고 "
           "가족과 {친척}들이 함께 모여 {윷놀이} 등과 같은 {전통놀이}를 즐긴다."),
-        FIGURE("설날 아침에 먹는 떡국"),
+        FIGURE("설날 아침에 먹는 떡국", image="tteokguk.jpg",
+               alt="A white bowl of tteokguk, thin oval slices of rice cake "
+                   "in clear broth topped with beef, egg and spring onion, "
+                   "with a wooden spoon and chopsticks beside it"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "설날의 대표적인 전통놀이, 윷놀이", translation=
@@ -82,6 +103,10 @@ CHAPTER = dict(
           "{뒤집어진|뒤집어지다} 개수에 따라 하나부터 네 개까지 도, 개, 걸, 윷이라고 부르며 "
           "모두 뒤집어지지 않았을 때는 모라고 한다. 윷가락이 뒤집어진 개수대로 윷 말을 "
           "움직이며, 윷 말 네 개가 윷판의 정해진 길을 다 돌고 먼저 나오면 이긴다."),
+        FIGURE("윷놀이를 하는 모습", image="yutnori.jpg",
+               alt="Two children in hanbok sitting on the floor beside a yut "
+                   "board, looking up at the four yut sticks they have thrown "
+                   "into the air"),
 
         SECTION("part", "02 추석에는 무엇을 할까?"),
         HEADING(2, "추석, 더도 말고 덜도 말고 한가위만 같아라!"),
@@ -100,8 +125,12 @@ CHAPTER = dict(
         PARAGRAPH("추석 아침에는 {햅쌀}과 {햇과일}, {송편} 등 많은 음식을 준비하여 {정성껏} 차례를 "
           "지내고 성묘를 한다. 일반적으로 추석이 되기 전에 조상의 산소를 미리 찾아 여름 동안 "
           "{무성하게|무성하다} 자란 풀을 깨끗하게 정리하는 {벌초}를 해 놓는다. 최근에는 "
-          "{화장} 장례 비율이 늘어나면서 봉안당이나 추모 공원을 찾는 사람도 많다."),
-        FIGURE("성묘하는 모습"),
+          "{화장} 장례 비율이 늘어나면서 봉안당이나 추모공원을 찾는 사람도 많다."),
+        FIGURE("성묘하는 모습", image="seongmyo.jpg",
+               alt="A drawing of a family in hanbok, a father, a mother and a "
+                   "small boy, standing before a grassy grave mound with a "
+                   "headstone and a stone table set with fruit, under autumn "
+                   "trees"),
 
         HEADING(2, "추석의 대표적인 음식과 놀이"),
         GLOSSARY(("강강술래", "추석날 밤에 여자들이 서로 손을 잡고 둥근 원을 그리면서 뛰는 민속놀이",
@@ -113,7 +142,10 @@ CHAPTER = dict(
           "또한 솔잎에 들어있는 {성분}이 송편이 쉽게 {상하는|상하다} 것을 막아준다."),
         PARAGRAPH("추석에 많이 했던 전통 놀이로는 {씨름}이나 {강강술래}를 꼽을 수 있다. 추석 밤에는 "
           "{보름달}을 보면서 {소원}을 비는 {달맞이}를 하는 사람도 많다."),
-        FIGURE("추석의 대표음식, 송편"),
+        FIGURE("추석의 대표음식, 송편", image="songpyeon.jpg",
+               alt="A cloth-lined basket heaped with songpyeon in white, "
+                   "yellow, purple and dark green, with pine needles among "
+                   "them"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "24절기를 알아볼까요?", translation=
@@ -132,11 +164,14 @@ CHAPTER = dict(
           "날씨에 영향을 크게 받는 {농경}사회에 {유용하게|유용하다} 활용되었다. 24절기는 "
           "지금도 농사를 지을 때 도움을 받으며, 일상생활에서도 먹는 음식이나 풍습이 이어져 오고 "
           "있다."),
-        TABLE(["계절", "절기"],
-              [["봄", "입춘(立春), 우수(雨水), 경칩(驚蟄), 춘분(春分), 청명(淸明), 곡우(穀雨)"],
-               ["여름", "입하(立夏), 소만(小滿), 망종(芒種), 하지(夏至), 소서(小暑), 대서(大暑)"],
-               ["가을", "입추(立秋), 처서(處暑), 백로(白露), 추분(秋分), 한로(寒露), 상강(霜降)"],
-               ["겨울", "입동(立冬), 소설(小雪), 대설(大雪), 동지(冬至), 소한(小寒), 대한(大寒)"]]),
+        TABLE([["봄", "입춘(2월 4일경), 우수(2월 19일경), 경칩(3월 5일경), "
+                "춘분(3월 20일경), 청명(4월 5일경), 곡우(4월 20일경)"],
+               ["여름", "입하(5월 5일경), 소만(5월 21일경), 망종(6월 6일경), "
+                "하지(6월 21일경), 소서(7월 7일경), 대서(7월 22일경)"],
+               ["가을", "입추(8월 7일경), 처서(8월 23일경), 백로(9월 7일경), "
+                "추분(9월 22일경), 한로(10월 8일경), 상강(10월 23일경)"],
+               ["겨울", "입동(11월 7일경), 소설(11월 22일경), 대설(12월 7일경), "
+                "동지(12월 22일경), 소한(1월 5일경), 대한(1월 20일경)"]]),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 설날에는 무엇을 할까?"),
@@ -152,7 +187,7 @@ CHAPTER = dict(
         BULLET("추석 밤에는 보름달을 보면서 소원을 비는 (        )를 하는 사람도 많다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "새해 첫날, 세계 여러 나라에서는 어떤 음식을 먹을까?", translation=
+        HEADING(3, "[새해 첫날, 세계 여러 나라에서는 어떤 음식을 먹을까?]", translation=
           "On New Year’s Day, what do people eat around the world?" "\n\n"
           "Korea eats 떡국 at 설날, wishing for health and long life. "
           "Similarly, countries around the world begin the new year eating "
@@ -166,6 +201,13 @@ CHAPTER = dict(
                 "찹쌀떡 안에 돼지고기와 녹두를 넣고 쪄서 만든 음식이며, 한 해의 안녕과 복을 기원함",
                 "검은콩, 쌀, 돼지고기에 채소를 끓여 만든 음식이며, 부와 행운의 의미가 담겨있음",
                 "신년 종소리에 맞춰 포도 12알을 먹으며, 1년 12달을 무사히 보내기를 기원함"]]),
+        FIGURE("중국: 자오쯔 · 베트남: 바인쯩 · 미국: 호핑존 · 스페인: 포도",
+               image="new-year-dishes.jpg", wide=True,
+               alt="Four photographs: a black plate of steamed jiaozi "
+                   "dumplings beside a dish of dipping sauce, square banh "
+                   "chung cakes wrapped in leaves and tied with string, a "
+                   "plate of beans and meat over rice, and a glass "
+                   "of green grapes in front of a clock face at midnight"),
         PARAGRAPH("★ 자신의 고향 나라에서 새해 첫날에 특별히 먹는 음식을 소개해 봅시다.",
           "Introduce the food eaten especially on New Year’s Day in your "
           "home country."),
@@ -347,7 +389,7 @@ CHAPTER = dict(
             hanja="奉安堂", meaning="a charnel house, a columbarium",
             notes=["Where ashes are kept after cremation. Also 납골당."],
         ),
-        "추모 공원": dict(
+        "추모공원": dict(
             hanja="追慕公園", meaning="a memorial park",
             notes=["The other place cremated remains are laid, an alternative "
                    "to the 봉안당."],
@@ -653,10 +695,18 @@ CHAPTER = dict(
 
     extraNotes=[
         "The 24절기 box on p. 90 is a table of four seasons against six terms "
-        "each; the terms are set as one cell a season rather than one cell a "
-        "term, which is how the page prints them.",
-        "The four new-year dishes on p. 91 each have a photograph under the "
-        "description. The photographs are not reproduced.",
+        "each, with no header row; the terms are set as one cell a season "
+        "rather than one cell a term, which is how the page prints them. The "
+        "latest printing gives each term its approximate date rather than its "
+        "hanja.",
+        "The four 생각해 봅시다 photos on p. 88 each carry their own printed "
+        "caption, so each is a figure of its own. The labels under them repeat "
+        "those captions, to carry the word notes.",
+        "The four new-year dishes on p. 91 each have a photograph in the row "
+        "under the descriptions, with no caption of its own. They are given "
+        "as one picture, captioned with the four column heads.",
+        "The 윷놀이 photo in the 알아두면 좋아요 box on p. 89 has no caption in "
+        "the book; 윷놀이를 하는 모습 is written here.",
         "The page prints ‘경칩,’ with the comma inside the closing quotation "
         "mark, which is the book's own slip. It is set as printed.",
     ],

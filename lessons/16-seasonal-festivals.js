@@ -25,6 +25,30 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국 추석",
+   "image": "figures/16-seasonal-festivals/chuseok.jpg",
+   "alt": "Hands holding out a white dish of dark half-moon rice cakes laid on pine needles, over the skirt of a blue and violet hanbok"
+  },
+  {
+   "type": "figure",
+   "text": "필리핀 만성절",
+   "image": "figures/16-seasonal-festivals/philippines.jpg",
+   "alt": "Families sitting on the grass among rows of white crosses in a cemetery, many of the graves decorated with small Philippine flags"
+  },
+  {
+   "type": "figure",
+   "text": "미국 추수감사절",
+   "image": "figures/16-seasonal-festivals/thanksgiving.jpg",
+   "alt": "A roast turkey on a laden table with mashed potatoes, sauces, cranberry sauce, juice and pumpkins, among autumn leaves"
+  },
+  {
+   "type": "figure",
+   "text": "중국 중추절",
+   "image": "figures/16-seasonal-festivals/mid-autumn.jpg",
+   "alt": "A large round red lantern standing lit on a red base in the dark"
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -299,8 +323,8 @@ KIIP.chapter({
     },
     ", ",
     {
-     "word": "추모 공원",
-     "annotation": "추모 공원"
+     "word": "추모공원",
+     "annotation": "추모공원"
     },
     " 등을 방문하기도 한다. 설날 아침에는 부모님이나 ",
     {
@@ -371,8 +395,8 @@ KIIP.chapter({
       },
       ", ",
       {
-       "word": "추모 공원",
-       "annotation": "추모 공원"
+       "word": "추모공원",
+       "annotation": "추모공원"
       },
       " 등을 방문하기도 한다. "
      ],
@@ -495,7 +519,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "세배하는 모습"
+   "text": "세배하는 모습",
+   "image": "figures/16-seasonal-festivals/sebae.jpg",
+   "alt": "Two children in hanbok bowing deeply on their knees before a grandmother and grandfather in hanbok, who sit smiling on the floor"
   },
   {
    "type": "heading",
@@ -631,7 +657,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "설날 아침에 먹는 떡국"
+   "text": "설날 아침에 먹는 떡국",
+   "image": "figures/16-seasonal-festivals/tteokguk.jpg",
+   "alt": "A white bowl of tteokguk, thin oval slices of rice cake in clear broth topped with beef, egg and spring onion, with a wooden spoon and chopsticks beside it"
   },
   {
    "type": "section",
@@ -719,6 +747,12 @@ KIIP.chapter({
      "translation": "A piece is moved by the number of sticks that landed face up, and whoever gets all four of their pieces round the set path of the board and out first wins."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "윷놀이를 하는 모습",
+   "image": "figures/16-seasonal-festivals/yutnori.jpg",
+   "alt": "Two children in hanbok sitting on the floor beside a yut board, looking up at the four yut sticks they have thrown into the air"
   },
   {
    "type": "section",
@@ -915,7 +949,7 @@ KIIP.chapter({
      "word": "화장",
      "annotation": "화장"
     },
-    " 장례 비율이 늘어나면서 봉안당이나 추모 공원을 찾는 사람도 많다."
+    " 장례 비율이 늘어나면서 봉안당이나 추모공원을 찾는 사람도 많다."
    ],
    "translation": "On the morning of 추석 a good deal of food is prepared — the new season's rice and fruit, 송편 and more — for the 차례 rite, done with care, and for tending the graves. Generally the ancestral graves are visited beforehand and the grass that has grown thick over the summer is cut back, which is called 벌초. Lately, as cremation has become the commoner funeral, many go to a charnel house or a memorial park instead.",
    "sentences": [
@@ -968,7 +1002,7 @@ KIIP.chapter({
        "word": "화장",
        "annotation": "화장"
       },
-      " 장례 비율이 늘어나면서 봉안당이나 추모 공원을 찾는 사람도 많다."
+      " 장례 비율이 늘어나면서 봉안당이나 추모공원을 찾는 사람도 많다."
      ],
      "translation": "Lately, as cremation has become the commoner funeral, many go to a charnel house or a memorial park instead."
     }
@@ -976,7 +1010,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "성묘하는 모습"
+   "text": "성묘하는 모습",
+   "image": "figures/16-seasonal-festivals/seongmyo.jpg",
+   "alt": "A drawing of a family in hanbok, a father, a mother and a small boy, standing before a grassy grave mound with a headstone and a stone table set with fruit, under autumn trees"
   },
   {
    "type": "heading",
@@ -1213,7 +1249,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "추석의 대표음식, 송편"
+   "text": "추석의 대표음식, 송편",
+   "image": "figures/16-seasonal-festivals/songpyeon.jpg",
+   "alt": "A cloth-lined basket heaped with songpyeon in white, yellow, purple and dark green, with pine needles among them"
   },
   {
    "type": "section",
@@ -1341,26 +1379,22 @@ KIIP.chapter({
   },
   {
    "type": "table",
-   "header": [
-    "계절",
-    "절기"
-   ],
    "rows": [
     [
      "봄",
-     "입춘(立春), 우수(雨水), 경칩(驚蟄), 춘분(春分), 청명(淸明), 곡우(穀雨)"
+     "입춘(2월 4일경), 우수(2월 19일경), 경칩(3월 5일경), 춘분(3월 20일경), 청명(4월 5일경), 곡우(4월 20일경)"
     ],
     [
      "여름",
-     "입하(立夏), 소만(小滿), 망종(芒種), 하지(夏至), 소서(小暑), 대서(大暑)"
+     "입하(5월 5일경), 소만(5월 21일경), 망종(6월 6일경), 하지(6월 21일경), 소서(7월 7일경), 대서(7월 22일경)"
     ],
     [
      "가을",
-     "입추(立秋), 처서(處暑), 백로(白露), 추분(秋分), 한로(寒露), 상강(霜降)"
+     "입추(8월 7일경), 처서(8월 23일경), 백로(9월 7일경), 추분(9월 22일경), 한로(10월 8일경), 상강(10월 23일경)"
     ],
     [
      "겨울",
-     "입동(立冬), 소설(小雪), 대설(大雪), 동지(冬至), 소한(小寒), 대한(大寒)"
+     "입동(11월 7일경), 소설(11월 22일경), 대설(12월 7일경), 동지(12월 22일경), 소한(1월 5일경), 대한(1월 20일경)"
     ]
    ]
   },
@@ -1442,7 +1476,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "새해 첫날, 세계 여러 나라에서는 어떤 음식을 먹을까?",
+   "topic": "[새해 첫날, 세계 여러 나라에서는 어떤 음식을 먹을까?]",
    "titleTranslation": "On New Year’s Day, what do people eat around the world?"
   },
   {
@@ -1498,6 +1532,13 @@ KIIP.chapter({
      "신년 종소리에 맞춰 포도 12알을 먹으며, 1년 12달을 무사히 보내기를 기원함"
     ]
    ]
+  },
+  {
+   "type": "figure",
+   "text": "중국: 자오쯔 · 베트남: 바인쯩 · 미국: 호핑존 · 스페인: 포도",
+   "image": "figures/16-seasonal-festivals/new-year-dishes.jpg",
+   "alt": "Four photographs: a black plate of steamed jiaozi dumplings beside a dish of dipping sauce, square banh chung cakes wrapped in leaves and tied with string, a plate of beans and meat over rice, and a glass of green grapes in front of a clock face at midnight",
+   "wide": true
   },
   {
    "type": "paragraph",
@@ -1794,8 +1835,8 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "추모 공원": {
-   "headword": "추모 공원",
+  "추모공원": {
+   "headword": "추모공원",
    "hanja": "追慕公園",
    "meaning": "a memorial park",
    "characters": [],
@@ -2688,10 +2729,16 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 24절기 box on p. 90 is a table of four seasons against six terms each; the terms are set as one cell a season rather than one cell a term, which is how the page prints them."
+   "why": "The 24절기 box on p. 90 is a table of four seasons against six terms each, with no header row; the terms are set as one cell a season rather than one cell a term, which is how the page prints them. The latest printing gives each term its approximate date rather than its hanja."
   },
   {
-   "why": "The four new-year dishes on p. 91 each have a photograph under the description. The photographs are not reproduced."
+   "why": "The four 생각해 봅시다 photos on p. 88 each carry their own printed caption, so each is a figure of its own. The labels under them repeat those captions, to carry the word notes."
+  },
+  {
+   "why": "The four new-year dishes on p. 91 each have a photograph in the row under the descriptions, with no caption of its own. They are given as one picture, captioned with the four column heads."
+  },
+  {
+   "why": "The 윷놀이 photo in the 알아두면 좋아요 box on p. 89 has no caption in the book; 윷놀이를 하는 모습 is written here."
   },
   {
    "why": "The page prints ‘경칩,’ with the comma inside the closing quotation mark, which is the book's own slip. It is set as printed."
