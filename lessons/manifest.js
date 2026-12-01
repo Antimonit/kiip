@@ -295,5 +295,11 @@ KIIP.manifest([
   "slug": "49-gyeongsang",
   "title": "경상 지역",
   "titleEn": "The 경상 region"
+ },
+ {
+  "number": 50,
+  "slug": "50-gangwon-and-jeju",
+  "title": "강원, 제주 지역",
+  "titleEn": "The 강원 and 제주 regions"
  }
 ]);

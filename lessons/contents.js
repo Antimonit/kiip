@@ -562,7 +562,7 @@ KIIP.contents({
       "강원 지역의 모습은 어떠할까?",
       "제주 지역의 모습은 어떠할까?"
      ],
-     "built": false
+     "built": true
     }
    ]
   }
