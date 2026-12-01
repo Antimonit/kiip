@@ -20,6 +20,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "다양한 교육 프로그램",
+   "image": "figures/12-lifelong-learning/programmes.jpg",
+   "alt": "Four photographs: older people working at computers in a library, young people in aprons cooking together in a teaching kitchen, two women at a table working on a craft with a small glass dish, and a barista pulling an espresso at a coffee machine",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -249,15 +256,15 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "한국 성인의 평생 학습 참여율은 43.4%(교육부 2019)로 성인 10명 중 4.3명의 성인이 평생 학습에 참여하고 있는 것으로 나타났다. 직장인, 주부, 노년층, 외국인 주민, 장애인, 북한 이탈 주민 등 대상에 따라 적절한 평생 교육 프로그램이 운영되고 있다."
+    "한국 성인의 평생 학습 참여율은 2022년 28.5%, 2023년 32.3%(한국교육개발원, 2024)로 성인 10명 중 4.3명의 성인이 평생학습에 참여하고 있는 것으로 나타났다. 직장인, 주부, 노년층, 외국인 주민, 장애인, 북한 이탈 주민 등 대상에 따라 적절한 평생 교육 프로그램이 운영되고 있다."
    ],
-   "translation": "The rate at which Korean adults take part in lifelong learning stands at 43.4% (Ministry of Education, 2019) — 4.3 adults in every ten. Programmes are run to suit different groups: people in work, homemakers, the elderly, foreign residents, disabled people, North Korean defectors and others.",
+   "translation": "The rate at which Korean adults take part in lifelong learning was 28.5% in 2022 and 32.3% in 2023 (Korean Educational Development Institute, 2024), which shows 4.3 adults in every ten taking part in lifelong learning. Programmes are run to suit different groups: people in work, homemakers, the elderly, foreign residents, disabled people, North Korean defectors and others.",
    "sentences": [
     {
      "spans": [
-      "한국 성인의 평생 학습 참여율은 43.4%(교육부 2019)로 성인 10명 중 4.3명의 성인이 평생 학습에 참여하고 있는 것으로 나타났다. "
+      "한국 성인의 평생 학습 참여율은 2022년 28.5%, 2023년 32.3%(한국교육개발원, 2024)로 성인 10명 중 4.3명의 성인이 평생학습에 참여하고 있는 것으로 나타났다. "
      ],
-     "translation": "The rate at which Korean adults take part in lifelong learning stands at 43.4% (Ministry of Education, 2019) — 4.3 adults in every ten."
+     "translation": "The rate at which Korean adults take part in lifelong learning was 28.5% in 2022 and 32.3% in 2023 (Korean Educational Development Institute, 2024), which shows 4.3 adults in every ten taking part in lifelong learning."
     },
     {
      "spans": [
@@ -456,12 +463,12 @@ KIIP.chapter({
    "type": "glossary",
    "entries": [
     {
-     "term": "사회통합정보망",
+     "term": "사회통합정보망(soci-net)",
      "definition": [
-      "사회통합프로그램, 국제결혼 안내 프로그램, 결혼 이민자 조기 적응 프로그램 등에 대하여 자세하게 안내하고 있으며, 누리집을 통해 원하는 교육과정에 직접 참여 신청을 할 수 있다. 누리집 접속(www.socinet.go.kr) → 회원가입 → 프로그램 참여 신청, 각종 평가 신청"
+      "사회통합프로그램, 국제결혼 안내 프로그램, 결혼 이민자 조기 적응 프로그램 등에 대하여 자세하게 안내하고 있으며, 누리집을 통해 원하는 교육과정에 직접 참여 신청을 할 수 있다. 사회통합정보망(www.socinet.go.kr) 접속 → 회원가입 → 과정 신청/평가 신청은 별도 누리집(www.kiiptest.org)"
      ],
-     "annotation": "사회통합정보망",
-     "translation": "It gives detailed guidance on the Social Integration Programme, the International Marriage Guidance Programme, the Early Adaptation Programme for marriage migrants and others, and one can apply through the website to take part in the course one wants. Go to the website (www.socinet.go.kr) → sign up → apply to take part in a programme or to sit an evaluation"
+     "annotation": null,
+     "translation": "It gives detailed guidance on the Social Integration Programme, the International Marriage Guidance Programme, the Early Adaptation Programme for marriage migrants and others, and one can apply through the website to take part in the course one wants. Go to the Social Integration Information Network (www.socinet.go.kr) → sign up → apply for a course; evaluations are applied for on a separate website (www.kiiptest.org)"
     }
    ]
   },
@@ -548,7 +555,7 @@ KIIP.chapter({
      "word": "이수",
      "annotation": "이수"
     },
-    "한 이민자에게 체류허가나 국적 취득 시 혜택을 주는 제도이다."
+    "한 이민자에게 체류 허가나 국적 취득 시 혜택을 주는 제도이다."
    ],
    "translation": "The KIIP is a scheme under which a migrant who completes a course recognised by the Minister of Justice — Korean language, and Korean culture and society — is given advantages when applying for permission to stay or for citizenship, the aim being to help migrants living in Korea adapt as active members of society and stand on their own feet.",
    "sentences": [
@@ -569,7 +576,7 @@ KIIP.chapter({
        "word": "이수",
        "annotation": "이수"
       },
-      "한 이민자에게 체류허가나 국적 취득 시 혜택을 주는 제도이다."
+      "한 이민자에게 체류 허가나 국적 취득 시 혜택을 주는 제도이다."
      ],
      "translation": "The KIIP is a scheme under which a migrant who completes a course recognised by the Minister of Justice — Korean language, and Korean culture and society — is given advantages when applying for permission to stay or for citizenship, the aim being to help migrants living in Korea adapt as active members of society and stand on their own feet."
     }
@@ -740,7 +747,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "이주민을 위한 원목 공예수업"
+   "text": "이주민을 위한 원목 공예수업",
+   "image": "figures/12-lifelong-learning/woodcraft.jpg",
+   "alt": "A group of migrant women and one man in aprons in a woodwork room, smiling and holding up the small wooden boards they have made, under a banner reading 우리들 드림 스토리"
   },
   {
    "type": "section",
@@ -756,7 +765,7 @@ KIIP.chapter({
      "word": "학점 은행제",
      "annotation": "학점 은행제"
     },
-    "는 학교 밖에서 이루어지는 다양한 형태의 학습 및 자격을 학점으로 인정받고, 학점이 누적되어 일정 기준을 충족하면 학위 취득이 가능한 제도이다. 학사 학위는 전공 및 교양학점을 포함하여 140학점 이상, 전문 학사는 전공 및 교양 학점을 포함하여 80학점 이상(3년제는 120학점 이상)의 학점을 인정받고 법적 요건을 충족할 경우 학위를 취득할 수 있다. (학점은행제 : http://www.cb.or.kr)"
+    "는 학교 밖에서 이루어지는 다양한 형태의 학습 및 자격을 학점으로 인정받고, 학점이 누적되어 일정 기준을 충족하면 학위 취득이 가능한 제도이다. 학사 학위는 전공 및 교양 학점을 포함하여 140학점 이상, 전문 학사는 전공 및 교양 학점을 포함하여 80학점 이상(3년제는 120학점 이상)의 학점을 인정받고 법적 요건을 충족할 경우 학위를 취득할 수 있다. (학점은행제 : http://www.cb.or.kr)"
    ],
    "translation": "The credit bank is a scheme under which learning and qualifications of various kinds gained outside school are recognised as credits, and once the credits accumulate and meet a set standard a degree can be awarded. A bachelor’s degree can be obtained with 140 credits or more, including major and general-education credits, and an associate degree with 80 or more (120 or more on a three-year course), where the legal requirements are also met. Credit bank: http://www.cb.or.kr",
    "sentences": [
@@ -772,7 +781,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "학사 학위는 전공 및 교양학점을 포함하여 140학점 이상, 전문 학사는 전공 및 교양 학점을 포함하여 80학점 이상(3년제는 120학점 이상)의 학점을 인정받고 법적 요건을 충족할 경우 학위를 취득할 수 있다. "
+      "학사 학위는 전공 및 교양 학점을 포함하여 140학점 이상, 전문 학사는 전공 및 교양 학점을 포함하여 80학점 이상(3년제는 120학점 이상)의 학점을 인정받고 법적 요건을 충족할 경우 학위를 취득할 수 있다. "
      ],
      "translation": "A bachelor’s degree can be obtained with 140 credits or more, including major and general-education credits, and an associate degree with 80 or more (120 or more on a three-year course), where the legal requirements are also met."
     },
@@ -860,7 +869,7 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    " 제도, 평생 교육 종합 정보 시스템인 ",
+    "제도, 평생 교육 종합 정보 시스템인 ",
     {
      "blank": ""
     },
@@ -909,7 +918,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "대학의 우수한 강좌를 집에서 들어보자",
+   "topic": "[대학의 우수한 강좌를 집에서 들어보자]",
    "titleTranslation": "Take a university’s best courses at home"
   },
   {
@@ -975,35 +984,39 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "한국형 무크(K-MOOC)도 2015년 10월 처음 시작한 이후 만 3년 정도가 지난 2018년 12월 기준으로 ",
-    {
-     "word": "누리집",
-     "annotation": "누리집"
-    },
-    " 방문 약 790만 건, 수강 신청 약 77만 건, 회원 가입자 수는 약 35만 명으로, 개인 학습자들의 관심이 꾸준히 증가하고 있다."
+    "한국형 무크(K-MOOC)도 대학 수준의 강의를 온라인으로 무료 제공해 국민의 지식 공유에 기여한다는 목적에서 교육부와 국가평생교육진흥원이 2015년에 서비스를 시작했다. 지속적인 규모 확대로 169개 이상의 대학(단체)들이 참여하여 1800여 개 이상의 강좌를 제공하고 있다. 그동안 이용자 수도 꾸준히 늘어 2023년 1월 기준 케이무크 회원 가입자 수는 116만 명, 수강 신청자 수는 281만 명을 돌파했다."
    ],
-   "translation": "The Korean MOOC (K-MOOC) too, some three full years after it first opened in October 2015, had as of December 2018 about 7.9 million site visits, some 770,000 course registrations and around 350,000 members, so the interest of individual learners is growing steadily.",
+   "translation": "The Korean MOOC (K-MOOC) too was launched as a service in 2015 by the Ministry of Education and the National Institute for Lifelong Education, with the aim of contributing to the sharing of knowledge among the public by offering university-level lectures online free of charge. Through continual expansion, more than 169 universities and organisations now take part, offering some 1,800 courses or more. The number of users has also grown steadily, and as of January 2023 K-MOOC members had passed 1.16 million and course applicants 2.81 million.",
    "sentences": [
     {
      "spans": [
-      "한국형 무크(K-MOOC)도 2015년 10월 처음 시작한 이후 만 3년 정도가 지난 2018년 12월 기준으로 ",
-      {
-       "word": "누리집",
-       "annotation": "누리집"
-      },
-      " 방문 약 790만 건, 수강 신청 약 77만 건, 회원 가입자 수는 약 35만 명으로, 개인 학습자들의 관심이 꾸준히 증가하고 있다."
+      "한국형 무크(K-MOOC)도 대학 수준의 강의를 온라인으로 무료 제공해 국민의 지식 공유에 기여한다는 목적에서 교육부와 국가평생교육진흥원이 2015년에 서비스를 시작했다. "
      ],
-     "translation": "The Korean MOOC (K-MOOC) too, some three full years after it first opened in October 2015, had as of December 2018 about 7.9 million site visits, some 770,000 course registrations and around 350,000 members, so the interest of individual learners is growing steadily."
+     "translation": "The Korean MOOC (K-MOOC) too was launched as a service in 2015 by the Ministry of Education and the National Institute for Lifelong Education, with the aim of contributing to the sharing of knowledge among the public by offering university-level lectures online free of charge."
+    },
+    {
+     "spans": [
+      "지속적인 규모 확대로 169개 이상의 대학(단체)들이 참여하여 1800여 개 이상의 강좌를 제공하고 있다. "
+     ],
+     "translation": "Through continual expansion, more than 169 universities and organisations now take part, offering some 1,800 courses or more."
+    },
+    {
+     "spans": [
+      "그동안 이용자 수도 꾸준히 늘어 2023년 1월 기준 케이무크 회원 가입자 수는 116만 명, 수강 신청자 수는 281만 명을 돌파했다."
+     ],
+     "translation": "The number of users has also grown steadily, and as of January 2023 K-MOOC members had passed 1.16 million and course applicants 2.81 million."
     }
    ]
   },
   {
    "type": "figure",
-   "text": "K-MOOC — 한국형 온라인 공개 강좌"
+   "text": "K-MOOC",
+   "image": "figures/12-lifelong-learning/kmooc.jpg",
+   "alt": "The K-MOOC logo: a blue letter K beside the word K-MOOC, with 한국형 온라인 공개 강좌 in small letters beneath"
   },
   {
    "type": "source",
-   "text": "[출처] http://www.kmooc.kr"
+   "text": "[출처] 대한민국 정책브리핑(www.korea.kr) 2023.01.31. 기사"
   },
   {
    "type": "paragraph",
@@ -1249,16 +1262,6 @@ KIIP.chapter({
    "characters": [],
    "notes": [
     "From the English. The state pays part of a course fee directly rather than reimbursing the learner."
-   ],
-   "surfaces": []
-  },
-  "누리집": {
-   "headword": "누리집",
-   "hanja": null,
-   "meaning": "a website",
-   "characters": [],
-   "notes": [
-    "A pure-Korean coinage for 웹사이트, from 누리 “the world”. Government bodies use it in preference to the loanword."
    ],
    "surfaces": []
   },
@@ -1627,17 +1630,18 @@ KIIP.chapter({
    ],
    "notes": [],
    "surfaces": []
-  },
-  "사회통합정보망": {
-   "headword": "사회통합정보망",
-   "hanja": null,
-   "meaning": null,
-   "characters": [],
-   "notes": [],
-   "surfaces": [],
-   "handwritten": "(soci-net)"
   }
  },
- "notes": [],
+ "notes": [
+  {
+   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 66, and in the latest printing no labels either. The caption 다양한 교육 프로그램 is written here from the line above the photos, and the four labels are kept as the chapter had them."
+  },
+  {
+   "why": "The 평생 교육 6대 영역 table on p. 67 is set as a table, so its caption stands without a picture."
+  },
+  {
+   "why": "The p. 67 paragraph gives the participation rate as 28.5% (2022) and 32.3% (2023) but still says 4.3 adults in ten, the figure that went with the earlier printing's 43.4%. It is set as printed."
+  }
+ ],
  "slug": "12-lifelong-learning"
 });

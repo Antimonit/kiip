@@ -17,6 +17,12 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("우리 주변에는 다양한 교육 프로그램을 제공하는 기관이 있습니다."),
+        FIGURE("다양한 교육 프로그램", image="programmes.jpg", wide=True,
+               alt="Four photographs: older people working at computers in a "
+                   "library, young people in aprons cooking together in a "
+                   "teaching kitchen, two women at a table working on a craft "
+                   "with a small glass dish, and a barista pulling an espresso "
+                   "at a coffee machine"),
         LABELS("{도서관}", "요리 교실", "공예 교실", "{바리스타}"),
         HEADING(4, "01 사진에 제시된 프로그램과 관련된 경험이 있습니까? 혹은 주변에서 배우는 사람을 본 적이 있습니까?"),
         HEADING(4, "02 앞으로 한국에서 배워 보고 싶은 분야와 그 이유는 무엇입니까?"),
@@ -47,8 +53,8 @@ CHAPTER = dict(
           "산업혁명과 같은 급속한 사회 변화에 대응하고 늘어나는 기대 수명에 맞추어 자아실현을 하기 위해서는 새로운 "
           "지식이나 기술을 배울 필요가 있기 때문이다. 이처럼 나이나 상황에 관계없이 본인이 관심을 가지거나 필요로 "
           "하는 분야에 대해 계속 공부하는 것을 평생 교육이라고 한다."),
-        PARAGRAPH("한국 성인의 평생 학습 참여율은 43.4%(교육부 2019)로 성인 10명 중 4.3명의 성인이 평생 "
-          "학습에 참여하고 있는 것으로 나타났다. 직장인, 주부, 노년층, 외국인 주민, 장애인, 북한 이탈 주민 "
+        PARAGRAPH("한국 성인의 평생 학습 참여율은 2022년 28.5%, 2023년 32.3%(한국교육개발원, 2024)로 성인 "
+          "10명 중 4.3명의 성인이 평생학습에 참여하고 있는 것으로 나타났다. 직장인, 주부, 노년층, 외국인 주민, 장애인, 북한 이탈 주민 "
           "등 대상에 따라 적절한 평생 교육 프로그램이 운영되고 있다."),
         HEADING(2, "평생 교육 기관과 지원 제도"),
         GLOSSARY(("평생 학습 계좌제 누리집", "http://www.all.go.kr"),
@@ -87,18 +93,18 @@ CHAPTER = dict(
           "온라인을 통한 학습이 가능하도록 양질의 온라인 교육 콘텐츠를 제공한다."),
         SECTION("part", "02 이주민을 위한 교육에는 무엇이 있을까?"),
         HEADING(2, "이주민 적응과 정착을 지원하는 교육"),
-        GLOSSARY(("사회통합정보망",
+        GLOSSARY(("사회통합정보망(soci-net)",
               "사회통합프로그램, 국제결혼 안내 프로그램, 결혼 이민자 조기 적응 프로그램 등에 대하여 자세하게 안내하고 "
-              "있으며, 누리집을 통해 원하는 교육과정에 직접 참여 신청을 할 수 있다. 누리집 "
-              "접속(www.socinet.go.kr) → 회원가입 → 프로그램 참여 신청, 각종 평가 신청", None,
-              "(soci-net)",
-                  dict(en="It gives detailed guidance on the Social Integration Programme, the International Marriage Guidance Programme, the Early Adaptation Programme for marriage migrants and others, and one can apply through the website to take part in the course one wants. Go to the website (www.socinet.go.kr) → sign up → apply to take part in a programme or to sit an evaluation"))),
+              "있으며, 누리집을 통해 원하는 교육과정에 직접 참여 신청을 할 수 있다. "
+              "사회통합정보망(www.socinet.go.kr) 접속 → 회원가입 → 과정 신청/평가 신청은 별도 "
+              "누리집(www.kiiptest.org)",
+                  dict(en="It gives detailed guidance on the Social Integration Programme, the International Marriage Guidance Programme, the Early Adaptation Programme for marriage migrants and others, and one can apply through the website to take part in the course one wants. Go to the Social Integration Information Network (www.socinet.go.kr) → sign up → apply for a course; evaluations are applied for on a separate website (www.kiiptest.org)"))),
         PARAGRAPH("이주민의 한국 사회 적응을 돕기 위한 교육 서비스도 확대되고 있다. 대표적으로는 이민자 조기 적응 "
           "프로그램과 사회통합프로그램(KIIP)이 있다. 이민자 조기 적응 프로그램은 국제 결혼을 통해 처음 "
           "입국하는 새내기 결혼 이민자를 대상으로 기초 생활 정보, 상호 문화 이해(부부 교육), 체류 절차 등 "
           "한국 생활에 필요한 각종 정보를 제공한다."),
         PARAGRAPH("사회통합프로그램은 국내 이민자가 한국 사회의 능동적인 구성원으로 적응하고 자립할 수 있도록 지원하기 위하여 "
-          "법무부 장관이 인정하는 교육 과정(한국어와 한국 문화 및 한국 사회 이해)을 이수한 이민자에게 체류허가나 "
+          "법무부 장관이 인정하는 교육 과정(한국어와 한국 문화 및 한국 사회 이해)을 이수한 이민자에게 체류 허가나 "
           "국적 취득 시 혜택을 주는 제도이다."),
         PARAGRAPH("또한, 중도 입국 청소년과 외국인 학생을 위한 교육 지원으로 다문화 학생 언어 발달 지원 및 다문화 가정 "
           "방문 교육, 다문화 학생의 정체성 회복 및 사회성 함양 지원, 직업 훈련을 통한 이주 배경 청소년의 자립 "
@@ -116,7 +122,11 @@ CHAPTER = dict(
         PARAGRAPH("이외에도 한국산업인력공단 외국인고용지원센터에서는 체류 기간이 끝나도 한국에 안정적으로 재정착할 수 있도록 "
           "입국 후 3년 이상 된 외국인근로자를 대상으로 자동차 정비, 중장비 운전, 용접, 전기·전자, 한식 조리, "
           "제과제빵 등의 직업 훈련 프로그램을 지원하고 있다."),
-        FIGURE("이주민을 위한 원목 공예수업"),
+        FIGURE("이주민을 위한 원목 공예수업", image="woodcraft.jpg",
+               alt="A group of migrant women and one man in aprons in a "
+                   "woodwork room, smiling and holding up the small wooden "
+                   "boards they have made, under a banner reading 우리들 드림 "
+                   "스토리"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "학점 은행제와 독학 학위제", translation=
           "The credit bank and the self-study degree" "\n\n"
@@ -134,7 +144,7 @@ CHAPTER = dict(
           "psychology and business administration. Self-study degree: "
           "https://bdes.nile.or.kr"),
         PARAGRAPH("학점 은행제는 학교 밖에서 이루어지는 다양한 형태의 학습 및 자격을 학점으로 인정받고, 학점이 누적되어 "
-          "일정 기준을 충족하면 학위 취득이 가능한 제도이다. 학사 학위는 전공 및 교양학점을 포함하여 140학점 "
+          "일정 기준을 충족하면 학위 취득이 가능한 제도이다. 학사 학위는 전공 및 교양 학점을 포함하여 140학점 "
           "이상, 전문 학사는 전공 및 교양 학점을 포함하여 80학점 이상(3년제는 120학점 이상)의 학점을 "
           "인정받고 법적 요건을 충족할 경우 학위를 취득할 수 있다. (학점은행제 : " "http://www.cb.or.kr)"),
         PARAGRAPH("독학 학위제는 국가에서 실시하는 학위 취득 시험에 합격한 사람에게 학사 학위를 수여하는 제도이다. "
@@ -145,14 +155,14 @@ CHAPTER = dict(
         BULLET("나이나 상황에 관계없이 본인이 관심을 가지거나 필요로 하는 분야에 대해 계속 공부하는 것을 (        )이라고 한다."),
         BULLET("최근에는 온라인을 활용한 (        ) 평생 교육이 증가하고 있다."),
         BULLET("평생 학습 경험을 온라인 학습 계좌에서 누적·관리할 수 있는 (        ), 소외 계층을 대상으로 평생 "
-          "교육에 필요한 비용의 일부를 지원하는 (        ) 제도, 평생 교육 종합 정보 시스템인 (        )이 " "운영되고 있다."),
+          "교육에 필요한 비용의 일부를 지원하는 (        )제도, 평생 교육 종합 정보 시스템인 (        )이 " "운영되고 있다."),
         HEADING(3, "이주민을 위한 교육에는 무엇이 있을까?"),
         BULLET("이주민의 한국 사회 적응을 돕기 위한 대표적인 교육으로는 이민자 조기 적응 프로그램과 (        )이 있다."),
         BULLET("고용노동부에서는 취업이나 창업을 희망하는 사람에게 직업에 필요한 기술과 기능을 익힐 수 있는 교육을 받을 "
           "수 있도록 (        )를 발급하여 지원하고 있다."),
         BULLET("(        ) 가입 이력이 있는 외국인이나 (        )도 취업을 위한 교육 지원을 받을 수 있다."),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "대학의 우수한 강좌를 집에서 들어보자", translation=
+        HEADING(3, "[대학의 우수한 강좌를 집에서 들어보자]", translation=
           "Take a university’s best courses at home" "\n\n"
           "MOOC means a course, put together for learning goals defined in "
           "advance, with no limit on the number of students (Massive), open "
@@ -162,25 +172,32 @@ CHAPTER = dict(
           "questions and answers between teacher and student, discussion, "
           "quizzes, feedback on assignments and other course management, and "
           "the running of a learning community." "\n\n"
-          "The Korean MOOC (K-MOOC) too, some three full years after it "
-          "first opened in October 2015, had as of December 2018 about 7.9 "
-          "million site visits, some 770,000 course registrations and around "
-          "350,000 members, so the interest of individual learners is "
-          "growing steadily."),
+          "The Korean MOOC (K-MOOC) too was launched as a service in 2015 by "
+          "the Ministry of Education and the National Institute for Lifelong "
+          "Education, with the aim of contributing to the sharing of "
+          "knowledge among the public by offering university-level lectures "
+          "online free of charge. Through continual expansion, more than 169 "
+          "universities and organisations now take part, offering some 1,800 "
+          "courses or more. The number of users has also grown steadily, and "
+          "as of January 2023 K-MOOC members had passed 1.16 million and "
+          "course applicants 2.81 million."),
         PARAGRAPH("MOOC는 {수강} {인원}에 제한 없이(Massive), 모든 사람이 수강 가능하며(Open), 웹 "
           "기반으로(Online) 미리 정의된 학습 목표를 위해 구성된 강좌(Course)를 의미한다."),
         PARAGRAPH("교수-학생 간 질문과 응답, 토론, 퀴즈, 과제 피드백 등의 학습 관리, 학습 커뮤니티 운영 등 "
           "교수-학습자 간, 학습자-학습자 간 양방향 학습이 가능하다는 특징을 가지고 있다."),
-        PARAGRAPH("한국형 무크(K-MOOC)도 2015년 10월 처음 시작한 이후 만 3년 정도가 지난 2018년 12월 "
-          "기준으로 누리집 방문 약 790만 건, 수강 신청 약 77만 건, 회원 가입자 수는 약 35만 명으로, "
-          "개인 학습자들의 관심이 꾸준히 증가하고 있다."),
-        FIGURE("K-MOOC — 한국형 온라인 공개 강좌"),
-        SOURCE("[출처] http://www.kmooc.kr"),
+        PARAGRAPH("한국형 무크(K-MOOC)도 대학 수준의 강의를 온라인으로 무료 제공해 국민의 지식 공유에 기여한다는 "
+          "목적에서 교육부와 국가평생교육진흥원이 2015년에 서비스를 시작했다. 지속적인 규모 확대로 169개 "
+          "이상의 대학(단체)들이 참여하여 1800여 개 이상의 강좌를 제공하고 있다. 그동안 이용자 수도 꾸준히 "
+          "늘어 2023년 1월 기준 케이무크 회원 가입자 수는 116만 명, 수강 신청자 수는 281만 명을 돌파했다."),
+        FIGURE("K-MOOC", image="kmooc.jpg",
+               alt="The K-MOOC logo: a blue letter K beside the word K-MOOC, "
+                   "with 한국형 온라인 공개 강좌 in small letters beneath"),
+        SOURCE("[출처] 대한민국 정책브리핑(www.korea.kr) 2023.01.31. 기사"),
         PARAGRAPH("★ 본인이 관심을 갖고 있거나 직업상 필요한 분야의 강의는 무엇인지 이야기해 봅시다.",
           "Talk about which courses in the fields you are interested in, or "
           "need for your work, you would take."),
     ],
-    headwords={"마치고": "마치다", "맞추어": "맞추다", "누리집": "누리집",
+    headwords={"마치고": "마치다", "맞추어": "맞추다",
                "충족하면": "충족하다", "이수한": "이수하다", "발급하여": "발급하다",
                "저렴한": "저렴하다", "개설되어": "개설되다"},
 
@@ -198,8 +215,10 @@ CHAPTER = dict(
                 "lifelong learning.",
 
                 "The rate at which Korean adults take part in lifelong "
-                "learning stands at 43.4% (Ministry of Education, 2019) — "
-                "4.3 adults in every ten. Programmes are run to suit "
+                "learning was 28.5% in 2022 and 32.3% in 2023 (Korean "
+                "Educational Development Institute, 2024), which shows 4.3 "
+                "adults in every ten taking part in lifelong learning. "
+                "Programmes are run to suit "
                 "different groups: people in work, homemakers, the elderly, "
                 "foreign residents, disabled people, North Korean defectors "
                 "and others.",
@@ -367,11 +386,6 @@ CHAPTER = dict(
             notes=["From the English. The state pays part of a course fee "
                    "directly rather than reimbursing the learner."],
         ),
-        "누리집": dict(
-            meaning="a website",
-            notes=["A pure-Korean coinage for 웹사이트, from 누리 “the world”. "
-                   "Government bodies use it in preference to the loanword."],
-        ),
         "이주민": dict(
             hanja="移住民", meaning="a migrant",
             characters=[("移", "이", "to move — as in 이사 “moving house”, 이민"),
@@ -486,4 +500,15 @@ CHAPTER = dict(
                         ("向", "향", "to face — as in 방향 “direction”")],
         ),
     },
+    extraNotes=[
+        "The book prints no caption under the four 생각해 봅시다 photos on p. 66, "
+        "and in the latest printing no labels either. The caption 다양한 교육 "
+        "프로그램 is written here from the line above the photos, and the four "
+        "labels are kept as the chapter had them.",
+        "The 평생 교육 6대 영역 table on p. 67 is set as a table, so its caption "
+        "stands without a picture.",
+        "The p. 67 paragraph gives the participation rate as 28.5% (2022) and "
+        "32.3% (2023) but still says 4.3 adults in ten, the figure that went "
+        "with the earlier printing's 43.4%. It is set as printed.",
+    ],
 )
