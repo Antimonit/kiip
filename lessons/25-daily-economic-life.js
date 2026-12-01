@@ -32,7 +32,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "책상에 앉아 버스와 택시를 나란히 떠올리는 사람"
+   "text": "책상에 앉아 버스와 택시를 나란히 떠올리는 사람",
+   "image": "figures/25-daily-economic-life/warmup.jpg",
+   "alt": "A drawing of a schoolgirl at a desk, chin in hand, thinking of a blue bus (1,200 won, 30 minutes) and an orange taxi (5,000 won, 10 minutes)"
   },
   {
    "type": "heading",
@@ -663,68 +665,71 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "소비자물가동향(통계청, 2020) — 2019년 10월부터 2020년 10월까지의 소비자물가 추이를 그린 꺾은선 그래프"
+   "text": "소비자물가동향(통계청, 2024)",
+   "image": "figures/25-daily-economic-life/prices.jpg",
+   "alt": "A line chart, 소비자물가 추이, of consumer prices against the same month a year before, in per cent, from September 2022 to March 2024: 5.6 and a peak of 5.7, falling to 2.3 in July 2023, back up to 3.8 in October, and 3.1 in March 2024",
+   "wide": true
   },
   {
    "type": "chart",
-   "caption": "주요국 소비자물가 상승률 (2019년 6월 기준 세계 53개국 통계 전년 동기 대비) (출처: 국제결제은행, 연합뉴스, 2019)",
+   "caption": "OECD 주요국 물가상승률 (4월 소비자물가 상승률 발표 35개국 기준(전년 동월 대비)) (출처: 국제협력개발기구, 연합뉴스, 2023)",
    "unit": "%",
    "rows": [
     [
-     "멕시코",
-     3.9
-    ],
-    [
-     "홍콩",
-     3.2
-    ],
-    [
-     "중국",
-     2.9
-    ],
-    [
-     "영국",
-     2.0
-    ],
-    [
-     "평균",
-     1.9
-    ],
-    [
-     "미국",
-     1.6
-    ],
-    [
-     "독일",
-     1.6
-    ],
-    [
-     "호주",
-     1.6
-    ],
-    [
-     "프랑스",
-     1.2
-    ],
-    [
-     "한국",
-     0.7
-    ],
-    [
      "스위스",
-     0.6
-    ],
-    [
-     "스페인",
-     0.4
-    ],
-    [
-     "포르투갈",
-     0.4
+     2.6
     ],
     [
      "그리스",
-     -0.3
+     3.0
+    ],
+    [
+     "일본",
+     3.5
+    ],
+    [
+     "한국",
+     3.7
+    ],
+    [
+     "룩셈부르크",
+     3.7
+    ],
+    [
+     "캐나다",
+     4.4
+    ],
+    [
+     "미국",
+     4.9
+    ],
+    [
+     "벨기에",
+     5.6
+    ],
+    [
+     "프랑스",
+     5.9
+    ],
+    [
+     "G20 평균",
+     6.5
+    ],
+    [
+     "독일",
+     7.2
+    ],
+    [
+     "OECD 평균",
+     7.4
+    ],
+    [
+     "영국",
+     7.8
+    ],
+    [
+     "이탈리아",
+     8.2
     ]
    ]
   },
@@ -880,7 +885,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "공공 자전거를 스마트폰으로 빌리는 모습"
+   "text": "공공 자전거를 스마트폰으로 빌리는 모습",
+   "image": "figures/25-daily-economic-life/bikes.jpg",
+   "alt": "Hands holding a smartphone over a dense rack of black and yellow public bicycles"
   },
   {
    "type": "section",
@@ -1158,15 +1165,28 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "모바일 간편 결제 서비스 이용현황(2019)"
+   "text": "십만원권 수표",
+   "image": "figures/25-daily-economic-life/cheque.jpg",
+   "alt": "A fan of 100,000-won bank cheques"
   },
   {
    "type": "figure",
-   "text": "신용카드 결제 모습"
+   "text": "모바일 간편 결제 서비스 이용 현황(2023)(출처: 한국은행, 세계일보, 2023)",
+   "image": "figures/25-daily-economic-life/easypay.jpg",
+   "alt": "A chart of easy-payment use per day, by half-year from the first half of 2021 to the first half of 2023: green bars for the amount paid, rising from 559 billion to 845.05 billion won, and a line for the number of payments, rising from 18.21 million to about 25 million",
+   "wide": true
   },
   {
    "type": "figure",
-   "text": "○○페이 결제 모습"
+   "text": "신용카드 결제 모습",
+   "image": "figures/25-daily-economic-life/card.jpg",
+   "alt": "A customer pushing a card into a handheld card terminal held out across a wooden counter"
+  },
+  {
+   "type": "figure",
+   "text": "○○페이 결제 모습",
+   "image": "figures/25-daily-economic-life/pay.jpg",
+   "alt": "A customer holding a smartphone showing a payment code to a card terminal held by a shop assistant"
   },
   {
    "type": "heading",
@@ -1510,7 +1530,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "가게에서 스마트폰으로 결제하는 모습"
+   "text": "가게에서 스마트폰으로 결제하는 모습",
+   "image": "figures/25-daily-economic-life/cashier.jpg",
+   "alt": "A smiling woman behind a café counter taking a customer's phone to pay"
   },
   {
    "type": "section",
@@ -1601,7 +1623,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "이 돈으로 무엇을 할 수 있을까?",
+   "topic": "[이 돈으로 무엇을 할 수 있을까?]",
    "titleTranslation": "What can be done with this money?"
   },
   {
@@ -3149,10 +3171,16 @@ KIIP.chapter({
    "why": "The 공공 요금 gloss on p. 137 prints 목적하는 하는, with 하는 twice. That is the book's own slip and stands as printed."
   },
   {
-   "why": "The 소비자물가 추이 line chart on p. 137 and the 모바일 간편 결제 chart on p. 138 are not reproduced — their figures are too small to read off the photograph with any confidence. The 주요국 소비자물가 상승률 bars are."
+   "why": "The 소비자물가 추이 line chart on p. 137 and the 모바일 간편 결제 chart on p. 138 are shown as the pictures from the page rather than redrawn. The OECD 주요국 물가상승률 bars on p. 137 are redrawn."
   },
   {
-   "why": "그리스 stands at -0.3% in that chart, and a negative bar draws as no bar at all; the figure is printed beside it either way."
+   "why": "The source line under the OECD chart prints 국제협력개발기구; the OECD's Korean name is 경제협력개발기구. It is set as printed."
+  },
+  {
+   "why": "In the 간편결제 chart on p. 138 the counts over the second half of 2022 and the first half of 2023 both read 2506만 7000 on the photograph; the second is printed small and may be another figure."
+  },
+  {
+   "why": "The book prints no caption under the 생각해 봅시다 drawing on p. 136 or under the photos in the two 알아두면 좋아요 boxes on pp. 137-138. The captions 책상에 앉아 버스와 택시를 나란히 떠올리는 사람, 공공 자전거를 스마트폰으로 빌리는 모습 and 가게에서 스마트폰으로 결제하는 모습 are written here."
   },
   {
    "why": "The five steps of 이야기 나누기 are printed as boxes joined by arrows; they are set here as a numbered list."

@@ -17,7 +17,10 @@ CHAPTER = dict(
         PARAGRAPH("다음은 일상생활에서 경제 활동과 관련된 선택 상황입니다."),
         LABELS("버스 — 비용: 1,200원, 소요시간: 30분",
                "택시 — 비용: 5,000원, 소요시간: 10분"),
-        FIGURE("책상에 앉아 버스와 택시를 나란히 떠올리는 사람"),
+        FIGURE("책상에 앉아 버스와 택시를 나란히 떠올리는 사람", image="warmup.jpg",
+               alt="A drawing of a schoolgirl at a desk, chin in hand, "
+                   "thinking of a blue bus (1,200 won, 30 minutes) and an "
+                   "orange taxi (5,000 won, 10 minutes)"),
         HEADING(4, "01 이와 같은 상황에서 나라면 어떤 방법을 선택할까요? 그 이유는 무엇입니까?"),
         HEADING(4, "02 자신의 고향 나라와 한국에서 생활하면서 이처럼 {경제적} 선택을 해야 했던 "
                    "경험을 이야기해 볼까요?"),
@@ -59,24 +62,28 @@ CHAPTER = dict(
                   "{한편}, 서울과 그 주변 지역, 그리고 지방 대도시의 경우에는 {부동산} 가격이 "
                   "매우 높다. 서울을 {비롯한|비롯하다} 대도시에는 직장, 학교, 문화 시설 등이 "
                   "많고 그에 따라 인구가 {집중}되어 있기 때문이다."),
-        FIGURE("소비자물가동향(통계청, 2020) — 2019년 10월부터 2020년 10월까지의 소비자물가 "
-               "추이를 그린 꺾은선 그래프"),
-        CHART("주요국 소비자물가 상승률 (2019년 6월 기준 세계 53개국 통계 전년 동기 대비) "
-              "(출처: 국제결제은행, 연합뉴스, 2019)", "%",
-              [["멕시코", 3.9],
-               ["홍콩", 3.2],
-               ["중국", 2.9],
-               ["영국", 2.0],
-               ["평균", 1.9],
-               ["미국", 1.6],
-               ["독일", 1.6],
-               ["호주", 1.6],
-               ["프랑스", 1.2],
-               ["한국", 0.7],
-               ["스위스", 0.6],
-               ["스페인", 0.4],
-               ["포르투갈", 0.4],
-               ["그리스", -0.3]]),
+        FIGURE("소비자물가동향(통계청, 2024)", image="prices.jpg", wide=True,
+               alt="A line chart, 소비자물가 추이, of consumer prices against "
+                   "the same month a year before, in per cent, from September "
+                   "2022 to March 2024: 5.6 and a peak of 5.7, falling to 2.3 "
+                   "in July 2023, back up to 3.8 in October, and 3.1 in "
+                   "March 2024"),
+        CHART("OECD 주요국 물가상승률 (4월 소비자물가 상승률 발표 35개국 기준(전년 동월 대비)) "
+              "(출처: 국제협력개발기구, 연합뉴스, 2023)", "%",
+              [["스위스", 2.6],
+               ["그리스", 3.0],
+               ["일본", 3.5],
+               ["한국", 3.7],
+               ["룩셈부르크", 3.7],
+               ["캐나다", 4.4],
+               ["미국", 4.9],
+               ["벨기에", 5.6],
+               ["프랑스", 5.9],
+               ["G20 평균", 6.5],
+               ["독일", 7.2],
+               ["OECD 평균", 7.4],
+               ["영국", 7.8],
+               ["이탈리아", 8.2]]),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "내 것, 남의 것에서 ‘우리’의 것으로, 공유경제", translation=
@@ -95,7 +102,9 @@ CHAPTER = dict(
                   "{전국적}으로 활성화되어 있으며, 자동차나 주택 {공유} 서비스도 많은 사람들이 "
                   "{유용}하게 활용하고 있다. 그 밖에 지방 자치단체를 중심으로 장난감, 우산, "
                   "가정용 {공구}, {도서} 등을 {저렴}한 가격에 빌려주기도 한다."),
-        FIGURE("공공 자전거를 스마트폰으로 빌리는 모습"),
+        FIGURE("공공 자전거를 스마트폰으로 빌리는 모습", image="bikes.jpg",
+               alt="Hands holding a smartphone over a dense rack of black "
+                   "and yellow public bicycles"),
 
         SECTION("part", "02 경제 활동에서 합리적인 선택은 왜 필요할까?"),
         HEADING(2, "경제 활동에 사용되는 한국의 화폐와 그 변화"),
@@ -115,9 +124,21 @@ CHAPTER = dict(
                   "{체크카드} 사용 {비중}이 늘고 있다. 또한, 스마트폰이 널리 활성화되면서 모바일 "
                   "{간편 결제} 서비스를 활용하는 사람도 크게 늘어나고 있다. 모바일 간편 결제 "
                   "서비스는 주로 ‘○○ 페이’라는 이름을 가지고 있다."),
-        FIGURE("모바일 간편 결제 서비스 이용현황(2019)"),
-        FIGURE("신용카드 결제 모습"),
-        FIGURE("○○페이 결제 모습"),
+        FIGURE("십만원권 수표", image="cheque.jpg",
+               alt="A fan of 100,000-won bank cheques"),
+        FIGURE("모바일 간편 결제 서비스 이용 현황(2023)(출처: 한국은행, 세계일보, 2023)",
+               image="easypay.jpg", wide=True,
+               alt="A chart of easy-payment use per day, by half-year from "
+                   "the first half of 2021 to the first half of 2023: green "
+                   "bars for the amount paid, rising from 559 billion to "
+                   "845.05 billion won, and a line for the number of "
+                   "payments, rising from 18.21 million to about 25 million"),
+        FIGURE("신용카드 결제 모습", image="card.jpg",
+               alt="A customer pushing a card into a handheld card terminal "
+                   "held out across a wooden counter"),
+        FIGURE("○○페이 결제 모습", image="pay.jpg",
+               alt="A customer holding a smartphone showing a payment code "
+                   "to a card terminal held by a shop assistant"),
 
         HEADING(2, "한국에서 합리적인 경제 활동하기"),
         GLOSSARY(("능동적", "다른 것의 영향을 받지 않고, 스스로 움직이는 것", "능동적",
@@ -150,7 +171,9 @@ CHAPTER = dict(
         PARAGRAPH("간편 결제는 이런 {복잡}한 {단계}를 {없앴기|없애다} 때문에 카드 정보를 한 번만 "
                   "입력해 놓으면 이후에는 아이디와 비밀번호, 휴대 전화 번호, SMS 등을 이용한 "
                   "간단한 {인증}만으로 빠르고 {간편}하게 결제할 수 있다."),
-        FIGURE("가게에서 스마트폰으로 결제하는 모습"),
+        FIGURE("가게에서 스마트폰으로 결제하는 모습", image="cashier.jpg",
+               alt="A smiling woman behind a café counter taking a "
+                   "customer's phone to pay"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 경제 활동이란 무엇일까?"),
@@ -168,7 +191,7 @@ CHAPTER = dict(
                "있고 필요한 것을 선택해야 한다. 이를 ( 합리적 ) 선택이라고 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "이 돈으로 무엇을 할 수 있을까?", translation=
+        HEADING(3, "[이 돈으로 무엇을 할 수 있을까?]", translation=
           "What can be done with this money?" "\n\n"
           "In economic life, where one thing among several has to be "
           "decided on — that is, in order to make a rational choice — the "
@@ -649,11 +672,18 @@ CHAPTER = dict(
         "The 공공 요금 gloss on p. 137 prints 목적하는 하는, with 하는 twice. "
         "That is the book's own slip and stands as printed.",
         "The 소비자물가 추이 line chart on p. 137 and the 모바일 간편 결제 chart "
-        "on p. 138 are not reproduced — their figures are too small to read "
-        "off the photograph with any confidence. The 주요국 소비자물가 상승률 "
-        "bars are.",
-        "그리스 stands at -0.3% in that chart, and a negative bar draws as no "
-        "bar at all; the figure is printed beside it either way.",
+        "on p. 138 are shown as the pictures from the page rather than "
+        "redrawn. The OECD 주요국 물가상승률 bars on p. 137 are redrawn.",
+        "The source line under the OECD chart prints 국제협력개발기구; the "
+        "OECD's Korean name is 경제협력개발기구. It is set as printed.",
+        "In the 간편결제 chart on p. 138 the counts over the second half of "
+        "2022 and the first half of 2023 both read 2506만 7000 on the "
+        "photograph; the second is printed small and may be another figure.",
+        "The book prints no caption under the 생각해 봅시다 drawing on p. 136 "
+        "or under the photos in the two 알아두면 좋아요 boxes on pp. 137-138. "
+        "The captions 책상에 앉아 버스와 택시를 나란히 떠올리는 사람, 공공 자전거를 "
+        "스마트폰으로 빌리는 모습 and 가게에서 스마트폰으로 결제하는 모습 are "
+        "written here.",
         "The five steps of 이야기 나누기 are printed as boxes joined by arrows; "
         "they are set here as a numbered list.",
         "The review gaps on p. 139 carry your own pencilled answers — 경제 "
