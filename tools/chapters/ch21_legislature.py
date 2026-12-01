@@ -43,30 +43,36 @@ CHAPTER = dict(
 
         SECTION("part", "01 법은 누가, 어디서 만들까?"),
         HEADING(2, "국회라고 불리는 입법부"),
-        GLOSSARY(("득표율", "전체 투표수에서 찬성표를 얻은 비율", "득표율",
-                  dict(en="the share of all votes cast that were won")),
-              ("출마", "선거에 후보로 나섬", "출마",
-               dict(en="standing as a candidate in an election")),
-              ("당선", "선거에서 뽑힘", "당선",
-               dict(en="being chosen in an election"))),
         PARAGRAPH("민주주의 국가에서는 국민이 선거를 통해 뽑은 대표를 중심으로 국가의 일을 결정하고 있다. "
           "국민의 대표가 모여서 나라의 중요한 일을 {논의}하고 그와 관련한 법을 만들거나 고치는 "
           "{기관}을 {입법부}라고 한다. ‘{입법}’은 ‘법을 세운다.’, ‘법을 만든다.’는 의미이다. "
           "한국에서는 입법부를 {국회}라고 부른다."),
 
         HEADING(2, "국회의 구성"),
-        GLOSSARY(("단원제", "입법부가 한 개만 존재하는 방식. 상원과 하원 두 개가 있으면 양원제라고 "
+        GLOSSARY(("득표율", "전체 투표수에서 찬성표를 얻은 비율", "득표율",
+                  dict(en="the share of all votes cast that were won")),
+              ("출마", "선거에 후보로 나섬", "출마",
+               dict(en="standing as a candidate in an election")),
+              ("당선", "선거에서 뽑힘", "당선",
+               dict(en="being chosen in an election")),
+              ("단원제", "입법부가 한 개만 존재하는 방식. 상원과 하원 두 개가 있으면 양원제라고 "
                         "부름", "단원제",
                   dict(en="the arrangement in which there is only one legislative chamber. With two, an upper and a lower house, it is called a bicameral system"))),
         PARAGRAPH("국회는 4년에 한 번씩 실시되는 {국회의원} {총선거}(총선)를 통해 {선출}된 국회의원으로 "
           "{구성}된다. 국회의원은 각 지역의 대표인 {지역구} 의원과 각 {정당}의 {득표율}에 따라 "
           "선출되는 {비례대표} 의원이 있다. 각 지역구에서는 {출마}한 {후보자} 중 가장 많은 표를 "
           "얻은 사람 1명이 {당선}되고, 비례대표는 정당 투표를 통해 얻은 득표율에 따라 "
-          "{당선자}가 {가려진다|가려지다}. 국회의원 수는 헌법과 {법률}에 따라 결정되는데 2020년 "
-          "기준으로는 300명이다. 한국 국회는 {상원}, {하원}의 구분이 없는 {단원제} 방식을 "
+          "{당선자}가 {가려진다|가려지다}. 국회의원 수는 헌법과 {법률}에 따라 결정되는데 "
+          "300명이다. 한국 국회는 {상원}, {하원}의 구분이 없는 {단원제} 방식을 "
           "선택하고 있다."),
-        FIGURE("국회의사당 회의 모습"),
-        FIGURE("국회의사당 전경"),
+        FIGURE("국회의사당 회의 모습", image="plenary.jpg",
+               alt="A plenary sitting seen from the back of the chamber: rows "
+                   "of members at their desks facing the speaker's dais, the "
+                   "Assembly emblem on the wall above, and a speaker shown on "
+                   "two large screens"),
+        FIGURE("국회의사당 전경", image="assembly-hall.jpg",
+               alt="The National Assembly building in Yeouido, a white "
+                   "colonnaded block under a green dome, behind a wide lawn"),
 
         HEADING(2, "국회의원의 특권과 의무"),
         GLOSSARY(("특권", "특별히 주어지는 권리", "특권",
@@ -97,17 +103,13 @@ CHAPTER = dict(
         PARAGRAPH("국회의원을 뽑는 선거를 {총선}이라고 한다. 총선에 참여하는 {유권자}는 {투표소}에 가서 "
           "두 번 투표하게 된다. 한 장은 자신이 살고 있는 지역의 대표 후보자에게, 다른 한 장은 "
           "본인이 {지지}하는 정당에 투표한다."),
-        TABLE(["정당", "지역구", "비례대표", "계"],
-              [["더불어민주당", "161", "13", "174"],
-               ["국민의힘", "84", "19", "103"],
-               ["정의당", "1", "5", "6"],
-               ["국민의당", "0", "3", "3"],
-               ["열린민주당", "0", "3", "3"],
-               ["기본소득당", "0", "1", "1"],
-               ["시대전환", "0", "1", "1"],
-               ["무소속", "7", "2", "9"],
-               ["계", "253", "47", "300"]]),
-        FIGURE("정당별 국회의원 의석수(2020년 11월)"),
+        FIGURE("국회의원 선거일에 투표소에 받게 될 투표용지 샘플 (출처: 중앙선관위)",
+               image="ballots.jpg", wide=True,
+               alt="Two sample ballot papers side by side: a white "
+                   "constituency ballot (지역구투표용지) listing five numbered "
+                   "parties, each with a candidate's name and a box to stamp, "
+                   "and a green proportional ballot (비례대표투표용지) listing "
+                   "five numbered parties only"),
 
         SECTION("part", "02 국회는 어떤 일을 할까?"),
         HEADING(2, "입법에 관한 일"),
@@ -125,7 +127,10 @@ CHAPTER = dict(
           "국회 재적 의원의 수가 300명이라면 151명 이상이 국회에 출석해야 법안 통과를 위한 "
           "투표를 실시할 수 있다. 만약 국회의원 200명이 국회에 출석해서 투표했다면 101명 이상이 "
           "법안에 찬성해야 법안이 통과된다."),
-        FIGURE("국회 법안 제출 모습"),
+        FIGURE("국회 법안 제출 모습", image="bill.jpg",
+               alt="A drawing of a man in a dark suit handing a document to a "
+                   "woman in a pink jacket, beneath the National Assembly "
+                   "emblem on the wall"),
 
         HEADING(2, "국가 재정(살림)에 관한 일"),
         GLOSSARY(("재정", "경제적 활동이나 상태", "재정",
@@ -143,7 +148,7 @@ CHAPTER = dict(
 
         HEADING(2, "국정에 관한 일"),
         PARAGRAPH("국회는 정부가 법에 따라 일을 잘하고 있는지 확인하기 위해 {국정 감사}를 실시한다. 국정 "
-          "감사는 매년 9월~11월 사이에 기간을 정해 약 20일 정도 실시된다. 국회의원은 "
+          "감사는 매년 9월-11월 사이에 기간을 정해 약 20일 정도 실시된다. 국회의원은 "
           "{나랏일}을 맡은 사람들에게 궁금한 점을 질문하고, 잘못한 일이 있으면 "
           "{바로잡도록|바로잡다} 요구한다. 국정 감사는 국회가 정부를 견제하고 {감시}할 수 있는 "
           "중요한 역할을 한다."),
@@ -168,21 +173,25 @@ CHAPTER = dict(
           "실시하는 것이다. 국회는 후보자가 그 자리에 적합한 능력과 {도덕성}을 갖추고 있는지에 "
           "관한 질문하고 {답변}을 듣는다. 인사청문회가 끝난 뒤, 국회는 후보자 {임명}에 대해 동의 "
           "또는 반대투표를 하거나 {적격} 혹은 {부적격} 의견을 정부에 제출한다."),
-        FIGURE("인사 청문회 모습"),
+        FIGURE("인사청문회 모습", image="hearing.jpg",
+               alt="A committee room at a confirmation hearing: a nominee "
+                   "seated at a desk surrounded by a crowd of press "
+                   "photographers and camera crews, with a large screen on "
+                   "the wall behind"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 법은 누가, 어디서 만들까?"),
         BULLET("국민의 대표가 모여서 나라의 중요한 일을 논의하고 관련된 법을 만드는 곳을 "
           "( 입법부 )라고 한다."),
         BULLET("국민의 대표인 (        )은 지역구 의원과 비례대표 의원으로 구성된다."),
-        BULLET("2020년 기준으로 한국 국회의원의 수는 ( 300 )명이다."),
+        BULLET("한국 국회의원의 수는 ( 300 )명이다."),
         HEADING(3, "02 국회는 어떤 일을 할까?"),
         BULLET("( 법 )을 만드는 것은 국회의 가장 기본적인 일이다."),
         BULLET("국회는 나라의 살림에 필요한 ( 예산 )을 확정하는 일을 한다."),
         BULLET("국회에서는 정부가 법에 따라 일을 잘하고 있는지 확인하기 위해 ( 감사 )를 실시한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "나의 의견도 법에 반영될 수 있다", translation=
+        HEADING(3, "[나의 의견도 법에 반영될 수 있다]", translation=
           "My opinion too can be reflected in the law" "\n\n"
           "“Abolish the ‘payment after departure’ rule for migrant workers’ "
           "severance pay”" "\n\n"
@@ -200,7 +209,11 @@ CHAPTER = dict(
           "인권·{노동권} 실현을 위한 {공동행동}’, ‘이주인권연대’는 ‘이주노동자 출국 후 퇴직금 "
           "수령제도 {실태조사} {발표회}’를 열어 이런 {주장}을 {폈다|펴다}."),
         FIGURE("국가인권위원회에서 열린 ‘이주민 근로자 출국 후 퇴직금 수령제도 실태조사 발표회’ "
-            "(사진 출처: 〈연합뉴스〉)"),
+            "(사진 출처: 〈연합뉴스〉)", image="severance.jpg",
+               alt="Two speakers, a woman and a man with a microphone, at a "
+                   "table in front of a projected slide reading 이주노동자 "
+                   "퇴직금 수령 실태조사 결과, with audience members in the "
+                   "foreground"),
         SOURCE("[출처] 한겨레(2019.08.12)"),
         PARAGRAPH("★ 자신의 생활, 일, 공부 등과 관련하여 제안하고 싶은 법이 있다면 그 내용을 이야기해 "
           "봅시다.",
@@ -231,7 +244,7 @@ CHAPTER = dict(
                 "candidate who stood and won the most votes is elected; the "
                 "proportional members are settled by each party's share in "
                 "the party vote. The number of members is fixed by the "
-                "constitution and by statute, and stood at 300 as of 2020. "
+                "constitution and by statute, and is 300. "
                 "The Korean Assembly has chosen a single chamber, with no "
                 "division into upper and lower houses.",
             ],
@@ -764,8 +777,13 @@ CHAPTER = dict(
 
     extraNotes=[
         "The review gaps on p. 117 carry your own answers, written in by "
-        "hand — 입법부, 300, 법, 예산, 감사. Those are set as the covered "
-        "answers; the one you left blank, 국회의원, is left blank here too.",
+        "hand — 입법부, 법, 예산, 감사. Those are set as the covered "
+        "answers; the one you left blank, 국회의원, is left blank here too. "
+        "The new printing drops “2020년 기준으로” from the number-of-members "
+        "sentence; the answer, 300, still stands.",
+        "The 알아두면 좋아요 box on p. 115 no longer prints the table of seats "
+        "by party (2020년 11월); the new printing shows sample ballot papers "
+        "in its place, so the table is gone here too.",
         "The 국정 감사 article prints 궁금한, which is how the book spells it "
         "in chapter 8 as well. Set as printed.",
     ],

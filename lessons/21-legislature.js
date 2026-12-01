@@ -182,35 +182,6 @@ KIIP.chapter({
    "titleTranslation": "The legislature, called the National Assembly"
   },
   {
-   "type": "glossary",
-   "entries": [
-    {
-     "term": "득표율",
-     "definition": [
-      "전체 투표수에서 찬성표를 얻은 비율"
-     ],
-     "annotation": "득표율",
-     "translation": "the share of all votes cast that were won"
-    },
-    {
-     "term": "출마",
-     "definition": [
-      "선거에 후보로 나섬"
-     ],
-     "annotation": "출마",
-     "translation": "standing as a candidate in an election"
-    },
-    {
-     "term": "당선",
-     "definition": [
-      "선거에서 뽑힘"
-     ],
-     "annotation": "당선",
-     "translation": "being chosen in an election"
-    }
-   ]
-  },
-  {
    "type": "paragraph",
    "spans": [
     "민주주의 국가에서는 국민이 선거를 통해 뽑은 대표를 중심으로 국가의 일을 결정하고 있다. 국민의 대표가 모여서 나라의 중요한 일을 ",
@@ -303,6 +274,30 @@ KIIP.chapter({
    "type": "glossary",
    "entries": [
     {
+     "term": "득표율",
+     "definition": [
+      "전체 투표수에서 찬성표를 얻은 비율"
+     ],
+     "annotation": "득표율",
+     "translation": "the share of all votes cast that were won"
+    },
+    {
+     "term": "출마",
+     "definition": [
+      "선거에 후보로 나섬"
+     ],
+     "annotation": "출마",
+     "translation": "standing as a candidate in an election"
+    },
+    {
+     "term": "당선",
+     "definition": [
+      "선거에서 뽑힘"
+     ],
+     "annotation": "당선",
+     "translation": "being chosen in an election"
+    },
+    {
      "term": "단원제",
      "definition": [
       "입법부가 한 개만 존재하는 방식. 상원과 하원 두 개가 있으면 양원제라고 부름"
@@ -385,7 +380,7 @@ KIIP.chapter({
      "word": "법률",
      "annotation": "법률"
     },
-    "에 따라 결정되는데 2020년 기준으로는 300명이다. 한국 국회는 ",
+    "에 따라 결정되는데 300명이다. 한국 국회는 ",
     {
      "word": "상원",
      "annotation": "상원"
@@ -402,7 +397,7 @@ KIIP.chapter({
     },
     " 방식을 선택하고 있다."
    ],
-   "translation": "The Assembly is made up of members elected in a general election held once every four years. Its members are of two kinds: constituency members, who represent a particular area, and proportional members, elected according to each party's share of the vote. In each constituency the one candidate who stood and won the most votes is elected; the proportional members are settled by each party's share in the party vote. The number of members is fixed by the constitution and by statute, and stood at 300 as of 2020. The Korean Assembly has chosen a single chamber, with no division into upper and lower houses.",
+   "translation": "The Assembly is made up of members elected in a general election held once every four years. Its members are of two kinds: constituency members, who represent a particular area, and proportional members, elected according to each party's share of the vote. In each constituency the one candidate who stood and won the most votes is elected; the proportional members are settled by each party's share in the party vote. The number of members is fixed by the constitution and by statute, and is 300. The Korean Assembly has chosen a single chamber, with no division into upper and lower houses.",
    "sentences": [
     {
      "spans": [
@@ -494,9 +489,9 @@ KIIP.chapter({
        "word": "법률",
        "annotation": "법률"
       },
-      "에 따라 결정되는데 2020년 기준으로는 300명이다. "
+      "에 따라 결정되는데 300명이다. "
      ],
-     "translation": "The number of members is fixed by the constitution and by statute, and stood at 300 as of 2020."
+     "translation": "The number of members is fixed by the constitution and by statute, and is 300."
     },
     {
      "spans": [
@@ -523,11 +518,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국회의사당 회의 모습"
+   "text": "국회의사당 회의 모습",
+   "image": "figures/21-legislature/plenary.jpg",
+   "alt": "A plenary sitting seen from the back of the chamber: rows of members at their desks facing the speaker's dais, the Assembly emblem on the wall above, and a speaker shown on two large screens"
   },
   {
    "type": "figure",
-   "text": "국회의사당 전경"
+   "text": "국회의사당 전경",
+   "image": "figures/21-legislature/assembly-hall.jpg",
+   "alt": "The National Assembly building in Yeouido, a white colonnaded block under a green dome, behind a wide lawn"
   },
   {
    "type": "heading",
@@ -837,73 +836,11 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "table",
-   "header": [
-    "정당",
-    "지역구",
-    "비례대표",
-    "계"
-   ],
-   "rows": [
-    [
-     "더불어민주당",
-     "161",
-     "13",
-     "174"
-    ],
-    [
-     "국민의힘",
-     "84",
-     "19",
-     "103"
-    ],
-    [
-     "정의당",
-     "1",
-     "5",
-     "6"
-    ],
-    [
-     "국민의당",
-     "0",
-     "3",
-     "3"
-    ],
-    [
-     "열린민주당",
-     "0",
-     "3",
-     "3"
-    ],
-    [
-     "기본소득당",
-     "0",
-     "1",
-     "1"
-    ],
-    [
-     "시대전환",
-     "0",
-     "1",
-     "1"
-    ],
-    [
-     "무소속",
-     "7",
-     "2",
-     "9"
-    ],
-    [
-     "계",
-     "253",
-     "47",
-     "300"
-    ]
-   ]
-  },
-  {
    "type": "figure",
-   "text": "정당별 국회의원 의석수(2020년 11월)"
+   "text": "국회의원 선거일에 투표소에 받게 될 투표용지 샘플 (출처: 중앙선관위)",
+   "image": "figures/21-legislature/ballots.jpg",
+   "alt": "Two sample ballot papers side by side: a white constituency ballot (지역구투표용지) listing five numbered parties, each with a candidate's name and a box to stamp, and a green proportional ballot (비례대표투표용지) listing five numbered parties only",
+   "wide": true
   },
   {
    "type": "section",
@@ -1074,7 +1011,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국회 법안 제출 모습"
+   "text": "국회 법안 제출 모습",
+   "image": "figures/21-legislature/bill.jpg",
+   "alt": "A drawing of a man in a dark suit handing a document to a woman in a pink jacket, beneath the National Assembly emblem on the wall"
   },
   {
    "type": "heading",
@@ -1276,7 +1215,7 @@ KIIP.chapter({
      "word": "국정 감사",
      "annotation": "국정 감사"
     },
-    "를 실시한다. 국정 감사는 매년 9월~11월 사이에 기간을 정해 약 20일 정도 실시된다. 국회의원은 ",
+    "를 실시한다. 국정 감사는 매년 9월-11월 사이에 기간을 정해 약 20일 정도 실시된다. 국회의원은 ",
     {
      "word": "나랏일",
      "annotation": "나랏일"
@@ -1308,7 +1247,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "국정 감사는 매년 9월~11월 사이에 기간을 정해 약 20일 정도 실시된다. "
+      "국정 감사는 매년 9월-11월 사이에 기간을 정해 약 20일 정도 실시된다. "
      ],
      "translation": "The audit runs for about twenty days in a period set between September and November each year."
     },
@@ -1520,7 +1459,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "인사 청문회 모습"
+   "text": "인사청문회 모습",
+   "image": "figures/21-legislature/hearing.jpg",
+   "alt": "A committee room at a confirmation hearing: a nominee seated at a desk surrounded by a crowd of press photographers and camera crews, with a large screen on the wall behind"
   },
   {
    "type": "section",
@@ -1555,7 +1496,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "2020년 기준으로 한국 국회의원의 수는 ",
+    "한국 국회의원의 수는 ",
     {
      "blank": "300"
     },
@@ -1600,7 +1541,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "나의 의견도 법에 반영될 수 있다",
+   "topic": "[나의 의견도 법에 반영될 수 있다]",
    "titleTranslation": "My opinion too can be reflected in the law"
   },
   {
@@ -1761,7 +1702,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국가인권위원회에서 열린 ‘이주민 근로자 출국 후 퇴직금 수령제도 실태조사 발표회’ (사진 출처: 〈연합뉴스〉)"
+   "text": "국가인권위원회에서 열린 ‘이주민 근로자 출국 후 퇴직금 수령제도 실태조사 발표회’ (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/21-legislature/severance.jpg",
+   "alt": "Two speakers, a woman and a man with a microphone, at a table in front of a projected slide reading 이주노동자 퇴직금 수령 실태조사 결과, with audience members in the foreground"
   },
   {
    "type": "source",
@@ -3423,7 +3366,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The review gaps on p. 117 carry your own answers, written in by hand — 입법부, 300, 법, 예산, 감사. Those are set as the covered answers; the one you left blank, 국회의원, is left blank here too."
+   "why": "The review gaps on p. 117 carry your own answers, written in by hand — 입법부, 법, 예산, 감사. Those are set as the covered answers; the one you left blank, 국회의원, is left blank here too. The new printing drops “2020년 기준으로” from the number-of-members sentence; the answer, 300, still stands."
+  },
+  {
+   "why": "The 알아두면 좋아요 box on p. 115 no longer prints the table of seats by party (2020년 11월); the new printing shows sample ballot papers in its place, so the table is gone here too."
   },
   {
    "why": "The 국정 감사 article prints 궁금한, which is how the book spells it in chapter 8 as well. Set as printed."
