@@ -21,7 +21,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "길가에 쌓인 쓰레기 봉투와 버려진 물건들"
+   "text": "길가에 쌓인 쓰레기 봉투와 버려진 물건들",
+   "image": "figures/24-elections-and-local-government/rubbish.jpg",
+   "alt": "Overflowing street rubbish skips, with bin bags, boxes and litter piled on the pavement around them"
   },
   {
    "type": "heading",
@@ -108,7 +110,7 @@ KIIP.chapter({
     {
      "term": "선거권연령",
      "definition": [
-      "선거권연령은 2019년 12월 공직선거법 개정안 통과로 기존 만 19세에서 만 18세로 하향 조정됨"
+      "선거권연령은 2019년 12월 공직선거법 개정안 통과로 기존 19세에서 18세로 하향 조정됨"
      ],
      "annotation": "선거권연령",
      "translation": "The voting age was lowered from 19 to 18 when the amendment to the Public Official Election Act passed in December 2019."
@@ -122,12 +124,7 @@ KIIP.chapter({
      "word": "선거",
      "annotation": "선거"
     },
-    "는 국민이 자신을 대표할 사람을 직접 뽑는 것으로, 민주주의 국가에서 국민이 정치에 참여하는 기본적인 방법이다. 한국에서는 ",
-    {
-     "word": "만 18세",
-     "annotation": "만 18세"
-    },
-    " 이상의 국민이면 선거에 참여할 수 있다."
+    "는 국민이 자신을 대표할 사람을 직접 뽑는 것으로, 민주주의 국가에서 국민이 정치에 참여하는 기본적인 방법이다. 한국에서는 18세 이상의 국민이면 선거에 참여할 수 있다."
    ],
    "translation": "An election is the people choosing directly those who are to represent them, and it is the basic way in which the people of a democracy take part in politics. In Korea any national of eighteen years or over may take part.",
    "sentences": [
@@ -143,12 +140,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "한국에서는 ",
-      {
-       "word": "만 18세",
-       "annotation": "만 18세"
-      },
-      " 이상의 국민이면 선거에 참여할 수 있다."
+      "한국에서는 18세 이상의 국민이면 선거에 참여할 수 있다."
      ],
      "translation": "In Korea any national of eighteen years or over may take part."
     }
@@ -192,7 +184,7 @@ KIIP.chapter({
      "word": "보통 선거",
      "annotation": "보통 선거"
     },
-    ": 선거에 참여할 수 있는 나이인 만 18세가 되면 한국 국민 누구나 참여할 수 있다."
+    ": 선거에 참여할 수 있는 나이인 18세가 되면 한국 국민 누구나 참여할 수 있다."
    ]
   },
   {
@@ -253,7 +245,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "보통선거 ↔ ",
+    "보통선거↔",
     {
      "word": "제한선거",
      "annotation": "제한선거"
@@ -263,7 +255,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "평등선거 ↔ ",
+    "평등선거↔",
     {
      "word": "차등선거",
      "annotation": "차등선거"
@@ -273,7 +265,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "직접선거 ↔ ",
+    "직접선거↔",
     {
      "word": "간접선거",
      "annotation": "간접선거"
@@ -283,7 +275,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "비밀선거 ↔ ",
+    "비밀선거↔",
     {
      "word": "공개선거",
      "annotation": "공개선거"
@@ -340,13 +332,15 @@ KIIP.chapter({
      "4년",
      "6월",
      "각 지역의 지방자치단체장, 지방의회의원, 교육감",
-     "영주권을 얻은 지 3년이 지난 만 18세 이상의 외국인 중 지방자치단체의 외국인 등록 대장에 올라 있는 사람은 참여 가능"
+     "영주권을 얻은 지 3년이 지난 18세 이상의 외국인 중 지방자치단체의 외국인 등록 대장에 올라 있는 사람은 참여 가능"
     ]
    ]
   },
   {
    "type": "figure",
-   "text": "투표하는 모습"
+   "text": "투표하는 모습",
+   "image": "figures/24-elections-and-local-government/voting.jpg",
+   "alt": "A young woman handing something to a man seated at a small polling table, beside a voting booth with another voter inside it"
   },
   {
    "type": "section",
@@ -449,6 +443,12 @@ KIIP.chapter({
      "translation": "Early voting is there to increase people’s participation in politics."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "사전 투표 홍보물",
+   "image": "figures/24-elections-and-local-government/early-voting.jpg",
+   "alt": "A notice headed ‘사전투표’ saying that without any prior registration you can vote early anywhere in the country, with the dates, hours and places in small print below"
   },
   {
    "type": "section",
@@ -644,7 +644,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "지방 선거 홍보 포스터 — 6.13. 아름다운 선거, 행복한 우리 동네"
+   "text": "지방 선거 홍보 포스터",
+   "image": "figures/24-elections-and-local-government/local-poster.jpg",
+   "alt": "A poster for the 13 June local elections, ‘6.13. 아름다운 선거 행복한 우리 동네’ (a beautiful election, a happyneighbourhood), over a sky above a town"
   },
   {
    "type": "heading",
@@ -884,6 +886,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "서울시외국인주민대표자회의 모습",
+   "image": "figures/24-elections-and-local-government/seoul-council.jpg",
+   "alt": "A meeting hall with delegates seated at tables and five people standing at the front before a screen"
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "부산외국인주민대표자회의",
@@ -945,6 +953,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "부산외국인주민대표자회의 모습",
+   "image": "figures/24-elections-and-local-government/busan-council.jpg",
+   "alt": "A conference room with members seated round a long U-shaped table"
+  },
+  {
    "type": "section",
    "kind": "review",
    "text": "주요 내용정리"
@@ -957,7 +971,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "한국에서는 만 ",
+    "한국에서는 ",
     {
      "blank": ""
     },
@@ -981,7 +995,7 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    "년이 지난 만 18세 이상의 외국인 중 지방자치단체의 외국인 등록 대장에 올라 있는 사람은 ",
+    "년이 지난 18세 이상의 외국인 중 지방자치단체의 외국인 등록 대장에 올라 있는 사람은 ",
     {
      "blank": ""
     },
@@ -1030,7 +1044,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "‘우리동네 시민경찰’로 임명된 외국인 자율방범대!",
+   "topic": "[‘우리동네 시민경찰’로 임명된 외국인 자율방범대!]",
    "titleTranslation": "A foreign neighbourhood watch appointed ‘our neighbourhood’s citizen police’!"
   },
   {
@@ -1138,7 +1152,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "외국인 자율방범대 발대식(사진 출처: 〈연합뉴스〉)"
+   "text": "외국인 자율방범대 발대식(사진 출처: 〈연합뉴스〉)",
+   "image": "figures/24-elections-and-local-government/patrol.jpg",
+   "alt": "A large group in high-visibility patrol vests posing with raised fists under a banner reading ‘외국인주민 자율방범대 발대식’, with officials and a police officer in the front row"
   },
   {
    "type": "source",
@@ -1233,16 +1249,6 @@ KIIP.chapter({
    ],
    "notes": [
     "Lowered from nineteen to eighteen by the amendment to the 공직선거법 passed in December 2019 — in time for the 2020 general election whose seat count chapter 21 prints."
-   ],
-   "surfaces": []
-  },
-  "만 18세": {
-   "headword": "만 18세",
-   "hanja": null,
-   "meaning": "eighteen years of age (full count)",
-   "characters": [],
-   "notes": [
-    "만 marks age counted as elsewhere in the world, from the birthday, against the Korean count that adds a year at birth and another at new year."
    ],
    "surfaces": []
   },
@@ -1922,6 +1928,9 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 129 are blank in the book and left blank here."
+  },
+  {
+   "why": "The early-voting notice on p. 127 and the two council photos on p. 128 have no printed caption; their captions here (사전 투표 홍보물, …모습) are our own."
   }
  ],
  "slug": "24-elections-and-local-government"

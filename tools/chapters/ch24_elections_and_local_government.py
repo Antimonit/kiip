@@ -15,7 +15,9 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 A도시의 지역 사회 문제와 관련된 사진입니다."),
-        FIGURE("길가에 쌓인 쓰레기 봉투와 버려진 물건들"),
+        FIGURE("길가에 쌓인 쓰레기 봉투와 버려진 물건들", image="rubbish.jpg",
+               alt="Overflowing street rubbish skips, with bin bags, boxes and "
+                   "litter piled on the pavement around them"),
         HEADING(4, "01 사진 속에 나타난 A도시의 문제는 무엇이고, 누가 해결해야 합니까?"),
         HEADING(4, "02 자신이 살고 있는 지역 사회의 문제에는 어떤 것이 있습니까? 어떤 해결 방법이 "
              "있을까요?"),
@@ -31,17 +33,17 @@ CHAPTER = dict(
 
         SECTION("part", "01 선거는 어떻게 이루어지고 있을까?"),
         HEADING(2, "선거의 의미"),
-        GLOSSARY(("선거권연령", "선거권연령은 2019년 12월 공직선거법 개정안 통과로 기존 만 19세에서 "
-                             "만 18세로 하향 조정됨", "선거권연령",
+        GLOSSARY(("선거권연령", "선거권연령은 2019년 12월 공직선거법 개정안 통과로 기존 19세에서 "
+                             "18세로 하향 조정됨", "선거권연령",
                   dict(en="The voting age was lowered from 19 to 18 when the amendment to the Public Official Election Act passed in December 2019."))),
         PARAGRAPH("선거는 국민이 자신을 대표할 사람을 직접 뽑는 것으로, 민주주의 국가에서 국민이 정치에 "
-          "참여하는 기본적인 방법이다. 한국에서는 {만 18세} 이상의 국민이면 선거에 참여할 수 "
+          "참여하는 기본적인 방법이다. 한국에서는 18세 이상의 국민이면 선거에 참여할 수 "
           "있다."),
 
         HEADING(2, "선거의 4대 원칙"),
         PARAGRAPH("공정한 선거를 위해 한국 헌법에서는 보통·평등·직접·비밀선거라는 선거의 4대 {원칙}을 "
           "규정하고 있다."),
-        BULLET("{보통 선거}: 선거에 참여할 수 있는 나이인 만 18세가 되면 한국 국민 누구나 참여할 수 "
+        BULLET("{보통 선거}: 선거에 참여할 수 있는 나이인 18세가 되면 한국 국민 누구나 참여할 수 "
           "있다."),
         BULLET("{평등 선거}: 성별·재산·{학력}·권력 등의 {조건}에 관계없이 {공평}하게 1인 1표씩 "
           "투표한다."),
@@ -49,10 +51,10 @@ CHAPTER = dict(
           "대표를 뽑는다."),
         BULLET("{비밀 선거}: 어떤 후보나 정당에 투표했는지 다른 사람이 알지 못하게 한다."),
         HEADING(4, "민주선거 원칙의 반의어"),
-        BULLET("보통선거 ↔ {제한선거}"),
-        BULLET("평등선거 ↔ {차등선거}"),
-        BULLET("직접선거 ↔ {간접선거}"),
-        BULLET("비밀선거 ↔ {공개선거}"),
+        BULLET("보통선거↔{제한선거}"),
+        BULLET("평등선거↔{차등선거}"),
+        BULLET("직접선거↔{간접선거}"),
+        BULLET("비밀선거↔{공개선거}"),
 
         HEADING(2, "선거의 종류"),
         PARAGRAPH("한국에서 실시되는 주요 선거의 종류는 다음과 같다."),
@@ -61,9 +63,12 @@ CHAPTER = dict(
                ["국회의원 총선거 (총선)", "4년", "4월", "국회의원 300명", "허용 안 됨"],
                ["지방 선거", "4년", "6월",
                 "각 지역의 지방자치단체장, 지방의회의원, 교육감",
-                "영주권을 얻은 지 3년이 지난 만 18세 이상의 외국인 중 지방자치단체의 외국인 "
+                "영주권을 얻은 지 3년이 지난 18세 이상의 외국인 중 지방자치단체의 외국인 "
                 "등록 대장에 올라 있는 사람은 참여 가능"]]),
-        FIGURE("투표하는 모습"),
+        FIGURE("투표하는 모습", image="voting.jpg",
+               alt="A young woman handing something to a man seated at a "
+                   "small polling table, beside a voting booth with another "
+                   "voter inside it"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "투표일에 투표할 수 없다면? 사전 투표를 이용하세요!", translation=
@@ -84,6 +89,10 @@ CHAPTER = dict(
           "실시되기 {전주} 금요일과 토요일 아침 6시부터 저녁 6시까지 이루어진다. 사전 투표 "
           "기간에는 본인의 {주소지}와 상관없이 전국 어디든 본인이 가기 편한 곳에서 투표할 수 "
           "있다. 사전 투표는 국민의 정치 참여를 높이기 위한 제도이다."),
+        FIGURE("사전 투표 홍보물", image="early-voting.jpg",
+               alt="A notice headed ‘사전투표’ saying that without any prior "
+                   "registration you can vote early anywhere in the country, "
+                   "with the dates, hours and places in small print below"),
 
         SECTION("part", "02 우리 지역을 위한 정치는 어떻게 할까?"),
         HEADING(2, "지방자치제의 의미"),
@@ -99,7 +108,10 @@ CHAPTER = dict(
           "{일상적}으로 정치에 참여할 수 있다는 점에서 민주주의를 잘 실현할 수 있는 제도이다. "
           "지방자치제는 지역 주민의 삶에 가까이 {붙어|붙다} 있다는 의미에서 ‘{풀뿌리 민주주의}’"
           "라고도 불린다."),
-        FIGURE("지방 선거 홍보 포스터 — 6.13. 아름다운 선거, 행복한 우리 동네"),
+        FIGURE("지방 선거 홍보 포스터", image="local-poster.jpg",
+               alt="A poster for the 13 June local elections, ‘6.13. 아름다운 "
+                   "선거 행복한 우리 동네’ (a beautiful election, a happy"
+                   "neighbourhood), over a sky above a town"),
 
         HEADING(2, "지방자치의 모습"),
         GLOSSARY(("광역", "큰 도시와 그 근처의 작은 시와 군을 포함하는 하나의 넓은 행정 단위",
@@ -131,6 +143,9 @@ CHAPTER = dict(
           "of the city and propose policy."),
         PARAGRAPH("서울에 사는 외국인이 {자국}의 대표가 되어 {시정}에 참여하는 {협의체}로 정책을 "
           "{제안}함."),
+        FIGURE("서울시외국인주민대표자회의 모습", image="seoul-council.jpg",
+               alt="A meeting hall with delegates seated at tables and five "
+                   "people standing at the front before a screen"),
         HEADING(4, "부산외국인주민대표자회의", translation=
           "The Busan Foreign Residents’ Representative Council" "\n\n"
           "It works to put effective policies in place so that foreign "
@@ -138,13 +153,16 @@ CHAPTER = dict(
           "people of the city as members of it."),
         PARAGRAPH("부산에 거주하는 외국인 주민들이 부산시민과 함께 {구성원}으로서 {조화}를 이루며 잘 "
           "정착할 수 있도록 {실효성}있는 정책을 마련하고자 {힘씀|힘쓰다}."),
+        FIGURE("부산외국인주민대표자회의 모습", image="busan-council.jpg",
+               alt="A conference room with members seated round a long "
+                   "U-shaped table"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 선거는 어떻게 이루어지고 있을까?"),
-        BULLET("한국에서는 만 (      )세 이상의 국민이면 선거에 참여할 수 있다."),
+        BULLET("한국에서는 (      )세 이상의 국민이면 선거에 참여할 수 있다."),
         BULLET("성별, 재산, 학력, 권력 등의 조건에 관계없이 공평하게 1인 1표씩 투표하는 원칙은 "
           "(      ) 선거이다."),
-        BULLET("영주권을 얻은 지 (    )년이 지난 만 18세 이상의 외국인 중 지방자치단체의 외국인 등록 "
+        BULLET("영주권을 얻은 지 (    )년이 지난 18세 이상의 외국인 중 지방자치단체의 외국인 등록 "
           "대장에 올라 있는 사람은 (      ) 선거에 참여할 수 있다."),
         HEADING(3, "02 우리 지역을 위한 정치는 어떻게 할까?"),
         BULLET("(            )는 지역 주민이 스스로 자기 지역의 대표자를 뽑아서 지역의 정치를 "
@@ -154,7 +172,7 @@ CHAPTER = dict(
         BULLET("지방자치단체는 (            )와 (            )로 구분한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "‘우리동네 시민경찰’로 임명된 외국인 자율방범대!", translation=
+        HEADING(3, "[‘우리동네 시민경찰’로 임명된 외국인 자율방범대!]", translation=
           "A foreign neighbourhood watch appointed ‘our neighbourhood’s "
           "citizen police’!" "\n\n"
           "○○ police station has chosen the foreign neighbourhood watch as "
@@ -172,7 +190,11 @@ CHAPTER = dict(
           "외국인 자율방범대는 중국, 필리핀, 베트남, 네팔 등 {국적}의 외국인 50명으로 구성된 "
           "{단체}이다. 중국 국적 자율방법대원은 “국적을 {초월}해서 다 같이 안전하고 살기 좋은 "
           "우리 동네를 만들기 위해 노력할 수 있어 기쁘다.”고 {소감}을 밝혔다."),
-        FIGURE("외국인 자율방범대 발대식(사진 출처: 〈연합뉴스〉)"),
+        FIGURE("외국인 자율방범대 발대식(사진 출처: 〈연합뉴스〉)", image="patrol.jpg",
+               alt="A large group in high-visibility patrol vests posing with "
+                   "raised fists under a banner reading ‘외국인주민 자율방범대 "
+                   "발대식’, with officials and a police officer in the front "
+                   "row"),
         SOURCE("[출처] 경기일보 (2019.08.28)"),
         PARAGRAPH("★ 지역 주민으로서 자신이 살고 있는 지역을 위해 할 수 있는 일이 무엇인지 이야기해 "
           "봅시다.",
@@ -258,12 +280,6 @@ CHAPTER = dict(
                         ("權", "권", "a right — as in 권리, 인권"),
                         ("年", "연/년", "year — as in 작년, 청소년"),
                         ("齡", "령", "age — as in 고령")],
-        ),
-        "만 18세": dict(
-            meaning="eighteen years of age (full count)",
-            notes=["만 marks age counted as elsewhere in the world, from the "
-                   "birthday, against the Korean count that adds a year at "
-                   "birth and another at new year."],
         ),
         "보통 선거": dict(
             hanja="普通選擧", meaning="universal suffrage",
@@ -453,5 +469,8 @@ CHAPTER = dict(
         "The 지방자치 table on p. 128 prints 예 in a column of its own; here "
         "the examples are folded into the row below each kind, prefixed 예).",
         "The review gaps on p. 129 are blank in the book and left blank here.",
+        "The early-voting notice on p. 127 and the two council photos on "
+        "p. 128 have no printed caption; their captions here (사전 투표 "
+        "홍보물, …모습) are our own.",
     ],
 )
