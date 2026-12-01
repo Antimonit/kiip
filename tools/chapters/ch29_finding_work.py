@@ -14,7 +14,10 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 외국인 {근로자} {지원 사업}에 신청한 {지원자}의 {면접} 모습입니다."),
-        FIGURE("사무실 소파에 마주 앉아 면접을 보는 사람들"),
+        FIGURE("사무실 소파에 마주 앉아 면접을 보는 사람들", image="interview.jpg",
+               alt="Two men in dark jackets on a yellow sofa, smiling, facing "
+                   "two interviewers across a low table with papers on it, in "
+                   "an office with a notice board and a whiteboard"),
         HEADING(4, "01 {취업}을 위해 면접을 해 본 경험이 있습니까? 취업과 관련된 면접에서 "
                    "지원자에게 필요한 것은 무엇입니까?"),
         HEADING(4, "02 한국에서 취업을 하게 된다면 어떤 일을 하고 싶습니까?"),
@@ -46,9 +49,9 @@ CHAPTER = dict(
                   "또한 많은 사람들이 직장에서 안정적으로 일을 하면 나라의 경제 발전에도 "
                   "{기여}할 수 있다. 일하기를 원하는 사람은 많지만 모든 사람이 다 일을 할 수 "
                   "있는 것은 아니다."),
-        PARAGRAPH("한국의 {실업률}은 미국이나 유럽의 여러 나라에 비해서는 낮은 편이다. 그러나 "
-                  "한국은 미국, 유럽 등에 비해 {자영업}을 하는 사람들이 많고 여성이 경제 활동에 "
-                  "참가하는 비율이 낮기 때문에 실업률이 낮게 나타나는 {측면}이 있다. 최근 "
+        PARAGRAPH("한국의 {실업률}은 유럽의 여러 나라에 비해서는 낮은 편이다. 그러나 "
+                  "한국은 유럽에 비해 {자영업}을 하는 사람들이 많고, 여성이 경제 활동에 "
+                  "참가하는 비율이 낮기 때문에 실업률이 낮게 나타난다. 최근 "
                   "한국에서도 직업을 구하기 위한 {경쟁}이 매우 {치열}하다. 또한, 전체 근로자 "
                   "중에서 {비정규직} 근로자가 차지하는 비중이 높아지면서 {임금}이나 {근로 조건} "
                   "등에서 상대적으로 {불리함}을 겪는 경우도 나타나고 있다."),
@@ -80,7 +83,10 @@ CHAPTER = dict(
                   "{근무}가 가능한 일자리가 {증가}하고 있다. 한편, 최근에는 {은퇴} 후에도 "
                   "일하고자 하는 사람들이 많기 때문에 60세 이상 인구의 {고용} {안정}과 "
                   "{재취업}을 위한 지원도 이루어지고 있다."),
-        FIGURE("취업성공패키지 누리집 (www.work.go.kr/pkg)"),
+        FIGURE("취업성공패키지 누리집 (www.work.go.kr/pkg)", image="package.jpg",
+               alt="The 취업성공패키지 page of the Ministry of Employment and "
+                   "Labour website, a blue banner with the scheme's name beside "
+                   "an illustration of people climbing a stack of blocks"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "한국 일자리 정보의 모든 것, 워크넷", translation=
@@ -100,7 +106,9 @@ CHAPTER = dict(
                   "지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 {검색}할 수 있다. "
                   "여기서는 온라인 구직 신청, 이메일 {입사}(회사에 들어가는 것) 지원, {맞춤} "
                   "정보 서비스, 구직 활동 사항 {조회}/{출력} 등의 서비스를 이용할 수 있다."),
-        FIGURE("워크넷 누리집"),
+        FIGURE("워크넷 누리집", image="worknet.jpg",
+               alt="The Worknet home page: a search bar, a blue menu bar, "
+                   "lists of job notices and a column of service icons"),
 
         SECTION("part", "02 취업하기 위해서는 무엇을 준비해야 할까?"),
         HEADING(2, "외국인이 한국에서 취업하려면"),
@@ -127,7 +135,11 @@ CHAPTER = dict(
                   "대우를 받을 수도 있다. 그러므로 자신이 가지고 있는 자격증이나 {경력} 등을 "
                   "{이력서}에 꼼꼼히 기록해야 하며, 취업을 위한 면접을 할 때는 자신이 일할 능력이 "
                   "있고 의지가 높다는 점을 적극적으로 {표현}하는 것이 좋다."),
-        FIGURE("한국산업인력공단 누리집 (http://www.hrdkorea.or.kr/)"),
+        FIGURE("한국산업인력공단 누리집 (http://www.hrdkorea.or.kr/)",
+               image="hrdkorea.jpg",
+               alt="The HRD Korea home page, its banner a photograph of the "
+                   "agency's white headquarters building under a blue sky, "
+                   "with news lists to the right"),
 
         HEADING(2, "취업할 때 반드시 챙겨야 할 점"),
         GLOSSARY(("고용노동부", "일자리와 관련된 도움을 주기 위한 정부 부처", "고용노동부",
@@ -158,11 +170,14 @@ CHAPTER = dict(
                   "어디인지 {추천}해 주고 이력서 잘 쓰는 방법, 면접 잘 보는 방법, 한국에서 유학 "
                   "생활 잘하는 방법 등을 알려준다. 또한, 외국인의 취업을 지원하는 기관 정보, "
                   "한국어 교육 정보, 한국 {행정 기관} 이용 정보 등도 제공한다."),
-        FIGURE("외국인 취업 박람회 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("외국인 취업 박람회 (사진 출처: 〈연합뉴스〉)", image="jobfair.jpg",
+               alt="Job-seekers in white shirts waiting in line at a booth of "
+                   "the 2018 foreigners' job fair, under tall banners, while "
+                   "two men in suits sit talking"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국의 일자리 상황은 어떠할까?"),
-        BULLET("한국은 미국, 유럽의 여러 나라에 비해 자영업자의 비율이 높고 여성의 경제 활동 참가 "
+        BULLET("한국은 유럽의 여러 나라에 비해 자영업자의 비율이 높고 여성의 경제 활동 참가 "
                "비율이 낮아 (        )이 낮게 나타나는 편이다."),
         BULLET("최근에는 전체 근로자 중에서 (          ) 근로자의 비중이 높아져 임금이나 근로 "
                "조건 등에서 상대적으로 불리함을 겪는 사례도 많아지고 있다."),
@@ -175,7 +190,7 @@ CHAPTER = dict(
                "근로자의 권리를 보호 받을 수 있도록 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "외국인 인력 지원센터에 고마움을 나눕니다.",
+        HEADING(3, "[외국인 인력 지원센터에 고마움을 나눕니다.]",
           translation="Sharing our thanks with the foreign workforce "
                       "support centre."),
         VERSE("“빈은 현재 직장에서 4년 10개월을 일하고 나서 베트남으로 {귀국}했다가 {성실} "
@@ -204,7 +219,7 @@ CHAPTER = dict(
               "foreign friends worrying about what he worried about and "
               "helps them. That is how Bình, who came from Vietnam, shares "
               "his thanks at the foreign workforce support centre.”"),
-        SOURCE("[출처] 한국산업인력공단(2015). HRDKOREA Newsletter 3호."),
+        SOURCE("[출처] 한국산업인력공단(2015). HRDKOREA Newsletter 3호"),
         PARAGRAPH("★ 자신이 한국에 잘 적응할 수 있도록 도움을 주었던 사람이나 기관에 대해 "
                   "이야기해 봅시다.",
           "Talk about a person or an organisation that helped you settle "
@@ -220,11 +235,10 @@ CHAPTER = dict(
                 "jobs also contributes to the country's economic development. "
                 "But though many want to work, not everyone can.",
 
-                "Korea's unemployment rate is low next to the United States "
-                "and the countries of Europe. Part of the reason it shows low, "
-                "though, is that more people are self-employed than in "
-                "America or Europe and fewer women take part in economic "
-                "activity. Competition for a job has lately become fierce in "
+                "Korea's unemployment rate is low next to the countries of "
+                "Europe. But Korea shows a low rate because more people are "
+                "self-employed than in Europe, and fewer women take part in "
+                "economic activity. Competition for a job has lately become fierce in "
                 "Korea too. And as irregular workers take a larger share of "
                 "the workforce, cases of relative disadvantage in wages and "
                 "working conditions have appeared.",
@@ -345,10 +359,6 @@ CHAPTER = dict(
             notes=["A quarter of Korean workers are 자영업자 — one of the "
                    "highest shares in the OECD, which is the article's "
                    "point."],
-        ),
-        "측면": dict(
-            hanja="側面", meaning="an aspect, a side",
-            characters=[("側", "측", "side — as in 측근")],
         ),
         "경쟁": dict(hanja="競爭", meaning="competition"),
         "치열": dict(
@@ -669,6 +679,10 @@ CHAPTER = dict(
     },
 
     extraNotes=[
+        "The warm-up photograph on p. 152, the Worknet screenshot on p. 153 "
+        "and the job-fair photograph on p. 154 carry no caption in the book "
+        "(the last only its photo credit); the captions given them here are "
+        "mine.",
         "The OECD youth unemployment figures on p. 153 are set as a table, as "
         "the book prints them, with the caption kept as a figure beneath.",
         "The closing story is set as a quoted passage, paragraph by "

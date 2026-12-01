@@ -41,7 +41,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "사무실 소파에 마주 앉아 면접을 보는 사람들"
+   "text": "사무실 소파에 마주 앉아 면접을 보는 사람들",
+   "image": "figures/29-finding-work/interview.jpg",
+   "alt": "Two men in dark jackets on a yellow sofa, smiling, facing two interviewers across a low table with papers on it, in an office with a notice board and a whiteboard"
   },
   {
    "type": "heading",
@@ -241,17 +243,12 @@ KIIP.chapter({
      "word": "실업률",
      "annotation": "실업률"
     },
-    "은 미국이나 유럽의 여러 나라에 비해서는 낮은 편이다. 그러나 한국은 미국, 유럽 등에 비해 ",
+    "은 유럽의 여러 나라에 비해서는 낮은 편이다. 그러나 한국은 유럽에 비해 ",
     {
      "word": "자영업",
      "annotation": "자영업"
     },
-    "을 하는 사람들이 많고 여성이 경제 활동에 참가하는 비율이 낮기 때문에 실업률이 낮게 나타나는 ",
-    {
-     "word": "측면",
-     "annotation": "측면"
-    },
-    "이 있다. 최근 한국에서도 직업을 구하기 위한 ",
+    "을 하는 사람들이 많고, 여성이 경제 활동에 참가하는 비율이 낮기 때문에 실업률이 낮게 나타난다. 최근 한국에서도 직업을 구하기 위한 ",
     {
      "word": "경쟁",
      "annotation": "경쟁"
@@ -288,7 +285,7 @@ KIIP.chapter({
     },
     "을 겪는 경우도 나타나고 있다."
    ],
-   "translation": "Korea's unemployment rate is low next to the United States and the countries of Europe. Part of the reason it shows low, though, is that more people are self-employed than in America or Europe and fewer women take part in economic activity. Competition for a job has lately become fierce in Korea too. And as irregular workers take a larger share of the workforce, cases of relative disadvantage in wages and working conditions have appeared.",
+   "translation": "Korea's unemployment rate is low next to the countries of Europe. But Korea shows a low rate because more people are self-employed than in Europe, and fewer women take part in economic activity. Competition for a job has lately become fierce in Korea too. And as irregular workers take a larger share of the workforce, cases of relative disadvantage in wages and working conditions have appeared.",
    "sentences": [
     {
      "spans": [
@@ -297,25 +294,20 @@ KIIP.chapter({
        "word": "실업률",
        "annotation": "실업률"
       },
-      "은 미국이나 유럽의 여러 나라에 비해서는 낮은 편이다. "
+      "은 유럽의 여러 나라에 비해서는 낮은 편이다. "
      ],
-     "translation": "Korea's unemployment rate is low next to the United States and the countries of Europe."
+     "translation": "Korea's unemployment rate is low next to the countries of Europe."
     },
     {
      "spans": [
-      "그러나 한국은 미국, 유럽 등에 비해 ",
+      "그러나 한국은 유럽에 비해 ",
       {
        "word": "자영업",
        "annotation": "자영업"
       },
-      "을 하는 사람들이 많고 여성이 경제 활동에 참가하는 비율이 낮기 때문에 실업률이 낮게 나타나는 ",
-      {
-       "word": "측면",
-       "annotation": "측면"
-      },
-      "이 있다. "
+      "을 하는 사람들이 많고, 여성이 경제 활동에 참가하는 비율이 낮기 때문에 실업률이 낮게 나타난다. "
      ],
-     "translation": "Part of the reason it shows low, though, is that more people are self-employed than in America or Europe and fewer women take part in economic activity."
+     "translation": "But Korea shows a low rate because more people are self-employed than in Europe, and fewer women take part in economic activity."
     },
     {
      "spans": [
@@ -740,7 +732,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "취업성공패키지 누리집 (www.work.go.kr/pkg)"
+   "text": "취업성공패키지 누리집 (www.work.go.kr/pkg)",
+   "image": "figures/29-finding-work/package.jpg",
+   "alt": "The 취업성공패키지 page of the Ministry of Employment and Labour website, a blue banner with the scheme's name beside an illustration of people climbing a stack of blocks"
   },
   {
    "type": "section",
@@ -896,7 +890,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "워크넷 누리집"
+   "text": "워크넷 누리집",
+   "image": "figures/29-finding-work/worknet.jpg",
+   "alt": "The Worknet home page: a search bar, a blue menu bar, lists of job notices and a column of service icons"
   },
   {
    "type": "section",
@@ -1182,7 +1178,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국산업인력공단 누리집 (http://www.hrdkorea.or.kr/)"
+   "text": "한국산업인력공단 누리집 (http://www.hrdkorea.or.kr/)",
+   "image": "figures/29-finding-work/hrdkorea.jpg",
+   "alt": "The HRD Korea home page, its banner a photograph of the agency's white headquarters building under a blue sky, with news lists to the right"
   },
   {
    "type": "heading",
@@ -1385,7 +1383,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "외국인 취업 박람회 (사진 출처: 〈연합뉴스〉)"
+   "text": "외국인 취업 박람회 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/29-finding-work/jobfair.jpg",
+   "alt": "Job-seekers in white shirts waiting in line at a booth of the 2018 foreigners' job fair, under tall banners, while two men in suits sit talking"
   },
   {
    "type": "section",
@@ -1400,7 +1400,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "한국은 미국, 유럽의 여러 나라에 비해 자영업자의 비율이 높고 여성의 경제 활동 참가 비율이 낮아 ",
+    "한국은 유럽의 여러 나라에 비해 자영업자의 비율이 높고 여성의 경제 활동 참가 비율이 낮아 ",
     {
      "blank": ""
     },
@@ -1456,7 +1456,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "외국인 인력 지원센터에 고마움을 나눕니다.",
+   "topic": "[외국인 인력 지원센터에 고마움을 나눕니다.]",
    "titleTranslation": "Sharing our thanks with the foreign workforce support centre."
   },
   {
@@ -1595,7 +1595,7 @@ KIIP.chapter({
   },
   {
    "type": "source",
-   "text": "[출처] 한국산업인력공단(2015). HRDKOREA Newsletter 3호."
+   "text": "[출처] 한국산업인력공단(2015). HRDKOREA Newsletter 3호"
   },
   {
    "type": "paragraph",
@@ -1776,20 +1776,6 @@ KIIP.chapter({
    "notes": [
     "A quarter of Korean workers are 자영업자 — one of the highest shares in the OECD, which is the article's point."
    ],
-   "surfaces": []
-  },
-  "측면": {
-   "headword": "측면",
-   "hanja": "側面",
-   "meaning": "an aspect, a side",
-   "characters": [
-    {
-     "char": "側",
-     "reading": "측",
-     "gloss": "side — as in 측근"
-    }
-   ],
-   "notes": [],
    "surfaces": []
   },
   "경쟁": {
@@ -2903,6 +2889,9 @@ KIIP.chapter({
   }
  },
  "notes": [
+  {
+   "why": "The warm-up photograph on p. 152, the Worknet screenshot on p. 153 and the job-fair photograph on p. 154 carry no caption in the book (the last only its photo credit); the captions given them here are mine."
+  },
   {
    "why": "The OECD youth unemployment figures on p. 153 are set as a table, as the book prints them, with the caption kept as a figure beneath."
   },
