@@ -21,7 +21,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "도시의 모습"
+   "text": "도시의 모습",
+   "image": "figures/06-city-and-country/city.jpg",
+   "alt": "Rows of high-rise flats along a wide river crossed by a cable-stayed bridge"
   },
   {
    "type": "heading",
@@ -30,7 +32,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "농촌의 모습"
+   "text": "농촌의 모습",
+   "image": "figures/06-city-and-country/countryside.jpg",
+   "alt": "Terraced rice fields with a winding lane and a few farm buildings, below wooded mountains"
   },
   {
    "type": "heading",
@@ -426,8 +430,8 @@ KIIP.chapter({
      90.9
     ],
     [
-     "2019년",
-     92.0
+     "2022년",
+     91.9
     ]
    ]
   },
@@ -687,7 +691,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "부산 도시 재생 지역 중 하나인 부산 영도의 깡깡이 마을"
+   "text": "부산 도시 재생 지역 중 하나인 부산 영도의 깡깡이 마을",
+   "image": "figures/06-city-and-country/kkangkkangi.jpg",
+   "alt": "A long old wall in 깡깡이 village with the sign of its art village and street museum and an information board"
   },
   {
    "type": "section",
@@ -730,7 +736,7 @@ KIIP.chapter({
     {
      "term": "직거래",
      "definition": [
-      "물건을 파는 사람과 사는 사람이 중간 상인을 거치지 않고 직접 거래"
+      "물건을 파는 사람과 사는 사람이 중간 상인을 거치지 않고 직접 거래함"
      ],
      "annotation": "직거래",
      "translation": "the seller and the buyer dealing directly, without going through a middleman"
@@ -774,7 +780,7 @@ KIIP.chapter({
      "word": "수확한",
      "annotation": "수확하다"
     },
-    " 벼를 찧는",
+    " 벼를 찧는 ",
     {
      "word": "정미소",
      "annotation": "정미소"
@@ -840,7 +846,7 @@ KIIP.chapter({
        "word": "수확한",
        "annotation": "수확하다"
       },
-      " 벼를 찧는",
+      " 벼를 찧는 ",
       {
        "word": "정미소",
        "annotation": "정미소"
@@ -874,17 +880,17 @@ KIIP.chapter({
      "word": "촌락",
      "annotation": "촌락"
     },
-    "을 떠나 도시로 이동하는 현상이 증가하면서 농촌의 인구는 크게 줄어들었다. 2018년 ",
+    "을 떠나 도시로 이동하는 현상이 증가하면서 농촌의 인구는 크게 줄어들었다. 2022년 ",
     {
      "word": "통계청",
      "annotation": "통계청"
     },
-    " 조사에 따르면 농촌 인구는 약 230만 명으로 전체 인구의 5%를 조금 넘는 수준이다. 농촌은 새로운 변화를 맞이하고 있다. 농산물 ",
+    " 조사에 따르면 농가 인구는 약 217만 명으로 전체 인구의 4%를 조금 넘는 수준이다. 농촌은 새로운 변화를 맞이하고 있다. 농산물 ",
     {
      "word": "직거래",
      "annotation": "직거래"
     },
-    "장터나 사이트를 통해 농산물을 도시에 직접 판매하면서 농촌의 생산자와 도시의 소비자 모두에게 ",
+    " 장터나 사이트를 통해 농산물을 도시에 직접 판매하면서 농촌의 생산자와 도시의 소비자 모두에게 ",
     {
      "word": "이익",
      "annotation": "이익"
@@ -906,7 +912,7 @@ KIIP.chapter({
     },
     "으로 발전시키기도 한다."
    ],
-   "translation": "Even up until the 1960s, Korea's rural population was larger than its urban population. However, as the trend of leaving villages for cities — for study, employment, marriage, etc. — increased, the rural population greatly declined. According to a 2018 Statistics Korea survey, the rural population is about 2.3 million, just a bit over 5% of the total population. Rural areas are now facing new changes. By selling agricultural products directly to cities through direct-sale farmers' markets or websites, benefits are being provided to both rural producers and urban consumers. Additionally, rural areas run weekend farms or rural experience programs, and hold festivals that promote local tradition and culture using their natural environment and local specialty products — sometimes developing these into tourism industries.",
+   "translation": "Even up until the 1960s, Korea's rural population was larger than its urban population. However, as the trend of leaving villages for cities — for study, employment, marriage, etc. — increased, the rural population greatly declined. According to a 2022 Statistics Korea survey, the farm-household population is about 2.17 million, just a bit over 4% of the total population. Rural areas are now facing new changes. By selling agricultural products directly to cities through direct-sale farmers' markets or websites, benefits are being provided to both rural producers and urban consumers. Additionally, rural areas run weekend farms or rural experience programs, and hold festivals that promote local tradition and culture using their natural environment and local specialty products — sometimes developing these into tourism industries.",
    "sentences": [
     {
      "spans": [
@@ -927,14 +933,14 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "2018년 ",
+      "2022년 ",
       {
        "word": "통계청",
        "annotation": "통계청"
       },
-      " 조사에 따르면 농촌 인구는 약 230만 명으로 전체 인구의 5%를 조금 넘는 수준이다. "
+      " 조사에 따르면 농가 인구는 약 217만 명으로 전체 인구의 4%를 조금 넘는 수준이다. "
      ],
-     "translation": "According to a 2018 Statistics Korea survey, the rural population is about 2.3 million, just a bit over 5% of the total population."
+     "translation": "According to a 2022 Statistics Korea survey, the farm-household population is about 2.17 million, just a bit over 4% of the total population."
     },
     {
      "spans": [
@@ -949,7 +955,7 @@ KIIP.chapter({
        "word": "직거래",
        "annotation": "직거래"
       },
-      "장터나 사이트를 통해 농산물을 도시에 직접 판매하면서 농촌의 생산자와 도시의 소비자 모두에게 ",
+      " 장터나 사이트를 통해 농산물을 도시에 직접 판매하면서 농촌의 생산자와 도시의 소비자 모두에게 ",
       {
        "word": "이익",
        "annotation": "이익"
@@ -983,32 +989,28 @@ KIIP.chapter({
   },
   {
    "type": "chart",
-   "caption": "농가인구(통계청, 2018)(단위: 천 명)",
+   "caption": "농촌 노인인구 변화 — 농가인구(통계청, 2022)(단위: 천 명)",
    "unit": "천 명",
    "rows": [
     [
-     "2016년",
-     2496
+     "2020년",
+     2314
     ],
     [
-     "2017년",
-     2422
+     "2021년",
+     2215
     ],
     [
-     "2018년",
-     2315
+     "2022년",
+     2166
     ]
    ]
   },
   {
    "type": "chart",
-   "caption": "농가의 고령인구 비율, 65세 이상(통계청, 2018)(단위: %)",
+   "caption": "농촌 노인인구 변화 — 고령인구 비율, 65세 이상(통계청, 2022)(단위: %)",
    "unit": "%",
    "rows": [
-    [
-     "2016년",
-     40.3
-    ],
     [
      "2017년",
      42.5
@@ -1016,6 +1018,10 @@ KIIP.chapter({
     [
      "2018년",
      44.7
+    ],
+    [
+     "2022년",
+     46.8
     ]
    ]
   },
@@ -1067,7 +1073,7 @@ KIIP.chapter({
      "word": "일손",
      "annotation": "일손"
     },
-    " 부족을 꼽을 수 있다. 2018년 통계청 조사에 따르면, 농촌에는 만 65세 이상 인구가 약 45%를 ",
+    " 부족을 꼽을 수 있다. 2022년 통계청 조사에 따르면, 농촌에는 만 65세 이상 인구가 약 47%를 ",
     {
      "word": "차지할",
      "annotation": "차지하다"
@@ -1114,7 +1120,7 @@ KIIP.chapter({
     },
     "하기도 하고 병·의원 등과 같은 편의 시설을 늘리고 있다. 또한 인터넷 등과 같은 정보화 교육을 실시하기도 한다."
    ],
-   "translation": "Rural areas also have problems that need solving. First is the labor shortage caused by the aging of the rural population. According to a 2018 Statistics Korea survey, elderly people are so numerous in rural areas that those aged 65 and over make up about 45% of the population. To address this, local governments in rural regions are providing substantial support to people wanting to return to farming (귀농). Efforts are also continuing to raise agricultural productivity through new technology, crop variety development, and mechanization/automation of farming. Meanwhile, rural areas are lacking compared to cities in aspects such as cultural facilities, medical facilities, and digitalization. To solve this, closed schools and village halls are sometimes converted into cultural facilities, and convenience facilities such as clinics and hospitals are being increased. Digitalization education, such as internet training, is also being carried out.",
+   "translation": "Rural areas also have problems that need solving. First is the labor shortage caused by the aging of the rural population. According to a 2022 Statistics Korea survey, elderly people are so numerous in rural areas that those aged 65 and over make up about 47% of the population. To address this, local governments in rural regions are providing substantial support to people wanting to return to farming (귀농). Efforts are also continuing to raise agricultural productivity through new technology, crop variety development, and mechanization/automation of farming. Meanwhile, rural areas are lacking compared to cities in aspects such as cultural facilities, medical facilities, and digitalization. To solve this, closed schools and village halls are sometimes converted into cultural facilities, and convenience facilities such as clinics and hospitals are being increased. Digitalization education, such as internet training, is also being carried out.",
    "sentences": [
     {
      "spans": [
@@ -1140,14 +1146,14 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "2018년 통계청 조사에 따르면, 농촌에는 만 65세 이상 인구가 약 45%를 ",
+      "2022년 통계청 조사에 따르면, 농촌에는 만 65세 이상 인구가 약 47%를 ",
       {
        "word": "차지할",
        "annotation": "차지하다"
       },
       " 정도로 노인이 많다. "
      ],
-     "translation": "According to a 2018 Statistics Korea survey, elderly people are so numerous in rural areas that those aged 65 and over make up about 45% of the population."
+     "translation": "According to a 2022 Statistics Korea survey, elderly people are so numerous in rural areas that those aged 65 and over make up about 47% of the population."
     },
     {
      "spans": [
@@ -1223,7 +1229,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "딸기 수확 로봇 — 일손 부족 문제를 해결하기 위해 여러 기술이 개발되고 있다."
+   "text": "수확한 토마토를 든 농부",
+   "image": "figures/06-city-and-country/farmer.jpg",
+   "alt": "A smiling grey-haired farmer in a field beside a greenhouse, holding a crate of tomatoes"
+  },
+  {
+   "type": "figure",
+   "text": "딸기 수확 로봇 — 일손 부족 문제를 해결하기 위해 여러 기술이 개발되고 있다.",
+   "image": "figures/06-city-and-country/strawberry-robot.jpg",
+   "alt": "A robot arm with a camera reaching towards strawberries hanging from a raised growing bed"
   },
   {
    "type": "section",
@@ -1278,6 +1292,12 @@ KIIP.chapter({
      "translation": "Information on the rural experience villages running across the country is available through the rural information portal (농어촌 알리미, https://www.alimi.or.kr)."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "농촌 체험을 하는 아이들",
+   "image": "figures/06-city-and-country/farm-experience.jpg",
+   "alt": "Children in sun hats by a wooden fence among trees in the countryside"
   },
   {
    "type": "section",
@@ -1377,8 +1397,8 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "외국인 계절 근로자 최장 '5개월' 고용",
-   "titleTranslation": "Foreign Seasonal Workers to Be Employed for a Maximum of '5 Months'"
+   "topic": "[외국인 계절 근로자 최장 ‘8개월’ 고용]",
+   "titleTranslation": "Foreign Seasonal Workers to Be Employed for a Maximum of '8 Months'"
   },
   {
    "type": "paragraph",
@@ -1433,12 +1453,12 @@ KIIP.chapter({
      "word": "선정한",
      "annotation": "선정하다"
     },
-    " 사람 중에서 뽑는다. 기존에는 ‘단기취업(C-4) 비자’로 들어와 3개월 ",
+    " 사람 중에서 뽑는다. ",
     {
      "word": "체류",
      "annotation": "체류"
     },
-    "할 수 있었으나 이번에 ‘(E-8) 비자’를 신설하여 5개월로 체류기간을 연장할 수 있게 되었다. 또한 기존에는 결혼이민자 가족의 경우 해당 농가와 ",
+    "할 수 있는 기간은 5개월이었으나 2023년 ‘외국인 계절 근로제 개선방안’에 따라 최대 8개월로 확대되었다. 또한 기존에는 결혼이민자 가족의 경우 해당 농가와 ",
     {
      "word": "고용",
      "annotation": "고용"
@@ -1455,7 +1475,7 @@ KIIP.chapter({
     },
     "에 가입할 수 있게 되었다."
    ],
-   "translation": "The foreign seasonal worker system is designed to allow foreign workers to work short-term in designated farm jobs, in order to ease labor shortages during the busy farming season (농번기). Seasonal workers are selected either from family members within the 4th degree of kinship (4촌) of marriage immigrants residing in Korea, or from people selected by local governments in countries that have signed a memorandum of understanding(MOU) with a Korean local government. Previously, workers entered on a \"short-term employment (C-4) visa\" and could stay for 3 months, but this time a new \"(E-8) visa\" has been created, extending the stay period to 5 months. Additionally, previously, in the case of marriage immigrants' family members, industrial accident insurance (산재보험) enrollment was not permitted on the grounds that they were family rather than in an employment relationship with the farm household in question — but now, if an employment relationship is recognized through an employment contract, marriage immigrants' family members can also enroll in industrial accident insurance.",
+   "translation": "The foreign seasonal worker system is designed to allow foreign workers to work short-term in designated farm jobs, in order to ease labor shortages during the busy farming season (농번기). Seasonal workers are selected either from family members within the 4th degree of kinship (4촌) of marriage immigrants residing in Korea, or from people selected by local governments in countries that have signed a memorandum of understanding(MOU) with a Korean local government. The period they could stay used to be 5 months, but under the 2023 \"plan for improving the foreign seasonal worker system\" it has been extended to a maximum of 8 months. Additionally, previously, in the case of marriage immigrants' family members, industrial accident insurance (산재보험) enrollment was not permitted on the grounds that they were family rather than in an employment relationship with the farm household in question — but now, if an employment relationship is recognized through an employment contract, marriage immigrants' family members can also enroll in industrial accident insurance.",
    "sentences": [
     {
      "spans": [
@@ -1520,14 +1540,13 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "기존에는 ‘단기취업(C-4) 비자’로 들어와 3개월 ",
       {
        "word": "체류",
        "annotation": "체류"
       },
-      "할 수 있었으나 이번에 ‘(E-8) 비자’를 신설하여 5개월로 체류기간을 연장할 수 있게 되었다. "
+      "할 수 있는 기간은 5개월이었으나 2023년 ‘외국인 계절 근로제 개선방안’에 따라 최대 8개월로 확대되었다. "
      ],
-     "translation": "Previously, workers entered on a \"short-term employment (C-4) visa\" and could stay for 3 months, but this time a new \"(E-8) visa\" has been created, extending the stay period to 5 months."
+     "translation": "The period they could stay used to be 5 months, but under the 2023 \"plan for improving the foreign seasonal worker system\" it has been extended to a maximum of 8 months."
     },
     {
      "spans": [
@@ -1554,38 +1573,26 @@ KIIP.chapter({
   },
   {
    "type": "chart",
-   "caption": "외국인 계절 근로자 배정현황(법무부·농림축산식품부)(단위: 명)",
+   "caption": "외국인 계절 근로자 배정현황(단위: 명)",
    "unit": "명",
    "rows": [
     [
-     "2015년",
-     19
-    ],
-    [
-     "2016년",
-     241
-    ],
-    [
-     "2017년",
-     1175
-    ],
-    [
-     "2018년",
-     2936
-    ],
-    [
-     "2019년",
-     3612
-    ],
-    [
      "2020년",
-     5000
+     4917
+    ],
+    [
+     "2021년",
+     5342
+    ],
+    [
+     "2022년",
+     19718
+    ],
+    [
+     "2023년",
+     40647
     ]
    ]
-  },
-  {
-   "type": "source",
-   "text": "[출처] 농민신문(2019.12.18)"
   },
   {
    "type": "paragraph",
@@ -1667,7 +1674,7 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "The share of the whole population living in cities. The figure beside the passage runs from 39.1% in 1960 to 92% in 2019."
+    "The share of the whole population living in cities. The figure beside the passage runs from 39.1% in 1960 to 91.9% in 2022."
    ],
    "surfaces": []
   },
@@ -3058,7 +3065,10 @@ KIIP.chapter({
    "why": "The 알아두면 좋아요 on p. 38 prints 농촌 생활을 체험을 할 수 있는, with 을 twice. It is set here as printed rather than corrected, since it is the book's slip and not a transcription error."
   },
   {
-   "why": "The three figures are given as bars from the values printed on them. The 농가인구 and 고령인구 figures are one graphic on the page and are split into two here, because they are counted in different units."
+   "why": "The three figures are given as bars from the values printed on them. The 농가인구 and 고령인구 figures are one graphic on the page, 농촌 노인인구 변화, and are split into two here, because they are counted in different units. The graphic also prints the latest change beside each figure, small and hard to read in the photograph: about −4.4% for 농가인구 and +2.2%p for 고령인구 비율. The years are as printed: 2020-2022 for the one, 2017, 2018 and 2022 for the other."
+  },
+  {
+   "why": "The pictures are cut from the photographs of the pages. The farmer on p. 38 and the children in the 알아두면 좋아요 on the same page have no caption in the book; the ones given here describe what they show."
   }
  ],
  "slug": "06-city-and-country"

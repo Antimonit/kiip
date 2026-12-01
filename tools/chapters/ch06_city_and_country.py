@@ -5,6 +5,10 @@ Transcribed in your Google Doc (6.html), whose text is carried in `blocks`
 below as the Doc had it. First transcribed from the photos of pp. 36-39; the
 two readings were compared line by line when your Doc arrived, and every
 difference proved to be a slip in the Doc, listed as fixes below.
+
+Since checked against the photos of the latest printing, which updates the
+figures (도시화율 to 2022, 농가 인구 and 고령인구 to 2022, the seasonal-worker
+allocations to 2023) and the stay of a seasonal worker from 5 to 8 months.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, MARGIN,
@@ -17,9 +21,13 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국의 도시와 농촌의 모습입니다."),
-        FIGURE("도시의 모습"),
+        FIGURE("도시의 모습", image="city.jpg",
+               alt="Rows of high-rise flats along a wide river crossed by a "
+                   "cable-stayed bridge"),
         HEADING(4, "01 두 사진을 통해 알 수 있는 도시와 농촌의 차이점은 무엇입니까?"),
-        FIGURE("농촌의 모습"),
+        FIGURE("농촌의 모습", image="countryside.jpg",
+               alt="Terraced rice fields with a winding lane and a few farm "
+                   "buildings, below wooded mountains"),
         HEADING(4, "02 본인은 도시와 농촌 중 어느 쪽 풍경에 더 익숙합니까? 그 이유는 무엇입니까?"),
         SECTION("goals", "학습목표"),
         BULLET("한국 도시의 특징과 변화를 설명할 수 있다.", ordered=True),
@@ -83,7 +91,7 @@ CHAPTER = dict(
               ["1990년", 79.6],
               ["2000년", 88.3],
               ["2010년", 90.9],
-              ["2019년", 92.0]]),
+              ["2022년", 91.9]]),
         HEADING(2, "도시 문제와 대책", translation="Urban Problems and Countermeasures"
           "\n\n" "\"Urban problems arise in many cities. Traffic, "
           "environmental, and housing problems are representative "
@@ -125,7 +133,10 @@ CHAPTER = dict(
           "뒤쳐졌지만 기존의 역사적 시설들을 새롭게 정비하면서 최근 관광객의 방문이 증가하고 있다. 도시 재생 "
           "사업은 도시 안의 쇠퇴한 지역에 새로운 기능을 도입하여 지역을 다시 일으키는 사업이다. 이를 통해 "
           "낙후되었던 지역에 관광객이 늘고 일자리가 많아지는 등 활기를 찾는 긍정적인 효과가 나타나고 있다."),
-        FIGURE("부산 도시 재생 지역 중 하나인 부산 영도의 깡깡이 마을"),
+        FIGURE("부산 도시 재생 지역 중 하나인 부산 영도의 깡깡이 마을",
+               image="kkangkkangi.jpg",
+               alt="A long old wall in 깡깡이 village with the sign of its "
+                   "art village and street museum and an information board"),
         SECTION("part", "02 한국 농촌은 어떤 특징이 있을까?"),
         MARGIN("농촌 사람들은 이웃집 숟가락 개수를 안다"),
         HEADING(2, "농촌의 특징과 변화", translation=
@@ -143,9 +154,9 @@ CHAPTER = dict(
           "larger than its urban population. However, as the trend of "
           "leaving villages for cities — for study, employment, "
           "marriage, etc. — increased, the rural population greatly "
-          "declined. According to a 2018 Statistics Korea survey, the "
-          "rural population is about 2.3 million, just a bit over 5% "
-          "of the total population. Rural areas are now facing new "
+          "declined. According to a 2022 Statistics Korea survey, the "
+          "farm-household population is about 2.17 million, just a bit "
+          "over 4% of the total population. Rural areas are now facing new "
           "changes. By selling agricultural products directly to "
           "cities through direct-sale farmers' markets or websites, "
           "benefits are being provided to both rural producers and "
@@ -158,30 +169,32 @@ CHAPTER = dict(
                   dict(en="pounding grain to remove the husk or to make flour")),
               ("촌락", "주로 시골에서 여러 집이 모여 사는 곳", "촌락",
                dict(en="a place, mainly in the countryside, where several households live together")),
-              ("직거래", "물건을 파는 사람과 사는 사람이 중간 상인을 거치지 않고 직접 거래", "직거래",
+              ("직거래", "물건을 파는 사람과 사는 사람이 중간 상인을 거치지 않고 직접 거래함", "직거래",
                dict(en="the seller and the buyer dealing directly, without going through a middleman"))),
         PARAGRAPH("{농촌}은 {대체로} 함께 {농사}를 지으며 같은 마을에서 오랫동안 살아온 사람들이 많아 사람 간의 "
           "관계가 친밀한 편이다. 농촌에는 회의를 하거나 모여서 쉬는 공간인 마을 {회관}, {농산물}을 안전하게 "
-          "오랜 기간 {보관}할 수 있는 농산물 저장 창고, {수확한} 벼를 찧는{정미소}, 주변의 하천에서 물을 "
+          "오랜 기간 {보관}할 수 있는 농산물 저장 창고, {수확한} 벼를 찧는 {정미소}, 주변의 하천에서 물을 "
           "끌어와 {농지}에 물을 {공급해} 주는 인공 수로 등의 시설이 있다."),
         PARAGRAPH("1960년대까지만 해도 한국에는 농촌 인구가 도시 인구보다 더 많았다. 그러나 공부, 취업, 결혼 등을 "
-          "위해 촌락을 떠나 도시로 이동하는 현상이 증가하면서 농촌의 인구는 크게 줄어들었다. 2018년 {통계청} "
-          "조사에 따르면 농촌 인구는 약 230만 명으로 전체 인구의 5%를 조금 넘는 수준이다. 농촌은 새로운 "
-          "변화를 맞이하고 있다. 농산물 직거래장터나 사이트를 통해 농산물을 도시에 직접 판매하면서 농촌의 생산자와 "
+          "위해 촌락을 떠나 도시로 이동하는 현상이 증가하면서 농촌의 인구는 크게 줄어들었다. 2022년 {통계청} "
+          "조사에 따르면 농가 인구는 약 217만 명으로 전체 인구의 4%를 조금 넘는 수준이다. 농촌은 새로운 "
+          "변화를 맞이하고 있다. 농산물 직거래 장터나 사이트를 통해 농산물을 도시에 직접 판매하면서 농촌의 생산자와 "
           "도시의 소비자 모두에게 {이익}을 주고 있다. 또한, 주말 {농장}이나 농촌 체험 프로그램을 운영하거나 "
           "자연환경, {특산물} 등을 이용하여 지역의 전통과 문화를 알리는 축제를 열고 이를 {관광업}으로 " "발전시키기도 한다."),
-        CHART("농가인구(통계청, 2018)(단위: 천 명)", "천 명", [["2016년", 2496],
-              ["2017년", 2422],
-              ["2018년", 2315]]),
-        CHART("농가의 고령인구 비율, 65세 이상(통계청, 2018)(단위: %)", "%", [["2016년", 40.3],
-              ["2017년", 42.5],
-              ["2018년", 44.7]]),
+        CHART("농촌 노인인구 변화 — 농가인구(통계청, 2022)(단위: 천 명)", "천 명",
+              [["2020년", 2314],
+               ["2021년", 2215],
+               ["2022년", 2166]]),
+        CHART("농촌 노인인구 변화 — 고령인구 비율, 65세 이상(통계청, 2022)(단위: %)", "%",
+              [["2017년", 42.5],
+               ["2018년", 44.7],
+               ["2022년", 46.8]]),
         HEADING(2, "농촌 문제와 대책", translation="Rural Problems and Countermeasures"
           "\n\n" "Rural areas also have problems that need solving. First is "
           "the labor shortage caused by the aging of the rural "
-          "population. According to a 2018 Statistics Korea survey, "
+          "population. According to a 2022 Statistics Korea survey, "
           "elderly people are so numerous in rural areas that those "
-          "aged 65 and over make up about 45% of the population. To "
+          "aged 65 and over make up about 47% of the population. To "
           "address this, local governments in rural regions are "
           "providing substantial support to people wanting to return "
           "to farming (귀농). Efforts are also continuing to raise "
@@ -201,13 +214,19 @@ CHAPTER = dict(
               ("개조", "고쳐서 다시 만듦", "개조",
                dict(en="repairing something and making it again"))),
         PARAGRAPH("농촌에도 해결해야 할 문제가 있다. 우선 농촌 인구의 {고령화}로 인한 {일손} 부족을 꼽을 수 있다. "
-          "2018년 통계청 조사에 따르면, 농촌에는 만 65세 이상 인구가 약 45%를 {차지할} 정도로 노인이 "
+          "2022년 통계청 조사에 따르면, 농촌에는 만 65세 이상 인구가 약 47%를 {차지할} 정도로 노인이 "
           "많다. 이를 해결하기 위해 농촌 지역의 {지방자치단체}에서는 귀농을 하려는 사람에게 많은 지원을 하고 "
           "있다. 또한 새로운 기술이나 {품종} 개발, 농업의 기계화, 자동화 등을 통해 농촌의 생산성을 높이는 "
           "노력도 계속하고 있다. 한편, 농촌은 문화 시설, 의료 시설, {정보화} 등의 {측면}에서 도시에 비해 "
           "부족한 측면이 있다. 이를 해결하기 위해 {폐교}, 마을 회관 등을 문화 시설로 개조하기도 하고 "
           "병·의원 등과 같은 편의 시설을 늘리고 있다. 또한 인터넷 등과 같은 정보화 교육을 실시하기도 한다."),
-        FIGURE("딸기 수확 로봇 — 일손 부족 문제를 해결하기 위해 여러 기술이 개발되고 있다."),
+        FIGURE("수확한 토마토를 든 농부", image="farmer.jpg",
+               alt="A smiling grey-haired farmer in a field beside a "
+                   "greenhouse, holding a crate of tomatoes"),
+        FIGURE("딸기 수확 로봇 — 일손 부족 문제를 해결하기 위해 여러 기술이 개발되고 있다.",
+               image="strawberry-robot.jpg",
+               alt="A robot arm with a camera reaching towards strawberries "
+                   "hanging from a raised growing bed"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "한국의 농촌을 체험해 볼까?", translation=
           "Shall we try life in the Korean countryside?" "\n\n"
@@ -224,6 +243,9 @@ CHAPTER = dict(
           "체험, 원두막 만들기, 도자기 만들기 등 다양한 농촌 문화를 체험할 수 있다. 농어촌 정보 포털 "
           "서비스(농어촌 알리미, https://www.alimi.or.kr)를 통해 전국에서 운영 중인 농촌 체험 "
           "마을 정보를 얻을 수 있다."),
+        FIGURE("농촌 체험을 하는 아이들", image="farm-experience.jpg",
+               alt="Children in sun hats by a wooden fence among trees in "
+                   "the countryside"),
         SECTION("review", "주요 내용정리"),
         MARGIN("{농번기}", "{농한기}"),
         HEADING(2, "01 한국 도시는 어떤 특징이 있을까?"),
@@ -238,9 +260,9 @@ CHAPTER = dict(
         BULLET("농촌에는 주로 (   )이 많고 젊은 사람들이 많지 않아서 일손이 부족하다. 이를 해결하기 위해 귀농 "
           "지원, 농업의 기계화, 자동화 등의 노력이 이루어지고 있다."),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(2, "외국인 계절 근로자 최장 '5개월' 고용", translation=
+        HEADING(2, "[외국인 계절 근로자 최장 ‘8개월’ 고용]", translation=
           "Foreign Seasonal Workers to Be Employed for a Maximum of "
-          "'5 Months'" "\n\n"
+          "'8 Months'" "\n\n"
           "The foreign seasonal worker system is designed to allow "
           "foreign workers to work short-term in designated farm "
           "jobs, in order to ease labor shortages during the busy "
@@ -249,10 +271,10 @@ CHAPTER = dict(
           "of marriage immigrants residing in Korea, or from people "
           "selected by local governments in countries that have "
           "signed a memorandum of understanding(MOU) with a Korean "
-          "local government. Previously, workers entered on a "
-          "\"short-term employment (C-4) visa\" and could stay for 3 "
-          "months, but this time a new \"(E-8) visa\" has been "
-          "created, extending the stay period to 5 months. "
+          "local government. The period they could stay used to be 5 "
+          "months, but under the 2023 \"plan for improving the foreign "
+          "seasonal worker system\" it has been extended to a maximum "
+          "of 8 months. "
           "Additionally, previously, in the case of marriage "
           "immigrants' family members, industrial accident insurance "
           "(산재보험) enrollment was not permitted on the grounds that "
@@ -264,16 +286,14 @@ CHAPTER = dict(
         PARAGRAPH("외국인 계절 {근로자} 제도는 {농번기} 일손 부족을 {완화하|완화}고자 외국인 근로자들이 {단기간} "
           "지정된 농가에서 일할 수 있도록 한 것이다. 계절 근로자는 한국에 거주하는 결혼이민자의 4촌 이내 가족 "
           "또는 우리 지방자치단체와 업무{협약|업무협약}(MOU)을 {체결한|체결} 국가의 {지자체}가 {선정한} "
-          "사람 중에서 뽑는다. 기존에는 ‘단기취업(C-4) 비자’로 들어와 3개월 체류할 수 있었으나 이번에 ‘(E-8) 비자’를 신설하여 5개월로 체류기간을 연장할 수 있게 되었다. 또한 기존에는 결혼이민자 가족의 "
+          "사람 중에서 뽑는다. 체류할 수 있는 기간은 5개월이었으나 2023년 ‘외국인 계절 근로제 개선방안’에 "
+          "따라 최대 8개월로 확대되었다. 또한 기존에는 결혼이민자 가족의 "
           "경우 해당 농가와 {고용}관계가 아닌 가족이라는 이유로 {산재}보험 가입을 허용하지 않았으나 근로계약서를 "
           "통해 고용관계가 인정되면 결혼이민자의 가족도 산재보험에 가입할 수 있게 되었다."),
-        CHART("외국인 계절 근로자 배정현황(법무부·농림축산식품부)(단위: 명)", "명", [["2015년", 19],
-              ["2016년", 241],
-              ["2017년", 1175],
-              ["2018년", 2936],
-              ["2019년", 3612],
-              ["2020년", 5000]]),
-        SOURCE("[출처] 농민신문(2019.12.18)"),
+        CHART("외국인 계절 근로자 배정현황(단위: 명)", "명", [["2020년", 4917],
+              ["2021년", 5342],
+              ["2022년", 19718],
+              ["2023년", 40647]]),
         PARAGRAPH("★ 계절 근로자 제도의 좋은 점과 보완되어야 할 점에 대해 이야기해 봅시다.",
           "Talk about what is good about the seasonal worker system and what "
           "still needs to be put right."),
@@ -646,8 +666,9 @@ CHAPTER = dict(
                 "As late as the 1960s the rural population of Korea was larger than "
                 "the urban one. But as more and more people left the villages for the "
                 "cities to study, to find work or to marry, the rural population fell "
-                "sharply. According to a 2018 survey by Statistics Korea it is about "
-                "2.3 million, a little over 5 per cent of the whole. The countryside "
+                "sharply. According to a 2022 survey by Statistics Korea the farm "
+                "population is about 2.17 million, a little over 4 per cent of the "
+                "whole. The countryside "
                 "is meeting new changes. Selling produce directly to the cities "
                 "through direct-trade markets and websites benefits both the rural "
                 "producer and the urban consumer. Weekend farms and rural experience "
@@ -661,9 +682,9 @@ CHAPTER = dict(
             paragraphs=[
                 "The countryside has problems of its own to solve. The first to point "
                 "to is the shortage of hands caused by the ageing of the rural "
-                "population. According to a 2018 survey by Statistics Korea, the "
+                "population. According to a 2022 survey by Statistics Korea, the "
                 "elderly are so numerous in the countryside that those aged 65 and "
-                "over make up about 45 per cent of it. To address this, local "
+                "over make up about 47 per cent of it. To address this, local "
                 "authorities in rural areas give a great deal of support to those who "
                 "mean to return to farming. Efforts also continue to raise rural "
                 "productivity through new techniques, the development of varieties, "
@@ -716,7 +737,7 @@ CHAPTER = dict(
             hanja="都市化率", meaning="the rate of urbanisation",
             characters=[("率", "률/율", "rate, proportion — as in 비율, 이혼율, 경쟁률")],
             notes=["The share of the whole population living in cities. The figure "
-                   "beside the passage runs from 39.1% in 1960 to 92% in 2019."],
+                   "beside the passage runs from 39.1% in 1960 to 91.9% in 2022."],
         ),
         "본격적": dict(
             hanja="本格的", meaning="in earnest, full-scale",
@@ -1034,7 +1055,14 @@ CHAPTER = dict(
         "It is set here as printed rather than corrected, since it is the book's slip "
         "and not a transcription error.",
         "The three figures are given as bars from the values printed on them. The "
-        "농가인구 and 고령인구 figures are one graphic on the page and are split into two "
-        "here, because they are counted in different units.",
+        "농가인구 and 고령인구 figures are one graphic on the page, 농촌 노인인구 변화, and "
+        "are split into two here, because they are counted in different units. The "
+        "graphic also prints the latest change beside each figure, small and hard to "
+        "read in the photograph: about −4.4% for 농가인구 and +2.2%p for 고령인구 "
+        "비율. The years are as printed: 2020-2022 for the one, 2017, 2018 and 2022 "
+        "for the other.",
+        "The pictures are cut from the photographs of the pages. The farmer on "
+        "p. 38 and the children in the 알아두면 좋아요 on the same page have no "
+        "caption in the book; the ones given here describe what they show.",
     ],
 )
