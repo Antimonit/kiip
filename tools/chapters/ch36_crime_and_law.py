@@ -18,7 +18,11 @@ CHAPTER = dict(
         PARAGRAPH("다음은 서로 다른 법이 {적용되는|적용되다} 장면입니다.",
                   "Below are scenes to which different laws apply."),
         FIGURE("밤늦게 피아노를 쳐서 옆집 사람이 잠을 못 자는 그림 · 뉴스에서 범죄 사건을 보며 검찰의 처벌을 "
-               "떠올리는 그림"),
+               "떠올리는 그림", image="warmup.jpg",
+               alt="Two drawings: a girl playing the piano at midnight while "
+                   "the boy next door covers his ears at his desk; and a boy "
+                   "watching a television news report of a murder case, "
+                   "picturing prison bars, the word 검찰 and a judge’s gavel"),
         HEADING(4, "01 두 장면에 다른 법이 적용되는 이유는 무엇입니까?",
                 translation="Why do different laws apply to the two scenes?"),
         HEADING(4, "02 국가의 {강제적} {개입}이 필요한 것은 어느 쪽일까요? 그 이유는 무엇인가요?",
@@ -86,7 +90,9 @@ CHAPTER = dict(
                   "정해 두어야 한다는 {원칙}이다. 이를 통해 사람들은 우리 사회에서 하지 말아야 할 범죄 행위를 "
                   "미리 알고 {적절하게|적절하다} 행동할 수 있다. 또한 범죄를 저지른 사람이라도 필요 이상의 "
                   "{지나친|지나치다} 형벌을 받지 않고 법에 정해진 만큼의 형벌을 받게 된다."),
-        FIGURE("범죄와 형벌이 저울에 균형을 이루는 그림"),
+        FIGURE("범죄와 형벌이 저울에 균형을 이루는 그림", image="scales.jpg",
+               alt="A pair of scales in balance, one pan labelled 범죄 and "
+                   "the other 형벌"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "점점 늘어나는 사이버 범죄", translation=
@@ -109,7 +115,10 @@ CHAPTER = dict(
                   "문자메시지는 절대 클릭하지 않도록 하며, 스마트폰에 {미확인} 앱을 깔지 않는 것이 좋다. "
                   "또한 경찰청의 ‘{사이버앱}’을 확인하면 상대방의 전화번호나 계좌번호가 사기로 신고된 "
                   "{이력}을 {조회할|조회하다} 수 있다."),
-        FIGURE("‘4월 2일은 사이버범죄 예방의 날, 4.2데이’ 홍보물"),
+        FIGURE("‘4월 2일은 사이버범죄 예방의 날, 4.2데이’ 홍보물", image="poster.jpg",
+               alt="A pink police agency poster reading 4월 2일은 "
+                   "사이버범죄 예방의 날 4.2데이, over a computer screen "
+                   "showing a padlock shield"),
 
         SECTION("part", "02 범죄를 막기 위해 경찰과 검찰은 어떤 일을 할까?"),
         HEADING(2, "법을 집행하는 기관", translation=
@@ -175,7 +184,13 @@ CHAPTER = dict(
                   "업무를 담당하고 책임지는 역할을 하는 사람을 {검사}라고 한다. 검사는 {형사 "
                   "재판}에 직접 {참여하여|참여하다} 범죄자의 범죄 사실을 증명하고 범죄자에 대한 형벌을 법원에 "
                   "청구하는 역할을 한다."),
-        FIGURE("형사재판의 모습 — 판사석, 검사석, 변호인석, 증인석, 피고인석"),
+        FIGURE("형사재판의 모습", image="court.jpg", wide=True,
+               alt="A drawing of a criminal courtroom: three judges on the "
+                   "bench at the back with clerks below them, and labelled "
+                   "seats for the jury (배심원석) at the left, the witness "
+                   "(증인석) at the right, the prosecutor (검사석) at the front "
+                   "left, and the defence counsel (변호인석) and the defendant "
+                   "(피고인석) at the front right"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "고위공직자 범죄수사처(공수처)가 새로 만들어졌어요", translation=
@@ -218,7 +233,7 @@ CHAPTER = dict(
                "검사는 (        ) 재판에 직접 참여한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "외국인을 위한 범죄 예방 교실", translation=
+        HEADING(3, "[외국인을 위한 범죄 예방 교실]", translation=
                 "The crime prevention class for foreigners" "\n\n"
                 "As the number of foreigners staying in Korea grows, crime "
                 "involving foreigners is growing too. Some of it is "
@@ -238,7 +253,10 @@ CHAPTER = dict(
                   "{교육하는|교육하다} 외국인 범죄 예방 교실 프로그램을 운영하고 있다. 이 프로그램은 외국인 "
                   "근로자, 결혼 이민자, 다문화가정 자녀 등을 대상으로 하며, 경찰서에 방문하거나 전화로 외국인 "
                   "범죄 예방 교육을 신청하면 된다."),
-        FIGURE("외국인 범죄예방교실 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("외국인 범죄예방교실(사진 출처: 〈연합뉴스〉)", image="class.jpg",
+               alt="Two instructors standing under a banner reading 외국인 "
+                   "범죄예방 교실 (Crime Prevention Class for Foreigners) "
+                   "talk to a group of women seated round tables"),
         PARAGRAPH("★ 한국에서 생활하면서 본인에게 가장 필요하다고 생각하는 법교육 내용은 무엇인지, 그 이유는 "
                   "무엇인지 말해 봅시다.",
                   "Say what teaching about the law you think you most need "
@@ -617,9 +635,11 @@ CHAPTER = dict(
         "The two 생각해 봅시다 illustrations on p. 186 are described in the "
         "caption; the words you wrote beside them — 민법 for the first and 형법 "
         "for the second — are the answer to the first question.",
-        "The scales illustration on p. 187, the cyber crime poster, the "
-        "criminal trial illustration on p. 188 and the crime prevention class "
-        "photograph on p. 189 are not reproduced; their captions are.",
+        "The book prints no caption under the two 생각해 봅시다 drawings on "
+        "p. 186, the scales on p. 187 or the cyber crime poster in the p. 187 "
+        "알아두면 좋아요; the captions for those three are written here.",
+        "The 형사재판의 모습 drawing on p. 188 labels five seats: 배심원석, "
+        "증인석, 검사석, 변호인석 and 피고인석.",
         "The 형법 조항 table on p. 187 is set as a table, with the words it "
         "marks clickable in the cells.",
         "The review gaps on p. 189 are blank in the book and left blank here.",
