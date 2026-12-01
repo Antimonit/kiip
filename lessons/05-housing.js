@@ -20,6 +20,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국에서 볼 수 있는 집의 모습",
+   "image": "figures/05-housing/houses.jpg",
+   "alt": "Four photographs: a two-storey Western-style detached house, a tiled-roof hanok, a white low-rise block of flats, and high-rise apartment towers"
+  },
+  {
    "type": "labels",
    "groups": [
     {
@@ -76,7 +82,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "02 지금 본인이 살고 있는 집은 어떤 형태입니까? 어떤 점이 편리하고 어떤 점이 불편합니까?"
+   "text": "02 지금 본인이 살고 있는 집은 어떤 점이 좋고, 어떤 점이 불편합니까?"
   },
   {
    "type": "section",
@@ -415,18 +421,22 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     "단독 주택(일반 주택)"
-    ],
-    [
-     "단독 주택(다가구 주택)"
-    ],
-    [
-     "공동 주택(다세대 주택)"
-    ]
-   ]
+   "type": "figure",
+   "text": "단독 주택(일반 주택)",
+   "image": "figures/05-housing/house-detached.jpg",
+   "alt": "A drawing of a small blue house with a pitched roof"
+  },
+  {
+   "type": "figure",
+   "text": "단독 주택(다가구 주택)",
+   "image": "figures/05-housing/house-multi-household.jpg",
+   "alt": "A drawing of a purple three-storey building labelled 다가구 주택, with six flats from 101호 to 302호 and one owner, 주인 1명"
+  },
+  {
+   "type": "figure",
+   "text": "공동 주택(다세대 주택)",
+   "image": "figures/05-housing/house-multi-family.jpg",
+   "alt": "A drawing of a grey three-storey building labelled 다세대 주택, with six flats from 101호 to 302호, each marked 주인, and six owners, 주인 6명"
   },
   {
    "type": "heading",
@@ -985,12 +995,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "요즘은 이사를 할 때 대부분 ",
-    {
-     "word": "포장 이사",
-     "annotation": "포장 이사"
-    },
-    "를 이용한다. 어디에서 거주할 것인가와 관련하여 중요하게 여기는 것으로는 교통, 교육 ",
+    "한국에서 어디에 거주할 것인가와 관련하여 중요하게 여기는 것으로는 교통, 교육 ",
     {
      "word": "여건",
      "annotation": "여건"
@@ -1022,22 +1027,11 @@ KIIP.chapter({
     },
     " 상황이나 미래의 계획 등을 고려하여 집을 살 것인지, 전세나 월세 등으로 빌려 쓸 것인지 등을 살펴보고 자신에게 적합한 방식을 선택하는 것이 좋다."
    ],
-   "translation": "These days, when people move, most use a full-service packing move (포장 이사, a Korean moving service where movers pack, transport, and unpack everything). Regarding where to live, things people consider important include transportation, educational conditions, residential environment, and convenience facilities. People who consider whether it's convenient to commute to work or travel to other areas prefer areas near subway stations or places with convenient transportation. People who prioritize the surrounding conditions for their children's education look for homes in areas where educational facilities are well-developed. It's good to consider your current financial situation and future plans, examine whether to buy a house or rent it via jeonse or monthly rent, and choose the method that suits you best.",
+   "translation": "Regarding where in Korea to live, things people consider important include transportation, educational conditions, residential environment, and convenience facilities. People who consider whether it's convenient to commute to work or travel to other areas prefer areas near subway stations or places with convenient transportation. People who prioritize the surrounding conditions for their children's education look for homes in areas where educational facilities are well-developed. It's good to consider your current financial situation and future plans, examine whether to buy a house or rent it via jeonse or monthly rent, and choose the method that suits you best.",
    "sentences": [
     {
      "spans": [
-      "요즘은 이사를 할 때 대부분 ",
-      {
-       "word": "포장 이사",
-       "annotation": "포장 이사"
-      },
-      "를 이용한다. "
-     ],
-     "translation": "These days, when people move, most use a full-service packing move (포장 이사, a Korean moving service where movers pack, transport, and unpack everything)."
-    },
-    {
-     "spans": [
-      "어디에서 거주할 것인가와 관련하여 중요하게 여기는 것으로는 교통, 교육 ",
+      "한국에서 어디에 거주할 것인가와 관련하여 중요하게 여기는 것으로는 교통, 교육 ",
       {
        "word": "여건",
        "annotation": "여건"
@@ -1054,7 +1048,7 @@ KIIP.chapter({
       },
       " 등이 있다. "
      ],
-     "translation": "Regarding where to live, things people consider important include transportation, educational conditions, residential environment, and convenience facilities."
+     "translation": "Regarding where in Korea to live, things people consider important include transportation, educational conditions, residential environment, and convenience facilities."
     },
     {
      "spans": [
@@ -1093,7 +1087,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "포장 이사 모습"
+   "text": "포장 이사 모습",
+   "image": "figures/05-housing/packing-move.jpg",
+   "alt": "Looking into the back of a removal lorry, its load wrapped in blue padded covers"
   },
   {
    "type": "section",
@@ -1200,7 +1196,7 @@ KIIP.chapter({
     {
      "blank": "층간 소음"
     },
-    "으로 인해 이웃 간의 갈등이 심해지는"
+    "으로 인해 이웃 간의 갈등이 심해지는 경우도 있다."
    ]
   },
   {
@@ -1215,7 +1211,7 @@ KIIP.chapter({
     {
      "blank": "전세"
     },
-    ", 월세가 있는데 이중 ",
+    ", 월세가 있는데 이 중 ",
     {
      "blank": "전세"
     },
@@ -1269,7 +1265,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "여러 나라의 다양한 이사 문화",
+   "topic": "[여러 나라의 다양한 이사 문화]",
    "titleTranslation": "Moving-house customs in various countries"
   },
   {
@@ -1346,13 +1342,13 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "미국에서는 House warming이라고 하여 이사를 하거나 집을 새로 지었을 경우 친구나 가족들을 초청하여 파티를 연다."
+    "미국에서는 ‘House warming’이라고 하여 이사를 하거나 집을 새로 지었을 경우 친구나 가족들을 초청하여 파티를 연다."
    ],
    "translation": "In the United States it is called a house warming: when people move or have built a new house they invite friends and family and hold a party.",
    "sentences": [
     {
      "spans": [
-      "미국에서는 House warming이라고 하여 이사를 하거나 집을 새로 지었을 경우 친구나 가족들을 초청하여 파티를 연다."
+      "미국에서는 ‘House warming’이라고 하여 이사를 하거나 집을 새로 지었을 경우 친구나 가족들을 초청하여 파티를 연다."
      ],
      "translation": "In the United States it is called a house warming: when people move or have built a new house they invite friends and family and hold a party."
     }
@@ -1951,7 +1947,7 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "The firm packs everything as well as carrying it, which the page says is now what most people use."
+    "The firm packs everything as well as carrying it."
    ],
    "surfaces": []
   },

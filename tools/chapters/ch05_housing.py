@@ -6,6 +6,9 @@ below as the Doc had it. Originally transcribed from the photos of pp. 32-35;
 when your Doc arrived the two were compared line by line and every difference
 turned out to be a slip in the Doc, so those are listed as fixes below rather
 than corrections to the reading of the page.
+
+Since checked word for word against the photos of the latest printing, and
+the pictures cut from them into figures/05-housing/.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, LABELS, GROUP,
@@ -18,10 +21,14 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 볼 수 있는 집의 모습입니다."),
+        FIGURE("한국에서 볼 수 있는 집의 모습", image="houses.jpg",
+               alt="Four photographs: a two-storey Western-style detached "
+                   "house, a tiled-roof hanok, a white low-rise block of "
+                   "flats, and high-rise apartment towers"),
         LABELS(GROUP("{단독 주택}", "{양옥}", "{한옥}"), GROUP("{공동 주택}", "{빌라}",
                "{아파트}")),
         HEADING(4, "01 한국에서 많이 본 집의 모습은 어떤 것 입니까?"),
-        HEADING(4, "02 지금 본인이 살고 있는 집은 어떤 형태입니까? 어떤 점이 편리하고 어떤 점이 불편합니까?"),
+        HEADING(4, "02 지금 본인이 살고 있는 집은 어떤 점이 좋고, 어떤 점이 불편합니까?"),
         SECTION("goals", "학습목표"),
         BULLET("한국에서 많이 볼 수 있는 집의 {형태}와 주거 문화의 특징을 설명할 수 있다.", ordered=True),
         BULLET("한국인의 거주 형태와 집 구하는 방법을 설명할 수 있다.", ordered=True),
@@ -66,7 +73,16 @@ CHAPTER = dict(
           "다르다. 연립 주택은 4층 이하의 주택으로, 종종 지하 1층에도 주{거공간}이 있는 경우가 있다. 연립 "
           "주택은 다세대 주택보다 건물의 총 {면적}이 더 넓다. 아파트는 5층 이상의 공동 주택이며, {수백} "
           "가구에서 {수 천} 가구까지 {대규모}로 지어지는 경우가 많다."),
-        LABELS("단독 주택(일반 주택)", "단독 주택(다가구 주택)", "공동 주택(다세대 주택)"),
+        FIGURE("단독 주택(일반 주택)", image="house-detached.jpg",
+               alt="A drawing of a small blue house with a pitched roof"),
+        FIGURE("단독 주택(다가구 주택)", image="house-multi-household.jpg",
+               alt="A drawing of a purple three-storey building labelled "
+                   "다가구 주택, with six flats from 101호 to 302호 and one "
+                   "owner, 주인 1명"),
+        FIGURE("공동 주택(다세대 주택)", image="house-multi-family.jpg",
+               alt="A drawing of a grey three-storey building labelled "
+                   "다세대 주택, with six flats from 101호 to 302호, each "
+                   "marked 주인, and six owners, 주인 6명"),
         HEADING(2, "주거 문화의 변화", translation="Changes in Housing Culture" "\n\n"
           "\"Korea's housing forms are changing rapidly. In the past, "
           "single-family houses (단독 주택) made up the majority, but as "
@@ -160,9 +176,7 @@ CHAPTER = dict(
           "공인 중개사는 집 계약을 할 때 계약자가 반드시 확인해야 할 사항들을 대신 확인해 주고 계약에 필요한 "
           "서류 준비에 도움을 주기 때문에 안전하고 편리하게 부동산을 거래할 수 있다."),
         HEADING(2, "주거 선택 기준", translation="Criteria for Choosing Housing" "\n\n"
-          "\"These days, when people move, most use a full-service "
-          "packing move (포장 이사, a Korean moving service where movers "
-          "pack, transport, and unpack everything). Regarding where "
+          "\"Regarding where in Korea "
           "to live, things people consider important include "
           "transportation, educational conditions, residential "
           "environment, and convenience facilities. People who "
@@ -177,13 +191,15 @@ CHAPTER = dict(
           "rent, and choose the method that suits you best.\""),
         GLOSSARY(("포장 이사", "이삿짐 업체에서 이삿짐을 포장한 뒤 목적지까지 날라 주는 서비스", "포장 이사",
                   dict(en="a service in which a removal firm packs the belongings and carries them to the destination"))),
-        PARAGRAPH("요즘은 이사를 할 때 대부분 포장 이사를 이용한다. 어디에서 거주할 것인가와 관련하여 중요하게 여기는 "
+        PARAGRAPH("한국에서 어디에 거주할 것인가와 관련하여 중요하게 여기는 "
           "것으로는 교통, 교육 {여건}, {주거} 환경, {편의 시설} 등이 있다. 출퇴근하기 편한지, 다른 "
           "지역으로 이동하기 편한지를 고려하는 사람들은 지하철역 주변이나 교통이 편리한 곳을 선호한다. 자녀 교육을 "
           "위한 주변의 여건을 {중시하}는 사람들은 교육 시설이 {발달해|발달하다} 있는 곳에 집을 구한다. 현재의 "
           "{경제적} 상황이나 미래의 계획 등을 고려하여 집을 살 것인지, 전세나 월세 등으로 빌려 쓸 것인지 등을 "
           "살펴보고 자신에게 적합한 방식을 선택하는 것이 좋다."),
-        FIGURE("포장 이사 모습"),
+        FIGURE("포장 이사 모습", image="packing-move.jpg",
+               alt="Looking into the back of a removal lorry, its load "
+                   "wrapped in blue padded covers"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "부동산에 갈 시간이 없다면? 온라인으로 알아보세요", translation=
           "No time to visit an agent? Look online" "\n\n"
@@ -209,16 +225,17 @@ CHAPTER = dict(
         BULLET("한국인들이 살고 있는 주택은 크게 ( 단독 주택 )과 ( 공동 주택 )으로 나뉜다."),
         BULLET("단독 주택에는 일반 주택, ( 다가구 주택 ) 등이 있고 공동 주택에는 다세대 주택, 연립 주택, ( "
           "아파트 ) 등이 포함된다."),
-        BULLET("공동 주택에 살고 있는 가구 수가 많아지면서 ( 층간 소음 )으로 인해 이웃 간의 갈등이 심해지는"),
+        BULLET("공동 주택에 살고 있는 가구 수가 많아지면서 ( 층간 소음 )으로 인해 이웃 간의 갈등이 심해지는 "
+          "경우도 있다."),
         HEADING(3, "한국에서는 집을 어떻게 구할까?"),
-        BULLET("한국에서 집에 거주하는 형태는 자가, ( 전세 ), 월세가 있는데 이중 ( 전세 )는 한국에서만 널리 "
+        BULLET("한국에서 집에 거주하는 형태는 자가, ( 전세 ), 월세가 있는데 이 중 ( 전세 )는 한국에서만 널리 "
           "활용되는 방식이다."),
         BULLET("집을 사거나 전세 또는 월세를 구할 때는 ( 부동산 중개업소 )를 통해 알아보고 계약서를 작성하는 것이 " "안전하다."),
         BULLET("한국인들이 주거 선택에서 중요하게 여기는 것으로는 편리한 ( 교통 ), 교육 여건, 주변 환경의 쾌적함, "
           "편의 시설 등이 있다."),
         MARGIN("{스세권}", "{학세권}", "{역세권}"),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "여러 나라의 다양한 이사 문화", translation=
+        HEADING(3, "[여러 나라의 다양한 이사 문화]", translation=
           "Moving-house customs in various countries" "\n\n"
           "In Korea, after moving house people sometimes invite relatives "
           "and friends round for a small party called a 집들이, and in the "
@@ -241,7 +258,7 @@ CHAPTER = dict(
           "place is like."),
         PARAGRAPH("한국에서는 이사를 하고 나면 친척이나 친지들을 초대해 ‘집들이’라는 간단한 잔치를 베풀기도 하고 예전에는 ‘이사떡’이라 하여 붉은 팥고물을 묻힌 시루떡을 이웃과 나누어 먹기도 하였다. 집들이에 초대 받은 "
           "사람들은 보통 세제나 화장지를 선물로 사 들고 간다."),
-        PARAGRAPH("미국에서는 House warming이라고 하여 이사를 하거나 집을 새로 지었을 경우 친구나 가족들을 "
+        PARAGRAPH("미국에서는 ‘House warming’이라고 하여 이사를 하거나 집을 새로 지었을 경우 친구나 가족들을 "
           "초청하여 파티를 연다."),
         PARAGRAPH("중국에서는 이사를 간 후에 폭죽을 터트리는 풍습이 있다. 짧게는 몇 초에서 길게는 몇 분까지 요란한 "
           "소리의 폭죽을 터트리는데 이는 이웃에게 우리 가족이 이사를 왔다고 알리는 의미이다. 또한 나쁜 것들이 "
@@ -505,8 +522,7 @@ CHAPTER = dict(
         "주거 선택 기준": dict(
             title="What people weigh in choosing a home",
             paragraphs=[
-                "These days most people use a packing removal service when they move. "
-                "Among the things held to matter in deciding where to live are "
+                "Among the things held to matter in deciding where in Korea to live are "
                 "transport, the conditions for education, the residential environment "
                 "and the amenities. Those who weigh how easy the commute is, and how "
                 "easily one can travel to other areas, prefer somewhere near a subway "
@@ -704,8 +720,7 @@ CHAPTER = dict(
             hanja="包裝이사", meaning="a packing removal service",
             characters=[("包", "포", "to wrap — as in 포함 “inclusion”, 소포 “parcel”"),
                         ("裝", "장", "to fit out, equip — as in 장비 “equipment”")],
-            notes=["The firm packs everything as well as carrying it, which the page "
-                   "says is now what most people use."],
+            notes=["The firm packs everything as well as carrying it."],
         ),
         "여건": dict(
             hanja="與件", meaning="conditions, the given circumstances",
