@@ -25,6 +25,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "은행에서 볼 수 있는 모습",
+   "image": "figures/28-banking/warmup.jpg",
+   "alt": "Four drawings of customers at a bank counter, each with a speech bubble: banknotes and coins with a bankbook (deposit), a bank building with money passing to a person and back (loan), money passing from one figure to another (remittance), and a dollar sign turning into a won sign (exchange)",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -713,11 +720,16 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국은행"
+   "text": "한국은행",
+   "image": "figures/28-banking/bok.jpg",
+   "alt": "An aerial view of central Seoul with the old stone Bank of Korea building, domed, among tall office blocks and a busy road junction"
   },
   {
    "type": "figure",
-   "text": "인터넷 전문 은행 — 카카오뱅크와 케이뱅크"
+   "text": "인터넷 전문 은행",
+   "image": "figures/28-banking/netbanks.jpg",
+   "alt": "Two logos: KakaoBank's black B on a yellow square, and K bank's white logo on a red panel with the slogan 혜택은 역시, “for benefits, of course”",
+   "wide": true
   },
   {
    "type": "section",
@@ -855,7 +867,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "저금통에 돈을 모으는 두 사람 — ‘적금’과 ‘예금’의 깃발"
+   "text": "‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람",
+   "image": "figures/28-banking/savings.jpg",
+   "alt": "A drawing of a woman and a man digging with spades either side of a flagpole flying two flags, 적금 and 예금, with gold coins and money bags around them"
   },
   {
    "type": "section",
@@ -956,12 +970,12 @@ KIIP.chapter({
      "word": "외국인등록증",
      "annotation": "외국인등록증"
     },
-    ", ",
+    ", (",
     {
      "word": "외국국적동포",
      "annotation": "외국국적동포"
     },
-    " ",
+    ") ",
     {
      "word": "국내 거소 신고증",
      "annotation": "국내 거소 신고증"
@@ -1012,12 +1026,12 @@ KIIP.chapter({
        "word": "외국인등록증",
        "annotation": "외국인등록증"
       },
-      ", ",
+      ", (",
       {
        "word": "외국국적동포",
        "annotation": "외국국적동포"
       },
-      " ",
+      ") ",
       {
        "word": "국내 거소 신고증",
        "annotation": "국내 거소 신고증"
@@ -1166,7 +1180,7 @@ KIIP.chapter({
      "word": "기기",
      "annotation": "기기"
     },
-    "를 사용할 때나 은행업무시간 외에 출금을 하거나 이체를 할 때 수수료가 붙는다는 점이다."
+    "를 사용할 때나 은행 업무 시간 외에 출금을 하거나 이체를 할 때 수수료가 붙는다는 점이다."
    ],
    "translation": "An ATM will let you withdraw, deposit, transfer and check the account. Bear in mind that a fee applies when you use the machine of a bank other than your own, or withdraw or transfer outside banking hours.",
    "sentences": [
@@ -1198,7 +1212,7 @@ KIIP.chapter({
        "word": "기기",
        "annotation": "기기"
       },
-      "를 사용할 때나 은행업무시간 외에 출금을 하거나 이체를 할 때 수수료가 붙는다는 점이다."
+      "를 사용할 때나 은행 업무 시간 외에 출금을 하거나 이체를 할 때 수수료가 붙는다는 점이다."
      ],
      "translation": "Bear in mind that a fee applies when you use the machine of a bank other than your own, or withdraw or transfer outside banking hours."
     }
@@ -1344,11 +1358,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "ATM(현금자동입출금기)을 이용하는 모습"
+   "text": "ATM(현금자동입출금기)을 이용하는 모습",
+   "image": "figures/28-banking/atm.jpg",
+   "alt": "A young man in a dark suit using a cash machine set into a wall"
   },
   {
    "type": "figure",
-   "text": "OTP (토큰형, 카드형)"
+   "text": "OTP (토큰형, 카드형)",
+   "image": "figures/28-banking/otp.jpg",
+   "alt": "Two hands in front of a keyboard, one holding a small key-fob OTP token with a button and a display, the other a blue card-type OTP"
   },
   {
    "type": "section",
@@ -1390,14 +1408,14 @@ KIIP.chapter({
      "word": "이자",
      "annotation": "이자"
     },
-    "(원금에 붙는 돈)를 합쳐 금융기관별로 1인당 최고 5천만 원까지 보호 받을 수 있다. 그러므로 ",
+    "(원금에 붙는 돈)를 합쳐 금융기관별로 1인당 최고 5천만 원까지 보호 받을 수 있다(2024년 기준). 그러므로 ",
     {
      "word": "예금액",
      "annotation": "예금액"
     },
     "이 5천만 원을 넘을 경우에는 여러 금융기관에 나누어 맡기는 것이 더 안전하다."
    ],
-   "translation": "Korea operates a ‘deposit protection scheme’ so that people can save with confidence. Under it, the principal — the money originally deposited — and the interest on it are protected together up to 50 million won per person at each financial institution. So where a deposit comes to more than 50 million won, it is safer to divide it among several institutions.",
+   "translation": "Korea operates a ‘deposit protection scheme’ so that people can save with confidence. Under it, the principal — the money originally deposited — and the interest on it are protected together up to 50 million won per person at each financial institution (as of 2024). So where a deposit comes to more than 50 million won, it is safer to divide it among several institutions.",
    "sentences": [
     {
      "spans": [
@@ -1437,9 +1455,9 @@ KIIP.chapter({
        "word": "이자",
        "annotation": "이자"
       },
-      "(원금에 붙는 돈)를 합쳐 금융기관별로 1인당 최고 5천만 원까지 보호 받을 수 있다. "
+      "(원금에 붙는 돈)를 합쳐 금융기관별로 1인당 최고 5천만 원까지 보호 받을 수 있다(2024년 기준). "
      ],
-     "translation": "Under it, the principal — the money originally deposited — and the interest on it are protected together up to 50 million won per person at each financial institution."
+     "translation": "Under it, the principal — the money originally deposited — and the interest on it are protected together up to 50 million won per person at each financial institution (as of 2024)."
     },
     {
      "spans": [
@@ -1537,7 +1555,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "인터넷과 스마트폰을 이용한 금융 사기를 조심해요!",
+   "topic": "[인터넷과 스마트폰을 이용한 금융 사기를 조심해요!]",
    "titleTranslation": "Beware of financial fraud that uses the internet and the smartphone!"
   },
   {
@@ -1641,7 +1659,7 @@ KIIP.chapter({
       "word": "안부",
       "annotation": "안부"
      },
-     " 전화를 하는 과정에서 메신저 피싱(Phishing)을 당했다는 사실을 ",
+     " 전화를 하는 과정에서 메신저가 피싱(Phishing)을 당했다는 사실을 ",
      {
       "word": "뒤늦게",
       "annotation": "뒤늦게"
@@ -1651,7 +1669,7 @@ KIIP.chapter({
    ],
    "translations": [
     "[A real case] While checking his messenger app on his smartphone, K received a message from a friend saying “my child has suddenly become very ill and has to go to hospital urgently, I need money, so lend me a million won”, and transferred a million won to the account number the friend gave.",
-    "Only later, in the course of ringing the friend to ask how they were, did K realise that he had been the victim of messenger phishing."
+    "Only later, in the course of ringing the friend to ask how they were, did K realise that the messenger account had been phished."
    ],
    "sentences": [
     [
@@ -1670,14 +1688,14 @@ KIIP.chapter({
         "word": "안부",
         "annotation": "안부"
        },
-       " 전화를 하는 과정에서 메신저 피싱(Phishing)을 당했다는 사실을 ",
+       " 전화를 하는 과정에서 메신저가 피싱(Phishing)을 당했다는 사실을 ",
        {
         "word": "뒤늦게",
         "annotation": "뒤늦게"
        },
        " 깨달았습니다."
       ],
-      "translation": "Only later, in the course of ringing the friend to ask how they were, did K realise that he had been the victim of messenger phishing."
+      "translation": "Only later, in the course of ringing the friend to ask how they were, did K realise that the messenger account had been phished."
      }
     ]
    ]
@@ -3159,6 +3177,9 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 151 are blank in the book and left blank here."
+  },
+  {
+   "why": "The book prints no caption under the four 생각해 봅시다 drawings on p. 148, only their labels; under the drawing in the p. 149 알아두면 좋아요; or under the ATM photo on p. 150, which sits in the margin beneath the ATM(현금자동입출금기) gloss. The captions 은행에서 볼 수 있는 모습, ‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람 and ATM(현금자동입출금기)을 이용하는 모습 are my own."
   }
  ],
  "slug": "28-banking"

@@ -15,6 +15,13 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 {은행}에서 볼 수 있는 모습입니다."),
+        FIGURE("은행에서 볼 수 있는 모습", image="warmup.jpg", wide=True,
+               alt="Four drawings of customers at a bank counter, each with "
+                   "a speech bubble: banknotes and coins with a bankbook "
+                   "(deposit), a bank building with money passing to a "
+                   "person and back (loan), money passing from one figure "
+                   "to another (remittance), and a dollar sign turning into "
+                   "a won sign (exchange)"),
         LABELS("{예금}", "{대출}", "{송금}", "{환전}"),
         HEADING(4, "01 각각의 {장면}은 무엇을 하는 모습입니까? 이 중 자신이 한국에서 해 본 것은 "
                    "무엇입니까?"),
@@ -71,8 +78,14 @@ CHAPTER = dict(
                   "제공하는 {인터넷 전문 은행}도 {등장}하였다. {케이뱅크}, {카카오뱅크} 등이 그 "
                   "예이다. 인터넷 전문 은행은 기존의 은행에 비해 사용 {절차}가 간단하고 "
                   "{수수료}가 낮으며 언제 어느 때나 이용할 수 있다는 점에서 인기가 높다."),
-        FIGURE("한국은행"),
-        FIGURE("인터넷 전문 은행 — 카카오뱅크와 케이뱅크"),
+        FIGURE("한국은행", image="bok.jpg",
+               alt="An aerial view of central Seoul with the old stone Bank "
+                   "of Korea building, domed, among tall office blocks and "
+                   "a busy road junction"),
+        FIGURE("인터넷 전문 은행", image="netbanks.jpg", wide=True,
+               alt="Two logos: KakaoBank's black B on a yellow square, and "
+                   "K bank's white logo on a red panel with the slogan "
+                   "혜택은 역시, “for benefits, of course”"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "저축 상품에는 어떤 것이 있을까?", translation=
@@ -96,7 +109,11 @@ CHAPTER = dict(
         BULLET("[정기 적금의 예] 10만원씩 매달 같은 날에 저축하는 것",
           translation="[Example of instalment savings] Saving 100,000 won "
                       "on the same day every month."),
-        FIGURE("저금통에 돈을 모으는 두 사람 — ‘적금’과 ‘예금’의 깃발"),
+        FIGURE("‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람",
+               image="savings.jpg",
+               alt="A drawing of a woman and a man digging with spades "
+                   "either side of a flagpole flying two flags, 적금 and "
+                   "예금, with gold coins and money bags around them"),
 
         SECTION("part", "02 금융 거래는 어떻게 하면 될까?"),
         HEADING(2, "은행 계좌 만들기"),
@@ -108,7 +125,7 @@ CHAPTER = dict(
                   "하는 {금융실명제}가 실시되고 있기 때문이다. 자신의 이름을 다른 사람에게 "
                   "빌려주거나 다른 사람의 이름을 빌려서 계좌를 만들면 처벌을 받게 된다."),
         PARAGRAPH("외국인이 은행에서 계좌를 만들 때도 신분증(여권, {외국인등록증}, "
-                  "{외국국적동포} {국내 거소 신고증} 등)이 필요하며, 경우에 따라 {재직증명서}나 "
+                  "({외국국적동포}) {국내 거소 신고증} 등)이 필요하며, 경우에 따라 {재직증명서}나 "
                   "{재학증명서} 등의 {서류}를 요청하기도 한다. 이때 {인터넷 뱅킹}, {현금 인출 "
                   "카드} 등도 함께 신청할 수 있다. 계좌 비밀번호와 현금 인출 카드 비밀번호는 "
                   "본인만 알 수 있는 번호로 {신중}하게 정해야 한다. 신용카드를 신청한 경우에는 "
@@ -122,7 +139,7 @@ CHAPTER = dict(
         PARAGRAPH("은행에 계좌를 만든 후에는 {ATM}(현금자동입출금기), 인터넷 뱅킹, 스마트폰 "
                   "뱅킹 등 자신이 편리한 방법을 자유롭게 선택하여 {금융 거래}를 할 수 있다."),
         PARAGRAPH("ATM에서는 출금, 입금, {이체}(송금), {계좌조회} 등을 할 수 있다. 주의해야 할 "
-                  "점은 자신의 계좌가 있는 은행이 아닌 ATM {기기}를 사용할 때나 은행업무시간 "
+                  "점은 자신의 계좌가 있는 은행이 아닌 ATM {기기}를 사용할 때나 은행 업무 시간 "
                   "외에 출금을 하거나 이체를 할 때 수수료가 붙는다는 점이다."),
         PARAGRAPH("인터넷 뱅킹이나 스마트폰 뱅킹은 컴퓨터나 스마트폰을 통해 어디에서든 자유롭게 "
                   "은행 관련 업무를 볼 수 있다. 이를 활용하려면 먼저 신분증을 가지고 은행에서 "
@@ -132,8 +149,13 @@ CHAPTER = dict(
                   "들어오고 나가는 것을 스마트폰을 통해 {곧바로} 확인할 수 있다. 만약 자신이 "
                   "모르는 돈이 들어오거나 {빠져나갔을|빠져나가다} 경우에는 반드시 은행이나 "
                   "경찰서에 신고해야 한다."),
-        FIGURE("ATM(현금자동입출금기)을 이용하는 모습"),
-        FIGURE("OTP (토큰형, 카드형)"),
+        FIGURE("ATM(현금자동입출금기)을 이용하는 모습", image="atm.jpg",
+               alt="A young man in a dark suit using a cash machine set "
+                   "into a wall"),
+        FIGURE("OTP (토큰형, 카드형)", image="otp.jpg",
+               alt="Two hands in front of a keyboard, one holding a small "
+                   "key-fob OTP token with a button and a display, the "
+                   "other a blue card-type OTP"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "예금자 보호 제도란 무엇일까?", translation=
@@ -142,11 +164,11 @@ CHAPTER = dict(
           "save with confidence. Under it, the principal — the money "
           "originally deposited — and the interest on it are protected "
           "together up to 50 million won per person at each financial "
-          "institution. So where a deposit comes to more than 50 million "
+          "institution (as of 2024). So where a deposit comes to more than 50 million "
           "won, it is safer to divide it among several institutions."),
         PARAGRAPH("한국에서는 사람들이 안심하고 {예금}할 수 있도록 ‘{예금자 보호 제도}’를 "
                   "{시행}하고 있다. 이 제도에 {의해} {원금}(원래 맡긴 돈)과 {이자}(원금에 붙는 "
-                  "돈)를 합쳐 금융기관별로 1인당 최고 5천만 원까지 보호 받을 수 있다. 그러므로 "
+                  "돈)를 합쳐 금융기관별로 1인당 최고 5천만 원까지 보호 받을 수 있다(2024년 기준). 그러므로 "
                   "{예금액}이 5천만 원을 넘을 경우에는 여러 금융기관에 나누어 맡기는 것이 더 "
                   "안전하다."),
 
@@ -165,7 +187,7 @@ CHAPTER = dict(
                "은행 관련 업무를 볼 수 있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "인터넷과 스마트폰을 이용한 금융 사기를 조심해요!", translation=
+        HEADING(3, "[인터넷과 스마트폰을 이용한 금융 사기를 조심해요!]", translation=
           "Beware of financial fraud that uses the internet and the "
           "smartphone!" "\n\n"
           "Messenger phishing is a crime in which someone logs in secretly "
@@ -183,7 +205,7 @@ CHAPTER = dict(
         VERSE("[실제 사례] K씨는 스마트폰으로 메신저를 확인하던 중 친구로부터 “갑자기 아이가 많이 "
               "아파서 급하게 병원에 가야 하는 데 돈이 필요하니 100만 원을 빌려줘”라는 메시지를 "
               "받고 친구가 알려준 계좌번호로 100만 원을 송금했습니다.",
-              "K씨는 나중에 친구에게 {안부} 전화를 하는 과정에서 메신저 피싱(Phishing)을 당했다는 "
+              "K씨는 나중에 친구에게 {안부} 전화를 하는 과정에서 메신저가 피싱(Phishing)을 당했다는 "
               "사실을 {뒤늦게} 깨달았습니다.",
               translation=
               "[A real case] While checking his messenger app on his "
@@ -193,8 +215,8 @@ CHAPTER = dict(
               "transferred a million won to the account number the friend "
               "gave." "\n\n"
               "Only later, in the course of ringing the friend to ask how "
-              "they were, did K realise that he had been the victim of "
-              "messenger phishing."),
+              "they were, did K realise that the messenger account had "
+              "been phished."),
         PARAGRAPH("메신저 피싱을 {예방}하기 위해서는 다음을 반드시 지키도록 한다.",
           "To guard against messenger phishing, be sure to keep to the "
           "following."),
@@ -684,5 +706,11 @@ CHAPTER = dict(
         "their own box, and set here as a numbered list; the case study is "
         "set as a quoted passage.",
         "The review gaps on p. 151 are blank in the book and left blank here.",
+        "The book prints no caption under the four 생각해 봅시다 drawings on "
+        "p. 148, only their labels; under the drawing in the p. 149 알아두면 "
+        "좋아요; or under the ATM photo on p. 150, which sits in the margin "
+        "beneath the ATM(현금자동입출금기) gloss. The captions 은행에서 볼 수 "
+        "있는 모습, ‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람 and "
+        "ATM(현금자동입출금기)을 이용하는 모습 are my own.",
     ],
 )
