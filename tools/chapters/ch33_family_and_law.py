@@ -17,7 +17,12 @@ CHAPTER = dict(
         PARAGRAPH("다음은 ‘결혼’과 관련된 물건입니다.",
                   "Below are things to do with getting married."),
         LABELS("반지", "{청첩장}", "웨딩드레스", "부케"),
-        FIGURE("결혼 관련 사진 넷 — 반지, 청첩장, 웨딩드레스, 부케"),
+        FIGURE("결혼 관련 사진 넷 — 반지, 청첩장, 웨딩드레스, 부케", image="warmup.jpg",
+               wide=True,
+               alt="Four photographs, each labelled: two diamond rings, one "
+                   "standing upright; wedding invitations and envelopes on "
+                   "pink; a bride in a white gown seated before a curtained "
+                   "stage; and a bouquet of pale pink roses"),
         HEADING(4, "01 각 사진에 나타난 물건들이 결혼에서 어떤 역할을 하는지 말해 봅시다.",
                 translation="Say what part each of the things in the "
                             "photographs plays in a wedding."),
@@ -57,7 +62,10 @@ CHAPTER = dict(
                   "올리지 않은 부부라도 혼인 신고를 하면 부부로 인정되고 법의 보호를 받을 수 있다. 혼인 "
                   "신고를 하지 않은 부부는 {재산}, 자녀 {양육} 등과 관련하여 법적인 권리를 누리지 못할 수 "
                   "있다."),
-        FIGURE("○○시청에 있는 혼인 신고 기념 포토존"),
+        FIGURE("○○시청에 있는 혼인 신고 기념 포토존", image="photo-zone.jpg",
+               alt="A newly married couple, the bride in a red and blue "
+                   "hanbok and the groom in a dark suit, seated hand in hand "
+                   "before a heart-shaped board in a city hall"),
 
         HEADING(2, "부부의 권리와 의무", translation=
                 "A married couple’s rights and duties" "\n\n"
@@ -100,7 +108,11 @@ CHAPTER = dict(
                   "{가사노동}을 하는 경우에도 법적으로는 두 사람 모두 {생활비}를 번 것으로 인정한다. 만약 "
                   "부부 중 누군가가 가사노동을 직접 하지 않는다면 그 가사노동을 {맡아줄|맡다} 다른 사람을 "
                   "{고용해야|고용하다} 하는데 그 비용도 생활비에 {해당하기|해당하다} 때문이다."),
-        FIGURE("부부는 함께 살아야 하지만, 일시적으로 따로 살 수밖에 없는 경우도 있다."),
+        FIGURE("부부는 함께 살아야 하지만, 일시적으로 따로 살 수밖에 없는 경우도 있다.",
+               image="apart.jpg",
+               alt="A drawing of a map of South Korea with a man in the north "
+                   "and a woman in the south, each on the phone, reaching "
+                   "towards each other across it"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "결혼을 하면 혼인 신고! 아이를 낳으면 출생 신고!", translation=
@@ -159,7 +171,11 @@ CHAPTER = dict(
                   "{괴롭히는|괴롭히다} 것, 필요한 생활비를 주지 않는 것 등을 모두 가정 폭력으로 "
                   "{규정하고|규정하다} 있다. 가정 폭력이 발생하면 경찰에 신고하거나 상담센터 등에 "
                   "{요청하여|요청하다} 도움을 받을 수 있다."),
-        FIGURE("‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 경찰 홍보물"),
+        FIGURE("‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 홍보물", image="poster.jpg",
+               alt="A government poster: a police officer handcuffs a man "
+                   "holding a bottle while a child cowers between them, "
+                   "under the headline 가정폭력 현행범 즉시 체포, 접근금지 "
+                   "어기면 징역, with four ticked points beneath"),
         MARGIN("▶ 가정폭력 발생 시 상담센터",
                "여성긴급전화 1366",
                "한국여성의전화 (02) 2263-6464",
@@ -224,7 +240,9 @@ CHAPTER = dict(
                   "{이행 명령}(양육비를 지급하라는 명령)을 신청하면 된다. 가정법원이 이행 명령을 "
                   "{내렸는데도|내리다} 3회까지 이행하지 않을 때는 과태료를 내게 된다. 경우에 따라서는 "
                   "지급할 때까지 {교도소}에 {갇힐|갇히다} 수도 있다."),
-        FIGURE("가정의 문제를 해결하는 가정법원 (서울)"),
+        FIGURE("가정의 문제를 해결하는 가정법원 (서울)", image="family-court.jpg",
+               alt="The Seoul Family Court, a tall glass office building among "
+                   "autumn trees with hills behind"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 법은 결혼생활에 어떤 영향을 줄까?"),
@@ -243,7 +261,7 @@ CHAPTER = dict(
         BULLET("이혼에 책임이 있는 배우자는 상대방에게 (        )를 줘야 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "이혼의 책임이 주로 한국인 배우자에게 있다면?", translation=
+        HEADING(3, "[이혼의 책임이 주로 한국인 배우자에게 있다면?]", translation=
                 "What if the responsibility for a divorce lies mainly with "
                 "the Korean spouse?" "\n\n"
                 "One of the things an immigrant in an international marriage "
@@ -269,7 +287,10 @@ CHAPTER = dict(
                   "책임이 없는 경우로만 체류 자격 유지 조건을 {제한한다면|제한하다} 결혼 이민자의 권리가 "
                   "제대로 보장되지 않을 수 있다는 것이다. 이것은 이혼과 관련하여 결혼 이민자의 인권 수준을 "
                   "높이고 보다 나은 결혼생활에도 도움을 줄 수 있는 판결로 {평가된다|평가되다}."),
-        FIGURE("‘이주여성 인권 사각지대 해결방안 모색’ 홍보물"),
+        FIGURE("‘이주여성 인권 사각지대 해결방안 모색’ 홍보물", image="migrant-women.jpg",
+               alt="A drawing of three smiling women arm in arm on a yellow "
+                   "ground, above a red band titled 이주여성 인권 사각지대 "
+                   "해결방안 모색"),
         PARAGRAPH("★ 국제결혼을 한 이민자의 어려움을 줄이고 권리를 보호하기 위해서는 어떤 노력과 정책이 "
                   "필요한지 이야기해 봅시다.",
                   "Talk about what efforts and policies are needed to lessen "
@@ -668,12 +689,11 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The four 생각해 봅시다 photographs on p. 174 (a ring, an invitation, a "
-        "wedding dress, a bouquet) are set as labels with a caption; the "
-        "photographs themselves are not reproduced.",
-        "The photo-zone picture on p. 175, the couple illustration, the "
-        "police poster on p. 176, the family court on p. 176 and the "
-        "이주여성 인권 poster on p. 177 are not reproduced; their captions are.",
+        "The book prints no caption under the four 생각해 봅시다 photographs "
+        "on p. 174, only their labels, nor under the two posters on pp. 176 "
+        "and 177. The captions 결혼 관련 사진 넷, ‘가정폭력 현행범 즉시 체포, "
+        "접근금지 어기면 징역’ 홍보물 and ‘이주여성 인권 사각지대 해결방안 "
+        "모색’ 홍보물 are written here, the posters' from their own titles.",
         "The review gaps on p. 177 are blank in the book and left blank here.",
     ],
 )

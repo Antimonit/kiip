@@ -50,7 +50,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "결혼 관련 사진 넷 — 반지, 청첩장, 웨딩드레스, 부케"
+   "text": "결혼 관련 사진 넷 — 반지, 청첩장, 웨딩드레스, 부케",
+   "image": "figures/33-family-and-law/warmup.jpg",
+   "alt": "Four photographs, each labelled: two diamond rings, one standing upright; wedding invitations and envelopes on pink; a bride in a white gown seated before a curtained stage; and a bouquet of pale pink roses",
+   "wide": true
   },
   {
    "type": "heading",
@@ -260,7 +263,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "○○시청에 있는 혼인 신고 기념 포토존"
+   "text": "○○시청에 있는 혼인 신고 기념 포토존",
+   "image": "figures/33-family-and-law/photo-zone.jpg",
+   "alt": "A newly married couple, the bride in a red and blue hanbok and the groom in a dark suit, seated hand in hand before a heart-shaped board in a city hall"
   },
   {
    "type": "heading",
@@ -531,7 +536,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "부부는 함께 살아야 하지만, 일시적으로 따로 살 수밖에 없는 경우도 있다."
+   "text": "부부는 함께 살아야 하지만, 일시적으로 따로 살 수밖에 없는 경우도 있다.",
+   "image": "figures/33-family-and-law/apart.jpg",
+   "alt": "A drawing of a map of South Korea with a man in the north and a woman in the south, each on the phone, reaching towards each other across it"
   },
   {
    "type": "section",
@@ -905,7 +912,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 경찰 홍보물"
+   "text": "‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 홍보물",
+   "image": "figures/33-family-and-law/poster.jpg",
+   "alt": "A government poster: a police officer handcuffs a man holding a bottle while a child cowers between them, under the headline 가정폭력 현행범 즉시 체포, 접근금지 어기면 징역, with four ticked points beneath"
   },
   {
    "type": "margin",
@@ -1294,7 +1303,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "가정의 문제를 해결하는 가정법원 (서울)"
+   "text": "가정의 문제를 해결하는 가정법원 (서울)",
+   "image": "figures/33-family-and-law/family-court.jpg",
+   "alt": "The Seoul Family Court, a tall glass office building among autumn trees with hills behind"
   },
   {
    "type": "section",
@@ -1379,7 +1390,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "이혼의 책임이 주로 한국인 배우자에게 있다면?",
+   "topic": "[이혼의 책임이 주로 한국인 배우자에게 있다면?]",
    "titleTranslation": "What if the responsibility for a divorce lies mainly with the Korean spouse?"
   },
   {
@@ -1511,7 +1522,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘이주여성 인권 사각지대 해결방안 모색’ 홍보물"
+   "text": "‘이주여성 인권 사각지대 해결방안 모색’ 홍보물",
+   "image": "figures/33-family-and-law/migrant-women.jpg",
+   "alt": "A drawing of three smiling women arm in arm on a yellow ground, above a red band titled 이주여성 인권 사각지대 해결방안 모색"
   },
   {
    "type": "paragraph",
@@ -2870,10 +2883,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The four 생각해 봅시다 photographs on p. 174 (a ring, an invitation, a wedding dress, a bouquet) are set as labels with a caption; the photographs themselves are not reproduced."
-  },
-  {
-   "why": "The photo-zone picture on p. 175, the couple illustration, the police poster on p. 176, the family court on p. 176 and the 이주여성 인권 poster on p. 177 are not reproduced; their captions are."
+   "why": "The book prints no caption under the four 생각해 봅시다 photographs on p. 174, only their labels, nor under the two posters on pp. 176 and 177. The captions 결혼 관련 사진 넷, ‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 홍보물 and ‘이주여성 인권 사각지대 해결방안 모색’ 홍보물 are written here, the posters' from their own titles."
   },
   {
    "why": "The review gaps on p. 177 are blank in the book and left blank here."
