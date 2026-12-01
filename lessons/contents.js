@@ -522,7 +522,7 @@ KIIP.contents({
       "수도권의 모습은 어떠할까?",
       "수도권의 관광 명소와 축제에는 무엇이 있을까?"
      ],
-     "built": false
+     "built": true
     },
     {
      "number": 47,

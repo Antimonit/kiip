@@ -271,5 +271,11 @@ KIIP.manifest([
   "slug": "45-climate-and-terrain",
   "title": "한국의 기후와 지형",
   "titleEn": "Korea’s climate and terrain"
+ },
+ {
+  "number": 46,
+  "slug": "46-capital-region",
+  "title": "수도권",
+  "titleEn": "The capital region"
  }
 ]);
