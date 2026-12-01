@@ -277,5 +277,11 @@ KIIP.manifest([
   "slug": "46-capital-region",
   "title": "수도권",
   "titleEn": "The capital region"
+ },
+ {
+  "number": 47,
+  "slug": "47-chungcheong",
+  "title": "충청 지역",
+  "titleEn": "The 충청 region"
  }
 ]);
