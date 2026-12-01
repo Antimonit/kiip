@@ -17,6 +17,13 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{무신론자}"),
         PARAGRAPH("다음은 한국에 있는 다양한 {종교단체} 사진입니다."),
+        FIGURE("한국에 있는 다양한 종교단체", image="buildings.jpg", wide=True,
+               alt="Four photographs: a Buddhist temple courtyard with a stone "
+                   "pagoda before a tiled hall under mountains, a red-brick "
+                   "Gothic church with a clock tower lit up at night, a "
+                   "brick Gothic cathedral with a tall spire against a blue "
+                   "sky, and a mosque with two white minarets and Arabic "
+                   "lettering over its arched entrance"),
         LABELS("{절}", "{교회}", "{성당}", "{모스크}"),
         HEADING(4, "01 사진에 나와 있는 종교단체에 가 보았거나 들어 본 경험이 있습니까?"),
         HEADING(4, "02 출신국과 한국 종교생활의 공통점과 차이점은 무엇입니까?"),
@@ -60,7 +67,10 @@ CHAPTER = dict(
           "생활에 큰 영향을 미쳤다. 부모에 대한 {효도}, {웃어른}에 대한 {예의}, 가족의 {결속}, "
           "{조상}을 위한 {제사} 등 유교의 전통은 현재까지도 남아 있다. 또한 유교 문화를 "
           "{토대}로 만들어진 교육 기관인 {향교}는 지금도 전국 곳곳에서 일부 운영되고 있다."),
-        FIGURE("전국 각지에 있는 향교"),
+        FIGURE("전국 각지에 있는 향교", image="hyanggyo.jpg",
+               alt="A hyanggyo: a long white-walled hall with dark timber "
+                   "frames and a tiled roof, and a smaller tiled gate "
+                   "building behind a lawn, among tall trees"),
 
         HEADING(2, "천주교와 개신교"),
         GLOSSARY(("서양", "유럽과 아메리카 지역", "서양",
@@ -93,12 +103,12 @@ CHAPTER = dict(
         HEADING(2, "현재 한국의 종교 현황"),
         GLOSSARY(("교리", "종교의 원리나 가르침", "교리",
                   dict(en="the principles or teachings of a religion"))),
-        CHART("종교 유형별 인구 비율(%)(통계청, 2015) — 원불교, 유교, 천도교와 기타는 "
-              "합쳐도 1%에 미치지 못해 여기서는 생략했다.", "%",
+        CHART("종교 유형 인구 비율 — 종교 유형별 인구 비율(%)(2015)(통계청, 2015). 원불교, "
+              "유교, 천도교와 기타는 합쳐도 1%에 미치지 못해 여기서는 생략했다.", "%",
               [("무교", 56.1), ("개신교", 19.7), ("불교", 15.5), ("천주교", 7.9)]),
-        PARAGRAPH("한국은 자신이 원하는 종교를 자유롭게 믿을 수 있는 국가이다. 2015년 "
-          "{인구통계} 조사에 따르면 한국 국민들 가운데 종교가 있다고 응답한 경우는 43.9%, "
-          "종교가 없다고 응답한 ‘{무교}’의 경우는 56.1%이다. 나라에서 정한 종교인 {국교}나 "
+        PARAGRAPH("한국은 자신이 원하는 종교를 자유롭게 믿을 수 있는 국가이다. 10년 주기로 "
+          "발표되는 {인구통계}조사에 따르면 한국 국민들 가운데 종교가 있다고 응답한 경우는 43.9%, "
+          "종교가 없다고 응답한 ‘{무교}’의 경우는 56.1%이다(2015 기준). 나라에서 정한 종교인 {국교}나 "
           "특별히 {절대 다수}를 차지하고 있는 종교가 없다. 한국에서 종교는 다음과 같은 "
           "{기능}을 하고 있다. 첫째, {개인적} {차원}에서 종교는 {안정감}과 {행복감}을 "
           "제공한다. 둘째, 사회적 차원에서 종교는 {공동체}의 {유지}와 발전에 도움을 준다. 많은 "
@@ -120,9 +130,20 @@ CHAPTER = dict(
         PARAGRAPH("한국 사회 {구성원}은 종교가 있든 없든 종교에 대한 {타인}의 생각을 이해하고, "
           "종교라는 것이 각자가 선택한 삶의 방식 중 하나라는 점을 {인식}하는 {태도}를 가져야 "
           "한다."),
-        FIGURE("성북동성당에 걸린 부처님 오신 날 축하 현수막 (사진 출처: 〈연합뉴스〉)"),
-        FIGURE("조계사에 설치된 성탄절 축하 트리 (사진 출처: 〈연합뉴스〉)"),
-        FIGURE("대통령과 종교지도자 간담회 모습"),
+        FIGURE("성북동성당에 걸린 부처님 오신 날 축하 현수막 (사진 출처: 〈연합뉴스〉)",
+               image="banner.jpg",
+               alt="A woman with a red umbrella walks past a stone wall hung "
+                   "with a long white banner reading 부처님 오신날을 축하 "
+                   "합니다, put up by the Catholic church of Seongbuk-dong"),
+        FIGURE("조계사에 설치된 성탄절 축하 트리 (사진 출처: 〈연합뉴스〉)",
+               image="tree.jpg",
+               alt="Children dressed as Santa Claus stand on temple steps at "
+                   "night in front of Buddhist monks in robes, with a lit "
+                   "Christmas tree and lanterns behind them"),
+        FIGURE("대통령과 종교지도자 간담회 모습", image="leaders.jpg",
+               alt="Men walking together across a lawn under tall trees: "
+                   "religious leaders in white robes and in Buddhist monks' "
+                   "robes beside men in dark suits"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "종교의 자유는 헌법으로 보장된다", translation=
@@ -131,15 +152,15 @@ CHAPTER = dict(
           "basic rights the people are to enjoy, as follows."),
         PARAGRAPH("한국의 {헌법}에서는 국민이 누려야 할 {기본권} 중 종교의 자유를 다음과 같이 "
           "{보장}하고 있다."),
-        BULLET("[헌법 제11조] 모든 국민은 법 앞에 {평등}하다. 누구든지 {성별}·종교 또는 사회적 "
-          "신분에 의하여 정치적·경제적·사회적·문화적·생활의 모든 {영역}에 있어서 {차별}을 받지 "
+        BULLET("[헌법 제11조] ① 모든 국민은 법 앞에 {평등}하다. 누구든지 {성별}·종교 또는 사회적 "
+          "신분에 의하여 정치적·경제적·사회적·문화적 생활의 모든 {영역}에 있어서 {차별}을 받지 "
           "아니한다.",
           translation="[Constitution, Article 11] All citizens are equal "
                       "before the law. No one is to be discriminated "
                       "against, in any area of political, economic, "
-                      "social, cultural or everyday life, on grounds of "
+                      "social or cultural life, on grounds of "
                       "sex, religion or social standing."),
-        BULLET("[헌법 제20조] 모든 국민은 종교의 자유를 가진다. 국교는 {인정}되지 아니하며, 종교와 "
+        BULLET("[헌법 제20조] ① 모든 국민은 종교의 자유를 가진다. ② 국교는 {인정}되지 아니하며, 종교와 "
           "정치는 {분리}된다.",
           translation="[Constitution, Article 20] All citizens have "
                       "freedom of religion. No state religion is "
@@ -148,7 +169,7 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국에는 어떤 종교가 있을까?"),
-        BULLET("(        )는 석가모니가 만든 종교로서 (        )를 베푸는 것을 강조하였으며, 이와 "
+        BULLET("(        )는 석가모니가 만든 종교로서 (        )를 베푸는 것을 강조하며, 이와 "
           "관련된 문화유산이 많이 남아 있다."),
         BULLET("기독교는 예수의 가르침을 따르고 사랑의 실천을 강조하는 종교로서 (        )와 "
           "(        )로 나뉜다."),
@@ -162,7 +183,7 @@ CHAPTER = dict(
           "기념일인 (        )을 휴일로 지정하고 있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "마을을 지켜주는 장승과 솟대", translation=
+        HEADING(3, "[마을을 지켜주는 장승과 솟대]", translation=
           "장승 and 솟대, which keep watch over the village" "\n\n"
           "Leave the city in Korea for the countryside and you can see a "
           "장승 and a 솟대 standing at the entrance to a village. They are "
@@ -180,12 +201,17 @@ CHAPTER = dict(
           "장승과 솟대는 한국의 전통 신앙을 보여주는 중요한 사례이다."),
         PARAGRAPH("장승은 사람 머리 모양의 {기둥}을 가리킨다. 옛날 사람들은 장승이 마을 입구에서 마을을 "
           "안전하게 지켜준다고 믿었다. 장승은 길을 알려주는 기능도 담당했다."),
-        PARAGRAPH("한편, 솟대는 긴 나무 {막대기} 위에 돌이나 나무로 만든 새로 올려놓은 것이다. 솟대는 "
+        PARAGRAPH("한편, 솟대는 긴 나무 {막대기} 위에 돌이나 나무로 만든 새를 올려놓은 것이다. 솟대는 "
           "특히 농사 일이 잘된 것을 가리키는 {풍년}과 {행운}을 가져다주는 {존재}로 여겨졌다. "
           "또한 장승과 마찬가지로 나쁜 일이나 {질병}, {자연재해}로부터 마을을 {보호}한다는 "
           "의미도 담고 있다."),
-        FIGURE("장승"),
-        FIGURE("솟대"),
+        FIGURE("장승", image="jangseung.jpg",
+               alt="Weathered wooden jangseung posts carved with big-eyed, "
+                   "grinning faces, two with Chinese characters written down "
+                   "the front, standing among trees and shrubs"),
+        FIGURE("솟대", image="sotdae.jpg",
+               alt="Tall thin poles topped with small wooden birds rising "
+                   "above a field of flowering plants against a pale sky"),
         PARAGRAPH("★ 장승이나 솟대와 같이 자신의 고향 나라에서 전통 신앙에 해당하는 것이 있다면 소개해 "
           "봅시다.",
           "If your home country has something belonging to its traditional "
@@ -251,9 +277,10 @@ CHAPTER = dict(
             title="Where religion in Korea stands now",
             paragraphs=[
                 "Korea is a country in which one may believe freely in "
-                "whatever religion one wishes. By the population survey of "
-                "2015, 43.9% of Koreans answered that they had a religion and "
-                "56.1% answered that they had none. There is no state "
+                "whatever religion one wishes. By the population census, "
+                "published every ten years, 43.9% of Koreans answered that "
+                "they had a religion and 56.1% answered that they had none "
+                "(as of 2015). There is no state "
                 "religion set by the country, and no religion holding an "
                 "outright majority. Religion serves two functions here. "
                 "First, for the individual, it offers a sense of steadiness "
@@ -850,5 +877,12 @@ CHAPTER = dict(
         "the caption says what is missing.",
         "Article 01 has four sub-headings rather than two, and article 02 has "
         "two. All six are translated.",
+        "The book prints no caption under the four 생각해 봅시다 photos on p. 92 "
+        "as a set, only a label under each. The caption 한국에 있는 다양한 "
+        "종교단체 is written here from the line above the photos, and the four "
+        "labels are kept as the chapter had them.",
+        "The pie chart on p. 94 is drawn as a chart rather than reproduced: "
+        "the picture shows nothing the chart does not, since its four small "
+        "slices carry no values either.",
     ],
 )

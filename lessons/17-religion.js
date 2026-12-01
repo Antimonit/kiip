@@ -36,6 +36,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국에 있는 다양한 종교단체",
+   "image": "figures/17-religion/buildings.jpg",
+   "alt": "Four photographs: a Buddhist temple courtyard with a stone pagoda before a tiled hall under mountains, a red-brick Gothic church with a clock tower lit up at night, a brick Gothic cathedral with a tall spire against a blue sky, and a mosque with two white minarets and Arabic lettering over its arched entrance",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -587,7 +594,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "전국 각지에 있는 향교"
+   "text": "전국 각지에 있는 향교",
+   "image": "figures/17-religion/hyanggyo.jpg",
+   "alt": "A hyanggyo: a long white-walled hall with dark timber frames and a tiled roof, and a smaller tiled gate building behind a lawn, among tall trees"
   },
   {
    "type": "heading",
@@ -1016,7 +1025,7 @@ KIIP.chapter({
   },
   {
    "type": "chart",
-   "caption": "종교 유형별 인구 비율(%)(통계청, 2015) — 원불교, 유교, 천도교와 기타는 합쳐도 1%에 미치지 못해 여기서는 생략했다.",
+   "caption": "종교 유형 인구 비율 — 종교 유형별 인구 비율(%)(2015)(통계청, 2015). 원불교, 유교, 천도교와 기타는 합쳐도 1%에 미치지 못해 여기서는 생략했다.",
    "unit": "%",
    "rows": [
     [
@@ -1040,17 +1049,17 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "한국은 자신이 원하는 종교를 자유롭게 믿을 수 있는 국가이다. 2015년 ",
+    "한국은 자신이 원하는 종교를 자유롭게 믿을 수 있는 국가이다. 10년 주기로 발표되는 ",
     {
      "word": "인구통계",
      "annotation": "인구통계"
     },
-    " 조사에 따르면 한국 국민들 가운데 종교가 있다고 응답한 경우는 43.9%, 종교가 없다고 응답한 ‘",
+    "조사에 따르면 한국 국민들 가운데 종교가 있다고 응답한 경우는 43.9%, 종교가 없다고 응답한 ‘",
     {
      "word": "무교",
      "annotation": "무교"
     },
-    "’의 경우는 56.1%이다. 나라에서 정한 종교인 ",
+    "’의 경우는 56.1%이다(2015 기준). 나라에서 정한 종교인 ",
     {
      "word": "국교",
      "annotation": "국교"
@@ -1112,7 +1121,7 @@ KIIP.chapter({
     },
     " 과정에서 어려운 이웃을 돕는 활동을 하거나 외국인을 위한 교육과 문화 서비스를 지원하고 있는 것이 대표적인 예이다."
    ],
-   "translation": "Korea is a country in which one may believe freely in whatever religion one wishes. By the population survey of 2015, 43.9% of Koreans answered that they had a religion and 56.1% answered that they had none. There is no state religion set by the country, and no religion holding an outright majority. Religion serves two functions here. First, for the individual, it offers a sense of steadiness and of happiness. Second, at the level of society, it helps hold a community together and carry it forward. The clearest instance is the many religious bodies that, in putting their own doctrine into practice, work to help neighbours in difficulty or support education and cultural services for foreign residents.",
+   "translation": "Korea is a country in which one may believe freely in whatever religion one wishes. By the population census, published every ten years, 43.9% of Koreans answered that they had a religion and 56.1% answered that they had none (as of 2015). There is no state religion set by the country, and no religion holding an outright majority. Religion serves two functions here. First, for the individual, it offers a sense of steadiness and of happiness. Second, at the level of society, it helps hold a community together and carry it forward. The clearest instance is the many religious bodies that, in putting their own doctrine into practice, work to help neighbours in difficulty or support education and cultural services for foreign residents.",
    "sentences": [
     {
      "spans": [
@@ -1122,19 +1131,19 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "2015년 ",
+      "10년 주기로 발표되는 ",
       {
        "word": "인구통계",
        "annotation": "인구통계"
       },
-      " 조사에 따르면 한국 국민들 가운데 종교가 있다고 응답한 경우는 43.9%, 종교가 없다고 응답한 ‘",
+      "조사에 따르면 한국 국민들 가운데 종교가 있다고 응답한 경우는 43.9%, 종교가 없다고 응답한 ‘",
       {
        "word": "무교",
        "annotation": "무교"
       },
-      "’의 경우는 56.1%이다. "
+      "’의 경우는 56.1%이다(2015 기준). "
      ],
-     "translation": "By the population survey of 2015, 43.9% of Koreans answered that they had a religion and 56.1% answered that they had none."
+     "translation": "By the population census, published every ten years, 43.9% of Koreans answered that they had a religion and 56.1% answered that they had none (as of 2015)."
     },
     {
      "spans": [
@@ -1533,15 +1542,21 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "성북동성당에 걸린 부처님 오신 날 축하 현수막 (사진 출처: 〈연합뉴스〉)"
+   "text": "성북동성당에 걸린 부처님 오신 날 축하 현수막 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/17-religion/banner.jpg",
+   "alt": "A woman with a red umbrella walks past a stone wall hung with a long white banner reading 부처님 오신날을 축하 합니다, put up by the Catholic church of Seongbuk-dong"
   },
   {
    "type": "figure",
-   "text": "조계사에 설치된 성탄절 축하 트리 (사진 출처: 〈연합뉴스〉)"
+   "text": "조계사에 설치된 성탄절 축하 트리 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/17-religion/tree.jpg",
+   "alt": "Children dressed as Santa Claus stand on temple steps at night in front of Buddhist monks in robes, with a lit Christmas tree and lanterns behind them"
   },
   {
    "type": "figure",
-   "text": "대통령과 종교지도자 간담회 모습"
+   "text": "대통령과 종교지도자 간담회 모습",
+   "image": "figures/17-religion/leaders.jpg",
+   "alt": "Men walking together across a lawn under tall trees: religious leaders in white robes and in Buddhist monks' robes beside men in dark suits"
   },
   {
    "type": "section",
@@ -1598,7 +1613,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "[헌법 제11조] 모든 국민은 법 앞에 ",
+    "[헌법 제11조] ① 모든 국민은 법 앞에 ",
     {
      "word": "평등",
      "annotation": "평등"
@@ -1608,7 +1623,7 @@ KIIP.chapter({
      "word": "성별",
      "annotation": "성별"
     },
-    "·종교 또는 사회적 신분에 의하여 정치적·경제적·사회적·문화적·생활의 모든 ",
+    "·종교 또는 사회적 신분에 의하여 정치적·경제적·사회적·문화적 생활의 모든 ",
     {
      "word": "영역",
      "annotation": "영역"
@@ -1620,11 +1635,11 @@ KIIP.chapter({
     },
     "을 받지 아니한다."
    ],
-   "translation": "[Constitution, Article 11] All citizens are equal before the law. No one is to be discriminated against, in any area of political, economic, social, cultural or everyday life, on grounds of sex, religion or social standing.",
+   "translation": "[Constitution, Article 11] All citizens are equal before the law. No one is to be discriminated against, in any area of political, economic, social or cultural life, on grounds of sex, religion or social standing.",
    "sentences": [
     {
      "spans": [
-      "[헌법 제11조] 모든 국민은 법 앞에 ",
+      "[헌법 제11조] ① 모든 국민은 법 앞에 ",
       {
        "word": "평등",
        "annotation": "평등"
@@ -1640,7 +1655,7 @@ KIIP.chapter({
        "word": "성별",
        "annotation": "성별"
       },
-      "·종교 또는 사회적 신분에 의하여 정치적·경제적·사회적·문화적·생활의 모든 ",
+      "·종교 또는 사회적 신분에 의하여 정치적·경제적·사회적·문화적 생활의 모든 ",
       {
        "word": "영역",
        "annotation": "영역"
@@ -1652,14 +1667,14 @@ KIIP.chapter({
       },
       "을 받지 아니한다."
      ],
-     "translation": "No one is to be discriminated against, in any area of political, economic, social, cultural or everyday life, on grounds of sex, religion or social standing."
+     "translation": "No one is to be discriminated against, in any area of political, economic, social or cultural life, on grounds of sex, religion or social standing."
     }
    ]
   },
   {
    "type": "bullet",
    "spans": [
-    "[헌법 제20조] 모든 국민은 종교의 자유를 가진다. 국교는 ",
+    "[헌법 제20조] ① 모든 국민은 종교의 자유를 가진다. ② 국교는 ",
     {
      "word": "인정",
      "annotation": "인정"
@@ -1675,13 +1690,13 @@ KIIP.chapter({
    "sentences": [
     {
      "spans": [
-      "[헌법 제20조] 모든 국민은 종교의 자유를 가진다. "
+      "[헌법 제20조] ① 모든 국민은 종교의 자유를 가진다. "
      ],
      "translation": "[Constitution, Article 20] All citizens have freedom of religion."
     },
     {
      "spans": [
-      "국교는 ",
+      "② 국교는 ",
       {
        "word": "인정",
        "annotation": "인정"
@@ -1717,7 +1732,7 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    "를 베푸는 것을 강조하였으며, 이와 관련된 문화유산이 많이 남아 있다."
+    "를 베푸는 것을 강조하며, 이와 관련된 문화유산이 많이 남아 있다."
    ]
   },
   {
@@ -1787,7 +1802,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "마을을 지켜주는 장승과 솟대",
+   "topic": "[마을을 지켜주는 장승과 솟대]",
    "titleTranslation": "장승 and 솟대, which keep watch over the village"
   },
   {
@@ -1886,7 +1901,7 @@ KIIP.chapter({
      "word": "막대기",
      "annotation": "막대기"
     },
-    " 위에 돌이나 나무로 만든 새로 올려놓은 것이다. 솟대는 특히 농사 일이 잘된 것을 가리키는 ",
+    " 위에 돌이나 나무로 만든 새를 올려놓은 것이다. 솟대는 특히 농사 일이 잘된 것을 가리키는 ",
     {
      "word": "풍년",
      "annotation": "풍년"
@@ -1927,7 +1942,7 @@ KIIP.chapter({
        "word": "막대기",
        "annotation": "막대기"
       },
-      " 위에 돌이나 나무로 만든 새로 올려놓은 것이다. "
+      " 위에 돌이나 나무로 만든 새를 올려놓은 것이다. "
      ],
      "translation": "A 솟대, on the other hand, is a bird made of stone or wood set on top of a long wooden pole."
     },
@@ -1977,11 +1992,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "장승"
+   "text": "장승",
+   "image": "figures/17-religion/jangseung.jpg",
+   "alt": "Weathered wooden jangseung posts carved with big-eyed, grinning faces, two with Chinese characters written down the front, standing among trees and shrubs"
   },
   {
    "type": "figure",
-   "text": "솟대"
+   "text": "솟대",
+   "image": "figures/17-religion/sotdae.jpg",
+   "alt": "Tall thin poles topped with small wooden birds rising above a field of flowering plants against a pale sky"
   },
   {
    "type": "paragraph",
@@ -3848,6 +3867,12 @@ KIIP.chapter({
   },
   {
    "why": "Article 01 has four sub-headings rather than two, and article 02 has two. All six are translated."
+  },
+  {
+   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 92 as a set, only a label under each. The caption 한국에 있는 다양한 종교단체 is written here from the line above the photos, and the four labels are kept as the chapter had them."
+  },
+  {
+   "why": "The pie chart on p. 94 is drawn as a chart rather than reproduced: the picture shows nothing the chart does not, since its four small slices carry no values either."
   }
  ],
  "slug": "17-religion"
