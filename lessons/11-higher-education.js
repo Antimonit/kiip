@@ -20,6 +20,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "시험을 잘 보라는 의미로 건네는 선물",
+   "image": "figures/11-higher-education/gifts.jpg",
+   "alt": "Four photographs: two hands pulling apart a stick of white yeot toffee, round white rice cakes in a dish, a dinner fork, and a box of tissues",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -169,8 +176,15 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "상급학교진학률 현황(한국교육개발원, 교육통계 분석자료집) — 고등학교에서 대학교 진학률이 70%",
+   "image": "figures/11-higher-education/entry-rate.jpg",
+   "alt": "A line chart of the rate of going on to the next school, 2000 to 2023, with three lines: primary to middle school at 100.0% every year, middle to high school at 99.6-99.7%, and high school to higher education rising from 62.0% in 2000 to 75.4% in 2010 and standing at 72.8% in 2023",
+   "wide": true
+  },
+  {
    "type": "chart",
-   "caption": "상급학교진학률 현황(교육통계서비스, 2020)(단위: %) — 고등학교에서 고등교육 기관으로의 진학률. 초등학교에서 중학교로는 어느 해나 100.0%, 중학교에서 고등학교로는 99.6~99.7%로 거의 변하지 않는다.",
+   "caption": "상급학교진학률 현황(한국교육개발원, 교육통계 분석자료집)(단위: %) — 고등학교에서 대학교 진학률이 70%. 막대는 고등학교에서 고등교육 기관으로의 진학률이다. 초등학교에서 중학교로는 어느 해나 100.0%, 중학교에서 고등학교로는 99.6~99.7%로 거의 변하지 않는다.",
    "unit": "%",
    "rows": [
     [
@@ -186,24 +200,24 @@ KIIP.chapter({
      75.4
     ],
     [
-     "2016년",
-     69.8
-    ],
-    [
-     "2017년",
-     68.9
+     "2015년",
+     70.8
     ],
     [
      "2018년",
      69.7
     ],
     [
-     "2019년",
-     70.4
-    ],
-    [
      "2020년",
      72.5
+    ],
+    [
+     "2022년",
+     73.3
+    ],
+    [
+     "2023년",
+     72.8
     ]
    ]
   },
@@ -340,7 +354,7 @@ KIIP.chapter({
     {
      "term": "수시",
      "definition": [
-      "특별히 정해진 시기가 없이 상황에 따라 시기를 정함"
+      "특별히 정해진 시기가 없이 상황에 따라 시기를 정함."
      ],
      "annotation": "수시",
      "translation": "setting the time according to circumstances, with no particular time fixed"
@@ -537,7 +551,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "이중 언어 말하기 대회"
+   "text": "이중 언어 말하기 대회",
+   "image": "figures/11-higher-education/speech-contest.jpg",
+   "alt": "Children in national costumes and party clothes lined up on a stage with adults, beneath a banner for a bilingual speaking contest"
   },
   {
    "type": "section",
@@ -690,7 +706,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "전문대학교는 일반적으로 2~3년제이며 제빵, 간호, 기술 등 직업과 관련된 전문 기술을 가르쳐 전문 직업인을 양성한다. 한편, 방송이나 인터넷 등을 통해 공부하는 방송통신대학교나 사이버대학교 등도 인기가 높다. 방송통신대학교는 4년제 국립대학교이고 사이버대학교는 2~4년제 사립대학교이다. 이 외에 ",
+    "전문대학교는 일반적으로 2~3년제이며 제빵, 간호, 기술 등 직업과 관련된 전문 기술을 가르쳐 전문 직업인을 양성한다. 한편, 방송이나 인터넷 등을 통해 공부하는 방송통신대학교나 사이버대학교 등도 인기가 높다. 방송통신대학교는 4년제 국립대학교이고 사이버대학교는 2~4년제 사립대학교이다. 이외에 ",
     {
      "word": "산업체",
      "annotation": "산업체"
@@ -719,7 +735,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "이 외에 ",
+      "이외에 ",
       {
        "word": "산업체",
        "annotation": "산업체"
@@ -863,14 +879,14 @@ KIIP.chapter({
      "word": "유학생",
      "annotation": "유학생"
     },
-    " 비율은 점점 늘어나고 있는 추세이다. 한국교육개발원이 제공하는 교육통계서비스에 의하면 한국에 체류하는 외국인 유학생 숫자는 15만 명을 훌쩍 넘어섰다(2020 기준). 단기 ",
+    " 비율은 점점 늘어나고 있는 추세이다. 한국교육개발원이 제공하는 교육통계서비스에 의하면 한국에 체류하는 외국인 유학생 숫자는 15만 명을 훌쩍 넘어섰다(2023 기준). 단기 ",
     {
      "word": "어학연수",
      "annotation": "어학연수"
     },
     "나 교환 학생이 아니라 정규 학위 과정에 등록한 학생도 8만 명 이상이다. 유학생의 출신 국가를 살펴보면 중국, 베트남, 몽골, 우즈베키스탄, 일본, 미국 순으로 많다. 이에 따라 외국인 유학생을 위한 숙소와 학비 지원, 각종 문화 행사 지원 등과 같은 정책도 실시되고 있다."
    ],
-   "translation": "The proportion of international students at universities in Korea has been rising steadily over the past few years. According to the education statistics service of the Korean Educational Development Institute, the number of international students staying in Korea has passed 150,000 (as of 2020). More than 80,000 of them are enrolled on full degree courses rather than short language courses or exchanges. By country of origin the largest numbers come from China, Vietnam, Mongolia, Uzbekistan, Japan and the United States. Policies have followed: help with accommodation and fees for international students, and support for cultural events.",
+   "translation": "The proportion of international students at universities in Korea has been rising steadily over the past few years. According to the education statistics service of the Korean Educational Development Institute, the number of international students staying in Korea has passed 150,000 (as of 2023). More than 80,000 of them are enrolled on full degree courses rather than short language courses or exchanges. By country of origin the largest numbers come from China, Vietnam, Mongolia, Uzbekistan, Japan and the United States. Policies have followed: help with accommodation and fees for international students, and support for cultural events.",
    "sentences": [
     {
      "spans": [
@@ -885,9 +901,9 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "한국교육개발원이 제공하는 교육통계서비스에 의하면 한국에 체류하는 외국인 유학생 숫자는 15만 명을 훌쩍 넘어섰다(2020 기준). "
+      "한국교육개발원이 제공하는 교육통계서비스에 의하면 한국에 체류하는 외국인 유학생 숫자는 15만 명을 훌쩍 넘어섰다(2023 기준). "
      ],
-     "translation": "According to the education statistics service of the Korean Educational Development Institute, the number of international students staying in Korea has passed 150,000 (as of 2020)."
+     "translation": "According to the education statistics service of the Korean Educational Development Institute, the number of international students staying in Korea has passed 150,000 (as of 2023)."
     },
     {
      "spans": [
@@ -922,7 +938,8 @@ KIIP.chapter({
     "2005년",
     "2010년",
     "2015년",
-    "2020년"
+    "2020년",
+    "2023년"
    ],
    "rows": [
     [
@@ -931,13 +948,14 @@ KIIP.chapter({
      "22,526",
      "83,843",
      "91,332",
-     "153,695"
+     "153,695",
+     "181,842"
     ]
    ]
   },
   {
    "type": "figure",
-   "text": "외국인 유학생 증가현황 연도별 외국인 유학생 수(교육통계서비스, 2020)"
+   "text": "외국인 유학생 증가현황 연도별 외국인 유학생 수(교육통계서비스, 2023)"
   },
   {
    "type": "section",
@@ -1038,7 +1056,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국 수능 날의 풍경",
+   "topic": "[한국 수능 날의 풍경]",
    "titleTranslation": "The scene on Korea’s university entrance exam day"
   },
   {
@@ -1166,7 +1184,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "시험에 지각한 수험생을 수송하고 안내하는 경찰 (사진 출처: 〈연합뉴스〉)"
+   "text": "시험에 지각한 수험생을 수송하고 안내하는 경찰 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/11-higher-education/police.jpg",
+   "alt": "A police patrol car with its door open outside a school, a candidate climbing out with a bag while a man in a hi-vis vest waves and a crowd looks on"
   },
   {
    "type": "source",
@@ -1839,6 +1859,13 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [],
+ "notes": [
+  {
+   "why": "The four 생각해 봅시다 photos on p. 62 have no caption in the book; the one given here names what they are. The labels 엿, 찹쌀떡, 포크, 휴지 are not printed on the page either."
+  },
+  {
+   "why": "The 상급학교진학률 graph on p. 63 draws three lines. The picture is given for all three; the bars beside it give only the one from high school to higher education, the other two being all but flat."
+  }
+ ],
  "slug": "11-higher-education"
 });

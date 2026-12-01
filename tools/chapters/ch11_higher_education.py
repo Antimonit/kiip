@@ -17,6 +17,10 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("한국에서는 수능이나 중요한 시험을 보는 사람들에게 시험을 잘 보라는 의미로 보통 아래와 같은 선물을 " "건넵니다."),
+        FIGURE("시험을 잘 보라는 의미로 건네는 선물", image="gifts.jpg", wide=True,
+               alt="Four photographs: two hands pulling apart a stick of white "
+                   "yeot toffee, round white rice cakes in a dish, a dinner "
+                   "fork, and a box of tissues"),
         LABELS("{엿}", "{찹쌀떡}", "포크", "휴지"),
         HEADING(4, "01 각 선물의 의미는 무엇이라고 생각합니까?"),
         HEADING(4, "02 자신의 고향 나라에서는 시험을 잘 보라는 의미로 어떤 선물을 건넵니까?"),
@@ -39,16 +43,24 @@ CHAPTER = dict(
                dict(en="the position a person holds in the structure of society")),
               ("사교육", "공교육(학교 교육)을 보충하기 위하여 학교 교육 밖에서 하는 교육(학원, 과외 등)",
                dict(en="education outside school (private academies, tutoring and so on) to supplement public education (schooling)"))),
-        CHART("상급학교진학률 현황(교육통계서비스, 2020)(단위: %) — 고등학교에서 고등교육 기관으로의 진학률. "
-              "초등학교에서 중학교로는 어느 해나 100.0%, 중학교에서 고등학교로는 99.6~99.7%로 거의 변하지 "
-              "않는다.", "%", [["2000년", 62.0],
-              ["2005년", 73.4],
-              ["2010년", 75.4],
-              ["2016년", 69.8],
-              ["2017년", 68.9],
-              ["2018년", 69.7],
-              ["2019년", 70.4],
-              ["2020년", 72.5]]),
+        FIGURE("상급학교진학률 현황(한국교육개발원, 교육통계 분석자료집) — 고등학교에서 대학교 진학률이 70%",
+               image="entry-rate.jpg", wide=True,
+               alt="A line chart of the rate of going on to the next school, "
+                   "2000 to 2023, with three lines: primary to middle school "
+                   "at 100.0% every year, middle to high school at 99.6-99.7%, "
+                   "and high school to higher education rising from 62.0% in "
+                   "2000 to 75.4% in 2010 and standing at 72.8% in 2023"),
+        CHART("상급학교진학률 현황(한국교육개발원, 교육통계 분석자료집)(단위: %) — 고등학교에서 대학교 "
+              "진학률이 70%. 막대는 고등학교에서 고등교육 기관으로의 진학률이다. 초등학교에서 중학교로는 "
+              "어느 해나 100.0%, 중학교에서 고등학교로는 99.6~99.7%로 거의 변하지 않는다.", "%",
+              [["2000년", 62.0],
+               ["2005년", 73.4],
+               ["2010년", 75.4],
+               ["2015년", 70.8],
+               ["2018년", 69.7],
+               ["2020년", 72.5],
+               ["2022년", 73.3],
+               ["2023년", 72.8]]),
         PARAGRAPH("한국은 교육열이 매우 높은 나라로 꼽히고 있다. 한국의 높은 교육열은 우수한 인재를 많이 길러내 한국 "
           "경제가 짧은 기간에 빠르게 성장하도록 하는 데에 이바지했다는 평가를 받고 있다."),
         PARAGRAPH("중학교 진학률과 고등학교 진학률은 거의 100%이며, 대학 진학률도 70%를 넘었다. 한국의 대학 "
@@ -61,7 +73,7 @@ CHAPTER = dict(
               "학생이 초중고 학교에서 어떻게 생활하면서 성장하고 변화했는지를 기록한 문서. 학생의 출석, 결석, 친구 "
               "관계, 봉사 활동, 성적 등이 종합적으로 기록되어 있다.", "학교 생활 기록부",
                   dict(en="a document recording how a pupil has lived, grown and changed through primary, middle and high school. It records the pupil's attendance, absences, friendships, volunteer work, marks and so on together.")),
-              ("수시", "특별히 정해진 시기가 없이 상황에 따라 시기를 정함", "수시",
+              ("수시", "특별히 정해진 시기가 없이 상황에 따라 시기를 정함.", "수시",
                dict(en="setting the time according to circumstances, with no particular time fixed")),
               ("모집 요강", "사람 등을 뽑기 위하여 알리는 내용", "모집 요강",
                dict(en="the details announced for selecting people and the like")),
@@ -95,7 +107,10 @@ CHAPTER = dict(
           "학습을 도와준다. 주당 20시간(방학 중에는 주당 40시간) 정도 멘토링을 받을 수 있다. 또한 이중 "
           "언어 학습을 장려하기 위하여 다문화가족지원센터에서 이중 언어 환경 조성 프로그램 및 이중 언어 교재를 "
           "개발하여 보급하고 있으며 교육부와 각 시도 교육청에서 매년 ‘이중 언어 말하기 대회’를 개최하고 있다."),
-        FIGURE("이중 언어 말하기 대회"),
+        FIGURE("이중 언어 말하기 대회", image="speech-contest.jpg",
+               alt="Children in national costumes and party clothes lined up "
+                   "on a stage with adults, beneath a banner for a bilingual "
+                   "speaking contest"),
         SECTION("part", "02 한국의 고등 교육 기관에는 어떤 것이 있을까?"),
         HEADING(2, "고등 교육 기관 유형"),
         GLOSSARY(("학위",
@@ -114,7 +129,7 @@ CHAPTER = dict(
           "4년제 대학교이다."),
         PARAGRAPH("전문대학교는 일반적으로 2~3년제이며 제빵, 간호, 기술 등 직업과 관련된 전문 기술을 가르쳐 전문 "
           "직업인을 양성한다. 한편, 방송이나 인터넷 등을 통해 공부하는 방송통신대학교나 사이버대학교 등도 인기가 "
-          "높다. 방송통신대학교는 4년제 국립대학교이고 사이버대학교는 2~4년제 사립대학교이다. 이 외에 산업체 "
+          "높다. 방송통신대학교는 4년제 국립대학교이고 사이버대학교는 2~4년제 사립대학교이다. 이외에 산업체 "
           "근로자가 회사에 근무하면서 전문적인 지식·기술을 교육 받을 수 있는 기술대학교도 있다."),
         HEADING(2, "대학원"),
         GLOSSARY(("전문성", "어떤 영역에서 보통 수준 이상의 수행 능력을 보이는 것",
@@ -135,7 +150,7 @@ CHAPTER = dict(
           "Korea has been rising steadily over the past few years. "
           "According to the education statistics service of the Korean "
           "Educational Development Institute, the number of international "
-          "students staying in Korea has passed 150,000 (as of 2020). More "
+          "students staying in Korea has passed 150,000 (as of 2023). More "
           "than 80,000 of them are enrolled on full degree courses rather "
           "than short language courses or exchanges. By country of origin "
           "the largest numbers come from China, Vietnam, Mongolia, "
@@ -143,13 +158,13 @@ CHAPTER = dict(
           "help with accommodation and fees for international students, and "
           "support for cultural events."),
         PARAGRAPH("최근 몇 년간 한국 내 대학의 외국인 유학생 비율은 점점 늘어나고 있는 추세이다. 한국교육개발원이 "
-          "제공하는 교육통계서비스에 의하면 한국에 체류하는 외국인 유학생 숫자는 15만 명을 훌쩍 넘어섰다(2020 "
+          "제공하는 교육통계서비스에 의하면 한국에 체류하는 외국인 유학생 숫자는 15만 명을 훌쩍 넘어섰다(2023 "
           "기준). 단기 어학연수나 교환 학생이 아니라 정규 학위 과정에 등록한 학생도 8만 명 이상이다. 유학생의 "
           "출신 국가를 살펴보면 중국, 베트남, 몽골, 우즈베키스탄, 일본, 미국 순으로 많다. 이에 따라 외국인 "
           "유학생을 위한 숙소와 학비 지원, 각종 문화 행사 지원 등과 같은 정책도 실시되고 있다."),
-        TABLE(["구분", "1995년", "2005년", "2010년", "2015년", "2020년"], [["유학생수",
-              "1,983", "22,526", "83,843", "91,332", "153,695"]]),
-        FIGURE("외국인 유학생 증가현황 연도별 외국인 유학생 수(교육통계서비스, 2020)"),
+        TABLE(["구분", "1995년", "2005년", "2010년", "2015년", "2020년", "2023년"], [["유학생수",
+              "1,983", "22,526", "83,843", "91,332", "153,695", "181,842"]]),
+        FIGURE("외국인 유학생 증가현황 연도별 외국인 유학생 수(교육통계서비스, 2023)"),
     ],
     annotations={
         "학교 생활 기록부": dict(
@@ -201,7 +216,7 @@ CHAPTER = dict(
           "(        )에 진학한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국 수능 날의 풍경", translation=
+        HEADING(3, "[한국 수능 날의 풍경]", translation=
           "The scene on Korea’s university entrance exam day" "\n\n"
           "The foreign press reported with interest on the scene of "
           "government, business and citizens joining forces on the day of "
@@ -232,7 +247,11 @@ CHAPTER = dict(
           "커피와 과자를 나눠주고, {선배}들을 {응원}한다.”며 학생들만의 독특한 문화를 "
           "소개했다. 이어 “교회와 절은 자식들이 시험을 잘 치르기를 {기도}하는 부모들로 "
           "가득하다.”며 {조계사}의 모습을 담은 사진을 게재했다."),
-        FIGURE("시험에 지각한 수험생을 수송하고 안내하는 경찰 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("시험에 지각한 수험생을 수송하고 안내하는 경찰 (사진 출처: 〈연합뉴스〉)",
+               image="police.jpg",
+               alt="A police patrol car with its door open outside a school, a "
+                   "candidate climbing out with a bag while a man in a hi-vis "
+                   "vest waves and a crowd looks on"),
         SOURCE("[출처] 뉴시스(2018. 11. 01)"),
         PARAGRAPH("★ 자신의 고향 나라와 한국의 교육열, 입시 문화를 비교하여 이야기해 봅시다.",
           "Compare the zeal for education and the entrance-exam culture of "
@@ -541,4 +560,12 @@ CHAPTER = dict(
                    "Korean Buddhism. 사(寺) is the ending on temple names."],
         ),
     },
+    extraNotes=[
+        "The four 생각해 봅시다 photos on p. 62 have no caption in the book; the "
+        "one given here names what they are. The labels 엿, 찹쌀떡, 포크, 휴지 are "
+        "not printed on the page either.",
+        "The 상급학교진학률 graph on p. 63 draws three lines. The picture is given "
+        "for all three; the bars beside it give only the one from high school "
+        "to higher education, the other two being all but flat.",
+    ],
 )
