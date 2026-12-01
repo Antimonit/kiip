@@ -26,7 +26,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습"
+   "text": "교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습",
+   "image": "figures/20-democratic-politics/warmup.jpg",
+   "alt": "A drawing of four students at two desks in a classroom, talking; the whiteboard behind them reads 교실 내 스마트폰 사용 찬반 토론, with a phone marked ○ and a phone marked ✕"
   },
   {
    "type": "heading",
@@ -689,7 +691,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 헌법 제1조"
+   "text": "한국의 헌법 제1조",
+   "image": "figures/20-democratic-politics/constitution.jpg",
+   "alt": "The text of Article 1 of the Constitution set over a photograph of an open book, a judge's gavel and a pair of scales"
   },
   {
    "type": "section",
@@ -702,10 +706,10 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "word": "4·19혁명",
-     "annotation": "4·19혁명"
+     "word": "4·19 혁명",
+     "annotation": "4·19 혁명"
     },
-    "(1960년): 3.15 ",
+    "(1960년): 3·15 ",
     {
      "word": "부정 선거",
      "annotation": "부정 선거"
@@ -737,10 +741,10 @@ KIIP.chapter({
     {
      "spans": [
       {
-       "word": "4·19혁명",
-       "annotation": "4·19혁명"
+       "word": "4·19 혁명",
+       "annotation": "4·19 혁명"
       },
-      "(1960년): 3.15 ",
+      "(1960년): 3·15 ",
       {
        "word": "부정 선거",
        "annotation": "부정 선거"
@@ -899,7 +903,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "〈4.19 혁명 당시 남대문 앞의 시위 모습〉"
+   "text": "〈4·19 혁명 당시 남대문 앞의 시위 모습〉",
+   "image": "figures/20-democratic-politics/april19.jpg",
+   "alt": "A black-and-white photograph of a dense crowd of protesters with banners marching before the gate of Namdaemun in 1960"
   },
   {
    "type": "section",
@@ -1181,10 +1187,10 @@ KIIP.chapter({
     {
      "term": "견제",
      "definition": [
-      "상대편이 지나치게 많은 세력을 가지거나 마음대로 행동하지 못하도록 함"
+      "상대편이 지나치게 많은 세력을 가지거나 마음대로 행동하지 못하도록 제한함"
      ],
      "annotation": "견제",
-     "translation": "keeping the other side from gaining too much power or acting as it pleases"
+     "translation": "restraining the other side so that it cannot gain too much power or act as it pleases"
     }
    ]
   },
@@ -1518,7 +1524,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 권력 분립 — 국민을 가운데 두고 입법부·행정부·사법부가 서로를 견제하는 그림"
+   "text": "한국의 권력 분립",
+   "image": "figures/20-democratic-politics/branches.jpg",
+   "alt": "A diagram with 국민, the people, in a circle at the centre and the three branches at the corners of a triangle: 입법부(국회) 법률 제정, 행정부(정부) 법률 집행 and 사법부(법원) 법률 적용, joined by two-headed arrows each labelled 견제",
+   "wide": true
   },
   {
    "type": "section",
@@ -1659,6 +1668,12 @@ KIIP.chapter({
    "text": "[출처] 천재학습백과 초등 사회 용어사전, 천재교육."
   },
   {
+   "type": "figure",
+   "text": "독재를 비판하는 만화",
+   "image": "figures/20-democratic-politics/cartoon.jpg",
+   "alt": "A cartoon: a tiger with a club shouts that there is no need for laws and everyone must do as he says; a rabbit asks whether he means to be a dictator, and a bear says this is a democracy"
+  },
+  {
    "type": "section",
    "kind": "review",
    "text": "주요 내용정리"
@@ -1757,7 +1772,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "일상생활과 민주주의",
+   "topic": "[일상생활과 민주주의]",
    "titleTranslation": "Everyday life and democracy"
   },
   {
@@ -1772,6 +1787,18 @@ KIIP.chapter({
      "학교에서 학급의 반장을 뽑는 반장 선거를 한다."
     ]
    ]
+  },
+  {
+   "type": "figure",
+   "text": "가족회의를 하는 모습",
+   "image": "figures/20-democratic-politics/family.jpg",
+   "alt": "A drawing of a family of four round a low table talking, with thought bubbles of different choices: grilled meat, the mountains, the sea"
+  },
+  {
+   "type": "figure",
+   "text": "반장 선거를 하는 모습",
+   "image": "figures/20-democratic-politics/class.jpg",
+   "alt": "A drawing of a pupil speaking at the front of a classroom before a blackboard headed 반장 선거, while three classmates raise their hands"
   },
   {
    "type": "paragraph",
@@ -2438,8 +2465,8 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "4·19혁명": {
-   "headword": "4·19혁명",
+  "4·19 혁명": {
+   "headword": "4·19 혁명",
    "hanja": "四一九革命",
    "meaning": "the April Revolution of 1960",
    "characters": [],
@@ -3542,7 +3569,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 권력 분립 diagram on p. 112 puts 국민 at the centre with the three branches around it and 견제 arrows between them. The three branches and what each does are set as a table; the arrows are described in the caption."
+   "why": "The 권력 분립 diagram on p. 112 puts 국민 at the centre with the three branches around it and 견제 arrows between them. It is shown as the picture from the page, and the three branches and what each does are also set as a table."
+  },
+  {
+   "why": "The book prints no caption under the 생각해 봅시다 drawing on p. 110, the cartoon in the p. 112 알아두면 좋아요, or the two drawings in the p. 113 이야기 나누기 table. The captions 교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습, 독재를 비판하는 만화, 가족회의를 하는 모습 and 반장 선거를 하는 모습 are written here, from the whiteboard in the drawing and from the text beside each picture."
   }
  ],
  "slug": "20-democratic-politics"

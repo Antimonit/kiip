@@ -17,7 +17,12 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 사회통합프로그램 수업 교실 모습입니다. 학생들이 스마트폰 사용 규칙을 "
           "정하자는 {의견}이 나왔습니다."),
-        FIGURE("교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습"),
+        FIGURE("교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습",
+               image="warmup.jpg",
+               alt="A drawing of four students at two desks in a classroom, "
+                   "talking; the whiteboard behind them reads 교실 내 "
+                   "스마트폰 사용 찬반 토론, with a phone marked ○ and a "
+                   "phone marked ✕"),
         HEADING(4, "01 교실에서 스마트폰 사용 관련 규칙은 어떻게 결정하는 것이 좋을까요?"),
         HEADING(4, "02 어떤 {조직}이나 {단체}에서 함께 생활하는 사람과 {갈등}이 생겼을 때, 이를 "
              "{민주적}으로 해결하기 위해서는 어떻게 해야 합니까?"),
@@ -75,12 +80,15 @@ CHAPTER = dict(
         VERSE("대한민국헌법 제1장 제1조",
               "① 대한민국은 {민주공화국}이다.",
               "② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다."),
-        FIGURE("한국의 헌법 제1조"),
+        FIGURE("한국의 헌법 제1조", image="constitution.jpg",
+               alt="The text of Article 1 of the Constitution set over a "
+                   "photograph of an open book, a judge's gavel and a pair "
+                   "of scales"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "한국 민주주의 발전에 큰 영향을 준 사건",
           translation="The events that shaped Korean democracy"),
-        BULLET("{4·19혁명}(1960년): 3.15 {부정 선거}에 대한 {반발}로 일어난 학생과 시민들의 "
+        BULLET("{4·19 혁명}(1960년): 3·15 {부정 선거}에 대한 {반발}로 일어난 학생과 시민들의 "
           "{시위}로 {이승만} 대통령이 대통령 자리에서 {물러남|물러나다}.",
           translation="The April 19 Revolution (1960): protests by "
                       "students and citizens against the rigged election "
@@ -102,7 +110,10 @@ CHAPTER = dict(
                       "country, and in the end a new Constitution was "
                       "written that included direct election of the "
                       "president."),
-        FIGURE("〈4.19 혁명 당시 남대문 앞의 시위 모습〉"),
+        FIGURE("〈4·19 혁명 당시 남대문 앞의 시위 모습〉", image="april19.jpg",
+               alt="A black-and-white photograph of a dense crowd of "
+                   "protesters with banners marching before the gate of "
+                   "Namdaemun in 1960"),
 
         SECTION("part", "02 한국은 왜 국가 기관의 권력을 나누어 놓았을까?"),
         HEADING(2, "권력 분립의 필요성"),
@@ -122,9 +133,10 @@ CHAPTER = dict(
           "이익을 보호하는데 {기여}할 수 있다."),
 
         HEADING(2, "삼권 분립을 통한 권력의 견제와 균형"),
-        GLOSSARY(("견제", "상대편이 지나치게 많은 세력을 가지거나 마음대로 행동하지 못하도록 함",
+        GLOSSARY(("견제", "상대편이 지나치게 많은 세력을 가지거나 마음대로 행동하지 못하도록 "
+                        "제한함",
                "견제",
-                  dict(en="keeping the other side from gaining too much power or acting as it pleases"))),
+                  dict(en="restraining the other side so that it cannot gain too much power or act as it pleases"))),
         PARAGRAPH("국민이 뽑은 대표들이 모인 입법부(국회)에서 만드는 법은 국가를 {운영}하는 기본적인 "
           "규칙이 된다."),
         PARAGRAPH("행정부(정부)는 입법부에서 {제정}한 법에 따라 국민을 위한 다양한 {정책}과 활동을 "
@@ -140,7 +152,12 @@ CHAPTER = dict(
               [["입법부(국회)", "법률 {제정}"],
                ["행정부(정부)", "법률 {집행}"],
                ["사법부(법원)", "법률 {적용}"]]),
-        FIGURE("한국의 권력 분립 — 국민을 가운데 두고 입법부·행정부·사법부가 서로를 견제하는 그림"),
+        FIGURE("한국의 권력 분립", image="branches.jpg", wide=True,
+               alt="A diagram with 국민, the people, in a circle at the "
+                   "centre and the three branches at the corners of a "
+                   "triangle: 입법부(국회) 법률 제정, 행정부(정부) 법률 집행 "
+                   "and 사법부(법원) 법률 적용, joined by two-headed arrows "
+                   "each labelled 견제"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "민주 정치의 반대말은 무엇일까?", translation=
@@ -158,6 +175,11 @@ CHAPTER = dict(
           "위한 과정에서 {불법}이나 {폭력}을 이용하기도 했다. 그로 인해 많은 사람이 "
           "{억압당하고|억압당하다} 희생되었다는 점에서 독재 정치는 {비판}을 받는다."),
         SOURCE("[출처] 천재학습백과 초등 사회 용어사전, 천재교육."),
+        FIGURE("독재를 비판하는 만화", image="cartoon.jpg",
+               alt="A cartoon: a tiger with a club shouts that there is no "
+                   "need for laws and everyone must do as he says; a rabbit "
+                   "asks whether he means to be a dictator, and a bear says "
+                   "this is a democracy"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국의 주인은 누구일까?"),
@@ -175,12 +197,20 @@ CHAPTER = dict(
           "(        )하며 사법부는 법을 해석하고 (        )하여 재판을 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "일상생활과 민주주의",
+        HEADING(3, "[일상생활과 민주주의]",
           translation="Everyday life and democracy"),
         TABLE(["가정에서", "학교에서"],
               [["가정에서 중요한 결정이 필요할 때, 가족회의를 개최하고 다수결의 원칙에 따라서 "
                 "결정을 한다.",
                 "학교에서 학급의 반장을 뽑는 반장 선거를 한다."]]),
+        FIGURE("가족회의를 하는 모습", image="family.jpg",
+               alt="A drawing of a family of four round a low table "
+                   "talking, with thought bubbles of different choices: "
+                   "grilled meat, the mountains, the sea"),
+        FIGURE("반장 선거를 하는 모습", image="class.jpg",
+               alt="A drawing of a pupil speaking at the front of a "
+                   "classroom before a blackboard headed 반장 선거, while "
+                   "three classmates raise their hands"),
         PARAGRAPH("★ 일상생활에서도 민주주의를 적용할 수 있는 예를 생각해 봅시다.",
           "Think of examples where democracy can be applied in everyday "
           "life as well."),
@@ -459,7 +489,7 @@ CHAPTER = dict(
             notes=["The right that belongs to the owner of the state. Article "
                    "1 puts it in the people."],
         ),
-        "4·19혁명": dict(
+        "4·19 혁명": dict(
             hanja="四一九革命", meaning="the April Revolution of 1960",
             notes=["Student and citizen protests against the rigged election "
                    "of 15 March brought down President 이승만."],
@@ -782,8 +812,14 @@ CHAPTER = dict(
         # read and approved: the provenance is in this module's docstring,
         # so the page no longer carries it
         "The 권력 분립 diagram on p. 112 puts 국민 at the centre with the three "
-        "branches around it and 견제 arrows between them. The three branches "
-        "and what each does are set as a table; the arrows are described in "
-        "the caption.",
+        "branches around it and 견제 arrows between them. It is shown as the "
+        "picture from the page, and the three branches and what each does "
+        "are also set as a table.",
+        "The book prints no caption under the 생각해 봅시다 drawing on p. 110, "
+        "the cartoon in the p. 112 알아두면 좋아요, or the two drawings in the "
+        "p. 113 이야기 나누기 table. The captions 교실에서 ‘교실 내 스마트폰 "
+        "사용 찬반 토론’을 하는 모습, 독재를 비판하는 만화, 가족회의를 하는 "
+        "모습 and 반장 선거를 하는 모습 are written here, from the whiteboard "
+        "in the drawing and from the text beside each picture.",
     ],
 )
