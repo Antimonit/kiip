@@ -19,8 +19,6 @@ CHAPTER = dict(
         TABLE(["틀린 표현 (X)", "올바른 표현 (O)"],
               [["사장님, 밥 먹었어?", "사장님, 식사하셨어요?"],
                ["시어머니께서 오시는 중이시다.", "시어머니께서 오시는 중이다."],
-               ["할아버지: 엄마, 집에 있니? 손자: 네, 집에 있어요.",
-                "할아버지: 엄마, 집에 있니? 손자: 네, 집에 계세요."],
                ["선생님 옷이 예쁘세요.", "선생님 옷이 예뻐요."]]),
         HEADING(4, "01 한국에서 높임말을 사용하면서 실수했던 경험이 있습니까?"),
         HEADING(4, "02 한국에서 높임말을 배울 때 어떤 점이 어려웠습니까?"),
@@ -61,7 +59,11 @@ CHAPTER = dict(
         PARAGRAPH("한국에서는 버스나 지하철에서 노인에게 자리를 {양보}하거나 노인의 무거운 짐을 함께 "
           "들어주는 모습을 자주 볼 수 있다. 이는 웃어른을 {공손히|공손하다} 모시고자 하는 유교 "
           "문화가 지금까지 이어져 오고 있음을 보여주는 {사례}이다."),
-        FIGURE("지하철에서 노인에게 자리를 양보하는 모습"),
+        FIGURE("지하철에서 노인에게 자리를 양보하는 모습", image="subway.jpg",
+               alt="An illustration of a subway carriage: passengers sit along "
+                   "an orange bench under hanging straps, and an old man with a "
+                   "walking stick stands in front of them while a woman in "
+                   "blue, standing, gestures him towards a seat"),
 
         HEADING(2, "한국의 예절"),
         GLOSSARY(("공적", "개인적인 것이 아니라 여러 사람들이나 단체, 국가 등에 관계되는 것",
@@ -83,14 +85,14 @@ CHAPTER = dict(
           "{기르도록|기르다} 가르친다."),
 
         SECTION("aside", "알아두면 좋아요"),
-        HEADING(3, "만 65세 이상 노인을 위한 복지 혜택(2020년 기준)", translation=
-          "Welfare benefits for people aged 65 and over (as of 2020)" "\n\n"
+        HEADING(3, "65세 이상 노인을 위한 복지 혜택(2024년 기준)", translation=
+          "Welfare benefits for people aged 65 and over (as of 2024)" "\n\n"
           "As Korea has become an ageing society, much effort has gone not "
           "only into respect for the old but into raising their quality of "
           "life in practical ways. A range of welfare benefits is provided "
           "to those aged 65 and over; the main ones are these."),
         PARAGRAPH("한국은 {고령화} 사회가 되면서 노인 공경 뿐 아니라 {실질적}으로 노인의 삶의 질이 "
-          "{향상}될 수 있도록 많은 노력을 기울이고 있다. 만 65세 이상의 노인들에게 다양한 복지 "
+          "{향상}될 수 있도록 많은 노력을 기울이고 있다. 65세 이상의 노인들에게 다양한 복지 "
           "{혜택}을 지원하고 있으며, 그 대표적인 예는 다음과 같다."),
         BULLET("지하철, 도시철도 무료",
           translation="Free travel on the subway and urban railways."),
@@ -108,6 +110,10 @@ CHAPTER = dict(
         BULLET("노인 일자리 및 사회활동 지원 프로그램 참여",
           translation="A place on the programmes supporting work and "
                       "social activity for older people."),
+        FIGURE("노인 일자리 관련 포스터", image="poster.jpg",
+               alt="A poster: two smiling older people in yellow aprons on a "
+                   "blue sky, the large word 나이 “age” between them, and below "
+                   "a dark panel of small print with a QR code"),
 
         SECTION("part", "02 공동체와 연고를 중요하게 여기는 모습은 어떻게 나타날까?"),
         HEADING(2, "공동체를 중요하게 생각하는 한국인"),
@@ -132,7 +138,10 @@ CHAPTER = dict(
           "{극복}하는 데 도움을 주었다. 2002년 월드컵 축구 대회 때 수백만 명이 모여 길거리 "
           "{응원}을 했던 것을 시작으로 국가적인 스포츠 경기가 있을 때 많은 사람들이 {대규모} "
           "응원을 벌이는 모습도 한국인의 공동체 의식을 보여주는 사례라고 할 수 있다."),
-        FIGURE("2002 한·일 월드컵 길거리 응원 모습"),
+        FIGURE("2002 한·일 월드컵 길거리 응원 모습", image="street-cheering.jpg",
+               alt="An aerial photograph of the square in front of Seoul City "
+                   "Hall packed with a crowd in red, giant football balloons "
+                   "at the edge and office towers behind"),
 
         HEADING(2, "연고를 중시하는 한국인"),
         GLOSSARY(("본관", "성씨 조상, 즉 시조가 태어난 거주지를 뜻함(예: 안동 김씨, 경주 이씨, "
@@ -174,6 +183,10 @@ CHAPTER = dict(
           "안전하게 물품을 살 수 있다. 뿐만 아니라 이웃과 더불어 살려는 노력, 지구를 지키고 "
           "생명을 살리는 {윤리적} 소비를 통해 상부상조 정신을 {실천}하는 데도 도움이 된다. "
           "대표적인 생협으로는 한살림, 두레생협, ICOOP생협 등이 있다."),
+        FIGURE("농산물을 나르는 생산자", image="coop.jpg",
+               alt="Two farmers in checked shirts and jeans, seen from the "
+                   "shoulders down, carrying a wooden crate of corn cobs "
+                   "between them across a green field"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 효와 예절은 무엇일까?"),
@@ -189,7 +202,7 @@ CHAPTER = dict(
         BULLET("같은 학교를 졸업한 사람들이 모여 만든 조직을 (        )라고 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "공동체 의식을 담고 있는 한국의 속담", translation=
+        HEADING(3, "[공동체 의식을 담고 있는 한국의 속담]", translation=
           "Korean proverbs that carry a sense of community" "\n\n"
           "A 속담 is a short, plain saying handed down from long ago that "
           "carries a lesson or a satire. Every country in the world has "
@@ -371,7 +384,7 @@ CHAPTER = dict(
         "높임말": dict(
             meaning="honorific speech",
             notes=["A pure-Korean compound: 높이다 “to raise” + 말 “speech”. "
-                   "Also called 존댓말. The chapter's warm-up table is four "
+                   "Also called 존댓말. The chapter's warm-up table is three "
                    "ways of getting it wrong."],
         ),
         "효": dict(
@@ -695,10 +708,9 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The 관련 단원 table on p. 76 merges 기본 and 문화 across its two rows. "
-        "A merged cell cannot be expressed here, so both values repeat.",
-        "The third row of the warm-up table is two lines of dialogue on the "
-        "page — 할아버지 asking and 손자 answering. They are set on one line "
-        "here.",
+        "The 관련 단원 table on p. 76 merges 기본 and 문화 down its two rows.",
+        "The book prints no caption under the poster in the 알아두면 좋아요 box "
+        "on p. 77 or the photo in the 알아두면 좋아요 box on p. 78. Those "
+        "captions are written here, from what the pictures show.",
     ],
 )

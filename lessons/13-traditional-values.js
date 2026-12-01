@@ -40,10 +40,6 @@ KIIP.chapter({
      "시어머니께서 오시는 중이다."
     ],
     [
-     "할아버지: 엄마, 집에 있니? 손자: 네, 집에 있어요.",
-     "할아버지: 엄마, 집에 있니? 손자: 네, 집에 계세요."
-    ],
-    [
      "선생님 옷이 예쁘세요.",
      "선생님 옷이 예뻐요."
     ]
@@ -460,7 +456,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "지하철에서 노인에게 자리를 양보하는 모습"
+   "text": "지하철에서 노인에게 자리를 양보하는 모습",
+   "image": "figures/13-traditional-values/subway.jpg",
+   "alt": "An illustration of a subway carriage: passengers sit along an orange bench under hanging straps, and an old man with a walking stick stands in front of them while a woman in blue, standing, gestures him towards a seat"
   },
   {
    "type": "heading",
@@ -680,8 +678,8 @@ KIIP.chapter({
    "type": "section",
    "kind": "aside",
    "text": "알아두면 좋아요",
-   "topic": "만 65세 이상 노인을 위한 복지 혜택(2020년 기준)",
-   "titleTranslation": "Welfare benefits for people aged 65 and over (as of 2020)"
+   "topic": "65세 이상 노인을 위한 복지 혜택(2024년 기준)",
+   "titleTranslation": "Welfare benefits for people aged 65 and over (as of 2024)"
   },
   {
    "type": "paragraph",
@@ -701,7 +699,7 @@ KIIP.chapter({
      "word": "향상",
      "annotation": "향상"
     },
-    "될 수 있도록 많은 노력을 기울이고 있다. 만 65세 이상의 노인들에게 다양한 복지 ",
+    "될 수 있도록 많은 노력을 기울이고 있다. 65세 이상의 노인들에게 다양한 복지 ",
     {
      "word": "혜택",
      "annotation": "혜택"
@@ -733,7 +731,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "만 65세 이상의 노인들에게 다양한 복지 ",
+      "65세 이상의 노인들에게 다양한 복지 ",
       {
        "word": "혜택",
        "annotation": "혜택"
@@ -851,6 +849,12 @@ KIIP.chapter({
      "translation": "A place on the programmes supporting work and social activity for older people."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "노인 일자리 관련 포스터",
+   "image": "figures/13-traditional-values/poster.jpg",
+   "alt": "A poster: two smiling older people in yellow aprons on a blue sky, the large word 나이 “age” between them, and below a dark panel of small print with a QR code"
   },
   {
    "type": "section",
@@ -1070,7 +1074,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "2002 한·일 월드컵 길거리 응원 모습"
+   "text": "2002 한·일 월드컵 길거리 응원 모습",
+   "image": "figures/13-traditional-values/street-cheering.jpg",
+   "alt": "An aerial photograph of the square in front of Seoul City Hall packed with a crowd in red, giant football balloons at the edge and office towers behind"
   },
   {
    "type": "heading",
@@ -1452,6 +1458,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "농산물을 나르는 생산자",
+   "image": "figures/13-traditional-values/coop.jpg",
+   "alt": "Two farmers in checked shirts and jeans, seen from the shoulders down, carrying a wooden crate of corn cobs between them across a green field"
+  },
+  {
    "type": "section",
    "kind": "review",
    "text": "주요 내용정리"
@@ -1529,7 +1541,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "공동체 의식을 담고 있는 한국의 속담",
+   "topic": "[공동체 의식을 담고 있는 한국의 속담]",
    "titleTranslation": "Korean proverbs that carry a sense of community"
   },
   {
@@ -1782,7 +1794,7 @@ KIIP.chapter({
    "meaning": "honorific speech",
    "characters": [],
    "notes": [
-    "A pure-Korean compound: 높이다 “to raise” + 말 “speech”. Also called 존댓말. The chapter's warm-up table is four ways of getting it wrong."
+    "A pure-Korean compound: 높이다 “to raise” + 말 “speech”. Also called 존댓말. The chapter's warm-up table is three ways of getting it wrong."
    ],
    "surfaces": []
   },
@@ -2844,10 +2856,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 관련 단원 table on p. 76 merges 기본 and 문화 across its two rows. A merged cell cannot be expressed here, so both values repeat."
+   "why": "The 관련 단원 table on p. 76 merges 기본 and 문화 down its two rows."
   },
   {
-   "why": "The third row of the warm-up table is two lines of dialogue on the page — 할아버지 asking and 손자 answering. They are set on one line here."
+   "why": "The book prints no caption under the poster in the 알아두면 좋아요 box on p. 77 or the photo in the 알아두면 좋아요 box on p. 78. Those captions are written here, from what the pictures show."
   }
  ],
  "slug": "13-traditional-values"
