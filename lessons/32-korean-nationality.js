@@ -40,7 +40,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "MBC 뉴스 화면 — 팜티프엉 중앙경찰학교 교육생: “국적 포기하는 것도 마음이 좀 아프긴 하지만, 조금 더 내가 큰 보람이 되는 일을 하고 싶었습니다.”"
+   "text": "MBC 뉴스 화면 — 팜티프엉 중앙경찰학교 교육생: “국적 포기하는 것도 마음이 좀 아프긴 하지만, 조금 더 내가 큰 보람이 되는 일을 하고 싶었습니다.”",
+   "image": "figures/32-korean-nationality/news.jpg",
+   "alt": "A still from an MBC news report: Pham Thi Phuong, a woman with a dark bob, speaks outdoors in front of a stone wall and trees, her name and a subtitled line of her words across the bottom of the screen"
   },
   {
    "type": "source",
@@ -424,7 +426,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "대한민국 영주증의 모습 — 체류자격 영주(F-5)"
+   "text": "대한민국 영주증의 모습",
+   "image": "figures/32-korean-nationality/card.jpg",
+   "alt": "A specimen Korean permanent resident card: a woman's photograph, the name HONG SPECIMEN, REPUBLIC OF UTOPIA, the status 영주(F-5), and the issuing Seoul immigration office"
   },
   {
    "type": "heading",
@@ -738,6 +742,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "아기 손과 어른 손",
+   "image": "figures/32-korean-nationality/hands.jpg",
+   "alt": "A baby's small hand resting on the open palm of an adult's hand"
+  },
+  {
    "type": "section",
    "kind": "part",
    "text": "02 귀화는 어떤 절차로 이루어질까?"
@@ -917,7 +927,7 @@ KIIP.chapter({
      "word": "지연적",
      "annotation": "지연적"
     },
-    " 관계가 없는 외국인이 한국 국적을 얻는 방법이다. 일반귀화를 신청하려면 한국에서 5년 이상 계속 생활한 주소, 영주(F-5) 자격을 가지고 있어야 하며 귀화 신청 당시에 만 19세 이상의 ",
+    " 관계가 없는 외국인이 한국 국적을 얻는 방법이다. 일반귀화를 신청하려면 한국에서 5년 이상 계속 생활한 주소, 영주(F-5) 자격을 가지고 있어야 하며 귀화 신청 당시에 19세 이상의 ",
     {
      "word": "성인",
      "annotation": "성인"
@@ -964,7 +974,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "일반귀화를 신청하려면 한국에서 5년 이상 계속 생활한 주소, 영주(F-5) 자격을 가지고 있어야 하며 귀화 신청 당시에 만 19세 이상의 ",
+      "일반귀화를 신청하려면 한국에서 5년 이상 계속 생활한 주소, 영주(F-5) 자격을 가지고 있어야 하며 귀화 신청 당시에 19세 이상의 ",
       {
        "word": "성인",
        "annotation": "성인"
@@ -1158,7 +1168,7 @@ KIIP.chapter({
      "word": "국민선서",
      "annotation": "국민선서"
     },
-    " → 법무부가 귀화허가를 받은 사람이 정한 등록기준지의 시·읍·면의 장에게 통보하면 ",
+    " → 법무부가 귀화허가를 받은 사람이 정한 등록기준지의 시·읍·면의 장에게 통보하면",
     {
      "word": "가족관계등록부",
      "annotation": "가족관계등록부"
@@ -1174,7 +1184,7 @@ KIIP.chapter({
        "word": "국민선서",
        "annotation": "국민선서"
       },
-      " → 법무부가 귀화허가를 받은 사람이 정한 등록기준지의 시·읍·면의 장에게 통보하면 ",
+      " → 법무부가 귀화허가를 받은 사람이 정한 등록기준지의 시·읍·면의 장에게 통보하면",
       {
        "word": "가족관계등록부",
        "annotation": "가족관계등록부"
@@ -1220,7 +1230,7 @@ KIIP.chapter({
   },
   {
    "type": "source",
-   "text": "▲ 귀화에 의한 국적 취득 현황(법무부 2019)"
+   "text": "▲ 귀화에 의한 국적 취득 현황(법무부(2019))"
   },
   {
    "type": "section",
@@ -1428,7 +1438,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "귀화자 국민선서 모습 (사진 출처: 〈연합뉴스〉)"
+   "text": "귀화자 국민선서 모습 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/32-korean-nationality/oath.jpg",
+   "alt": "A hall full of newly naturalised people seated in rows, each raising a right hand and reading the oath from a sheet of paper"
   },
   {
    "type": "section",
@@ -1499,11 +1511,11 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    " 자격을 가지고 있어야 한다. 또한, 귀화 신청 당시 만 ",
+    " 자격을 가지고 있어야 한다. 또한, 귀화 신청 당시 ",
     {
      "blank": ""
     },
-    " 이상의 성인으로서 품행이 단정하고 생계유지 능력과 국민으로서 기본적인 소양을 갖추어야 한다."
+    "세 이상의 성인으로서 품행이 단정하고 생계유지 능력과 국민으로서 기본적인 소양을 갖추어야 한다."
    ]
   },
   {
@@ -1528,7 +1540,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "당신에게 국적은 어떤 의미인가요?",
+   "topic": "[당신에게 국적은 어떤 의미인가요?]",
    "titleTranslation": "What does nationality mean to you?"
   },
   {
@@ -1610,7 +1622,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "다큐멘터리 ‘귀화’의 한 장면 — ‘귀화, 돌아오다’"
+   "text": "다큐멘터리 ‘귀화’의 한 장면",
+   "image": "figures/32-korean-nationality/docu.jpg",
+   "alt": "A sunset over a dark city skyline, with the title 귀화, 돌아오다 across the sky"
   },
   {
    "type": "paragraph",
@@ -3007,7 +3021,13 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The MBC news still on p. 170, the permanent resident card on p. 171, the hands photograph on p. 171 and the oath ceremony photograph on p. 172 are not reproduced; their captions are. The 팜티프엉 caption under the news still is set as a source line."
+   "why": "The MBC news still on p. 170 prints no caption of its own; the one here describes it and gives the words on screen. The 팜티프엉 text under the still is set as a source line."
+  },
+  {
+   "why": "The photograph of a baby's hand in an adult's beside the 보편적 출생등록 제도 box on p. 171 prints no caption; 아기 손과 어른 손 is ours."
+  },
+  {
+   "why": "In the 귀화 절차 box the book runs 통보하면가족관계등록부 together with no space; it is kept as printed."
   },
   {
    "why": "The eight steps of the 귀화 절차 on p. 172 are printed as one box with arrows between them; they are set here as a single item with the arrows kept. The book numbers them 1-8 but prints no 6."

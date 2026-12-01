@@ -18,7 +18,11 @@ CHAPTER = dict(
                   "Below is the case of someone who came to hold Korean "
                   "nationality through naturalisation."),
         FIGURE("MBC 뉴스 화면 — 팜티프엉 중앙경찰학교 교육생: “국적 포기하는 것도 마음이 좀 아프긴 하지만, "
-               "조금 더 내가 큰 보람이 되는 일을 하고 싶었습니다.”"),
+               "조금 더 내가 큰 보람이 되는 일을 하고 싶었습니다.”", image="news.jpg",
+               alt="A still from an MBC news report: Pham Thi Phuong, a woman "
+                   "with a dark bob, speaks outdoors in front of a stone wall "
+                   "and trees, her name and a subtitled line of her words "
+                   "across the bottom of the screen"),
         SOURCE("▲ 베트남 출신 팜티프엉 씨는 지난 2007년 한국인 남편과 함께 충청북도 음성에 자리를 잡았다. "
                "그녀는 경찰이 되고 싶었지만 한국 국적이 없었기 때문에 경찰학교에 도전할 수 없었다. 그래서 "
                "귀화를 결심했고 2016년 결국 꿈을 이루게 되었다. 팜티프엉 씨는 한국의 경찰로서 한국에 와 "
@@ -77,7 +81,11 @@ CHAPTER = dict(
         PARAGRAPH("한국과 달리 미국, 캐나다, 호주 등의 국가는 {국적 제도}가 아니라 {시민권} 제도를 "
                   "{운영한다|운영하다}. 이들 나라에서는 시민권자가 곧 그 나라의 국민으로서 {각종} 권리와 "
                   "의무의 {주체}가 된다."),
-        FIGURE("대한민국 영주증의 모습 — 체류자격 영주(F-5)"),
+        FIGURE("대한민국 영주증의 모습", image="card.jpg",
+               alt="A specimen Korean permanent resident card: a woman's "
+                   "photograph, the name HONG SPECIMEN, REPUBLIC OF UTOPIA, "
+                   "the status 영주(F-5), and the issuing Seoul immigration "
+                   "office"),
 
         HEADING(2, "국적을 결정하는 방법", translation=
                 "How nationality is decided" "\n\n"
@@ -137,6 +145,9 @@ CHAPTER = dict(
                   "‘{보편적 출생 등록 제도}’를 통해 그와 같은 아동을 보호하도록 {요청하고|요청하다} 있다. "
                   "이에 따라 한국 국회는 외국인이 국내에서 낳은 자녀를 한국에서 출생신고를 할 수 있도록 하는 "
                   "{법률안}을 {논의하고|논의하다} 있다."),
+        FIGURE("아기 손과 어른 손", image="hands.jpg",
+               alt="A baby's small hand resting on the open palm of an "
+                   "adult's hand"),
 
         SECTION("part", "02 귀화는 어떤 절차로 이루어질까?"),
         HEADING(2, "귀화의 유형과 절차", translation=
@@ -183,7 +194,7 @@ CHAPTER = dict(
                   "{간이귀화}, {특별귀화}의 3가지 {유형}이 있다."),
         PARAGRAPH("일반귀화는 한국과 {혈연적}, {지연적} 관계가 없는 외국인이 한국 국적을 얻는 방법이다. "
                   "일반귀화를 신청하려면 한국에서 5년 이상 계속 생활한 주소, 영주(F-5) 자격을 가지고 있어야 "
-                  "하며 귀화 신청 당시에 만 19세 이상의 {성인}이어야 한다. 또한, {품행}이 "
+                  "하며 귀화 신청 당시에 19세 이상의 {성인}이어야 한다. 또한, {품행}이 "
                   "{단정하고|단정하다} {생계유지} 능력이 있어야 하며 한국어 능력 등 국민으로서 기본적인 "
                   "{소양}을 갖추어야 한다."),
         PARAGRAPH("{간이귀화}는 대한민국과 일정한 관계가 있는 외국인이 한국 국적을 얻는 방법이다. 예를 "
@@ -196,7 +207,7 @@ CHAPTER = dict(
                   "{우수한|우수하다} 능력을 {보유}한 사람으로서 한국 {국익}에 도움을 줄 것으로 인정되는 "
                   "외국인은 특별귀화를 신청할 수 있다."),
         BULLET("귀화 신청 및 접수 → 귀화시험 및 요건 심사 → 범죄 경력 및 신원조회 후 심사 결정 → "
-               "{국민선서} → 법무부가 귀화허가를 받은 사람이 정한 등록기준지의 시·읍·면의 장에게 통보하면 "
+               "{국민선서} → 법무부가 귀화허가를 받은 사람이 정한 등록기준지의 시·읍·면의 장에게 통보하면"
                "{가족관계등록부} 생성 → 허가 후 1년 내 외국 국적 포기 또는 외국 국적 불행사 서약 → "
                "주소지 행정복지센터에서 주민등록 및 외국인 등록증 반납",
                translation="Applying for naturalisation and the application "
@@ -219,7 +230,7 @@ CHAPTER = dict(
                ["특별귀화", "2,064"],
                ["기타", "502"],
                ["합계", "11,556"]]),
-        SOURCE("▲ 귀화에 의한 국적 취득 현황(법무부 2019)"),
+        SOURCE("▲ 귀화에 의한 국적 취득 현황(법무부(2019))"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "국적법 개정에 따라 ‘국민선서’를 해야 합니다", translation=
@@ -247,7 +258,10 @@ CHAPTER = dict(
                   "국민의 {책임}과 의무를 다할 것을 {엄숙히} {선서합니다|선서하다}.”"),
         PARAGRAPH("국민선서 이후에 한국 국민이 되었다는 사실을 법무부가 귀화허가를 받은 사람이 정한 "
                   "{등록기준지}의 시·읍·면의 장에게 {통보하면|통보하다} {가족관계등록부}가 만들어진다."),
-        FIGURE("귀화자 국민선서 모습 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("귀화자 국민선서 모습 (사진 출처: 〈연합뉴스〉)", image="oath.jpg",
+               alt="A hall full of newly naturalised people seated in rows, "
+                   "each raising a right hand and reading the oath from a "
+                   "sheet of paper"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국 국적은 어떤 의미를 가지며 어떤 기준으로 결정될까?"),
@@ -260,14 +274,14 @@ CHAPTER = dict(
         BULLET("외국인은 본인의 의지와 노력에 의해 요건을 갖춘 후, (            )으로부터 허가를 받아 "
                "한국 국민이 될 수 있다."),
         BULLET("일반귀화를 신청하려면 한국에서 (        ) 이상 생활한 주소가 있어야 하고 "
-               "(        ) 자격을 가지고 있어야 한다. 또한, 귀화 신청 당시 만 (        ) 이상의 "
+               "(        ) 자격을 가지고 있어야 한다. 또한, 귀화 신청 당시 (        )세 이상의 "
                "성인으로서 품행이 단정하고 생계유지 능력과 국민으로서 기본적인 소양을 갖추어야 한다."),
         BULLET("혼인을 통한 귀화는 (        )에 해당한다. 한국 국민의 배우자이거나 배우자였던 외국인의 "
                "경우 일반적으로 한국에 (        )년 이상 계속 거주하는 경우 (        )를 신청할 수 "
                "있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "당신에게 국적은 어떤 의미인가요?", translation=
+        HEADING(3, "[당신에게 국적은 어떤 의미인가요?]", translation=
                 "What does nationality mean to you?" "\n\n"
                 "The documentary 〈귀화〉 tells the stories of people who came "
                 "to hold Korean nationality for various reasons. Kim "
@@ -288,7 +302,9 @@ CHAPTER = dict(
                   "편리해졌다고 한다. 특히 대통령 선거나 국회의원 선거에도 참여하게 되면서 {스스로} 이제는 "
                   "완전히 한국인이 되었다고 말한다. 이들의 이야기를 통해 우리 자신에게 국적이란 어떤 의미를 "
                   "가지고 있는지, 어떤 역할을 하는지 생각해볼 수 있다."),
-        FIGURE("다큐멘터리 ‘귀화’의 한 장면 — ‘귀화, 돌아오다’"),
+        FIGURE("다큐멘터리 ‘귀화’의 한 장면", image="docu.jpg",
+               alt="A sunset over a dark city skyline, with the title 귀화, "
+                   "돌아오다 across the sky"),
         PARAGRAPH("★ 자신에게 한국 국적이 생긴다면 어떤 변화가 생길까요? 자신이 한국 국적을 필요로 한다면 "
                   "어떤 점에서 그러한지 말해 봅시다.",
                   "What would change if you came to hold Korean nationality? "
@@ -700,10 +716,14 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The MBC news still on p. 170, the permanent resident card on p. 171, "
-        "the hands photograph on p. 171 and the oath ceremony photograph on "
-        "p. 172 are not reproduced; their captions are. The 팜티프엉 caption "
-        "under the news still is set as a source line.",
+        "The MBC news still on p. 170 prints no caption of its own; the one "
+        "here describes it and gives the words on screen. The 팜티프엉 text "
+        "under the still is set as a source line.",
+        "The photograph of a baby's hand in an adult's beside the 보편적 "
+        "출생등록 제도 box on p. 171 prints no caption; 아기 손과 어른 손 is "
+        "ours.",
+        "In the 귀화 절차 box the book runs 통보하면가족관계등록부 together "
+        "with no space; it is kept as printed.",
         "The eight steps of the 귀화 절차 on p. 172 are printed as one box with "
         "arrows between them; they are set here as a single item with the "
         "arrows kept. The book numbers them 1-8 but prints no 6.",
