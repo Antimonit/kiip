@@ -20,7 +20,11 @@ CHAPTER = dict(
                   "Below is what the place for collecting and putting out "
                   "rubbish looks like at public facilities and blocks of "
                   "flats in Korea."),
-        FIGURE("올림픽공원의 분리배출 수거함 — 종이류, 유리병, 프라스틱류, 고철·캔류"),
+        FIGURE("올림픽공원의 분리배출 수거함 — 종이류, 유리병, 프라스틱류, 고철·캔류",
+               image="bins.jpg", wide=True,
+               alt="A white four-bay recycling bin marked OLYMPIC PARK, each "
+                   "door labelled with a pictogram: paper, glass bottles, "
+                   "plastics, and scrap metal and cans"),
         HEADING(4, "01 사진과 같은 방식으로 쓰레기를 버릴 때의 {장점}과 {단점}은 무엇입니까?",
                 translation="What are the advantages and the drawbacks of "
                             "putting rubbish out the way the photograph "
@@ -74,7 +78,7 @@ CHAPTER = dict(
                   "{해당하기|해당하다} 때문이다. 경범죄란 길에 침을 {뱉거나|뱉다} 자기 {순서}를 기다리지 "
                   "않고 {새치기하는|새치기하다} 등 일상생활에서 {저지르는|저지르다} 비교적 가벼운 {위법} "
                   "행위를 말한다."),
-        PARAGRAPH("한편, 코로나19와 같은 {전염병}이 발생했을 때는 일상생활에서의 {안전수칙}을 지키는 것이 "
+        PARAGRAPH("한편, 코로나 19와 같은 {전염병}이 발생했을 때는 일상생활에서의 {안전수칙}을 지키는 것이 "
                   "매우 중요하다. {자가 격리} 등과 같은 안전수칙을 {어길|어기다} 경우 경범죄보다 훨씬 무거운 "
                   "{처벌}을 받을 수 있다. 자가 격리 장소를 {함부로} {벗어난|벗어나다} 사람은 {벌금}을 낼 "
                   "수도 있고 외국인은 {강제 출국}이 될 수도 있다."),
@@ -87,7 +91,7 @@ CHAPTER = dict(
                 "waste paper anywhere brings a fine of 50,000 won; putting "
                 "rubbish out in an ordinary bag rather than the standard bag, "
                 "200,000 won; burying it in the ground, 700,000 won (as of "
-                "2018). Most local authorities across the country run a "
+                "2023). Most local authorities across the country run a "
                 "reward scheme for reporting fly-tipping."),
         GLOSSARY(("무단투기", "아무렇게나 마구 내던져 버림", "무단투기",
                   "illegal disposal of rubbish",
@@ -101,9 +105,11 @@ CHAPTER = dict(
         PARAGRAPH("쓰레기를 정해진 곳에 버리지 않거나 {종량제 봉투}에 넣어 버리지 않는 행위는 경범죄에 "
                   "해당하며 {과태료}를 낼 수 있다. {담배꽁초}나 {휴지}를 아무 데나 버리면 5만 원을, "
                   "쓰레기를 종량제봉투에 넣지 않고 일반 봉투에 넣어서 버리면 20만 원을, 땅에 "
-                  "{묻어서|묻다} 버리면 70만 원을 과태료로 내야 한다(2018년 기준). 쓰레기 {무단투기}에 "
+                  "{묻어서|묻다} 버리면 70만 원을 과태료로 내야 한다(2023년 기준). 쓰레기 {무단투기}에 "
                   "대해 전국 대부분의 지방자치단체에서는 {신고 포상금제}를 실시하고 있다."),
-        FIGURE("쓰레기 종량제 봉투 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("쓰레기 종량제 봉투 (사진 출처: 〈연합뉴스〉)", image="bags.jpg",
+               alt="Heaps of full blue standard rubbish bags piled along the "
+                   "edge of a bare sports ground"),
 
         HEADING(2, "무단횡단", translation=
                 "Jaywalking" "\n\n"
@@ -143,7 +149,10 @@ CHAPTER = dict(
                   "않으면 3만원의 과태료를 내야하고, 13세 미만 어린이가 안전띠를 하지 않았을 때는 6만원의 "
                   "과태료를 내야 한다. 6세 미만의 {영·유아}는 {카시트}에 앉혀야 한다."),
         SOURCE("[출처] 한겨레(2018.09.27)"),
-        FIGURE("뒷좌석 안전띠 필수"),
+        FIGURE("뒷좌석 안전띠 필수", image="seatbelt.jpg",
+               alt="A woman leaning into the back of a car to settle a small "
+                   "boy, while a girl in yellow beside him pulls on her seat "
+                   "belt"),
 
         SECTION("part", "02 음주운전과 학교폭력은 무엇일까?"),
         HEADING(2, "음주운전", translation=
@@ -175,7 +184,10 @@ CHAPTER = dict(
                   "측정}을 요구할 때 이를 {거부하는|거부하다} 것만으로도 처벌을 받을 수 있으니 반드시 측정에 "
                   "{응해야|응하다} 한다. 술을 조금이라도 마셨다면 직접 운전하지 말고 대중교통이나 "
                   "{대리운전} 서비스를 이용하는 것이 좋다."),
-        FIGURE("교통경찰의 음주 측정"),
+        FIGURE("교통경찰의 음주 측정", image="breath.jpg",
+               alt="A traffic officer in a blue uniform holding a "
+                   "breathalyser to the mouth of a young man at the wheel of "
+                   "a car"),
 
         HEADING(2, "학교폭력", translation=
                 "Violence at school" "\n\n"
@@ -207,13 +219,15 @@ CHAPTER = dict(
                   "학교폭력센터로 바로 연결되어 도움을 받을 수 있다. 또한, 경찰청 {사이버 "
                   "안전국}(http://cyberbureau.police.go.kr/)에 신고하여 필요한 안내와 지원을 받을 수도 "
                   "있다."),
-        FIGURE("학교폭력"),
+        FIGURE("학교폭력", image="violence.jpg",
+               alt="A schoolboy sitting hunched on a rooftop with his head in "
+                   "his hand, while pupils in school uniform stand over him"),
         MARGIN("▶ 학교폭력 예방 교육 및 전화·문자 상담",
                "교육부, 여성가족부, 경찰청 117",
                "청소년 사이버상담센터 1388"),
 
         SECTION("aside", "알아두면 좋아요"),
-        HEADING(3, "몰래카메라도 범죄예요", translation=
+        HEADING(3, "몰래카메라도 범죄예요.", translation=
                 "A hidden camera is a crime too" "\n\n"
                 "몰래카메라 means a camera used to film someone’s body or "
                 "actions secretly, without their consent, or the act of "
@@ -230,7 +244,9 @@ CHAPTER = dict(
                   "이용하여 {불법} 촬영하는 것은 다른 사람의 {사생활}을 {침해하는|침해하다} 심각한 범죄로서 "
                   "무거운 처벌을 받는다. 몰래카메라 범죄는 {성폭력범죄}의 처벌 등에 관한 법에 따라 7년 이하의 "
                   "징역(감옥에 갇히는 것)이나 5천만 원 이하의 {벌금형}에 {처해진다|처해지다}."),
-        FIGURE("나무에 설치된 몰래카메라"),
+        FIGURE("몰래카메라", image="camera.jpg",
+               alt="A small black camera lens poking out from a hollow in a "
+                   "tree trunk, pointed across a grassy slope"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 경범죄에는 무엇이 있을까?"),
@@ -246,7 +262,7 @@ CHAPTER = dict(
                "행위이다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "베를린 장벽에 그린 그림, 예술일까? 낙서일까?", translation=
+        HEADING(3, "[베를린 장벽에 그린 그림, 예술일까? 낙서일까?]", translation=
                 "A picture drawn on the Berlin Wall: art, or graffiti?" "\n\n"
                 "A piece of the German ‘Berlin Wall’ is on show at "
                 "Cheonggyecheon in Seoul. The city of Berlin gave the piece "
@@ -267,7 +283,11 @@ CHAPTER = dict(
                   "그라피티를 하고 나서 자신의 소셜 미디어에 사진으로 찍어 올렸다. {법원}은 베를린 장벽 조각은 "
                   "한국과 독일의 {친밀한|친밀하다} 관계를 보여주는 역사적인 {상징물}이므로 여기에 그라피티를 "
                   "한 것은 범죄에 해당한다고 보고 벌금 500만 원을 내도록 했다."),
-        FIGURE("훼손된 베를린 장벽"),
+        FIGURE("훼손된 베를린 장벽", image="berlin.jpg", wide=True,
+               alt="Two views of the Berlin Wall pieces at Cheonggyecheon: on "
+                   "the left the painted face with its bands of colour, on "
+                   "the right the grey back sprayed with black graffiti — "
+                   "HIDEYE5, LOOK, and a column of Korean handwriting"),
         PARAGRAPH("★ 한국의 공공장소에 그려진 그림이나 글씨를 다른 나라(자신의 고향 나라 포함)의 것과 비교해 "
                   "보면 어떤 공통점과 차이점을 찾을 수 있습니까?",
                   "Comparing the pictures and writing on public places in "
@@ -762,10 +782,10 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The recycling bins on p. 182, the standard-bag photograph and the "
-        "breath-test photograph on pp. 183-184, the school violence "
-        "photograph, the hidden camera and the damaged Berlin Wall on p. 185 "
-        "are not reproduced; their captions are.",
+        "The book prints no caption under the recycling-bin photograph in "
+        "생각해 봅시다 on p. 182. The caption 올림픽공원의 분리배출 수거함 is "
+        "written here, from the sign on the bins, with the four kinds as "
+        "their door labels print them (프라스틱류 among them).",
         "The review answers on p. 185 are the ones you wrote in the margin — "
         "경범죄, 무단투기, 음주운전, 학교폭력 — with 무단횡단 taken from the article "
         "for the gap you left. The page keeps them covered until asked for.",

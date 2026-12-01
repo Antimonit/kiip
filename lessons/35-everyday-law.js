@@ -30,7 +30,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "올림픽공원의 분리배출 수거함 — 종이류, 유리병, 프라스틱류, 고철·캔류"
+   "text": "올림픽공원의 분리배출 수거함 — 종이류, 유리병, 프라스틱류, 고철·캔류",
+   "image": "figures/35-everyday-law/bins.jpg",
+   "alt": "A white four-bay recycling bin marked OLYMPIC PARK, each door labelled with a pictogram: paper, glass bottles, plastics, and scrap metal and cans",
+   "wide": true
   },
   {
    "type": "heading",
@@ -418,7 +421,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "한편, 코로나19와 같은 ",
+    "한편, 코로나 19와 같은 ",
     {
      "word": "전염병",
      "annotation": "전염병"
@@ -469,7 +472,7 @@ KIIP.chapter({
    "sentences": [
     {
      "spans": [
-      "한편, 코로나19와 같은 ",
+      "한편, 코로나 19와 같은 ",
       {
        "word": "전염병",
        "annotation": "전염병"
@@ -594,7 +597,7 @@ KIIP.chapter({
      "word": "묻어서",
      "annotation": "묻다"
     },
-    " 버리면 70만 원을 과태료로 내야 한다(2018년 기준). 쓰레기 ",
+    " 버리면 70만 원을 과태료로 내야 한다(2023년 기준). 쓰레기 ",
     {
      "word": "무단투기",
      "annotation": "무단투기"
@@ -606,7 +609,7 @@ KIIP.chapter({
     },
     "를 실시하고 있다."
    ],
-   "translation": "Putting rubbish somewhere other than the appointed place, or putting it out without the standard bag, counts as a minor offence and can bring a fine. Dropping a cigarette butt or waste paper anywhere brings a fine of 50,000 won; putting rubbish out in an ordinary bag rather than the standard bag, 200,000 won; burying it in the ground, 700,000 won (as of 2018). Most local authorities across the country run a reward scheme for reporting fly-tipping.",
+   "translation": "Putting rubbish somewhere other than the appointed place, or putting it out without the standard bag, counts as a minor offence and can bring a fine. Dropping a cigarette butt or waste paper anywhere brings a fine of 50,000 won; putting rubbish out in an ordinary bag rather than the standard bag, 200,000 won; burying it in the ground, 700,000 won (as of 2023). Most local authorities across the country run a reward scheme for reporting fly-tipping.",
    "sentences": [
     {
      "spans": [
@@ -640,9 +643,9 @@ KIIP.chapter({
        "word": "묻어서",
        "annotation": "묻다"
       },
-      " 버리면 70만 원을 과태료로 내야 한다(2018년 기준). "
+      " 버리면 70만 원을 과태료로 내야 한다(2023년 기준). "
      ],
-     "translation": "Dropping a cigarette butt or waste paper anywhere brings a fine of 50,000 won; putting rubbish out in an ordinary bag rather than the standard bag, 200,000 won; burying it in the ground, 700,000 won (as of 2018)."
+     "translation": "Dropping a cigarette butt or waste paper anywhere brings a fine of 50,000 won; putting rubbish out in an ordinary bag rather than the standard bag, 200,000 won; burying it in the ground, 700,000 won (as of 2023)."
     },
     {
      "spans": [
@@ -664,7 +667,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "쓰레기 종량제 봉투 (사진 출처: 〈연합뉴스〉)"
+   "text": "쓰레기 종량제 봉투 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/35-everyday-law/bags.jpg",
+   "alt": "Heaps of full blue standard rubbish bags piled along the edge of a bare sports ground"
   },
   {
    "type": "heading",
@@ -958,7 +963,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "뒷좌석 안전띠 필수"
+   "text": "뒷좌석 안전띠 필수",
+   "image": "figures/35-everyday-law/seatbelt.jpg",
+   "alt": "A woman leaning into the back of a car to settle a small boy, while a girl in yellow beside him pulls on her seat belt"
   },
   {
    "type": "section",
@@ -1233,7 +1240,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "교통경찰의 음주 측정"
+   "text": "교통경찰의 음주 측정",
+   "image": "figures/35-everyday-law/breath.jpg",
+   "alt": "A traffic officer in a blue uniform holding a breathalyser to the mouth of a young man at the wheel of a car"
   },
   {
    "type": "heading",
@@ -1470,7 +1479,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "학교폭력"
+   "text": "학교폭력",
+   "image": "figures/35-everyday-law/violence.jpg",
+   "alt": "A schoolboy sitting hunched on a rooftop with his head in his hand, while pupils in school uniform stand over him"
   },
   {
    "type": "margin",
@@ -1490,7 +1501,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "aside",
    "text": "알아두면 좋아요",
-   "topic": "몰래카메라도 범죄예요",
+   "topic": "몰래카메라도 범죄예요.",
    "titleTranslation": "A hidden camera is a crime too"
   },
   {
@@ -1640,7 +1651,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "나무에 설치된 몰래카메라"
+   "text": "몰래카메라",
+   "image": "figures/35-everyday-law/camera.jpg",
+   "alt": "A small black camera lens poking out from a hollow in a tree trunk, pointed across a grassy slope"
   },
   {
    "type": "section",
@@ -1708,7 +1721,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "베를린 장벽에 그린 그림, 예술일까? 낙서일까?",
+   "topic": "[베를린 장벽에 그린 그림, 예술일까? 낙서일까?]",
    "titleTranslation": "A picture drawn on the Berlin Wall: art, or graffiti?"
   },
   {
@@ -1825,7 +1838,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "훼손된 베를린 장벽"
+   "text": "훼손된 베를린 장벽",
+   "image": "figures/35-everyday-law/berlin.jpg",
+   "alt": "Two views of the Berlin Wall pieces at Cheonggyecheon: on the left the painted face with its bands of colour, on the right the grey back sprayed with black graffiti — HIDEYE5, LOOK, and a column of Korean handwriting",
+   "wide": true
   },
   {
    "type": "paragraph",
@@ -3546,7 +3562,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The recycling bins on p. 182, the standard-bag photograph and the breath-test photograph on pp. 183-184, the school violence photograph, the hidden camera and the damaged Berlin Wall on p. 185 are not reproduced; their captions are."
+   "why": "The book prints no caption under the recycling-bin photograph in 생각해 봅시다 on p. 182. The caption 올림픽공원의 분리배출 수거함 is written here, from the sign on the bins, with the four kinds as their door labels print them (프라스틱류 among them)."
   },
   {
    "why": "The review answers on p. 185 are the ones you wrote in the margin — 경범죄, 무단투기, 음주운전, 학교폭력 — with 무단횡단 taken from the article for the gap you left. The page keeps them covered until asked for."
