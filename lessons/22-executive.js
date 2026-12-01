@@ -20,6 +20,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국에서 생활하면서 경험할 수 있는 여러 가지 상황",
+   "image": "figures/22-executive/warmup.jpg",
+   "alt": "Four drawings: a man kneeling with a hurt knee, thinking of a hospital and a bill; a mother and children at the window of a flooded house, thinking of government money; a young woman holding books, thinking of graduating and getting a certificate; a mother with her son, thinking of a school, school books and children playing",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -557,24 +564,19 @@ KIIP.chapter({
      "word": "장관",
      "annotation": "장관"
     },
-    "이라고 부른다. 2020년 기준으로 한국 정부에는 18개의 부가 있다. 이 외에도 ",
+    "이라고 부른다. 2023년 기준으로 한국 정부에는 19개의 부가 있다. 이외에도 ",
     {
      "word": "식품의약품안전처",
      "annotation": "식품의약품안전처"
     },
-    ", ",
-    {
-     "word": "검찰청",
-     "annotation": "검찰청"
-    },
-    ", ",
+    ", 재외동포청, ",
     {
      "word": "국가인권위원회",
      "annotation": "국가인권위원회"
     },
     " 등과 같은 다양한 기관이 있다."
    ],
-   "translation": "The officer in charge of each ministry is called its minister. As of 2020 the Korean government has eighteen ministries. Besides these there are various other bodies, such as the Ministry of Food and Drug Safety, the Prosecution Service and the National Human Rights Commission.",
+   "translation": "The officer in charge of each ministry is called its minister. As of 2023 the Korean government has nineteen ministries. Besides these there are various other bodies, such as the Ministry of Food and Drug Safety, the Overseas Koreans Agency and the National Human Rights Commission.",
    "sentences": [
     {
      "spans": [
@@ -589,40 +591,40 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "2020년 기준으로 한국 정부에는 18개의 부가 있다. "
+      "2023년 기준으로 한국 정부에는 19개의 부가 있다. "
      ],
-     "translation": "As of 2020 the Korean government has eighteen ministries."
+     "translation": "As of 2023 the Korean government has nineteen ministries."
     },
     {
      "spans": [
-      "이 외에도 ",
+      "이외에도 ",
       {
        "word": "식품의약품안전처",
        "annotation": "식품의약품안전처"
       },
-      ", ",
-      {
-       "word": "검찰청",
-       "annotation": "검찰청"
-      },
-      ", ",
+      ", 재외동포청, ",
       {
        "word": "국가인권위원회",
        "annotation": "국가인권위원회"
       },
       " 등과 같은 다양한 기관이 있다."
      ],
-     "translation": "Besides these there are various other bodies, such as the Ministry of Food and Drug Safety, the Prosecution Service and the National Human Rights Commission."
+     "translation": "Besides these there are various other bodies, such as the Ministry of Food and Drug Safety, the Overseas Koreans Agency and the National Human Rights Commission."
     }
    ]
   },
   {
    "type": "figure",
-   "text": "국무총리 임명식(사진 출처: 청와대)"
+   "text": "국무총리 임명식(사진 출처: 국무조정실 국무총리비서실)",
+   "image": "figures/22-executive/pm.jpg",
+   "alt": "Two men in dark suits standing side by side before a painted screen, between the national flag and a blue presidential flag"
   },
   {
    "type": "figure",
-   "text": "정부 청사 소개 — 서울 청사, 과천 청사, 대전 청사, 세종 청사"
+   "text": "정부 청사 소개 — 서울 청사, 과천 청사, 대전 청사, 세종 청사",
+   "image": "figures/22-executive/offices.jpg",
+   "alt": "Four small photographs of government office buildings, each labelled: the tall ribbed Seoul complex, the long low Gwacheon block, the twin towers in Daejeon and the spreading Sejong complex",
+   "wide": true
   },
   {
    "type": "heading",
@@ -721,8 +723,8 @@ KIIP.chapter({
    "type": "section",
    "kind": "aside",
    "text": "알아두면 좋아요",
-   "topic": "대통령이 있는 청와대에 가 보고 싶다면...",
-   "titleTranslation": "If you would like to visit 청와대, where the president is..."
+   "topic": "국민 모두에게 개방된 청와대",
+   "titleTranslation": "청와대, opened to all the people"
   },
   {
    "type": "paragraph",
@@ -737,7 +739,7 @@ KIIP.chapter({
      "word": "청와대",
      "annotation": "청와대"
     },
-    "는 푸른색 지붕을 가진 집이라는 뜻이다. 대통령이 일을 하는 곳인 청와대 ",
+    "는 푸른색 지붕을 가진 집이라는 뜻이다. 과거 대통령이 집무를 보왔던 장소인 청와대 ",
     {
      "word": "본관",
      "annotation": "본관"
@@ -757,7 +759,7 @@ KIIP.chapter({
      "word": "경복궁",
      "annotation": "경복궁"
     },
-    "과 가까이 있으며 한국의 대통령이 나랏일을 하는 장소로 사용되고 있다. 청와대는 옛날 ",
+    "과 가까이 있으며 한국의 여러 대통령이 나랏일을 하던 장소로 사용되었었다. 청와대는 옛날 ",
     {
      "word": "궁궐",
      "annotation": "궁궐"
@@ -787,12 +789,12 @@ KIIP.chapter({
      "word": "평가받고",
      "annotation": "평가받다"
     },
-    " 있다. 청와대 홈페이지에서 미리 ",
+    " 있다. 청와대 홈페이지(reserve.opencheongwadae.kr)에서 미리 ",
     {
      "word": "신청",
      "annotation": "신청"
     },
-    "하면 청와대 일부 ",
+    "하면 청와대 ",
     {
      "word": "시설",
      "annotation": "시설"
@@ -802,9 +804,9 @@ KIIP.chapter({
      "word": "관람",
      "annotation": "관람"
     },
-    "할 수 있다."
+    "할 수 있다(2023년 기준)."
    ],
-   "translation": "청와대, in Jongno-gu, Seoul, means the house with the blue roof. A hundred and fifty thousand blue tiles were used on the main building alone, where the president works. It stands close to 경복궁, where the kings of the Joseon dynasty lived, and is used as the place where Korea’s president conducts the affairs of state. 청와대 is regarded as a beautiful building, joining the form of an old palace to modern building technique. Applying in advance through the 청와대 website allows some parts of it to be visited.",
+   "translation": "청와대, in Jongno-gu, Seoul, means the house with the blue roof. A hundred and fifty thousand blue tiles were used on the main building alone, the place where presidents once carried out their duties. It stands close to 경복궁, where the kings of the Joseon dynasty lived, and was used as the place where Korea’s presidents conducted the affairs of state. 청와대 is regarded as a beautiful building, joining the form of an old palace to modern building technique. Applying in advance through the 청와대 website (reserve.opencheongwadae.kr) allows its facilities to be visited (as of 2023).",
    "sentences": [
     {
      "spans": [
@@ -824,7 +826,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "대통령이 일을 하는 곳인 청와대 ",
+      "과거 대통령이 집무를 보왔던 장소인 청와대 ",
       {
        "word": "본관",
        "annotation": "본관"
@@ -836,7 +838,7 @@ KIIP.chapter({
       },
       "가 15만 장이 사용되었다. "
      ],
-     "translation": "A hundred and fifty thousand blue tiles were used on the main building alone, where the president works."
+     "translation": "A hundred and fifty thousand blue tiles were used on the main building alone, the place where presidents once carried out their duties."
     },
     {
      "spans": [
@@ -850,9 +852,9 @@ KIIP.chapter({
        "word": "경복궁",
        "annotation": "경복궁"
       },
-      "과 가까이 있으며 한국의 대통령이 나랏일을 하는 장소로 사용되고 있다. "
+      "과 가까이 있으며 한국의 여러 대통령이 나랏일을 하던 장소로 사용되었었다. "
      ],
-     "translation": "It stands close to 경복궁, where the kings of the Joseon dynasty lived, and is used as the place where Korea’s president conducts the affairs of state."
+     "translation": "It stands close to 경복궁, where the kings of the Joseon dynasty lived, and was used as the place where Korea’s presidents conducted the affairs of state."
     },
     {
      "spans": [
@@ -892,12 +894,12 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "청와대 홈페이지에서 미리 ",
+      "청와대 홈페이지(reserve.opencheongwadae.kr)에서 미리 ",
       {
        "word": "신청",
        "annotation": "신청"
       },
-      "하면 청와대 일부 ",
+      "하면 청와대 ",
       {
        "word": "시설",
        "annotation": "시설"
@@ -907,15 +909,17 @@ KIIP.chapter({
        "word": "관람",
        "annotation": "관람"
       },
-      "할 수 있다."
+      "할 수 있다(2023년 기준)."
      ],
-     "translation": "Applying in advance through the 청와대 website allows some parts of it to be visited."
+     "translation": "Applying in advance through the 청와대 website (reserve.opencheongwadae.kr) allows its facilities to be visited (as of 2023)."
     }
    ]
   },
   {
    "type": "figure",
-   "text": "청와대"
+   "text": "청와대",
+   "image": "figures/22-executive/cheongwadae.jpg",
+   "alt": "The main building of 청와대, a long hall with a curved blue-tiled roof, below a wooded rocky hill and behind a broad lawn"
   },
   {
    "type": "section",
@@ -1155,13 +1159,20 @@ KIIP.chapter({
     ],
     [
      "문재인(19대)",
-     "2017~"
+     "2017~2022"
+    ],
+    [
+     "윤석열(20대)",
+     "2022~"
     ]
    ]
   },
   {
    "type": "figure",
-   "text": "한국의 역대 대통령"
+   "text": "한국의 역대 대통령",
+   "image": "figures/22-executive/presidents.jpg",
+   "alt": "Thirteen portrait photographs of Korea’s presidents in two rows, each with name, term numbers and years beneath: Syngman Rhee to Roh Tae-woo above, Kim Young-sam to Yoon Suk Yeol below",
+   "wide": true
   },
   {
    "type": "heading",
@@ -1644,7 +1655,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "영국 총리와 엘리자베스 2세 영국 여왕 (사진 출처: 〈연합뉴스〉)"
+   "text": "영국 총리와 엘리자베스 2세 영국 여왕 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/22-executive/uk-pm.jpg",
+   "alt": "Queen Elizabeth II in a blue floral dress shaking hands with the British prime minister, who bows to her, in a palace drawing room"
   },
   {
    "type": "section",
@@ -1719,13 +1732,13 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "외국인을 위한 정부 정책에는 어떤 것이 있을까?",
+   "topic": "[외국인을 위한 정부 정책에는 어떤 것이 있을까?]",
    "titleTranslation": "What government policies are there for foreigners?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "★★ 경찰 ‘외국인 보호를 위한 종합 안내서’ 배부",
+   "text": "★★ 경찰 ‘외국인 보호를 위한 종합 안내서’배부",
    "titleTranslation": "Police hand out a ‘comprehensive guide to protecting foreigners’"
   },
   {
@@ -2488,25 +2501,6 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "검찰청": {
-   "headword": "검찰청",
-   "hanja": "檢察廳",
-   "meaning": "the Prosecution Service",
-   "characters": [
-    {
-     "char": "檢",
-     "reading": "검",
-     "gloss": "to inspect — as in 검사, 검역"
-    },
-    {
-     "char": "察",
-     "reading": "찰",
-     "gloss": "to examine — as in 경찰, 관찰"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
   "국가인권위원회": {
    "headword": "국가인권위원회",
    "hanja": "國家人權委員會",
@@ -2636,7 +2630,7 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "Literally “blue-tiled terrace”, for the roof. The president's office moved out to 용산 in 2022, after this book was printed, and the grounds are open to visitors."
+    "Literally “blue-tiled terrace”, for the roof. The president's office moved out to 용산 in 2022, and the grounds are open to visitors."
    ],
    "surfaces": []
   },
@@ -3764,13 +3758,19 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The twelve portraits on p. 120 are set as a table of names and terms — the photographs themselves are not reproduced."
+   "why": "The thirteen portraits on p. 120 are set as a table of names and terms as well as shown as a picture."
   },
   {
    "why": "The review gaps on p. 121 are blank in the book and left blank here."
   },
   {
-   "why": "청와대 has since ceased to be the president's office: it opened to the public in May 2022, two years after this printing. The aside is left as the book has it."
+   "why": "The book prints no caption under the four drawings on p. 118; the caption is written here from the line above them."
+  },
+  {
+   "why": "The aside on p. 119 prints 집무를 보왔던 (for 보았던); it is left as printed."
+  },
+  {
+   "why": "On p. 121 the first news story's text opens ★★지방경찰청은, the ★★ standing for a place name as ○○ and ◇◇ do in the other two. The ★★ is left off here, since a paragraph opening with a star is read as the section's closing question."
   }
  ],
  "slug": "22-executive"

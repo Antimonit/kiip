@@ -14,6 +14,14 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 생활하면서 경험할 수 있는 여러 가지 상황입니다."),
+        FIGURE("한국에서 생활하면서 경험할 수 있는 여러 가지 상황", image="warmup.jpg",
+               wide=True,
+               alt="Four drawings: a man kneeling with a hurt knee, thinking of "
+                   "a hospital and a bill; a mother and children at the window "
+                   "of a flooded house, thinking of government money; a young "
+                   "woman holding books, thinking of graduating and getting a "
+                   "certificate; a mother with her son, thinking of a school, "
+                   "school books and children playing"),
         LABELS("병원비를 걱정하는 사람", "{수해}를 입은 집",
                "아이의 교육을 걱정하는 사람", "여러 나라의 돈을 들고 있는 사람"),
         HEADING(4, "01 각각의 상황에 놓여 있는 사람이라면 한국의 어떤 정부 기관으로부터 도움을 받을 수 "
@@ -57,11 +65,19 @@ CHAPTER = dict(
           "{임기}는 5년이며 {중임}은 할 수 없다."),
         PARAGRAPH("국무총리는 대통령을 도와 행정부의 여러 정책을 {관리}하는 역할을 맡는다. 국무총리는 "
           "국회의 동의를 받아 대통령이 {임명}한다."),
-        PARAGRAPH("각 부의 책임자는 {장관}이라고 부른다. 2020년 기준으로 한국 정부에는 18개의 부가 있다. "
-          "이 외에도 {식품의약품안전처}, {검찰청}, {국가인권위원회} 등과 같은 다양한 기관이 "
+        PARAGRAPH("각 부의 책임자는 {장관}이라고 부른다. 2023년 기준으로 한국 정부에는 19개의 부가 있다. "
+          "이외에도 {식품의약품안전처}, 재외동포청, {국가인권위원회} 등과 같은 다양한 기관이 "
           "있다."),
-        FIGURE("국무총리 임명식(사진 출처: 청와대)"),
-        FIGURE("정부 청사 소개 — 서울 청사, 과천 청사, 대전 청사, 세종 청사"),
+        FIGURE("국무총리 임명식(사진 출처: 국무조정실 국무총리비서실)", image="pm.jpg",
+               alt="Two men in dark suits standing side by side before a "
+                   "painted screen, between the national flag and a blue "
+                   "presidential flag"),
+        FIGURE("정부 청사 소개 — 서울 청사, 과천 청사, 대전 청사, 세종 청사",
+               image="offices.jpg", wide=True,
+               alt="Four small photographs of government office buildings, "
+                   "each labelled: the tall ribbed Seoul complex, the long low "
+                   "Gwacheon block, the twin towers in Daejeon and the "
+                   "spreading Sejong complex"),
 
         HEADING(2, "국무회의"),
         PARAGRAPH("정부가 국가의 중요한 정책에 대해 {의논}하고 결정할 때는 {국무회의}를 연다. 국무회의는 "
@@ -69,24 +85,29 @@ CHAPTER = dict(
           "대통령, {부의장}은 국무총리이다."),
 
         SECTION("aside", "알아두면 좋아요"),
-        HEADING(3, "대통령이 있는 청와대에 가 보고 싶다면...", translation=
-          "If you would like to visit 청와대, where the president is..." "\n\n"
+        HEADING(3, "국민 모두에게 개방된 청와대", translation=
+          "청와대, opened to all the people" "\n\n"
           "청와대, in Jongno-gu, Seoul, means the house with the blue roof. "
           "A hundred and fifty thousand blue tiles were used on the main "
-          "building alone, where the president works. It stands close to "
-          "경복궁, where the kings of the Joseon dynasty lived, and is used "
-          "as the place where Korea’s president conducts the affairs of "
-          "state. 청와대 is regarded as a beautiful building, joining the form "
-          "of an old palace to modern building technique. Applying in "
-          "advance through the 청와대 website allows some parts of it to be "
-          "visited."),
-        PARAGRAPH("서울시 종로구에 {위치}한 {청와대}는 푸른색 지붕을 가진 집이라는 뜻이다. 대통령이 일을 "
-          "하는 곳인 청와대 {본관}에만 {청기와}가 15만 장이 사용되었다. 청와대는 조선시대 왕들이 "
-          "{머물렀던|머물다} {경복궁}과 가까이 있으며 한국의 대통령이 나랏일을 하는 장소로 "
-          "사용되고 있다. 청와대는 옛날 {궁궐}의 모습과 {현대적}인 {건축} 기술이 {결합}된 아름다운 "
-          "{건축물}로 {평가받고|평가받다} 있다. 청와대 홈페이지에서 미리 {신청}하면 청와대 일부 "
-          "{시설}을 {관람}할 수 있다."),
-        FIGURE("청와대"),
+          "building alone, the place where presidents once carried out "
+          "their duties. It stands close to 경복궁, where the kings of the "
+          "Joseon dynasty lived, and was used as the place where Korea’s "
+          "presidents conducted the affairs of state. 청와대 is regarded as "
+          "a beautiful building, joining the form of an old palace to "
+          "modern building technique. Applying in advance through the 청와대 "
+          "website (reserve.opencheongwadae.kr) allows its facilities to be "
+          "visited (as of 2023)."),
+        PARAGRAPH("서울시 종로구에 {위치}한 {청와대}는 푸른색 지붕을 가진 집이라는 뜻이다. 과거 대통령이 "
+          "집무를 보왔던 장소인 청와대 {본관}에만 {청기와}가 15만 장이 사용되었다. 청와대는 "
+          "조선시대 왕들이 {머물렀던|머물다} {경복궁}과 가까이 있으며 한국의 여러 대통령이 나랏일을 "
+          "하던 장소로 사용되었었다. 청와대는 옛날 {궁궐}의 모습과 {현대적}인 {건축} 기술이 "
+          "{결합}된 아름다운 {건축물}로 {평가받고|평가받다} 있다. 청와대 "
+          "홈페이지(reserve.opencheongwadae.kr)에서 미리 {신청}하면 청와대 {시설}을 {관람}할 수 "
+          "있다(2023년 기준)."),
+        FIGURE("청와대", image="cheongwadae.jpg",
+               alt="The main building of 청와대, a long hall with a curved "
+                   "blue-tiled roof, below a wooded rocky hill and behind a "
+                   "broad lawn"),
 
         SECTION("part", "02 정부는 어떤 일을 할까?"),
         HEADING(2, "대통령의 권한"),
@@ -111,8 +132,13 @@ CHAPTER = dict(
                ["노무현(16대)", "2003~2008"],
                ["이명박(17대)", "2008~2013"],
                ["박근혜(18대)", "2013~2017"],
-               ["문재인(19대)", "2017~"]]),
-        FIGURE("한국의 역대 대통령"),
+               ["문재인(19대)", "2017~2022"],
+               ["윤석열(20대)", "2022~"]]),
+        FIGURE("한국의 역대 대통령", image="presidents.jpg", wide=True,
+               alt="Thirteen portrait photographs of Korea’s presidents in "
+                   "two rows, each with name, term numbers and years beneath: "
+                   "Syngman Rhee to Roh Tae-woo above, Kim Young-sam to Yoon "
+                   "Suk Yeol below"),
 
         HEADING(2, "정부의 역할"),
         GLOSSARY(("남북통일", "남한과 북한으로 갈려 있는 우리 국토와 우리 겨레가 하나로 되는 일",
@@ -153,7 +179,10 @@ CHAPTER = dict(
           "이끌어간다. {국왕}이 있지만, 국왕은 국가의 {상징적}인 {존재}일 뿐 행정이나 정치에 직접 "
           "{관여}하지 않는다. 이처럼 정부 형태는 국가마다 다르지만, 정부의 최고 책임자가 국민을 "
           "위해 국가의 일을 맡는 것은 {동일}하다."),
-        FIGURE("영국 총리와 엘리자베스 2세 영국 여왕 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("영국 총리와 엘리자베스 2세 영국 여왕 (사진 출처: 〈연합뉴스〉)", image="uk-pm.jpg",
+               alt="Queen Elizabeth II in a blue floral dress shaking hands "
+                   "with the British prime minister, who bows to her, in a "
+                   "palace drawing room"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 법은 누가 집행할까?"),
@@ -168,9 +197,9 @@ CHAPTER = dict(
           "고용노동부에서는 취업과 노동 등에 관한 일을 담당한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "외국인을 위한 정부 정책에는 어떤 것이 있을까?",
+        HEADING(3, "[외국인을 위한 정부 정책에는 어떤 것이 있을까?]",
           translation="What government policies are there for foreigners?"),
-        HEADING(4, "★★ 경찰 ‘외국인 보호를 위한 종합 안내서’ 배부", translation=
+        HEADING(4, "★★ 경찰 ‘외국인 보호를 위한 종합 안내서’배부", translation=
           "Police hand out a ‘comprehensive guide to protecting "
           "foreigners’" "\n\n"
           "The provincial police agency has produced and handed out a "
@@ -247,11 +276,10 @@ CHAPTER = dict(
                 "is appointed by the president with the Assembly's consent.",
 
                 "The officer in charge of each ministry is called its "
-                "minister. As of 2020 the Korean government has eighteen "
+                "minister. As of 2023 the Korean government has nineteen "
                 "ministries. Besides these there are various other bodies, "
-                "such as the Ministry of Food and Drug Safety, the "
-                "Prosecution Service and the National Human Rights "
-                "Commission.",
+                "such as the Ministry of Food and Drug Safety, the Overseas "
+                "Koreans Agency and the National Human Rights Commission.",
             ],
         ),
         "국무회의": dict(
@@ -447,11 +475,6 @@ CHAPTER = dict(
             meaning="the Ministry of Food and Drug Safety",
             notes=["식약처 for short."],
         ),
-        "검찰청": dict(
-            hanja="檢察廳", meaning="the Prosecution Service",
-            characters=[("檢", "검", "to inspect — as in 검사, 검역"),
-                        ("察", "찰", "to examine — as in 경찰, 관찰")],
-        ),
         "국가인권위원회": dict(
             hanja="國家人權委員會",
             meaning="the National Human Rights Commission of Korea",
@@ -490,8 +513,8 @@ CHAPTER = dict(
                         ("瓦", "와", "roof tile — as in 기와"),
                         ("臺", "대", "platform, terrace — as in 무대")],
             notes=["Literally “blue-tiled terrace”, for the roof. The "
-                   "president's office moved out to 용산 in 2022, after this "
-                   "book was printed, and the grounds are open to visitors."],
+                   "president's office moved out to 용산 in 2022, and the "
+                   "grounds are open to visitors."],
         ),
         "본관": dict(hanja="本館", meaning="the main building"),
         "청기와": dict(meaning="a blue-glazed roof tile"),
@@ -805,11 +828,16 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The twelve portraits on p. 120 are set as a table of names and terms "
-        "— the photographs themselves are not reproduced.",
+        "The thirteen portraits on p. 120 are set as a table of names and "
+        "terms as well as shown as a picture.",
         "The review gaps on p. 121 are blank in the book and left blank here.",
-        "청와대 has since ceased to be the president's office: it opened to "
-        "the public in May 2022, two years after this printing. The aside is "
-        "left as the book has it.",
+        "The book prints no caption under the four drawings on p. 118; the "
+        "caption is written here from the line above them.",
+        "The aside on p. 119 prints 집무를 보왔던 (for 보았던); it is left as "
+        "printed.",
+        "On p. 121 the first news story's text opens ★★지방경찰청은, the ★★ "
+        "standing for a place name as ○○ and ◇◇ do in the other two. The ★★ "
+        "is left off here, since a paragraph opening with a star is read as "
+        "the section's closing question.",
     ],
 )
