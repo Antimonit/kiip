@@ -14,32 +14,41 @@ KIIP.chapter({
    "text": "생각해 봅시다"
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     "환승(단말기)"
-    ],
-    [
-     "지하철 앱"
-    ],
-    [
-     "대중교통안 무선인터넷 사용"
-    ],
-    [
-     "버스도착 안내"
-    ]
-   ]
-  },
-  {
    "type": "paragraph",
    "spans": [
     "다음은 한국에서 대중교통수단을 이용할 때 볼 수 있는 모습입니다."
    ]
   },
   {
+   "type": "figure",
+   "text": "환승(단말기)",
+   "image": "figures/04-transport-and-communication/transfer-reader.jpg",
+   "alt": "A passenger holding a phone to the card reader on a pole beside the driver of a bus"
+  },
+  {
+   "type": "figure",
+   "text": "지하철 앱",
+   "image": "figures/04-transport-and-communication/subway-app.jpg",
+   "alt": "A subway route map in an app, with a black pin at the start and a red pin at the destination",
+   "wide": true
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "01 사진에 제시된 기기나 서비스를 이용한 경험이 있습니까? 그 장점은 무엇입니까?"
+  },
+  {
+   "type": "figure",
+   "text": "대중교통안 무선인터넷 사용",
+   "image": "figures/04-transport-and-communication/bus-wifi.jpg",
+   "alt": "A notice for the bus public Wi-Fi, PublicWifi@BUS_Secure, with set-up steps for Android and iPhone",
+   "wide": true
+  },
+  {
+   "type": "figure",
+   "text": "버스도착 안내",
+   "image": "figures/04-transport-and-communication/bus-arrival.jpg",
+   "alt": "An electronic board at a bus stop listing bus numbers and the minutes until each arrives"
   },
   {
    "type": "heading",
@@ -187,7 +196,7 @@ KIIP.chapter({
      "word": "시외버스",
      "annotation": "시외버스"
     },
-    ", 배, 비행기 등을 이용한다. 기차는 안전하고 빠른 교통수단으로 고속철도(KTX·SRT), 새마을호, 무궁화호 등이 있다. 특히 고속철도는 빠른 속도로 전국을 2시간대 ",
+    ", 배, 비행기 등을 이용한다. 기차는 안전하고 빠른 교통수단으로 고속철도(KTX·SRT), ITX-청춘, ITX-새마을, 무궁화호 등이 있다. 특히 고속철도는 빠른 속도로 전국을 2시간대 ",
     {
      "word": "생활권",
      "annotation": "생활권"
@@ -199,7 +208,7 @@ KIIP.chapter({
     },
     "을 이용하는 사람들도 많지만, 대중교통을 잘 활용하면 적은 비용으로 편리하게 이동할 수 있다."
    ],
-   "translation": "For long-distance travel, people use trains, express/intercity buses, ferries, planes, etc. Trains are a safe, fast option, including high-speed rail (KTX, SRT), Saemaul-ho, and Mugunghwa-ho. High-speed rail in particular connects the whole country into a 2-hour commuting zone at high speed. Of course, many people also use private cars besides public transit, but making good use of public transportation lets you travel conveniently at low cost.",
+   "translation": "For long-distance travel, people use trains, express/intercity buses, ferries, planes, etc. Trains are a safe, fast option, including high-speed rail (KTX, SRT), ITX-Cheongchun, ITX-Saemaeul and Mugunghwa-ho. High-speed rail in particular connects the whole country into a 2-hour commuting zone at high speed. Of course, many people also use private cars besides public transit, but making good use of public transportation lets you travel conveniently at low cost.",
    "sentences": [
     {
      "spans": [
@@ -219,9 +228,9 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "기차는 안전하고 빠른 교통수단으로 고속철도(KTX·SRT), 새마을호, 무궁화호 등이 있다. "
+      "기차는 안전하고 빠른 교통수단으로 고속철도(KTX·SRT), ITX-청춘, ITX-새마을, 무궁화호 등이 있다. "
      ],
-     "translation": "Trains are a safe, fast option, including high-speed rail (KTX, SRT), Saemaul-ho, and Mugunghwa-ho."
+     "translation": "Trains are a safe, fast option, including high-speed rail (KTX, SRT), ITX-Cheongchun, ITX-Saemaeul and Mugunghwa-ho."
     },
     {
      "spans": [
@@ -451,6 +460,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "버스 전용 차로제 — 도로의 중앙차선을 버스만 이용하게 하여 복잡한 출퇴근시간에도 버스는 원활히 통행할 수 있다.",
+   "image": "figures/04-transport-and-communication/bus-lane.jpg",
+   "alt": "A wide city road from above: cars in the outer lanes and a line of buses in the bus-only lanes down the middle"
+  },
+  {
    "type": "section",
    "kind": "aside",
    "text": "알아두면 좋아요",
@@ -646,7 +661,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "편의점에서도 택배 서비스를 신청할 수 있다."
+   "text": "편의점에서도 택배서비스를 신청할 수 있다.",
+   "image": "figures/04-transport-and-communication/parcel-kiosk.jpg",
+   "alt": "A customer with a parcel tapping the touch screen of a delivery kiosk in a convenience store"
   },
   {
    "type": "heading",
@@ -676,7 +693,7 @@ KIIP.chapter({
     {
      "term": "플랫폼",
      "definition": [
-      "누구나 다양하고 방대한 정보를 쉽게 활용할 수 있도록 제공 하는 기반 서비스"
+      "누구나 다양하고 방대한 정보를 쉽게 활용할 수 있도록 제공하는 기반 서비스"
      ],
      "annotation": "플랫폼",
      "translation": "a base service that lets anyone make easy use of wide and varied information"
@@ -822,6 +839,7 @@ KIIP.chapter({
      "word": "상당한",
      "annotation": "상당하다"
     },
+    " ",
     {
      "word": "수입",
      "annotation": "수입"
@@ -871,6 +889,7 @@ KIIP.chapter({
        "word": "상당한",
        "annotation": "상당하다"
       },
+      " ",
       {
        "word": "수입",
        "annotation": "수입"
@@ -1027,7 +1046,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "개인용 컴퓨터 외에도 스마트폰이나 태블릿 PC 등을 사용하는 사람들이 많아지면서 언제 어디서나 편리하게 연락을 주고받거나 필요한 ",
+    "개인용 컴퓨터 외에도 스마트 폰이나 태블릿 PC 등을 사용하는 사람들이 많아지면서 언제 어디서나 편리하게 연락을 주고받거나 필요한 ",
     {
      "blank": "정보"
     },
@@ -1042,6 +1061,12 @@ KIIP.chapter({
    "titleTranslation": "Now is the golden age of solo media"
   },
   {
+   "type": "figure",
+   "text": "카메라 앞에서 먹방을 하는 모습",
+   "image": "figures/04-transport-and-communication/mukbang.jpg",
+   "alt": "A woman at a table of small dishes eating and smiling towards a camera on a tripod"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "수많은 ",
@@ -1054,7 +1079,7 @@ KIIP.chapter({
      "word": "유도했",
      "annotation": "유도하다"
     },
-    "을까? 동영상 플랫폼인 유튜브에서 가장 많이 조회된 방송 콘텐츠 유형은 8198만 회를 기록한 ‘커버’ 영상이었다(2018년 5월 기준). 커버 영상이란 유명 가수의 노래나 춤을 ",
+    "을까? 동영상 플랫폼인 유튜브에서 가장 많이 조회된 방송 콘텐츠 유형은 8,198만 회를 기록한 ‘커버’ 영상이었다(2018년 5월 기준). 커버 영상이란 유명 가수의 노래나 춤을 ",
     {
      "word": "모방하",
      "annotation": "모방하다"
@@ -1096,7 +1121,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "동영상 플랫폼인 유튜브에서 가장 많이 조회된 방송 콘텐츠 유형은 8198만 회를 기록한 ‘커버’ 영상이었다(2018년 5월 기준). "
+      "동영상 플랫폼인 유튜브에서 가장 많이 조회된 방송 콘텐츠 유형은 8,198만 회를 기록한 ‘커버’ 영상이었다(2018년 5월 기준). "
      ],
      "translation": "On the video platform YouTube, the most-viewed broadcast content type was 'cover' videos, which recorded 81.98 million views (as of May 2018)."
     },
@@ -1813,6 +1838,10 @@ KIIP.chapter({
    "handwritten": "intercity"
   }
  },
- "notes": [],
+ "notes": [
+  {
+   "why": "The pictures on pp. 28-31 are cut from the photographs of the pages. The photograph beside the story on p. 31 has no caption in the book; the one given here names what is shown."
+  }
+ ],
  "slug": "04-transport-and-communication"
 });
