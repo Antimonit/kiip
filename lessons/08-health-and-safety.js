@@ -20,6 +20,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "일상생활에서 갑자기 겪을 수 있는 상황",
+   "image": "figures/08-health-and-safety/situations.jpg",
+   "alt": "Four photographs: a worker in a hi-vis vest spraying a fire extinguisher at flames, a woman ill in bed holding her head with a phone in her hand, a worker in a white protective suit spraying disinfectant outside a building, and a woman crouching under a table with her hands over her head",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -140,8 +147,36 @@ KIIP.chapter({
      ],
      "annotation": "뜸",
      "translation": "a way of treating illness by burning a medicinal substance, or applying its heat, to stimulate the body"
+    },
+    {
+     "term": "약초",
+     "definition": [
+      "약으로 쓰는 풀"
+     ],
+     "annotation": "약초",
+     "translation": "a plant used as medicine"
+    },
+    {
+     "term": "응급 처치",
+     "definition": [
+      "위급한 상황에 있는 환자에게 당장 필요한 치료를 하는 것"
+     ],
+     "annotation": "응급 처치",
+     "translation": "giving a patient in a critical situation the treatment needed straight away"
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "침",
+   "image": "figures/08-health-and-safety/acupuncture.jpg",
+   "alt": "A hand inserting a fine acupuncture needle into a patient's wrist"
+  },
+  {
+   "type": "figure",
+   "text": "뜸",
+   "image": "figures/08-health-and-safety/moxibustion.jpg",
+   "alt": "Small cones of moxa burning on a surface"
   },
   {
    "type": "paragraph",
@@ -430,22 +465,6 @@ KIIP.chapter({
    "type": "glossary",
    "entries": [
     {
-     "term": "약초",
-     "definition": [
-      "약으로 쓰는 풀"
-     ],
-     "annotation": "약초",
-     "translation": "a plant used as medicine"
-    },
-    {
-     "term": "응급 처치",
-     "definition": [
-      "위급한 상황에 있는 환자에게 당장 필요한 치료를 하는 것"
-     ],
-     "annotation": "응급 처치",
-     "translation": "giving a patient in a critical situation the treatment needed straight away"
-    },
-    {
      "term": "피부양자",
      "definition": [
       "다른 사람에게서 부양을 받는 사람"
@@ -472,7 +491,7 @@ KIIP.chapter({
     ],
     [
      "해양 긴급",
-     "122"
+     "119"
     ],
     [
      "마약 범죄",
@@ -483,16 +502,16 @@ KIIP.chapter({
      "118"
     ],
     [
-     "시설물",
-     "120"
-    ],
-    [
-     "수도 고장",
-     "121"
+     "감염병 신고",
+     "1339"
     ],
     [
      "전기 고장",
      "123"
+    ],
+    [
+     "종합민원 콜센터",
+     "110"
     ]
    ]
   },
@@ -637,7 +656,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "건강보험증 — 건강보험증이나 신분증을 가지고 의료기관에 방문하면 보험 혜택을 받을 수 있다."
+   "text": "건강보험증 — 건강보험증이나 신분증을 가지고 의료기관에 방문하면 보험 혜택을 받을 수 있다.",
+   "image": "figures/08-health-and-safety/insurance-card.jpg",
+   "alt": "A health insurance card bearing the heart logo of the National Health Insurance Service"
   },
   {
    "type": "section",
@@ -664,9 +685,9 @@ KIIP.chapter({
      "word": "미성년",
      "annotation": "미성년"
     },
-    " 자녀, 부모 등도 등록 가능) 피부양자 확인에 필요한 서류를 국민건강보험공단에 내면 된다. (필요한 서류 : 피부양자 자격 취득 신고서, 외국인 등록증 사본, 가족 관계 증명서). 외국인 등록을 한 사람 중 직장 가입자와 피부양자에 해당되지 않으면서 6개월 이상 거주한 사람은 지역 건강보험에 가입을 해야 한다. 2019년 7월 16일부터 한국에 6개월 이상 체류하면 지역 가입자에 해당되어 자동으로 건강보험에 가입되고 건강 보험료를 납부하게 된다."
+    " 자녀, 부모 등도 등록 가능) 피부양자 확인에 필요한 서류를 국민건강보험공단에 내면 된다. (필요한 서류 : 피부양자 자격 취득 신고서, 외국인 등록증 사본, 가족 관계 증명서). 단, 건강보험 직장가입자의 배우자나 미성년 자녀는 바로 피부양자로 등록할 수 있으나 부모와 형제 자매 등은 국내에 6개월 이상 체류해야 피부양자로 등록할 수 있다. 외국인 등록을 한 사람 중 직장 가입자와 피부양자에 해당되지 않으면서 6개월 이상 거주한 사람은 지역 건강보험에 가입을 해야 한다. 2019년 7월 16일부터 한국에 6개월 이상 체류하면 지역 가입자에 해당되어 자동으로 건강보험에 가입되고 건강보험료를 납부하게 된다."
    ],
-   "translation": "A registered foreigner who works at a workplace covered by health insurance, or who is employed as a public official, becomes a workplace subscriber. Where a spouse is a workplace subscriber, one registers as a dependent on the spouse’s health insurance — minor children and parents may register as well — by submitting the documents needed to confirm dependent status to the National Health Insurance Service. The documents needed are the dependent status application, a copy of the alien registration card and a family relation certificate. A registered foreigner who is neither a workplace subscriber nor a dependent and who has lived here six months or more must join the regional health insurance. Since 16 July 2019, staying in Korea for six months or more makes one a regional subscriber, enrolled in health insurance automatically and liable for the premiums.",
+   "translation": "A registered foreigner who works at a workplace covered by health insurance, or who is employed as a public official, becomes a workplace subscriber. Where a spouse is a workplace subscriber, one registers as a dependant on the spouse’s health insurance — minor children and parents may register as well — by submitting the documents needed to confirm dependent status to the National Health Insurance Service. The documents needed are the dependent status application, a copy of the alien registration card and a family relation certificate. However, the spouse or minor children of a workplace subscriber can be registered as dependants straight away, whereas parents, brothers and sisters and the like can be registered as dependants only after staying in Korea for six months or more. A registered foreigner who is neither a workplace subscriber nor a dependant and who has lived here six months or more must join the regional health insurance. Since 16 July 2019, staying in Korea for six months or more makes one a regional subscriber, enrolled in health insurance automatically and liable for the premiums.",
    "sentences": [
     {
      "spans": [
@@ -692,7 +713,7 @@ KIIP.chapter({
       },
       " 자녀, 부모 등도 등록 가능) 피부양자 확인에 필요한 서류를 국민건강보험공단에 내면 된다. "
      ],
-     "translation": "Where a spouse is a workplace subscriber, one registers as a dependent on the spouse’s health insurance — minor children and parents may register as well — by submitting the documents needed to confirm dependent status to the National Health Insurance Service."
+     "translation": "Where a spouse is a workplace subscriber, one registers as a dependant on the spouse’s health insurance — minor children and parents may register as well — by submitting the documents needed to confirm dependent status to the National Health Insurance Service."
     },
     {
      "spans": [
@@ -702,13 +723,19 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "외국인 등록을 한 사람 중 직장 가입자와 피부양자에 해당되지 않으면서 6개월 이상 거주한 사람은 지역 건강보험에 가입을 해야 한다. "
+      "단, 건강보험 직장가입자의 배우자나 미성년 자녀는 바로 피부양자로 등록할 수 있으나 부모와 형제 자매 등은 국내에 6개월 이상 체류해야 피부양자로 등록할 수 있다. "
      ],
-     "translation": "A registered foreigner who is neither a workplace subscriber nor a dependent and who has lived here six months or more must join the regional health insurance."
+     "translation": "However, the spouse or minor children of a workplace subscriber can be registered as dependants straight away, whereas parents, brothers and sisters and the like can be registered as dependants only after staying in Korea for six months or more."
     },
     {
      "spans": [
-      "2019년 7월 16일부터 한국에 6개월 이상 체류하면 지역 가입자에 해당되어 자동으로 건강보험에 가입되고 건강 보험료를 납부하게 된다."
+      "외국인 등록을 한 사람 중 직장 가입자와 피부양자에 해당되지 않으면서 6개월 이상 거주한 사람은 지역 건강보험에 가입을 해야 한다. "
+     ],
+     "translation": "A registered foreigner who is neither a workplace subscriber nor a dependant and who has lived here six months or more must join the regional health insurance."
+    },
+    {
+     "spans": [
+      "2019년 7월 16일부터 한국에 6개월 이상 체류하면 지역 가입자에 해당되어 자동으로 건강보험에 가입되고 건강보험료를 납부하게 된다."
      ],
      "translation": "Since 16 July 2019, staying in Korea for six months or more makes one a regional subscriber, enrolled in health insurance automatically and liable for the premiums."
     }
@@ -822,12 +849,12 @@ KIIP.chapter({
      "word": "대비",
      "annotation": "대비"
     },
-    "하고 있다. 매년 1회 모든 재난 관리 책임 기관 및 국민이 참여하는 「",
+    "하고 있다. 매년 중앙부처, 지자체, 공공기관 등이 합동으로 「",
     {
      "word": "재난 대응 안전 한국 훈련",
      "annotation": "재난 대응 안전 한국 훈련"
     },
-    "」을 실시하는데 학교, 유치원 등과 같은 교육 기관에서도 ",
+    "」을 실시하고 있으며, 학교, 유치원 등과 같은 교육 기관에서도 ",
     {
      "word": "지진",
      "annotation": "지진"
@@ -847,12 +874,7 @@ KIIP.chapter({
      "word": "훈련",
      "annotation": "훈련"
     },
-    "을 한다. 이 외에도 중앙 부처 및 지방 자치 단체 등에서 ",
-    {
-     "word": "자체적으로",
-     "annotation": "자체적으로"
-    },
-    " 매년 1회 이상 재난 대비 훈련을 ",
+    " 등 재난 대비 훈련을 ",
     {
      "word": "의무적으로",
      "annotation": "의무적"
@@ -894,7 +916,7 @@ KIIP.chapter({
     },
     "을 직접 실천하는 기회를 가지고 있다."
    ],
-   "translation": "Korea prepares for various disasters centered around the Ministry of the Interior and Safety (행정안전부), which oversees national disaster management, along with central government ministries, local governments, and public institutions. Once a year, the \"Disaster Response Safe Korea Training\" (재난 대응 안전 한국 훈련) is carried out, involving all disaster management responsible agencies and citizens — and educational institutions like schools and kindergartens also conduct earthquake and fire evacuation drills. Beyond this, central ministries and local governments must also independently carry out disaster preparedness drills at least once a year, mandatorily. Through this, they have opportunities to directly practice response manuals for things like fires, epidemics, leaks of harmful chemical substances, and nuclear power plant safety accidents.",
+   "translation": "Korea prepares for various disasters centered around the Ministry of the Interior and Safety (행정안전부), which oversees national disaster management, along with central government ministries, local governments, and public institutions. Every year the central ministries, local authorities, public bodies and others jointly hold the \"Disaster Response Safe Korea Training\" (재난 대응 안전 한국 훈련), and educational institutions such as schools and kindergartens must also hold disaster preparedness drills, such as earthquake and fire evacuation drills. Through this, they have opportunities to directly practice response manuals for things like fires, epidemics, leaks of harmful chemical substances, and nuclear power plant safety accidents.",
    "sentences": [
     {
      "spans": [
@@ -929,12 +951,12 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "매년 1회 모든 재난 관리 책임 기관 및 국민이 참여하는 「",
+      "매년 중앙부처, 지자체, 공공기관 등이 합동으로 「",
       {
        "word": "재난 대응 안전 한국 훈련",
        "annotation": "재난 대응 안전 한국 훈련"
       },
-      "」을 실시하는데 학교, 유치원 등과 같은 교육 기관에서도 ",
+      "」을 실시하고 있으며, 학교, 유치원 등과 같은 교육 기관에서도 ",
       {
        "word": "지진",
        "annotation": "지진"
@@ -954,25 +976,14 @@ KIIP.chapter({
        "word": "훈련",
        "annotation": "훈련"
       },
-      "을 한다. "
-     ],
-     "translation": "Once a year, the \"Disaster Response Safe Korea Training\" (재난 대응 안전 한국 훈련) is carried out, involving all disaster management responsible agencies and citizens — and educational institutions like schools and kindergartens also conduct earthquake and fire evacuation drills."
-    },
-    {
-     "spans": [
-      "이 외에도 중앙 부처 및 지방 자치 단체 등에서 ",
-      {
-       "word": "자체적으로",
-       "annotation": "자체적으로"
-      },
-      " 매년 1회 이상 재난 대비 훈련을 ",
+      " 등 재난 대비 훈련을 ",
       {
        "word": "의무적으로",
        "annotation": "의무적"
       },
       " 실시해야 한다. "
      ],
-     "translation": "Beyond this, central ministries and local governments must also independently carry out disaster preparedness drills at least once a year, mandatorily."
+     "translation": "Every year the central ministries, local authorities, public bodies and others jointly hold the \"Disaster Response Safe Korea Training\" (재난 대응 안전 한국 훈련), and educational institutions such as schools and kindergartens must also hold disaster preparedness drills, such as earthquake and fire evacuation drills."
     },
     {
      "spans": [
@@ -1141,7 +1152,32 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "지진 발생 시 대피요령 — 계단 이용, 엘리베이터 사용 금지, 탁자 아래로, 넓은 곳으로 대피"
+   "text": "지진 발생 시 대피요령",
+   "image": "figures/08-health-and-safety/earthquake-poster.jpg",
+   "alt": "A cartoon poster headed 재난안전수칙 and 지진대처요령, in four panels: a girl taking the stairs beside a lift, a man crouching under a table, two children climbing a slope, and a boy shielding his head from falling debris as he runs to open ground"
+  },
+  {
+   "type": "labels",
+   "items": [
+    [
+     "재난안전수칙"
+    ],
+    [
+     "지진대처요령"
+    ],
+    [
+     "계단 이용 — 엘리베이터 사용 금지"
+    ],
+    [
+     "탁자 아래로 — 몸은 웅크리고!"
+    ],
+    [
+     "신속한 대피 — 더 높은 곳으로 이동"
+    ],
+    [
+     "머리보호 — 넓은 곳으로 대피"
+    ]
+   ]
   },
   {
    "type": "heading",
@@ -1197,7 +1233,7 @@ KIIP.chapter({
      "word": "비상구",
      "annotation": "비상구"
     },
-    " 와 ",
+    "와 ",
     {
      "word": "구급상자",
      "annotation": "구급상자"
@@ -1207,7 +1243,7 @@ KIIP.chapter({
      "word": "소화기",
      "annotation": "소화기"
     },
-    " 설치 위치를 확인하며 안전·보건표지의 의미도 미리 알아두도록 한다."
+    " 설치 위치를 확인하며 안전·보건 표지의 의미도 미리 알아두도록 한다."
    ],
    "translation": "To prevent workplace safety accidents, it's good to regularly clean the workplace and surrounding walkways and keep things well organized in daily life. When working, protective equipment such as work clothes, safety helmets, and safety shoes must always be worn. Harmful substances should be sorted and stored by type in designated locations and containers. In ordinary times, one should check the locations of emergency exits, first-aid kits, and fire extinguishers, and learn in advance the meanings of safety/health signs.",
    "sentences": [
@@ -1275,7 +1311,7 @@ KIIP.chapter({
        "word": "비상구",
        "annotation": "비상구"
       },
-      " 와 ",
+      "와 ",
       {
        "word": "구급상자",
        "annotation": "구급상자"
@@ -1285,7 +1321,7 @@ KIIP.chapter({
        "word": "소화기",
        "annotation": "소화기"
       },
-      " 설치 위치를 확인하며 안전·보건표지의 의미도 미리 알아두도록 한다."
+      " 설치 위치를 확인하며 안전·보건 표지의 의미도 미리 알아두도록 한다."
      ],
      "translation": "In ordinary times, one should check the locations of emergency exits, first-aid kits, and fire extinguishers, and learn in advance the meanings of safety/health signs."
     }
@@ -1402,6 +1438,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "지켜드릴게요!",
+   "image": "figures/08-health-and-safety/cctv-poster.jpg",
+   "alt": "A government poster headed 지켜드릴게요! (We'll keep you safe!), with a CCTV camera, a speech bubble about CCTV, and cartoon hero characters in masks standing on grass before a city skyline"
+  },
+  {
    "type": "section",
    "kind": "review",
    "text": "주요 내용정리"
@@ -1504,72 +1546,52 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "외국인이 겪는 산업 재해 발생 비율, 내국인보다 6배 높아 언어적 차이를 고려한 작업장 안전 교육 필요",
-   "titleTranslation": "Industrial accidents among foreigners run six times higher than among Koreans — workplace safety training that takes language differences into account is needed"
+   "topic": "[늘고 있는 외국인노동자 산재…언어 소통이 가장 큰 걸림돌]",
+   "titleTranslation": "Industrial accidents among foreign workers are rising — language and communication the biggest obstacle"
   },
   {
    "type": "paragraph",
    "spans": [
-    "고용노동부·안전보건공단 자료에 따르면 ",
-    {
-     "word": "산재",
-     "annotation": "산재"
-    },
-    " 보험에 가입된 ",
-    {
-     "word": "내국인",
-     "annotation": "내국인"
-    },
-    " 근로자의 산재 ",
-    {
-     "word": "발생률",
-     "annotation": "발생률"
-    },
-    "은 0.18%인 반면 외국인근로자는 1.16%로 6배 정도 높았다. 2012년부터 2017년 5월까지 산재를 당한 외국인 근로자 수는 총 33,708명이고 이 중 ",
+    "고용노동부에 따르면 최근 중대산업재해 사고",
     {
      "word": "사망자",
      "annotation": "사망자"
     },
-    "는 511명이다. 사고 발생이 상대적으로 많은 이유 중 하나는 언어나 문화적 차이를 충분히 ",
+    " 가운데 외국인노동자 비중은 2021년 11.6%에서 2022년 12.7%, 2023년 13.4%로 높아지는 추세다. 특히 근무기간 1개월 이내 사고 비율은 ",
+    {
+     "word": "내국인",
+     "annotation": "내국인"
+    },
+    "은 16.1%인 반면 외국인노동자는 26.8%(이 중 81.8%는 건설업종)로 상대적으로 높게 나타났다. 사고 발생이 상대적으로 많은 이유 중 하나는 언어나 문화적 차이를 충분히 ",
     {
      "word": "고려",
      "annotation": "고려"
     },
     "하지 않은 채 사업장 안전 교육이 이루어지기 때문인 것으로 보인다. 이에 대한 대책이 필요하다."
    ],
-   "translation": "According to figures from the Ministry of Employment and Labour and the Korea Occupational Safety and Health Agency, the accident rate among Korean workers covered by industrial accident insurance was 0.18%, while among foreign workers it was 1.16% — about six times higher. From 2012 to May 2017 a total of 33,708 foreign workers were injured at work, 511 of them fatally. One reason accidents are relatively frequent appears to be that workplace safety training is given without sufficient regard for language or cultural differences. Measures to deal with this are needed.",
+   "translation": "According to the Ministry of Employment and Labour, the share of foreign workers among those killed in serious industrial accidents has recently been rising: from 11.6% in 2021 to 12.7% in 2022 and 13.4% in 2023. In particular, the proportion of accidents within the first month of employment was 16.1% among Korean nationals but a comparatively high 26.8% among foreign workers (81.8% of these in construction). One reason accidents are relatively frequent appears to be that workplace safety training is given without sufficient regard for language or cultural differences. Measures to deal with this are needed.",
    "sentences": [
     {
      "spans": [
-      "고용노동부·안전보건공단 자료에 따르면 ",
-      {
-       "word": "산재",
-       "annotation": "산재"
-      },
-      " 보험에 가입된 ",
-      {
-       "word": "내국인",
-       "annotation": "내국인"
-      },
-      " 근로자의 산재 ",
-      {
-       "word": "발생률",
-       "annotation": "발생률"
-      },
-      "은 0.18%인 반면 외국인근로자는 1.16%로 6배 정도 높았다. "
-     ],
-     "translation": "According to figures from the Ministry of Employment and Labour and the Korea Occupational Safety and Health Agency, the accident rate among Korean workers covered by industrial accident insurance was 0.18%, while among foreign workers it was 1.16% — about six times higher."
-    },
-    {
-     "spans": [
-      "2012년부터 2017년 5월까지 산재를 당한 외국인 근로자 수는 총 33,708명이고 이 중 ",
+      "고용노동부에 따르면 최근 중대산업재해 사고",
       {
        "word": "사망자",
        "annotation": "사망자"
       },
-      "는 511명이다. "
+      " 가운데 외국인노동자 비중은 2021년 11.6%에서 2022년 12.7%, 2023년 13.4%로 높아지는 추세다. "
      ],
-     "translation": "From 2012 to May 2017 a total of 33,708 foreign workers were injured at work, 511 of them fatally."
+     "translation": "According to the Ministry of Employment and Labour, the share of foreign workers among those killed in serious industrial accidents has recently been rising: from 11.6% in 2021 to 12.7% in 2022 and 13.4% in 2023."
+    },
+    {
+     "spans": [
+      "특히 근무기간 1개월 이내 사고 비율은 ",
+      {
+       "word": "내국인",
+       "annotation": "내국인"
+      },
+      "은 16.1%인 반면 외국인노동자는 26.8%(이 중 81.8%는 건설업종)로 상대적으로 높게 나타났다. "
+     ],
+     "translation": "In particular, the proportion of accidents within the first month of employment was 16.1% among Korean nationals but a comparatively high 26.8% among foreign workers (81.8% of these in construction)."
     },
     {
      "spans": [
@@ -1591,70 +1613,14 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "외국인 근로자 산업 재해자 수, 총 재해자(안전보건공단)(단위: 명)",
-   "unit": "명",
-   "rows": [
-    [
-     "2012년",
-     6404
-    ],
-    [
-     "2013년",
-     5586
-    ],
-    [
-     "2014년",
-     6044
-    ],
-    [
-     "2015년",
-     6649
-    ],
-    [
-     "2016년",
-     8728
-    ],
-    [
-     "2017년",
-     6302
-    ]
-   ]
-  },
-  {
-   "type": "chart",
-   "caption": "그 가운데 사망자 수(단위: 명)",
-   "unit": "명",
-   "rows": [
-    [
-     "2012년",
-     106
-    ],
-    [
-     "2013년",
-     88
-    ],
-    [
-     "2014년",
-     85
-    ],
-    [
-     "2015년",
-     103
-    ],
-    [
-     "2016년",
-     88
-    ],
-    [
-     "2017년",
-     107
-    ]
-   ]
+   "type": "figure",
+   "text": "건설 현장에서 용접하는 노동자",
+   "image": "figures/08-health-and-safety/welder.jpg",
+   "alt": "A worker in a welding mask crouching on a construction site, welding a steel beam, with a steel frame and a yellow crane behind"
   },
   {
    "type": "source",
-   "text": "[출처] 연합뉴스(2017. 10. 12)"
+   "text": "[출처] 브릿지경제(2023. 11. 05)"
   },
   {
    "type": "paragraph",
@@ -2253,7 +2219,7 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "119 fire and ambulance, 112 crime, 110 government enquiries, 1339 infectious disease. The table on p. 45 adds more: 118 cyber, 120 facilities, 122 maritime, 121 water, 123 electricity, 1301 drugs."
+    "119 fire and ambulance, 112 crime, 110 government enquiries, 1339 infectious disease. The table on p. 45 adds more: 119 for emergencies at sea too, 118 cyber terror, 123 electricity faults, 1301 drug crime."
    ],
    "surfaces": []
   },
@@ -2369,17 +2335,6 @@ KIIP.chapter({
     "訓 (to instruct)",
     "練 (to practice/train)",
     "재난 대비 훈련 = \"disaster preparedness drill\""
-   ],
-   "surfaces": []
-  },
-  "자체적으로": {
-   "headword": "자체적으로",
-   "hanja": null,
-   "meaning": "on one's own/independently",
-   "characters": [],
-   "notes": [
-    "自體 (self/itself, 自 = self + 體 = body, same 自 as in 자치, 자아실현)",
-    "중앙 부처 및 지방 자치 단체 등에서 자체적으로 실시하다 = \"central ministries and local governments carrying it out on their own/independently\""
    ],
    "surfaces": []
   },
@@ -3218,32 +3173,8 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "The counterpart of 외국인, and the comparison the article turns on: 0.18% against 1.16%."
+    "The counterpart of 외국인, and the comparison the article turns on: 16.1% against 26.8%."
    ],
-   "surfaces": []
-  },
-  "발생률": {
-   "headword": "발생률",
-   "hanja": "發生率",
-   "meaning": "rate of occurrence",
-   "characters": [
-    {
-     "char": "發",
-     "reading": "발",
-     "gloss": "to occur, issue — the same 發 as in 재개발, 발달"
-    },
-    {
-     "char": "生",
-     "reading": "생",
-     "gloss": "to arise"
-    },
-    {
-     "char": "率",
-     "reading": "률",
-     "gloss": "rate — the same 率 as in 도시화율, 비율"
-    }
-   ],
-   "notes": [],
    "surfaces": []
   },
   "사망자": {
@@ -3294,13 +3225,13 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 긴급 신고 전화 box on p. 45 is one titled box holding eight number pairs, laid out two pairs to a row to fit the margin. It is set here as a headerless table of eight rows, the book's left-hand column first — the emergency lines — then its right, the faults and enquiries. The book gives those two groups no names, so neither does this."
+   "why": "The 긴급 신고 전화 box on p. 45 is one titled box holding eight number pairs, laid out two pairs to a row to fit the margin. It is set here as a headerless table of eight rows, the book's left-hand column first, then its right. The book gives the two columns no names, so neither does this."
   },
   {
-   "why": "The figure on p. 47 plots total casualties and deaths on one graphic at very different scales. It is split into two here, because a single bar chart would flatten the death figures to nothing."
+   "why": "The 생각해 봅시다 photos on p. 44 carry three labels in your hand — 화재, 소독, 지진 — for four pictures. The second picture, of someone ill in bed with a telephone, has none, and is left out of the labels."
   },
   {
-   "why": "The 생각해 봅시다 photos on p. 44 carry three labels in your hand — 화재, 소독, 지진 — for four pictures. The second picture, of someone on the telephone, has none, and is left out of the labels."
+   "why": "The book prints no caption under the four 생각해 봅시다 photos, the 침 and 뜸 photos in the margin of p. 45, the CCTV poster on p. 46 or the photo beside the 이야기 나누기 article. Those captions are written here: the situations from the line above the photos, the glossary terms, the poster's own headline and a description of the photo."
   }
  ],
  "slug": "08-health-and-safety"

@@ -9,7 +9,7 @@ no 학습목표 or 관련 단원 확인하기 section, so those two are inserted
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
-               MARGIN, TABLE, CELL, CHART, GLOSSARY)
+               MARGIN, TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=8, slug="08-health-and-safety",
@@ -18,6 +18,12 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 우리가 일상생활에서 갑자기 겪을 수 있는 상황입니다."),
+        FIGURE("일상생활에서 갑자기 겪을 수 있는 상황", image="situations.jpg", wide=True,
+               alt="Four photographs: a worker in a hi-vis vest spraying a fire "
+                   "extinguisher at flames, a woman ill in bed holding her head "
+                   "with a phone in her hand, a worker in a white protective suit "
+                   "spraying disinfectant outside a building, and a woman "
+                   "crouching under a table with her hands over her head"),
         LABELS("{화재}", "{소독}", "{지진}"),
         HEADING(4, "01 각 상황이 발생하면 자신의 고향 나라에서는 어떻게 대처합니까?"),
         MARGIN("구급차/응급차"),
@@ -59,7 +65,15 @@ CHAPTER = dict(
               ("침", "바늘처럼 생긴 가늘고 긴 의료 기구", "침",
                dict(en="a long, thin medical instrument shaped like a needle")),
               ("뜸", "약물을 태우거나 태운 김을 쏘여 자극을 줌으로써 질병을 치료하는 방법", "뜸",
-               dict(en="a way of treating illness by burning a medicinal substance, or applying its heat, to stimulate the body"))),
+               dict(en="a way of treating illness by burning a medicinal substance, or applying its heat, to stimulate the body")),
+              ("약초", "약으로 쓰는 풀", "약초",
+               dict(en="a plant used as medicine")),
+              ("응급 처치", "위급한 상황에 있는 환자에게 당장 필요한 치료를 하는 것", "응급 처치",
+               dict(en="giving a patient in a critical situation the treatment needed straight away"))),
+        FIGURE("침", image="acupuncture.jpg",
+               alt="A hand inserting a fine acupuncture needle into a patient's wrist"),
+        FIGURE("뜸", image="moxibustion.jpg",
+               alt="Small cones of moxa burning on a surface"),
         PARAGRAPH("의료 기관의 종류에는 {동네 의원}, {보건소}, {종합 병원} 등이 있다. 감기에 걸렸거나 소화가 잘 "
           "안 되는 등 병이 심하지 않은 경우에는 동네 의원에 가서 진료를 받는다. 보건소는 지역 주민의 건강과 "
           "질병 예방 및 관리를 위해 국가가 운영하는 공공 보건 기관이다. 예방 {접종|예방 접종}이나 "
@@ -86,42 +100,45 @@ CHAPTER = dict(
           "workplace or regional subscribers can, if certain "
           "conditions are met, receive the same health insurance "
           "benefits as the subscriber as a dependent (피부양자)."),
-        GLOSSARY(("약초", "약으로 쓰는 풀", "약초",
-                  dict(en="a plant used as medicine")),
-              ("응급 처치", "위급한 상황에 있는 환자에게 당장 필요한 치료를 하는 것", "응급 처치",
-               dict(en="giving a patient in a critical situation the treatment needed straight away")),
-              ("피부양자", "다른 사람에게서 부양을 받는 사람", "피부양자",
-               dict(en="a person supported by someone else"))),
+        GLOSSARY(("피부양자", "다른 사람에게서 부양을 받는 사람", "피부양자",
+                  dict(en="a person supported by someone else"))),
         SOURCE("▶ 긴급 신고 전화"),
         TABLE([["화재 구조 · 응급 환자 · 긴급 인명 사고", "119"],
                ["범죄", "112"],
-               ["해양 긴급", "122"],
+               ["해양 긴급", "119"],
                ["마약 범죄", "1301"],
                ["사이버 테러", "118"],
-               ["시설물", "120"],
-               ["수도 고장", "121"],
-               ["전기 고장", "123"]]),
+               ["감염병 신고", "1339"],
+               ["전기 고장", "123"],
+               ["종합민원 콜센터", "110"]]),
         PARAGRAPH("한국은 {소득} 및 {재산} 등에 따라 매달 일정 금액의 {보험료}를 납부하는 건강보험 제도를 실시하고 "
           "있다. 건강보험에 가입하면 질병 관련 검사, 치료, 아이 출산 등과 같이 병원이나 약국을 이용할 때 "
           "{국민건강보험공단}에서 진료비의 일부를 부담해 주기 때문에 적은 비용으로 의료 기관을 이용할 수 있다. "
           "그리고 직장에 다니는 사람들은 일반적으로 2년에 한 번씩 무료 건강 {검진|건강 검진}을 받을 수 있다. "
           "모든 국민은 건강보험에 가입해야 하는데 직장 가입자와 지역 가입자로 구분된다. 직장 가입자나 지역 "
           "가입자의 가족은 일정한 조건이 되면 피부양자로서 가입자와 동일하게 건강보험 혜택을 받을 수 있다."),
-        FIGURE("건강보험증 — 건강보험증이나 신분증을 가지고 의료기관에 방문하면 보험 혜택을 받을 수 있다."),
+        FIGURE("건강보험증 — 건강보험증이나 신분증을 가지고 의료기관에 방문하면 보험 혜택을 받을 수 있다.",
+               image="insurance-card.jpg",
+               alt="A health insurance card bearing the heart logo of the "
+                   "National Health Insurance Service"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "외국인도 건강보험에 가입할 수 있을까?", translation=
           "Can a foreigner join the health insurance scheme?" "\n\n"
           "A registered foreigner who works at a workplace covered by "
           "health insurance, or who is employed as a public official, "
           "becomes a workplace subscriber. Where a spouse is a workplace "
-          "subscriber, one registers as a dependent on the spouse’s health "
+          "subscriber, one registers as a dependant on the spouse’s health "
           "insurance — minor children and parents may register as well — by "
           "submitting the documents needed to confirm dependent status to "
           "the National Health Insurance Service. The documents needed are "
           "the dependent status application, a copy of the alien "
-          "registration card and a family relation certificate. A "
+          "registration card and a family relation certificate. However, "
+          "the spouse or minor children of a workplace subscriber can be "
+          "registered as dependants straight away, whereas parents, "
+          "brothers and sisters and the like can be registered as "
+          "dependants only after staying in Korea for six months or more. A "
           "registered foreigner who is neither a workplace subscriber nor a "
-          "dependent "
+          "dependant "
           "and who has lived here six months or more must join the regional "
           "health insurance. Since 16 July 2019, staying in Korea for six "
           "months or more makes one a regional subscriber, enrolled in "
@@ -129,24 +146,24 @@ CHAPTER = dict(
         PARAGRAPH("외국인 등록을 한 사람 중 건강보험이 적용되는 사업장에 근무하거나 공무원으로 채용된 사람은 직장 가입자가 "
           "된다. 배우자가 직장 가입자에 해당하는 경우 배우자의 건강보험에 피부양자로 등록하면 되는데(배우자 외에도 "
           "미성년 자녀, 부모 등도 등록 가능) 피부양자 확인에 필요한 서류를 국민건강보험공단에 내면 된다. "
-          "(필요한 서류 : 피부양자 자격 취득 신고서, 외국인 등록증 사본, 가족 관계 증명서). 외국인 등록을 "
+          "(필요한 서류 : 피부양자 자격 취득 신고서, 외국인 등록증 사본, 가족 관계 증명서). 단, 건강보험 "
+          "직장가입자의 배우자나 미성년 자녀는 바로 피부양자로 등록할 수 있으나 부모와 형제 자매 등은 국내에 "
+          "6개월 이상 체류해야 피부양자로 등록할 수 있다. 외국인 등록을 "
           "한 사람 중 직장 가입자와 피부양자에 해당되지 않으면서 6개월 이상 거주한 사람은 지역 건강보험에 가입을 "
           "해야 한다. 2019년 7월 16일부터 한국에 6개월 이상 체류하면 지역 가입자에 해당되어 자동으로 "
-          "건강보험에 가입되고 건강 보험료를 납부하게 된다."),
+          "건강보험에 가입되고 건강보험료를 납부하게 된다."),
         SECTION("part", "02 안전한 생활을 위해서는 어떻게 해야 할까?"),
         HEADING(2, "안전한 생활을 위한 방법", translation="Ways to Stay Safe in Daily Life"
           "\n\n" "Korea prepares for various disasters centered around the "
           "Ministry of the Interior and Safety (행정안전부), which "
           "oversees national disaster management, along with central "
           "government ministries, local governments, and public "
-          "institutions. Once a year, the \"Disaster Response Safe "
-          "Korea Training\" (재난 대응 안전 한국 훈련) is carried out, "
-          "involving all disaster management responsible agencies and "
-          "citizens — and educational institutions like schools and "
-          "kindergartens also conduct earthquake and fire evacuation "
-          "drills. Beyond this, central ministries and local "
-          "governments must also independently carry out disaster "
-          "preparedness drills at least once a year, mandatorily. "
+          "institutions. Every year the central ministries, local "
+          "authorities, public bodies and others jointly hold the "
+          "\"Disaster Response Safe Korea Training\" (재난 대응 안전 한국 "
+          "훈련), and educational institutions such as schools and "
+          "kindergartens must also hold disaster preparedness drills, "
+          "such as earthquake and fire evacuation drills. "
           "Through this, they have opportunities to directly practice "
           "response manuals for things like fires, epidemics, leaks "
           "of harmful chemical substances, and nuclear power plant "
@@ -185,10 +202,9 @@ CHAPTER = dict(
               ("해롭다", "나쁜 점이 있다", "해롭다",
                dict(en="to have something bad about it"))),
         PARAGRAPH("한국은 국가 재난 관리를 담당하는 {행정안전부}를 중심으로 중앙 {부처}·{지방 자치 단체}·공공 기관이 "
-          "다양한 재난에 대비하고 있다. 매년 1회 모든 재난 관리 책임 기관 및 국민이 참여하는 「{재난 대응 "
-          "안전 한국 훈련}」을 실시하는데 학교, 유치원 등과 같은 교육 기관에서도 지진 {대피}, 화재 대피 "
-          "{훈련}을 한다. 이 외에도 중앙 부처 및 지방 자치 단체 등에서 {자체적으로} 매년 1회 이상 재난 "
-          "대비 훈련을 {의무적으로|의무적} 실시해야 한다. 이를 통해 화재, {전염병}, 해로운 화학 물질 유출, "
+          "다양한 재난에 대비하고 있다. 매년 중앙부처, 지자체, 공공기관 등이 합동으로 「{재난 대응 "
+          "안전 한국 훈련}」을 실시하고 있으며, 학교, 유치원 등과 같은 교육 기관에서도 지진 {대피}, 화재 대피 "
+          "{훈련} 등 재난 대비 훈련을 {의무적으로|의무적} 실시해야 한다. 이를 통해 화재, {전염병}, 해로운 화학 물질 유출, "
           "원전 안전사고 등에 대한 대응 매뉴얼을 직접 실천하는 기회를 가지고 있다."),
         PARAGRAPH("일상생활에서 각 {개인}이 재난에 대비하고 대응하는 노력도 중요하다. 긴급한 재난이나 큰 사고가 발생했을 "
           "때는 긴급신고전화 등을 통해 현재 자신의 위치와 사고 상황을 자세히 설명해야 한다."),
@@ -196,7 +212,15 @@ CHAPTER = dict(
           "있는지 {살피고} 그러한 것을 발견할 경우에는 관계 {당국}에 신고해야 한다. 예를 들어, 잘못된 표지판을 "
           "발견할 경우 {국민신문고} 누리집 안에 있는 ‘안전신문고’를 통해 신고하거나 {건의하여|건의} 미리 "
           "사고를 예방할 수 있다."),
-        FIGURE("지진 발생 시 대피요령 — 계단 이용, 엘리베이터 사용 금지, 탁자 아래로, 넓은 곳으로 대피"),
+        FIGURE("지진 발생 시 대피요령", image="earthquake-poster.jpg",
+               alt="A cartoon poster headed 재난안전수칙 and 지진대처요령, in four "
+                   "panels: a girl taking the stairs beside a lift, a man "
+                   "crouching under a table, two children climbing a slope, and a "
+                   "boy shielding his head from falling debris as he runs to open "
+                   "ground"),
+        LABELS("재난안전수칙", "지진대처요령",
+               "계단 이용 — 엘리베이터 사용 금지", "탁자 아래로 — 몸은 웅크리고!",
+               "신속한 대피 — 더 높은 곳으로 이동", "머리보호 — 넓은 곳으로 대피"),
         HEADING(2, "안전한 직장 생활을 위한 방법", translation="Ways to Ensure Safe Working Life"
           "\n\n" "To prevent workplace safety accidents, it's good to "
           "regularly clean the workplace and surrounding walkways and "
@@ -210,8 +234,8 @@ CHAPTER = dict(
           "of safety/health signs."),
         PARAGRAPH("직장 안전사고 예방을 위해서는 평소에 {작업장}과 주변 {통로}를 자주 청소하고 정리 {정돈}을 잘해 "
           "두는 것이 좋다. 작업할 때는 작업복, {안전모}, 안전화 등 보호 장비를 반드시 착용해야 한다. 해로운 "
-          "물질은 종류별로 정해진 장소와 {용기}에 구분해서 보관한다. {평상시}에는 비상구 와 {구급상자}, "
-          "소화기 설치 위치를 확인하며 안전·보건표지의 의미도 미리 알아두도록 한다."),
+          "물질은 종류별로 정해진 장소와 {용기}에 구분해서 보관한다. {평상시}에는 비상구와 {구급상자}, "
+          "소화기 설치 위치를 확인하며 안전·보건 표지의 의미도 미리 알아두도록 한다."),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "똑똑한 CCTV로 대한민국의 안전을 높입니다", translation=
           "Clever CCTV makes Korea safer" "\n\n"
@@ -234,6 +258,11 @@ CHAPTER = dict(
           "차량 번호 등을 지능적으로 포착해서 분석하게 되면 누가 잘못을 했고 누가 피해를 입었는지 알 수 있다. "
           "한국 정부와 각 지방의 시, 군, 구에서 설치한 스마트 CCTV 시스템은 단지 범죄자 추적만이 아니라 "
           "안전을 해치는 행위를 사전에 발견하여 예방하는 데도 기여할 수 있다."),
+        FIGURE("지켜드릴게요!", image="cctv-poster.jpg",
+               alt="A government poster headed 지켜드릴게요! (We'll keep you safe!), "
+                   "with a CCTV camera, a speech bubble about CCTV, and cartoon "
+                   "hero characters in masks standing on grass before a city "
+                   "skyline"),
         SECTION("review", "주요 내용정리"),
         HEADING(2, "01 한국에서 의료 기관은 어떻게 이용할까?"),
         BULLET("의료 기관의 종류에는 ( 동네 의원 ), 보건소, ( 종합 병원 ) 등이 있다."),
@@ -248,39 +277,30 @@ CHAPTER = dict(
         BULLET("평상시에는 ( 비상구 )와 구급상자, ( 소화기 ) 설치 위치를 확인하며 안전·보건 표지의 의미도 미리 "
           "알아두도록 한다."),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "외국인이 겪는 산업 재해 발생 비율, 내국인보다 6배 높아 언어적 차이를 고려한 작업장 안전 교육 필요",
+        HEADING(3, "[늘고 있는 외국인노동자 산재…언어 소통이 가장 큰 걸림돌]",
           translation=
-          "Industrial accidents among foreigners run six times higher than "
-          "among Koreans — workplace safety training that takes language "
-          "differences into account is needed" "\n\n"
-          "According to figures from the Ministry of Employment and Labour "
-          "and the Korea Occupational Safety and Health Agency, the accident "
-          "rate among Korean workers covered by industrial accident "
-          "insurance was 0.18%, while among foreign workers it was 1.16% — "
-          "about six times higher. From 2012 to May 2017 a total of 33,708 "
-          "foreign workers were injured at work, 511 of them fatally. One "
-          "reason accidents are relatively frequent appears to be that "
-          "workplace safety training is given without sufficient regard for "
-          "language or cultural differences. Measures to deal with this are "
-          "needed."),
-        PARAGRAPH("고용노동부·안전보건공단 자료에 따르면 산재 보험에 가입된 내국인 근로자의 산재 발생률은 0.18%인 반면 "
-          "외국인근로자는 1.16%로 6배 정도 높았다. 2012년부터 2017년 5월까지 산재를 당한 외국인 "
-          "근로자 수는 총 33,708명이고 이 중 사망자는 511명이다. 사고 발생이 상대적으로 많은 이유 중 "
-          "하나는 언어나 문화적 차이를 충분히 고려하지 않은 채 사업장 안전 교육이 이루어지기 때문인 것으로 "
-          "보인다. 이에 대한 대책이 필요하다."),
-        CHART("외국인 근로자 산업 재해자 수, 총 재해자(안전보건공단)(단위: 명)", "명", [["2012년", 6404],
-              ["2013년", 5586],
-              ["2014년", 6044],
-              ["2015년", 6649],
-              ["2016년", 8728],
-              ["2017년", 6302]]),
-        CHART("그 가운데 사망자 수(단위: 명)", "명", [["2012년", 106],
-              ["2013년", 88],
-              ["2014년", 85],
-              ["2015년", 103],
-              ["2016년", 88],
-              ["2017년", 107]]),
-        SOURCE("[출처] 연합뉴스(2017. 10. 12)"),
+          "Industrial accidents among foreign workers are rising — language "
+          "and communication the biggest obstacle" "\n\n"
+          "According to the Ministry of Employment and Labour, the share of "
+          "foreign workers among those killed in serious industrial accidents "
+          "has recently been rising: from 11.6% in 2021 to 12.7% in 2022 and "
+          "13.4% in 2023. In particular, the proportion of accidents within "
+          "the first month of employment was 16.1% among Korean nationals but "
+          "a comparatively high 26.8% among foreign workers (81.8% of these in "
+          "construction). One reason accidents are relatively frequent appears "
+          "to be that workplace safety training is given without sufficient "
+          "regard for language or cultural differences. Measures to deal with "
+          "this are needed."),
+        PARAGRAPH("고용노동부에 따르면 최근 중대산업재해 사고{사망자} 가운데 외국인노동자 비중은 2021년 11.6%에서 "
+          "2022년 12.7%, 2023년 13.4%로 높아지는 추세다. 특히 근무기간 1개월 이내 사고 비율은 내국인은 "
+          "16.1%인 반면 외국인노동자는 26.8%(이 중 81.8%는 건설업종)로 상대적으로 높게 나타났다. 사고 "
+          "발생이 상대적으로 많은 이유 중 하나는 언어나 문화적 차이를 충분히 고려하지 않은 채 사업장 안전 "
+          "교육이 이루어지기 때문인 것으로 보인다. 이에 대한 대책이 필요하다."),
+        FIGURE("건설 현장에서 용접하는 노동자", image="welder.jpg",
+               alt="A worker in a welding mask crouching on a construction site, "
+                   "welding a steel beam, with a steel frame and a yellow crane "
+                   "behind"),
+        SOURCE("[출처] 브릿지경제(2023. 11. 05)"),
         PARAGRAPH("★ 본인이 직장에서 받았던 안전 교육의 내용이나 방법에 대해 이야기해 봅시다. 또는 가정이나 직장에 꼭 "
           "필요하다고 생각하는 안전 교육 내용을 이야기해 봅시다.",
           "Talk about what the safety training you were given at work "
@@ -553,14 +573,6 @@ CHAPTER = dict(
             notes=["訓 (to instruct)", "練 (to practice/train)",
                 "재난 대비 훈련 = \"disaster preparedness drill\""],
         ),
-        "자체적으로": dict(
-            meaning="on one's own/independently",
-            notes=["自體 (self/itself, 自 = self + 體 = body, same 自 as in 자치, "
-                "자아실현)",
-                "중앙 부처 및 지방 자치 단체 등에서 자체적으로 실시하다 = \"central ministries and "
-                "local governments carrying it out on their "
-                "own/independently\""],
-        ),
         "의무적": dict(
             headword="의무적으로",
             meaning="mandatorily/obligatorily",
@@ -721,12 +733,11 @@ CHAPTER = dict(
                 "In Korea the central ministries, local authorities and public bodies "
                 "prepare for a range of disasters, with the Ministry of the Interior "
                 "and Safety, which is responsible for national disaster management, at "
-                "the centre. Once a year the Safe Korea Disaster Response Exercise is "
-                "held, in which every body responsible for disaster management takes "
-                "part along with the public, and educational institutions such as "
-                "schools and kindergartens hold earthquake and fire evacuation drills. "
-                "Beyond this, the central ministries and local authorities must "
-                "themselves hold disaster preparedness exercises at least once a year. "
+                "the centre. Every year the central ministries, local authorities, "
+                "public bodies and others jointly hold the Safe Korea Disaster Response "
+                "Exercise, and educational institutions such as schools and "
+                "kindergartens must also hold disaster preparedness drills, such as "
+                "earthquake and fire evacuation drills. "
                 "Through these there is an opportunity to put into practice the "
                 "response manuals for fire, infectious disease, the release of harmful "
                 "chemicals, accidents at nuclear plants and the like.",
@@ -1037,8 +1048,9 @@ CHAPTER = dict(
             characters=[("申", "신", "to report, state — as in 신청 “application”, 신고"),
                         ("告", "고", "to tell — as in 보고 “report”, 광고")],
             notes=["119 fire and ambulance, 112 crime, 110 government enquiries, 1339 "
-                   "infectious disease. The table on p. 45 adds more: 118 cyber, 120 "
-                   "facilities, 122 maritime, 121 water, 123 electricity, 1301 drugs."],
+                   "infectious disease. The table on p. 45 adds more: 119 for "
+                   "emergencies at sea too, 118 cyber terror, 123 electricity faults, "
+                   "1301 drug crime."],
         ),
         "해롭다": dict(
             hanja="害", meaning="to be harmful",
@@ -1181,13 +1193,7 @@ CHAPTER = dict(
                         ("國", "국", "country"),
                         ("人", "인", "person")],
             notes=["The counterpart of 외국인, and the comparison the article turns on: "
-                   "0.18% against 1.16%."],
-        ),
-        "발생률": dict(
-            hanja="發生率", meaning="rate of occurrence",
-            characters=[("發", "발", "to occur, issue — the same 發 as in 재개발, 발달"),
-                        ("生", "생", "to arise"),
-                        ("率", "률", "rate — the same 率 as in 도시화율, 비율")],
+                   "16.1% against 26.8%."],
         ),
         "사망자": dict(
             hanja="死亡者", meaning="a person killed, a fatality",
@@ -1208,14 +1214,15 @@ CHAPTER = dict(
     extraNotes=[
         "The 긴급 신고 전화 box on p. 45 is one titled box holding eight number "
         "pairs, laid out two pairs to a row to fit the margin. It is set here as a "
-        "headerless table of eight rows, the book's left-hand column first — the "
-        "emergency lines — then its right, the faults and enquiries. The book gives "
-        "those two groups no names, so neither does this.",
-        "The figure on p. 47 plots total casualties and deaths on one graphic at very "
-        "different scales. It is split into two here, because a single bar chart would "
-        "flatten the death figures to nothing.",
+        "headerless table of eight rows, the book's left-hand column first, then its "
+        "right. The book gives the two columns no names, so neither does this.",
         "The 생각해 봅시다 photos on p. 44 carry three labels in your hand — 화재, 소독, "
-        "지진 — for four pictures. The second picture, of someone on the telephone, has "
-        "none, and is left out of the labels.",
+        "지진 — for four pictures. The second picture, of someone ill in bed with a "
+        "telephone, has none, and is left out of the labels.",
+        "The book prints no caption under the four 생각해 봅시다 photos, the 침 and 뜸 "
+        "photos in the margin of p. 45, the CCTV poster on p. 46 or the photo beside "
+        "the 이야기 나누기 article. Those captions are written here: the "
+        "situations from the line above the photos, the glossary terms, the "
+        "poster's own headline and a description of the photo.",
     ],
 )
