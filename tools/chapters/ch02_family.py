@@ -14,6 +14,11 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국의 다양한 가족의 모습입니다."),
+        FIGURE("한국의 다양한 가족의 모습", image="families.jpg",
+               alt="Four photographs: three generations sitting together on "
+                   "a sofa, parents walking with two children across a "
+                   "field, a young couple cheering among moving boxes, and a "
+                   "woman alone on a sofa in a quiet living room"),
         HEADING(4, "01 한국에서 많이 본 가족은 어떤 모습입니까?"),
         HEADING(4, "02 현재 본인의 가족은 어떤 가족의 모습과 가장 비슷합니까? (본인의 고향에 있는 가족, 한국에 있는 " "가족)"),
         SECTION("goals", "학습목표"),
@@ -25,13 +30,12 @@ CHAPTER = dict(
               ["심화", "역사", "8. 사회변동", "저출산 현상, 고령화 사회"],
               ["심화", "법", "17. 가족문제와 법", "가족과 친족, 이혼"]]),
         SECTION("part", "01 한국의 가족은 어떤 특징을 가지고 있을까?"),
-        CHART("가구 유형별 비율(통계청, 2018) — 핵가족과 1인 가구의 비율이 높다.", "%", [["1인 가구",
-              29.3],
-              ["2인 가구", 27.3],
-              ["3인 가구", 21.0],
-              ["4인 가구", 17.0],
-              ["5인 이상 가구", 5.4]]),
-        FIGURE("가구 유형별 비율(통계청, 2018) 핵가족과 1인 가구의 비율이 높다."),
+        CHART("가구 유형별 비율(통계청, 2022) — 핵가족과 1인 가구의 비율이 높다.", "%", [["1인 가구",
+              34.5],
+              ["2인 가구", 28.8],
+              ["3인 가구", 19.2],
+              ["4인 가구", 13.8],
+              ["5인 이상 가구", 3.8]]),
         HEADING(4, "가족 형태의 변화"),
         GLOSSARY(("연령", "나이", "연령",
                   dict(en="age")),
@@ -70,19 +74,23 @@ CHAPTER = dict(
           "‘one portion’ side dishes, small packets such as ‘one meal’, "
           "small appliances. As marriage comes later, divorce rises and the "
           "population ages, the share of single-person households has "
-          "approached 30%, and that is bringing great change to housing, "
+          "passed 30%, and that is bringing great change to housing, "
           "food, appliances and industry as a whole. More people are "
           "looking for small homes, and sales of ready meals that one can "
           "eat alone have shot up in the large stores and the convenience "
           "stores. Small appliances have multiplied, and for the "
           "single-person household that finds buying an appliance a "
           "bother, services that rent them out are growing too."),
-        PARAGRAPH("요즘 '1인분' 반찬, '한 끼' 같은 소포장 상품, 소형가전 등 1인 가구를 겨냥한 제품이 계속 "
+        PARAGRAPH("요즘 ‘1인분’ 반찬, ‘한 끼’ 같은 소포장 상품, 소형가전 등 1인 가구를 겨냥한 제품이 계속 "
           "등장하고 있다. 결혼 시기가 늦춰지고 이혼율 증가, 고령화 현상 등이 나타나면서 1인 가구의 비중이 "
-          "30%에 가까워졌는데 이로 인해 주택, 식품, 가전제품 등 산업 전반에 큰 변화가 일어나고 있다. 작은 "
+          "30%가 넘었는데 이로 인해 주택, 식품, 가전제품 등 산업 전반에 큰 변화가 일어나고 있다. 작은 "
           "크기의 집을 찾는 사람이 늘고 있고 대형마트나 편의점에서는 혼자서 간단히 먹을 수 있는 간편식 매출이 "
           "급증하였다. 작은 크기의 가전제품도 많아졌을 뿐 아니라, 가전제품 사는 것 자체를 번거로워 하는 1인 "
           "가구를 위해 가전제품을 빌려주는 서비스도 늘어나고 있다."),
+        FIGURE("간편식 비빔밥", image="bibimbap.jpg",
+               alt="The red box of a ready-made bibimbap meal, with a bowl "
+                   "of rice and vegetables, a spoon and chopsticks on the "
+                   "front"),
         SECTION("part", "02 한국의 가족과 친척은 서로를 어떻게 부를까?"),
         HEADING(2, "가족 관계 호칭"),
         GLOSSARY(("호칭", "서로 부름", "호칭",
@@ -92,37 +100,37 @@ CHAPTER = dict(
               ("양성평등", "여성과 남성을 차별하지 않고 동등하게 대우함", "양성평등",
                dict(en="treating women and men equally, without discrimination"))),
         PARAGRAPH("한국에서는 가족 관계에서 서로를 부르는 호칭이 있다. 부부 간에는 주로 ‘여보’, ‘당신’이라고 부르거나 "
-          "아이가 있을 경우 아이의 이름을 사용하여 ‘OO아빠’, ‘OO엄마’라고 부르기도 한다. 배우자의 부모님은 "
+          "아이가 있을 경우 아이의 이름을 사용하여 ‘○○아빠’, ‘○○엄마’라고 부르기도 한다. 배우자의 부모님은 "
           "‘아버님’, ‘어머님’이라고 부르는데, 다른 사람 앞에서 배우자의 부모님을 지칭할 때는 아내는 남편의 "
           "부모님을 ‘시아버지’, ‘시어머니’라고 하고 남편은 아내의 부모님을 ‘장인어른’, ‘장모님’이라고 "
           "부른다. 남편의 부모는 아직 아이를 낳지 않은 며느리를 보통 ‘(새)아가’라고 부른다. 아이를 낳고 나면 "
-          "며느리를 ‘어멈아’, 아들을 ‘애비야’ 라고도 부른다. 아내의 부모는 사위를 부를 때 사위의 성을 앞에 "
-          "붙여서 ‘O서방’이라고 부른다. 예를 들어, 사위가 박 씨이면, ‘박서방’이라고 한다. 최근에는 "
+          "며느리를 ‘어멈아’, 아들을 ‘애비야’라고도 부른다. 아내의 부모는 사위를 부를 때 사위의 성을 앞에 "
+          "붙여서 ‘○서방’이라고 부른다. 예를 들어, 사위가 박 씨이면, ‘박서방’이라고 한다. 최근에는 "
           "양성평등의 정신을 더욱 잘 실현하기 위해 아내의 가족과 남편의 가족에 대한 호칭 구분을 없애자는 제안이 " "나오고 있다."),
         HEADING(2, "친척 관계 촌수"),
         PARAGRAPH("한국에서는 가족과 친척 관계를 ‘{촌수}’로 표시한다. 남편과 아내는 동일한 위치에 있다고 보기 때문에 "
           "촌수를 따지지 않는다. 부모와 자녀는 1촌, 형제자매는 2촌이다. 내가 결혼을 해서 자녀를 낳았다면, "
           "나의 남동생과 내 자녀는 3촌이 된다. 나의 남동생의 자녀와 내 자녀는 4촌이 된다. 일반적으로 남편이나 "
           "아내의 형제자매에게서 태어난 자녀와 내 자녀의 관계를 ‘사촌’이라고 부른다. 남편의 남자 형제 자녀와는 "
-          "'친사촌', 남편의 여자 형제 자녀와는 '고종사촌', 아내의 남자 형제 자녀와는 '외사촌', 아내의 여자 "
-          "형제 자녀와는 '이종사촌'이라고 부른다."),
+          "‘친사촌’, 남편의 여자 형제 자녀와는 ‘고종사촌’, 아내의 남자 형제 자녀와는 ‘외사촌’, 아내의 여자 "
+          "형제 자녀와는 ‘이종사촌’이라고 부른다."),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "남편의 가족을 부를 때와 아내의 가족을 부를 때 호칭이 달라요",
           translation="The terms differ for the husband’s family and the "
                       "wife’s family"),
-        HEADING(3, "남편이 아내의 가족을 부를 때",
+        HEADING(3, "남편이 아내의 가족을 부를때",
           translation="A husband addressing his wife’s family"),
         TABLE(["가족", "호칭"], [["아버지", "장인어른, 아버님"],
               ["어머니", "장모님, 어머님"],
-              ["오빠", "형님, 처남(어릴 때)"],
+              ["오빠", "형님, 처남 (자신보다 어릴 경우)"],
               ["오빠의 아내", "아주머니"],
               ["언니", "처형"],
-              ["언니의 남편", "형님, 동서(어릴 때)"],
+              ["언니의 남편", "형님, 동서 (자신보다 어릴 경우)"],
               ["남동생", "처남"],
               ["남동생의 아내", "처남댁"],
               ["여동생", "처제"],
-              ["여동생의 남편", "동서, O서방"]]),
-        HEADING(3, "아내가 남편의 가족을 부를 때",
+              ["여동생의 남편", "동서, ○ 서방"]]),
+        HEADING(3, "아내가 남편의 가족을 부를때",
           translation="A wife addressing her husband’s family"),
         TABLE(["가족", "호칭"], [["아버지", "아버님"],
               ["어머니", "어머님"],
@@ -136,7 +144,7 @@ CHAPTER = dict(
               ["여동생의 남편", "시매부 또는 고모부"]]),
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국의 가족은 어떤 특징을 가지고 있을까?"),
-        BULLET("과거에는 결혼 후에도 부모와 같이 사는 경우가 많아 여러 세대의 가족이 같이 모여 사는 ( 확대가족 ) 형태가 " "많았다."),
+        BULLET("과거에는 결혼 후에도 부모와 같이 사는 경우가 많아 여러 세대의 가족이 같이 모여 사는 ( 확대가족 )형태가 " "많았다."),
         BULLET("( 산업화 ) 이후로 ( 공부 )나 ( 취업 )을 위해 부모와 떨어져 생활하는 자녀들이 많아졌으며, "
           "결혼한 이후에 부모와 함께 사는 경우도 크게 줄어 요즘은 대부분 ( 핵가족 )형태가 많다."),
         HEADING(3, "02 한국의 가족과 친척은 서로를 어떻게 부를까?"),
@@ -164,6 +172,9 @@ CHAPTER = dict(
         PARAGRAPH("또한 가족 대신에 {식구}라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 "
           "뜻이다. 그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 "
           "{친밀하게|친밀하다} 지내고 싶다는 표현이기도 하다."),
+        FIGURE("가족이 함께 식사하는 모습", image="family-meal.jpg",
+               alt="A smiling father, mother, son and daughter at a "
+                   "restaurant table covered with plates of food"),
         MARGIN("{집단주의} / {개인주의}"),
         PARAGRAPH("★ 위의 {사례}처럼 {자신}의 고향에서 가족과 관련된 {특색} 있는 표현과 그 의미를 소개해 봅시다.",
           "As in the examples above, introduce a distinctive expression to do "
@@ -360,14 +371,14 @@ CHAPTER = dict(
                 "In Korea there are set terms by which family members address one "
                 "another. Between husband and wife the usual terms are ‘여보’ and "
                 "‘당신’, or, where there are children, the child's name as in "
-                "‘OO아빠’ and ‘OO엄마’. A spouse's parents are addressed as ‘아버님’ "
+                "‘○○아빠’ and ‘○○엄마’. A spouse's parents are addressed as ‘아버님’ "
                 "and ‘어머님’; when speaking of them to someone else, a wife calls "
                 "her husband's parents ‘시아버지’ and ‘시어머니’, and a husband calls "
                 "his wife's parents ‘장인어른’ and ‘장모님’. A husband's parents "
                 "usually call a daughter-in-law who has not yet had a child "
                 "‘(새)아가’. Once she has had a child they may call her ‘어멈아’ and "
                 "their son ‘애비야’. A wife's parents address a son-in-law by putting "
-                "his surname in front, as ‘O서방’. If the son-in-law is a 박, for "
+                "his surname in front, as ‘○서방’. If the son-in-law is a 박, for "
                 "instance, he is ‘박서방’. Lately it has been proposed that the "
                 "distinction between the terms for the wife's family and those for "
                 "the husband's family be done away with, the better to realise gender "

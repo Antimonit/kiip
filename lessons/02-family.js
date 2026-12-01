@@ -20,6 +20,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국의 다양한 가족의 모습",
+   "image": "figures/02-family/families.jpg",
+   "alt": "Four photographs: three generations sitting together on a sofa, parents walking with two children across a field, a young couple cheering among moving boxes, and a woman alone on a sofa in a quiet living room"
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "01 한국에서 많이 본 가족은 어떤 모습입니까?"
@@ -91,34 +97,30 @@ KIIP.chapter({
   },
   {
    "type": "chart",
-   "caption": "가구 유형별 비율(통계청, 2018) — 핵가족과 1인 가구의 비율이 높다.",
+   "caption": "가구 유형별 비율(통계청, 2022) — 핵가족과 1인 가구의 비율이 높다.",
    "unit": "%",
    "rows": [
     [
      "1인 가구",
-     29.3
+     34.5
     ],
     [
      "2인 가구",
-     27.3
+     28.8
     ],
     [
      "3인 가구",
-     21.0
+     19.2
     ],
     [
      "4인 가구",
-     17.0
+     13.8
     ],
     [
      "5인 이상 가구",
-     5.4
+     3.8
     ]
    ]
-  },
-  {
-   "type": "figure",
-   "text": "가구 유형별 비율(통계청, 2018) 핵가족과 1인 가구의 비율이 높다."
   },
   {
    "type": "heading",
@@ -422,21 +424,21 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "요즘 '1인분' 반찬, '한 끼' 같은 소포장 상품, 소형가전 등 1인 가구를 겨냥한 제품이 계속 등장하고 있다. 결혼 시기가 늦춰지고 이혼율 증가, 고령화 현상 등이 나타나면서 1인 가구의 비중이 30%에 가까워졌는데 이로 인해 주택, 식품, 가전제품 등 산업 전반에 큰 변화가 일어나고 있다. 작은 크기의 집을 찾는 사람이 늘고 있고 대형마트나 편의점에서는 혼자서 간단히 먹을 수 있는 간편식 매출이 급증하였다. 작은 크기의 가전제품도 많아졌을 뿐 아니라, 가전제품 사는 것 자체를 번거로워 하는 1인 가구를 위해 가전제품을 빌려주는 서비스도 늘어나고 있다."
+    "요즘 ‘1인분’ 반찬, ‘한 끼’ 같은 소포장 상품, 소형가전 등 1인 가구를 겨냥한 제품이 계속 등장하고 있다. 결혼 시기가 늦춰지고 이혼율 증가, 고령화 현상 등이 나타나면서 1인 가구의 비중이 30%가 넘었는데 이로 인해 주택, 식품, 가전제품 등 산업 전반에 큰 변화가 일어나고 있다. 작은 크기의 집을 찾는 사람이 늘고 있고 대형마트나 편의점에서는 혼자서 간단히 먹을 수 있는 간편식 매출이 급증하였다. 작은 크기의 가전제품도 많아졌을 뿐 아니라, 가전제품 사는 것 자체를 번거로워 하는 1인 가구를 위해 가전제품을 빌려주는 서비스도 늘어나고 있다."
    ],
-   "translation": "Products aimed at the single-person household keep appearing: ‘one portion’ side dishes, small packets such as ‘one meal’, small appliances. As marriage comes later, divorce rises and the population ages, the share of single-person households has approached 30%, and that is bringing great change to housing, food, appliances and industry as a whole. More people are looking for small homes, and sales of ready meals that one can eat alone have shot up in the large stores and the convenience stores. Small appliances have multiplied, and for the single-person household that finds buying an appliance a bother, services that rent them out are growing too.",
+   "translation": "Products aimed at the single-person household keep appearing: ‘one portion’ side dishes, small packets such as ‘one meal’, small appliances. As marriage comes later, divorce rises and the population ages, the share of single-person households has passed 30%, and that is bringing great change to housing, food, appliances and industry as a whole. More people are looking for small homes, and sales of ready meals that one can eat alone have shot up in the large stores and the convenience stores. Small appliances have multiplied, and for the single-person household that finds buying an appliance a bother, services that rent them out are growing too.",
    "sentences": [
     {
      "spans": [
-      "요즘 '1인분' 반찬, '한 끼' 같은 소포장 상품, 소형가전 등 1인 가구를 겨냥한 제품이 계속 등장하고 있다. "
+      "요즘 ‘1인분’ 반찬, ‘한 끼’ 같은 소포장 상품, 소형가전 등 1인 가구를 겨냥한 제품이 계속 등장하고 있다. "
      ],
      "translation": "Products aimed at the single-person household keep appearing: ‘one portion’ side dishes, small packets such as ‘one meal’, small appliances."
     },
     {
      "spans": [
-      "결혼 시기가 늦춰지고 이혼율 증가, 고령화 현상 등이 나타나면서 1인 가구의 비중이 30%에 가까워졌는데 이로 인해 주택, 식품, 가전제품 등 산업 전반에 큰 변화가 일어나고 있다. "
+      "결혼 시기가 늦춰지고 이혼율 증가, 고령화 현상 등이 나타나면서 1인 가구의 비중이 30%가 넘었는데 이로 인해 주택, 식품, 가전제품 등 산업 전반에 큰 변화가 일어나고 있다. "
      ],
-     "translation": "As marriage comes later, divorce rises and the population ages, the share of single-person households has approached 30%, and that is bringing great change to housing, food, appliances and industry as a whole."
+     "translation": "As marriage comes later, divorce rises and the population ages, the share of single-person households has passed 30%, and that is bringing great change to housing, food, appliances and industry as a whole."
     },
     {
      "spans": [
@@ -451,6 +453,12 @@ KIIP.chapter({
      "translation": "Small appliances have multiplied, and for the single-person household that finds buying an appliance a bother, services that rent them out are growing too."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "간편식 비빔밥",
+   "image": "figures/02-family/bibimbap.jpg",
+   "alt": "The red box of a ready-made bibimbap meal, with a bowl of rice and vegetables, a spoon and chopsticks on the front"
   },
   {
    "type": "section",
@@ -500,19 +508,19 @@ KIIP.chapter({
      "word": "호칭",
      "annotation": "호칭"
     },
-    "이 있다. 부부 간에는 주로 ‘여보’, ‘당신’이라고 부르거나 아이가 있을 경우 아이의 이름을 사용하여 ‘OO아빠’, ‘OO엄마’라고 부르기도 한다. 배우자의 부모님은 ‘아버님’, ‘어머님’이라고 부르는데, 다른 사람 앞에서 배우자의 부모님을 ",
+    "이 있다. 부부 간에는 주로 ‘여보’, ‘당신’이라고 부르거나 아이가 있을 경우 아이의 이름을 사용하여 ‘○○아빠’, ‘○○엄마’라고 부르기도 한다. 배우자의 부모님은 ‘아버님’, ‘어머님’이라고 부르는데, 다른 사람 앞에서 배우자의 부모님을 ",
     {
      "word": "지칭",
      "annotation": "지칭"
     },
-    "할 때는 아내는 남편의 부모님을 ‘시아버지’, ‘시어머니’라고 하고 남편은 아내의 부모님을 ‘장인어른’, ‘장모님’이라고 부른다. 남편의 부모는 아직 아이를 낳지 않은 며느리를 보통 ‘(새)아가’라고 부른다. 아이를 낳고 나면 며느리를 ‘어멈아’, 아들을 ‘애비야’ 라고도 부른다. 아내의 부모는 사위를 부를 때 사위의 성을 앞에 붙여서 ‘O서방’이라고 부른다. 예를 들어, 사위가 박 씨이면, ‘박서방’이라고 한다. 최근에는 ",
+    "할 때는 아내는 남편의 부모님을 ‘시아버지’, ‘시어머니’라고 하고 남편은 아내의 부모님을 ‘장인어른’, ‘장모님’이라고 부른다. 남편의 부모는 아직 아이를 낳지 않은 며느리를 보통 ‘(새)아가’라고 부른다. 아이를 낳고 나면 며느리를 ‘어멈아’, 아들을 ‘애비야’라고도 부른다. 아내의 부모는 사위를 부를 때 사위의 성을 앞에 붙여서 ‘○서방’이라고 부른다. 예를 들어, 사위가 박 씨이면, ‘박서방’이라고 한다. 최근에는 ",
     {
      "word": "양성평등",
      "annotation": "양성평등"
     },
     "의 정신을 더욱 잘 실현하기 위해 아내의 가족과 남편의 가족에 대한 호칭 구분을 없애자는 제안이 나오고 있다."
    ],
-   "translation": "In Korea there are set terms by which family members address one another. Between husband and wife the usual terms are ‘여보’ and ‘당신’, or, where there are children, the child's name as in ‘OO아빠’ and ‘OO엄마’. A spouse's parents are addressed as ‘아버님’ and ‘어머님’; when speaking of them to someone else, a wife calls her husband's parents ‘시아버지’ and ‘시어머니’, and a husband calls his wife's parents ‘장인어른’ and ‘장모님’. A husband's parents usually call a daughter-in-law who has not yet had a child ‘(새)아가’. Once she has had a child they may call her ‘어멈아’ and their son ‘애비야’. A wife's parents address a son-in-law by putting his surname in front, as ‘O서방’. If the son-in-law is a 박, for instance, he is ‘박서방’. Lately it has been proposed that the distinction between the terms for the wife's family and those for the husband's family be done away with, the better to realise gender equality.",
+   "translation": "In Korea there are set terms by which family members address one another. Between husband and wife the usual terms are ‘여보’ and ‘당신’, or, where there are children, the child's name as in ‘○○아빠’ and ‘○○엄마’. A spouse's parents are addressed as ‘아버님’ and ‘어머님’; when speaking of them to someone else, a wife calls her husband's parents ‘시아버지’ and ‘시어머니’, and a husband calls his wife's parents ‘장인어른’ and ‘장모님’. A husband's parents usually call a daughter-in-law who has not yet had a child ‘(새)아가’. Once she has had a child they may call her ‘어멈아’ and their son ‘애비야’. A wife's parents address a son-in-law by putting his surname in front, as ‘○서방’. If the son-in-law is a 박, for instance, he is ‘박서방’. Lately it has been proposed that the distinction between the terms for the wife's family and those for the husband's family be done away with, the better to realise gender equality.",
    "sentences": [
     {
      "spans": [
@@ -527,9 +535,9 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "부부 간에는 주로 ‘여보’, ‘당신’이라고 부르거나 아이가 있을 경우 아이의 이름을 사용하여 ‘OO아빠’, ‘OO엄마’라고 부르기도 한다. "
+      "부부 간에는 주로 ‘여보’, ‘당신’이라고 부르거나 아이가 있을 경우 아이의 이름을 사용하여 ‘○○아빠’, ‘○○엄마’라고 부르기도 한다. "
      ],
-     "translation": "Between husband and wife the usual terms are ‘여보’ and ‘당신’, or, where there are children, the child's name as in ‘OO아빠’ and ‘OO엄마’."
+     "translation": "Between husband and wife the usual terms are ‘여보’ and ‘당신’, or, where there are children, the child's name as in ‘○○아빠’ and ‘○○엄마’."
     },
     {
      "spans": [
@@ -550,15 +558,15 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "아이를 낳고 나면 며느리를 ‘어멈아’, 아들을 ‘애비야’ 라고도 부른다. "
+      "아이를 낳고 나면 며느리를 ‘어멈아’, 아들을 ‘애비야’라고도 부른다. "
      ],
      "translation": "Once she has had a child they may call her ‘어멈아’ and their son ‘애비야’."
     },
     {
      "spans": [
-      "아내의 부모는 사위를 부를 때 사위의 성을 앞에 붙여서 ‘O서방’이라고 부른다. "
+      "아내의 부모는 사위를 부를 때 사위의 성을 앞에 붙여서 ‘○서방’이라고 부른다. "
      ],
-     "translation": "A wife's parents address a son-in-law by putting his surname in front, as ‘O서방’."
+     "translation": "A wife's parents address a son-in-law by putting his surname in front, as ‘○서방’."
     },
     {
      "spans": [
@@ -593,7 +601,7 @@ KIIP.chapter({
      "word": "촌수",
      "annotation": "촌수"
     },
-    "’로 표시한다. 남편과 아내는 동일한 위치에 있다고 보기 때문에 촌수를 따지지 않는다. 부모와 자녀는 1촌, 형제자매는 2촌이다. 내가 결혼을 해서 자녀를 낳았다면, 나의 남동생과 내 자녀는 3촌이 된다. 나의 남동생의 자녀와 내 자녀는 4촌이 된다. 일반적으로 남편이나 아내의 형제자매에게서 태어난 자녀와 내 자녀의 관계를 ‘사촌’이라고 부른다. 남편의 남자 형제 자녀와는 '친사촌', 남편의 여자 형제 자녀와는 '고종사촌', 아내의 남자 형제 자녀와는 '외사촌', 아내의 여자 형제 자녀와는 '이종사촌'이라고 부른다."
+    "’로 표시한다. 남편과 아내는 동일한 위치에 있다고 보기 때문에 촌수를 따지지 않는다. 부모와 자녀는 1촌, 형제자매는 2촌이다. 내가 결혼을 해서 자녀를 낳았다면, 나의 남동생과 내 자녀는 3촌이 된다. 나의 남동생의 자녀와 내 자녀는 4촌이 된다. 일반적으로 남편이나 아내의 형제자매에게서 태어난 자녀와 내 자녀의 관계를 ‘사촌’이라고 부른다. 남편의 남자 형제 자녀와는 ‘친사촌’, 남편의 여자 형제 자녀와는 ‘고종사촌’, 아내의 남자 형제 자녀와는 ‘외사촌’, 아내의 여자 형제 자녀와는 ‘이종사촌’이라고 부른다."
    ],
    "translation": "In Korea family and kin relations are marked in ‘촌수’, degrees. Husband and wife are held to stand in the same place, so no degree is counted between them. Parent and child are one degree, brothers and sisters two. If I marry and have a child, my younger brother and my child are three degrees apart. My younger brother's child and my child are four. In general the children born to a husband's or a wife's siblings are called ‘사촌’ in relation to one's own children. The children of a husband's brother are ‘친사촌’, of a husband's sister ‘고종사촌’, of a wife's brother ‘외사촌’, and of a wife's sister ‘이종사촌’.",
    "sentences": [
@@ -640,7 +648,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "남편의 남자 형제 자녀와는 '친사촌', 남편의 여자 형제 자녀와는 '고종사촌', 아내의 남자 형제 자녀와는 '외사촌', 아내의 여자 형제 자녀와는 '이종사촌'이라고 부른다."
+      "남편의 남자 형제 자녀와는 ‘친사촌’, 남편의 여자 형제 자녀와는 ‘고종사촌’, 아내의 남자 형제 자녀와는 ‘외사촌’, 아내의 여자 형제 자녀와는 ‘이종사촌’이라고 부른다."
      ],
      "translation": "The children of a husband's brother are ‘친사촌’, of a husband's sister ‘고종사촌’, of a wife's brother ‘외사촌’, and of a wife's sister ‘이종사촌’."
     }
@@ -656,7 +664,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 3,
-   "text": "남편이 아내의 가족을 부를 때",
+   "text": "남편이 아내의 가족을 부를때",
    "titleTranslation": "A husband addressing his wife’s family"
   },
   {
@@ -676,7 +684,7 @@ KIIP.chapter({
     ],
     [
      "오빠",
-     "형님, 처남(어릴 때)"
+     "형님, 처남 (자신보다 어릴 경우)"
     ],
     [
      "오빠의 아내",
@@ -688,7 +696,7 @@ KIIP.chapter({
     ],
     [
      "언니의 남편",
-     "형님, 동서(어릴 때)"
+     "형님, 동서 (자신보다 어릴 경우)"
     ],
     [
      "남동생",
@@ -704,14 +712,14 @@ KIIP.chapter({
     ],
     [
      "여동생의 남편",
-     "동서, O서방"
+     "동서, ○ 서방"
     ]
    ]
   },
   {
    "type": "heading",
    "level": 3,
-   "text": "아내가 남편의 가족을 부를 때",
+   "text": "아내가 남편의 가족을 부를때",
    "titleTranslation": "A wife addressing her husband’s family"
   },
   {
@@ -780,7 +788,7 @@ KIIP.chapter({
     {
      "blank": "확대가족"
     },
-    " 형태가 많았다."
+    "형태가 많았다."
    ]
   },
   {
@@ -930,6 +938,12 @@ KIIP.chapter({
      "translation": "That is why Koreans often say “Let’s eat together sometime”, which is also a way of saying they would like to be as close as family."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "가족이 함께 식사하는 모습",
+   "image": "figures/02-family/family-meal.jpg",
+   "alt": "A smiling father, mother, son and daughter at a restaurant table covered with plates of food"
   },
   {
    "type": "margin",
