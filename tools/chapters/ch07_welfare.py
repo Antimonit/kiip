@@ -17,7 +17,12 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 생활하면서 겪을 수 있는 상황을 나타낸 것입니다"),
-        FIGURE("일하다가 다친 모습 · 회사에서 해고된 모습 · 장애가 있는 사람의 모습 · 나이가 들어 걷기 어려운 " "모습"),
+        FIGURE("일하다가 다친 모습 · 회사에서 해고된 모습 · 장애가 있는 사람의 모습 · 나이가 들어 걷기 어려운 " "모습",
+               image="situations.jpg",
+               alt="Four photographs: a worker hurt in a fall from a ladder, an "
+                   "office worker leaving with a box of his things, an older man "
+                   "in a wheelchair, and an elderly man walking with a stick, "
+                   "helped by another"),
         HEADING(4, "01 자신의 고향 나라에서는 이런 경우 어떻게 대응합니까?"),
         HEADING(4, "02 본인은 한국에서 이와 같은 상황에 대비하여 무엇을 준비하고 있습니까?"),
         SECTION("goals", "학습목표"),
@@ -56,7 +61,7 @@ CHAPTER = dict(
         PARAGRAPH("사회보험은 미래의 위험에 {대비하여} 법에 따라 국민들이 가입하도록 하고 있는 제도이다. 여기에는 "
           "건강보험, 고용보험, 국민연금, 산업재해보상보험이 있다."),
         TABLE(["건강보험", "아파서 병원에 갈 때 의료비의 {일부}를 지원 받을 수 있다."], [["고용보험",
-              "회사에서 {해고되었을|해고} 때 일정 기간 {금전적} 지원을 받을 수 있다"],
+              "회사에서 {해고되었을|해고} 때 일정 기간 {금전적} 지원을 받을 수 있다."],
               ["국민연금", "나이가 들어 더 이상 돈을 벌기 어려울 때 매달 일정 금액을 생활비로 {지급} 받을 수 있다."],
               ["산업재해보상보험", "회사에서 일하다가 사고로 다쳤을 때 병원비 등 피해에 대해 {보상}을 받을 수 있다."]]),
         BULLET("개인보험"),
@@ -89,7 +94,10 @@ CHAPTER = dict(
                "본인과 가족에게 필요한 복지 정보와 상담을 원할 때는 129로 전화하면 된다.",
                "특히 보건복지부에서는 각종 의료보장제도에 의해 의료혜택을 받을 수 없는 국내에 거주하는 외국인에게도 "
                "심의를 통해 의료비를 지원하고 있다."),
-        FIGURE("복지로 누리집에서 복지 관련 정보를 얻을 수 있다. (http://www.bokjiro.go.kr/)"),
+        FIGURE("복지로 누리집에서 복지 관련 정보를 얻을 수 있다. (http://www.bokjiro.go.kr/)",
+               image="bokjiro.jpg",
+               alt="Banner for Bokjiro, Korea's main welfare portal, at "
+                   "www.bokjiro.go.kr"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "태풍, 지진, 전염병 등의 재난상황에서도 도움을 받을 수 있는 방법이 있을까?", translation=
           "Is there help to be had in a disaster — a typhoon, an "
@@ -106,15 +114,15 @@ CHAPTER = dict(
           "card points, consumption vouchers or local gift certificates."),
         PARAGRAPH("태풍, 지진, 전염병 확산 등 재난상황에서 정부나 지방자치단체 등이 한시적으로 지급하는 재난관련 지원금이 "
           "있다. 대표적으로 한국에서는 2020년 코로나바이러스 감염증-19가 확산됨에 따라 재난 피해자의 지원과 "
-          "경기활성화를 위한 방법으로 재난관련 지원금이 지급되었다. 정부의 긴급재난지원금은 기초생활수급자 등 "
+          "경기 활성화를 위한 방법으로 재난관련 지원금이 지급되었다. 정부의 긴급재난지원금은 기초생활수급자 등 "
           "취약가정에는 별도 신청과정 없이 현금으로 지급되었으며, 나머지 가구는 신청을 받아 카드 포인트, "
           "소비쿠폰, 지역사랑 상품권 등으로 지급되었다."),
         SECTION("part", "02 다문화 가족 및 외국인을 위한 기관과 지원 서비스에는 어떤 것들이 있을까?"),
-        TABLE([CELL("생계급여 대상자선정 기준(월 소득액)", columns=2)], [["1인가구", "527,158"],
-              ["2인가구", "897,594"],
-              ["3인가구", "1,161,173"],
-              ["4인가구", "1,424,752"]]),
-        SOURCE("(보건복지부, 2020)"),
+        TABLE([CELL("생계급여 대상자선정 기준(월 소득액)", columns=2)], [["1인가구", "713,102"],
+              ["2인가구", "1,178,435"],
+              ["3인가구", "1,508,690"],
+              ["4인가구", "1,833,572"]]),
+        SOURCE("(보건복지부, 2024)"),
         HEADING(2, "외국인 대상 지원 서비스", translation="Support Services for Foreigners"
           "\n\n" "Among Korea's social welfare systems, public assistance "
           "(공공부조) in principle applies only to Korean citizens. "
@@ -170,14 +178,18 @@ CHAPTER = dict(
               ("권익", "권리와 이익", "권익",
                dict(en="rights and interests"))),
         PARAGRAPH("다문화 가족과 외국인을 지원하는 기관으로는 {법무부}의 외국인 종합 안내 센터, {여성가족부}의 "
-          "{다누리}콜센터, 다문화 가족 지원 센터, {고용노동부}의 외국인 근로자 지원센터 등이 있다."),
-        PARAGRAPH("외국인 종합 안내센터(1345)는 {신분증} 관련 업무, {체류}{허가} 관련 업무, 국적 관련 업무 등 "
-          "한국에 거주하는 외국인의 출입국 {행정}{민원} 상담과 정보를 다국어로 지원한다. "
+          "{다누리} 콜센터, 다문화 가족 지원 센터, {고용노동부}의 외국인 근로자 지원센터 등이 있다."),
+        PARAGRAPH("외국인 종합 안내센터(1345)는 {신분증} 관련 업무, {체류} {허가} 관련 업무, 국적 관련 업무 등 "
+          "한국에 거주하는 외국인의 출입국 {행정} {민원} 상담과 정보를 다국어로 지원한다. "
           "다누리콜센터(1577-1366)는 국내에 거주하는 다문화 가족·이주 여성에게 필요한 한국 생활 정보를 "
           "제공하고, 위기 상담 및 긴급 지원 등 전문 상담원과 자국 언어로 통화할 수 있도록 지원한다. 다문화 "
           "가족 지원센터는 다문화 가족의 한국 사회 적응을 돕는 교육, 자녀 언어발달 지원 서비스 등을 제공한다. "
           "외국인 근로자 지원센터는 외국인 근로자들을 대상으로 한국어 교육을 실시하고, 외국인 근로자의 권익 보호를 " "지원한다."),
-        FIGURE("외국인 종합 안내센터(법무부, 1345) — 1345 + 국가번호 + * 로 20개 언어 상담이 " "가능하다."),
+        FIGURE("외국인 종합 안내센터(법무부, 1345)", image="hotline-1345.jpg", wide=True,
+               alt="Guide to calling the 1345 centre by language: dial 1345, then "
+                   "the language's number, then the star key; twenty languages "
+                   "are listed, from Korean, Chinese and English to Arabic and "
+                   "Sinhala"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "자신의 고향 나라 언어로 법률 상담을 받을 수 있는 방법은?", translation=
           "How can you get legal advice in your own language?" "\n\n"
@@ -212,7 +224,7 @@ CHAPTER = dict(
         BULLET("한국에 체류하고 있는 외국인 중 대한민국 국민과 (   )한 사람, 대한민국 (   )을 가진 부모나 "
           "자녀를 돌보고 있는 사람, 법에 따라 (   )으로 인정된 사람 등은 최저 (   ) 지원, 의료비 "
           "지원, 긴급 복지 지원을 받을 수 있다."),
-        BULLET("외국인이 한국에 잘 적응하고 주체적으로 살아갈 수 있도록 무료로 (   )와 한국 ( 언어 ) 교육, "
+        BULLET("외국인이 한국에 잘 적응하고 주체적으로 살아갈 수 있도록 무료로 ( 한국어 )와 한국 ( 문화 ) 교육, "
           "임신 및 출산 지원 서비스, 상담 서비스 등을 제공하고 있다."),
         BULLET("다문화 가족과 외국인을 지원하는 기관으로는 (   ) 종합 안내센터, 다누리 콜센터, 다문화 가족 "
           "지원센터, 외국인 근로자 지원센터 등이 있다."),
@@ -229,7 +241,7 @@ CHAPTER = dict(
           "fellow doctors he has also opened a mobile community that helps "
           "Nepalese people and migrant workers having a hard time in Korea."),
         PARAGRAPH("네팔 출신 한국인 1호 의사인 정제한씨는 가족 외에도 챙겨야 할 수많은 형제가 있다. 바로 국내에 체류 "
-          "중인 이주노동자들이다. 정제한씨는 한국말이 서툴러 자신의 의견을 제대로 표현하지 못하는 이주 노동자들을 "
+          "중인 이주 노동자들이다. 정제한씨는 한국말이 서툴러 자신의 의견을 제대로 표현하지 못하는 이주 노동자들을 "
           "돕기 위해 여러 노력을 기울이고 있다."),
         PARAGRAPH("정제한씨는 대구 지역 법사랑 위원회의 외국인 위원이 되어 이주민의 목소리를 대신 전해 주기도 한다. 또한, "
           "동료 의사들과 함께 모바일 커뮤니티를 열어 한국에서 어려움을 겪는 네팔인들과 이주 노동자들을 돕고 있다."),

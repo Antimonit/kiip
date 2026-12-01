@@ -21,7 +21,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "일하다가 다친 모습 · 회사에서 해고된 모습 · 장애가 있는 사람의 모습 · 나이가 들어 걷기 어려운 모습"
+   "text": "일하다가 다친 모습 · 회사에서 해고된 모습 · 장애가 있는 사람의 모습 · 나이가 들어 걷기 어려운 모습",
+   "image": "figures/07-welfare/situations.jpg",
+   "alt": "Four photographs: a worker hurt in a fall from a ladder, an office worker leaving with a box of his things, an older man in a wheelchair, and an elderly man walking with a stick, helped by another"
   },
   {
    "type": "heading",
@@ -290,7 +292,7 @@ KIIP.chapter({
         "word": "금전적",
         "annotation": "금전적"
        },
-       " 지원을 받을 수 있다"
+       " 지원을 받을 수 있다."
       ]
      }
     ],
@@ -613,7 +615,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "복지로 누리집에서 복지 관련 정보를 얻을 수 있다. (http://www.bokjiro.go.kr/)"
+   "text": "복지로 누리집에서 복지 관련 정보를 얻을 수 있다. (http://www.bokjiro.go.kr/)",
+   "image": "figures/07-welfare/bokjiro.jpg",
+   "alt": "Banner for Bokjiro, Korea's main welfare portal, at www.bokjiro.go.kr"
   },
   {
    "type": "section",
@@ -635,7 +639,7 @@ KIIP.chapter({
      "word": "한시적",
      "annotation": "한시적"
     },
-    "으로 지급하는 재난관련 지원금이 있다. 대표적으로 한국에서는 2020년 코로나바이러스 감염증-19가 확산됨에 따라 재난 피해자의 지원과 경기활성화를 위한 방법으로 재난관련 지원금이 지급되었다. 정부의 긴급재난지원금은 기초생활수급자 등 ",
+    "으로 지급하는 재난관련 지원금이 있다. 대표적으로 한국에서는 2020년 코로나바이러스 감염증-19가 확산됨에 따라 재난 피해자의 지원과 경기 활성화를 위한 방법으로 재난관련 지원금이 지급되었다. 정부의 긴급재난지원금은 기초생활수급자 등 ",
     {
      "word": "취약가정",
      "annotation": "취약가정"
@@ -662,7 +666,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "대표적으로 한국에서는 2020년 코로나바이러스 감염증-19가 확산됨에 따라 재난 피해자의 지원과 경기활성화를 위한 방법으로 재난관련 지원금이 지급되었다. "
+      "대표적으로 한국에서는 2020년 코로나바이러스 감염증-19가 확산됨에 따라 재난 피해자의 지원과 경기 활성화를 위한 방법으로 재난관련 지원금이 지급되었다. "
      ],
      "translation": "The best-known case in Korea was in 2020, when COVID-19 spread and disaster relief money was paid to support those affected and to stimulate the economy."
     },
@@ -695,25 +699,25 @@ KIIP.chapter({
    "rows": [
     [
      "1인가구",
-     "527,158"
+     "713,102"
     ],
     [
      "2인가구",
-     "897,594"
+     "1,178,435"
     ],
     [
      "3인가구",
-     "1,161,173"
+     "1,508,690"
     ],
     [
      "4인가구",
-     "1,424,752"
+     "1,833,572"
     ]
    ]
   },
   {
    "type": "source",
-   "text": "(보건복지부, 2020)"
+   "text": "(보건복지부, 2024)"
   },
   {
    "type": "heading",
@@ -890,7 +894,7 @@ KIIP.chapter({
      "word": "다누리",
      "annotation": "다누리"
     },
-    "콜센터, 다문화 가족 지원 센터, ",
+    " 콜센터, 다문화 가족 지원 센터, ",
     {
      "word": "고용노동부",
      "annotation": "고용노동부"
@@ -916,7 +920,7 @@ KIIP.chapter({
        "word": "다누리",
        "annotation": "다누리"
       },
-      "콜센터, 다문화 가족 지원 센터, ",
+      " 콜센터, 다문화 가족 지원 센터, ",
       {
        "word": "고용노동부",
        "annotation": "고용노동부"
@@ -940,6 +944,7 @@ KIIP.chapter({
      "word": "체류",
      "annotation": "체류"
     },
+    " ",
     {
      "word": "허가",
      "annotation": "허가"
@@ -954,6 +959,7 @@ KIIP.chapter({
      "word": "행정",
      "annotation": "행정"
     },
+    " ",
     {
      "word": "민원",
      "annotation": "민원"
@@ -989,6 +995,7 @@ KIIP.chapter({
        "word": "체류",
        "annotation": "체류"
       },
+      " ",
       {
        "word": "허가",
        "annotation": "허가"
@@ -1003,6 +1010,7 @@ KIIP.chapter({
        "word": "행정",
        "annotation": "행정"
       },
+      " ",
       {
        "word": "민원",
        "annotation": "민원"
@@ -1048,7 +1056,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "외국인 종합 안내센터(법무부, 1345) — 1345 + 국가번호 + * 로 20개 언어 상담이 가능하다."
+   "text": "외국인 종합 안내센터(법무부, 1345)",
+   "image": "figures/07-welfare/hotline-1345.jpg",
+   "alt": "Guide to calling the 1345 centre by language: dial 1345, then the language's number, then the star key; twenty languages are listed, from Korean, Chinese and English to Arabic and Sinhala",
+   "wide": true
   },
   {
    "type": "section",
@@ -1207,11 +1218,11 @@ KIIP.chapter({
    "spans": [
     "외국인이 한국에 잘 적응하고 주체적으로 살아갈 수 있도록 무료로 ",
     {
-     "blank": ""
+     "blank": "한국어"
     },
     "와 한국 ",
     {
-     "blank": "언어"
+     "blank": "문화"
     },
     " 교육, 임신 및 출산 지원 서비스, 상담 서비스 등을 제공하고 있다."
    ]
@@ -1241,7 +1252,7 @@ KIIP.chapter({
      "word": "형제",
      "annotation": "형제"
     },
-    "가 있다. 바로 국내에 체류 중인 이주노동자들이다. 정제한씨는 한국말이 ",
+    "가 있다. 바로 국내에 체류 중인 이주 노동자들이다. 정제한씨는 한국말이 ",
     {
      "word": "서툴러",
      "annotation": "서투르다"
@@ -1263,7 +1274,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "바로 국내에 체류 중인 이주노동자들이다. "
+      "바로 국내에 체류 중인 이주 노동자들이다. "
      ],
      "translation": "They are the migrant workers staying in the country."
     },
