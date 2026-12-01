@@ -5,8 +5,8 @@ Transcribed from the photos of pp. 190-193. Your English glosses on pp. 190
 and 191 are carried as the entries for the words they sit over.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
-               TABLE, CELL, CHART, GLOSSARY)
+from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, LABELS,
+               TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=37, slug="37-protecting-rights",
@@ -22,7 +22,15 @@ CHAPTER = dict(
         LABELS("1. 평등과 존중", "2. 권리구제 접근", "3. 난민 인권", "4. 노동할 권리",
                "5. 취약노동자 보호", "6. 의료 서비스", "7. 사회보장보호", "8. 아동 최우선",
                "9. 이주여성 인권", "10. 구금 최소화"),
-        FIGURE("10대 인권가이드라인 그림 열 칸"),
+        FIGURE("10대 인권가이드라인 그림 열 칸", image="guidelines.jpg", wide=True,
+               alt="A grid of twelve pale teal tiles: a title tile, ten "
+                   "line drawings each labelled with a guideline — open "
+                   "hands under an equals sign, scales of justice, a family "
+                   "fleeing, a fist gripping a spanner, a worker on a fishing "
+                   "boat, a stethoscope ending in a heart, people with a "
+                   "cane and a wheelchair, children ringed round a globe, a "
+                   "woman standing alone, a man stepping out of a barred "
+                   "door — and a last tile with a blue hand"),
         HEADING(4, "01 각 그림에서 이주민에게 {보장하려는|보장하다} 권리는 무엇입니까?",
                 translation="What right does each picture set out to "
                             "guarantee migrants?"),
@@ -41,9 +49,10 @@ CHAPTER = dict(
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"],
-              [["기본", "법", "33. 가족과 법", "가정법원을 통한 가족 문제 해결"],
-               [CELL("심화", down=2), "법", "36. 범죄와 법", "법집행기관을 통한 범죄 예방 및 권리 보호"],
-               ["법", "19. 직장생활과 법", "국가인권위원회를 통한 근로자 보호"]]),
+              [[CELL("기본", down=2), CELL("법", down=2), "33. 가족과 법",
+                "가정법원을 통한 가족 문제 해결"],
+               ["36. 범죄와 법", "법집행기관을 통한 범죄 예방 및 권리 보호"],
+               ["심화", "법", "19. 직장생활과 법", "국가인권위원회를 통한 근로자 보호"]]),
 
         SECTION("part", "01 재판은 분쟁 해결에 어떤 도움을 줄까?"),
         HEADING(2, "재판을 통한 분쟁 해결", translation=
@@ -75,7 +84,11 @@ CHAPTER = dict(
                   "피해를 입거나 세금 등을 지나치게 많이 내게 되었다고 판단되면 피해 당사자가 국가를 "
                   "{상대로}도 소송을 {제기할|제기하다} 수 있다. 이 경우 법원의 {판사}는 당사자들의 "
                   "{주장}을 듣고 법에 따라 {판결}을 {내려|내리다} 분쟁을 해결한다."),
-        FIGURE("법원의 모습(scourt.go.kr)"),
+        FIGURE("법원의 모습(scourt.go.kr)", image="courtroom.jpg",
+               alt="A Korean courtroom during a hearing: three judges on a "
+                   "raised bench under the court emblem and the national "
+                   "flag, counsel at tables on either side, and the public "
+                   "seats in the foreground"),
 
         HEADING(2, "약자들을 위한 법률 지원: 대한법률구조공단", translation=
                 "Legal support for the weaker party: the Korea Legal Aid "
@@ -94,15 +107,15 @@ CHAPTER = dict(
                 "or district office, or a community service centre. And where "
                 "one’s income is below a certain level (125% of the median "
                 "income), a civil or criminal case can be supported free of "
-                "charge, or at a minimum cost of about a fifth of the "
+                "charge, or at a minimum cost of about two fifths of the "
                 "lawyers’ fee scale the Supreme Court sets. To prove one’s "
                 "income, papers such as a health insurance certificate or a "
                 "receipt for earned income tax withholding will do."),
         GLOSSARY(("중위소득",
                   "전체 가구의 소득액을 순서대로 늘어놓았을 때 중간에 위치한 소득액을 말함. 중위소득은 가족 "
-                  "구성원 수에 따라 달라지는데 2020년 4인 가구의 기준 중위소득은 4,749,174원임",
+                  "구성원 수에 따라 달라지는데 2024년 4인 가구의 기준 중위소득은 5,729,913원임",
                   "중위소득", "the median income",
-                  dict(en="the income that falls in the middle when the incomes of all households are set out in order. Median income varies with the number of people in the family; in 2020 the standard median income for a household of four was 4,749,174 won"))),
+                  dict(en="the income that falls in the middle when the incomes of all households are set out in order. Median income varies with the number of people in the family; in 2024 the standard median income for a household of four was 5,729,913 won"))),
         PARAGRAPH("일반적으로 개인이 혼자서 재판을 준비하기는 쉽지 않으므로 {변호사}와 같은 "
                   "{법률전문가}의 도움을 많이 받는다. 그런데 이 경우 비용이 큰 {부담}이 될 수 있는데 이때 "
                   "{대한법률구조공단}의 도움을 받으면 좋다. 대한법률구조공단은 경제적으로 어렵거나 법을 잘 "
@@ -139,14 +152,11 @@ CHAPTER = dict(
                   "{인증평가}를 실시하고 있다. 수준 높은 통번역 서비스를 통해 외국인이 {공정한|공정하다} "
                   "재판을 받을 권리도 더욱 잘 보장될 것으로 {기대된다|기대되다}. 관련 내용은 대한민국 법원 "
                   "누리집(www.scourt.go.kr)을 통해 확인할 수 있다."),
-        CHART("늘어나는 외국인 피고인(단위: 명) — 1심 접수기준", "명",
-              [["2012년", 3243],
-               ["2013년", 3563],
-               ["2014년", 3789],
-               ["2015년", 4729],
-               ["2016년", 4786],
-               ["2017년", 4489]]),
-        SOURCE("[자료] 대법원"),
+        FIGURE("외국인의 재판을 지원하는 통역·번역인 모집 안내문(출처: 서울중앙지방법원)",
+               image="interpreters.jpg",
+               alt="A one-page notice from the Seoul Central District Court "
+                   "recruiting interpreters and translators for trials, its "
+                   "numbered conditions too small to read"),
 
         SECTION("part", "02 재판 외에 분쟁을 해결하는 방법에는 어떤 것이 있을까?"),
         HEADING(2, "대안적 분쟁 해결 제도", translation=
@@ -214,11 +224,16 @@ CHAPTER = dict(
                   "이민자나 외국인의 한국 사회 적응을 돕고, 한국 생활 중 겪은 피해나 {불이익}에 대한 상담, "
                   "소송 {진행}에 도움을 준다. 그 외에도 각 지역에 있는 행정복지센터와 같은 공공 기관이나 "
                   "{시민단체} 등에 {문의하면|문의하다} 기본적인 도움을 받을 수 있다."),
-        FIGURE("국민권익위원회 블로그 — ‘정부, 생활 속 반칙과 특권 근절을 위한 9개 중점과제 이행점검’"),
+        FIGURE("국민권익위원회 블로그", image="acrc-blog.jpg",
+               alt="A blog card from the Anti-Corruption and Civil Rights "
+                   "Commission, tagged #부패방지: miniature figures of men in "
+                   "suits and a police officer on a spiral-bound notebook, "
+                   "over the headline 정부, ‘생활 속 반칙과 특권’ 근절을 위한 "
+                   "9개 중점과제 이행점검"),
 
         SECTION("aside", "알아두면 좋아요"),
-        HEADING(3, "외국인을 위한 마을 변호사 제도를 이용해 보세요", translation=
-                "Try the village lawyer scheme for foreigners" "\n\n"
+        HEADING(3, "외국인을 위한 마을 변호사 제도를 이용해 보세요.", translation=
+                "Try the village lawyer scheme for foreigners." "\n\n"
                 "Korea runs a village lawyer scheme to resolve local "
                 "residents’ legal difficulties and protect their rights. The "
                 "village lawyer scheme for foreigners in particular began in "
@@ -232,7 +247,12 @@ CHAPTER = dict(
                   "2017년부터는 국내에 체류하고 있는 모든 외국인을 대상으로 {확대} 운영되고 있다. 1345 "
                   "콜센터로 전화하면 외국인이 무료로 법률 상담을 받을 수 있다. 20여 개 언어로 {통역} 서비스를 "
                   "제공하고 있기 때문에 외국인도 쉽게 도움을 받을 수 있다."),
-        FIGURE("‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물"),
+        FIGURE("‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물",
+               image="village-lawyer.jpg",
+               alt="A brown poster reading 외국인을 위한 마을변호사를 "
+                   "만나보세요: three cartoon people joined in a dotted "
+                   "triangle round the number 1345 — a counsellor at the top, "
+                   "and a foreigner and a lawyer on telephones below"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 재판은 분쟁 해결에 어떤 도움을 줄까?"),
@@ -250,7 +270,7 @@ CHAPTER = dict(
         BULLET("(            )는 부패 방지와 국민의 권익 보호, 권리 구제를 위한 활동을 수행한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국말이 서툴러도 119 도움을 받을 수 있어요", translation=
+        HEADING(3, "[한국말이 서툴러도 119 도움을 받을 수 있어요]", translation=
                 "You can have the help of 119 even if your Korean is halting" "\n\n"
                 "In January 2019 A, a migrant worker from Bangladesh working "
                 "in an area of Gyeonggi-do, suddenly collapsed with a heart "
@@ -271,7 +291,10 @@ CHAPTER = dict(
                   "{영상통화}를 하거나 문자 메시지를 보내서 신고할 수 있게 된 것이다. 또한 스마트폰으로 119 "
                   "{신고앱}을 {다운받을|다운받다} 수도 있으며, 119.go.kr에 {접속한|접속하다} 후 신고 내용을 "
                   "{입력하는|입력하다} 것도 가능하다."),
-        FIGURE("‘119 신고 이렇게도 가능합니다!’ 홍보물"),
+        FIGURE("‘119 신고 이렇게도 가능합니다!’ 홍보물", image="report-119.jpg",
+               alt="A cartoon poster headed 119 신고 이렇게도 가능합니다!: two "
+                   "firefighters in helmets and headsets between smartphone "
+                   "screens showing a text message, a chat and a video call"),
         PARAGRAPH("★ 외국인으로서 어려움을 당했을 때 도움을 받을 수 있는 한국의 기관이나 제도에 대해 말해 "
                   "봅시다. 어떤 부분이 더 필요하거나 개선되어야 하는지 말해 봅시다.",
                   "Talk about the Korean bodies and arrangements one can turn "
@@ -704,14 +727,16 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The ten guideline pictures on p. 190 are set as labels with their "
-        "numbers, as the book prints them; the pictures themselves are not "
-        "reproduced.",
-        "The courtroom photograph on p. 191, the 국민권익위원회 blog card on "
-        "p. 192, the 마을변호사 poster and the 119 poster on p. 193 are not "
-        "reproduced; their captions are.",
-        "The 외국인 피고인 figure on p. 191 is set as a chart; the book counts "
-        "cases received at first instance.",
+        "The ten guideline pictures on p. 190 are shown as the picture from "
+        "the page, and their labels are set as well, with their numbers, as "
+        "the book prints them.",
+        "The book prints no caption under the guideline pictures on p. 190, "
+        "the 마을변호사 poster on p. 192 or the 119 poster on p. 193. The "
+        "captions 10대 인권가이드라인 그림 열 칸, ‘외국인을 위한 마을변호사를 "
+        "만나보세요 1345’ 홍보물 and ‘119 신고 이렇게도 가능합니다!’ 홍보물 are "
+        "written here.",
+        "The interpreters' recruitment notice on p. 191 is too small on the "
+        "page for its text to be read; it is shown as printed.",
         "The review gaps on p. 193 are blank in the book and left blank here.",
     ],
 )

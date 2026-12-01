@@ -75,7 +75,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "10대 인권가이드라인 그림 열 칸"
+   "text": "10대 인권가이드라인 그림 열 칸",
+   "image": "figures/37-protecting-rights/guidelines.jpg",
+   "alt": "A grid of twelve pale teal tiles: a title tile, ten line drawings each labelled with a guideline — open hands under an equals sign, scales of justice, a family fleeing, a fist gripping a spanner, a worker on a fishing boat, a stethoscope ending in a heart, people with a cane and a wheelchair, children ringed round a globe, a woman standing alone, a man stepping out of a barred door — and a last tile with a blue hand",
+   "wide": true
   },
   {
    "type": "heading",
@@ -179,21 +182,23 @@ KIIP.chapter({
    ],
    "rows": [
     [
-     "기본",
-     "법",
+     {
+      "text": "기본",
+      "spanDown": 2
+     },
+     {
+      "text": "법",
+      "spanDown": 2
+     },
      "33. 가족과 법",
      "가정법원을 통한 가족 문제 해결"
     ],
     [
-     {
-      "text": "심화",
-      "spanDown": 2
-     },
-     "법",
      "36. 범죄와 법",
      "법집행기관을 통한 범죄 예방 및 권리 보호"
     ],
     [
+     "심화",
      "법",
      "19. 직장생활과 법",
      "국가인권위원회를 통한 근로자 보호"
@@ -444,7 +449,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "법원의 모습(scourt.go.kr)"
+   "text": "법원의 모습(scourt.go.kr)",
+   "image": "figures/37-protecting-rights/courtroom.jpg",
+   "alt": "A Korean courtroom during a hearing: three judges on a raised bench under the court emblem and the national flag, counsel at tables on either side, and the public seats in the foreground"
   },
   {
    "type": "heading",
@@ -458,10 +465,10 @@ KIIP.chapter({
     {
      "term": "중위소득",
      "definition": [
-      "전체 가구의 소득액을 순서대로 늘어놓았을 때 중간에 위치한 소득액을 말함. 중위소득은 가족 구성원 수에 따라 달라지는데 2020년 4인 가구의 기준 중위소득은 4,749,174원임"
+      "전체 가구의 소득액을 순서대로 늘어놓았을 때 중간에 위치한 소득액을 말함. 중위소득은 가족 구성원 수에 따라 달라지는데 2024년 4인 가구의 기준 중위소득은 5,729,913원임"
      ],
      "annotation": "중위소득",
-     "translation": "the income that falls in the middle when the incomes of all households are set out in order. Median income varies with the number of people in the family; in 2020 the standard median income for a household of four was 4,749,174 won"
+     "translation": "the income that falls in the middle when the incomes of all households are set out in order. Median income varies with the number of people in the family; in 2024 the standard median income for a household of four was 5,729,913 won"
     }
    ]
   },
@@ -540,7 +547,7 @@ KIIP.chapter({
     },
     " 된다."
    ],
-   "translation": "It is generally not easy for an individual to prepare for a trial alone, so people rely a great deal on the help of a legal expert such as a lawyer. The cost of that can be a heavy burden, and it is then worth having the help of the Korea Legal Aid Corporation. The Corporation provides every kind of legal service for those in financial difficulty or who do not know the law well. Anyone can receive legal advice, advice on a trial and representation in a suit there free of charge. A foreigner living in Korea can have the Corporation’s help too. For that, one obtains proof of alien registration through the immigration office, a city, county or district office, or a community service centre. And where one’s income is below a certain level (125% of the median income), a civil or criminal case can be supported free of charge, or at a minimum cost of about a fifth of the lawyers’ fee scale the Supreme Court sets. To prove one’s income, papers such as a health insurance certificate or a receipt for earned income tax withholding will do.",
+   "translation": "It is generally not easy for an individual to prepare for a trial alone, so people rely a great deal on the help of a legal expert such as a lawyer. The cost of that can be a heavy burden, and it is then worth having the help of the Korea Legal Aid Corporation. The Corporation provides every kind of legal service for those in financial difficulty or who do not know the law well. Anyone can receive legal advice, advice on a trial and representation in a suit there free of charge. A foreigner living in Korea can have the Corporation’s help too. For that, one obtains proof of alien registration through the immigration office, a city, county or district office, or a community service centre. And where one’s income is below a certain level (125% of the median income), a civil or criminal case can be supported free of charge, or at a minimum cost of about two fifths of the lawyers’ fee scale the Supreme Court sets. To prove one’s income, papers such as a health insurance certificate or a receipt for earned income tax withholding will do.",
    "sentences": [
     {
      "spans": [
@@ -642,7 +649,7 @@ KIIP.chapter({
       },
       " 최소 비용으로 소송을 지원받을 수 있다. "
      ],
-     "translation": "And where one’s income is below a certain level (125% of the median income), a civil or criminal case can be supported free of charge, or at a minimum cost of about a fifth of the lawyers’ fee scale the Supreme Court sets."
+     "translation": "And where one’s income is below a certain level (125% of the median income), a civil or criminal case can be supported free of charge, or at a minimum cost of about two fifths of the lawyers’ fee scale the Supreme Court sets."
     },
     {
      "spans": [
@@ -808,39 +815,10 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "늘어나는 외국인 피고인(단위: 명) — 1심 접수기준",
-   "unit": "명",
-   "rows": [
-    [
-     "2012년",
-     3243
-    ],
-    [
-     "2013년",
-     3563
-    ],
-    [
-     "2014년",
-     3789
-    ],
-    [
-     "2015년",
-     4729
-    ],
-    [
-     "2016년",
-     4786
-    ],
-    [
-     "2017년",
-     4489
-    ]
-   ]
-  },
-  {
-   "type": "source",
-   "text": "[자료] 대법원"
+   "type": "figure",
+   "text": "외국인의 재판을 지원하는 통역·번역인 모집 안내문(출처: 서울중앙지방법원)",
+   "image": "figures/37-protecting-rights/interpreters.jpg",
+   "alt": "A one-page notice from the Seoul Central District Court recruiting interpreters and translators for trials, its numbered conditions too small to read"
   },
   {
    "type": "section",
@@ -1317,14 +1295,16 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국민권익위원회 블로그 — ‘정부, 생활 속 반칙과 특권 근절을 위한 9개 중점과제 이행점검’"
+   "text": "국민권익위원회 블로그",
+   "image": "figures/37-protecting-rights/acrc-blog.jpg",
+   "alt": "A blog card from the Anti-Corruption and Civil Rights Commission, tagged #부패방지: miniature figures of men in suits and a police officer on a spiral-bound notebook, over the headline 정부, ‘생활 속 반칙과 특권’ 근절을 위한 9개 중점과제 이행점검"
   },
   {
    "type": "section",
    "kind": "aside",
    "text": "알아두면 좋아요",
-   "topic": "외국인을 위한 마을 변호사 제도를 이용해 보세요",
-   "titleTranslation": "Try the village lawyer scheme for foreigners"
+   "topic": "외국인을 위한 마을 변호사 제도를 이용해 보세요.",
+   "titleTranslation": "Try the village lawyer scheme for foreigners."
   },
   {
    "type": "paragraph",
@@ -1401,7 +1381,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물"
+   "text": "‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물",
+   "image": "figures/37-protecting-rights/village-lawyer.jpg",
+   "alt": "A brown poster reading 외국인을 위한 마을변호사를 만나보세요: three cartoon people joined in a dotted triangle round the number 1345 — a counsellor at the top, and a foreigner and a lawyer on telephones below"
   },
   {
    "type": "section",
@@ -1480,7 +1462,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국말이 서툴러도 119 도움을 받을 수 있어요",
+   "topic": "[한국말이 서툴러도 119 도움을 받을 수 있어요]",
    "titleTranslation": "You can have the help of 119 even if your Korean is halting"
   },
   {
@@ -1673,7 +1655,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘119 신고 이렇게도 가능합니다!’ 홍보물"
+   "text": "‘119 신고 이렇게도 가능합니다!’ 홍보물",
+   "image": "figures/37-protecting-rights/report-119.jpg",
+   "alt": "A cartoon poster headed 119 신고 이렇게도 가능합니다!: two firefighters in helmets and headsets between smartphone screens showing a text message, a chat and a video call"
   },
   {
    "type": "paragraph",
@@ -3145,13 +3129,13 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The ten guideline pictures on p. 190 are set as labels with their numbers, as the book prints them; the pictures themselves are not reproduced."
+   "why": "The ten guideline pictures on p. 190 are shown as the picture from the page, and their labels are set as well, with their numbers, as the book prints them."
   },
   {
-   "why": "The courtroom photograph on p. 191, the 국민권익위원회 blog card on p. 192, the 마을변호사 poster and the 119 poster on p. 193 are not reproduced; their captions are."
+   "why": "The book prints no caption under the guideline pictures on p. 190, the 마을변호사 poster on p. 192 or the 119 poster on p. 193. The captions 10대 인권가이드라인 그림 열 칸, ‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물 and ‘119 신고 이렇게도 가능합니다!’ 홍보물 are written here."
   },
   {
-   "why": "The 외국인 피고인 figure on p. 191 is set as a chart; the book counts cases received at first instance."
+   "why": "The interpreters' recruitment notice on p. 191 is too small on the page for its text to be read; it is shown as printed."
   },
   {
    "why": "The review gaps on p. 193 are blank in the book and left blank here."
