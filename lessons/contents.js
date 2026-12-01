@@ -552,7 +552,7 @@ KIIP.contents({
       "경상 지역의 모습은 어떠할까?",
       "경상 지역의 관광 명소와 축제에는 무엇이 있을까?"
      ],
-     "built": false
+     "built": true
     },
     {
      "number": 50,

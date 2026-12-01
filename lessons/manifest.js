@@ -289,5 +289,11 @@ KIIP.manifest([
   "slug": "48-jeolla",
   "title": "전라 지역",
   "titleEn": "The 전라 region"
+ },
+ {
+  "number": 49,
+  "slug": "49-gyeongsang",
+  "title": "경상 지역",
+  "titleEn": "The 경상 region"
  }
 ]);
