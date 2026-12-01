@@ -1577,7 +1577,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국인의 여가활동의 목적은?",
+   "topic": "[한국인의 여가활동의 목적은?]",
    "titleTranslation": "What do Koreans do leisure activities for?"
   },
   {

@@ -1137,7 +1137,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "태교와 산후조리 문화",
+   "topic": "[태교와 산후조리 문화]",
    "titleTranslation": "Taegyo and Postpartum Care Culture"
   },
   {

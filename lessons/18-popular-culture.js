@@ -1695,7 +1695,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국인에게 사랑 받은 한국 영화",
+   "topic": "[한국인에게 사랑 받은 한국 영화]",
    "titleTranslation": "Korean films Koreans have loved"
   },
   {

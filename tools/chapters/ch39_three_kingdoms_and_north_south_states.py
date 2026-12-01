@@ -272,7 +272,7 @@ CHAPTER = dict(
         BULLET("남쪽의 통일 신라, 북쪽의 발해가 함께 존재했던 시기를 가리켜 (        ) 시대라고 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국의 명절 한가위의 뿌리는 신라 시대의 ‘가배’", translation=
+        HEADING(3, "[한국의 명절 한가위의 뿌리는 신라 시대의 ‘가배’]", translation=
                 "The root of 한가위, the Korean festival, is the ‘가배’ of the "
                 "신라 period" "\n\n"
                 "추석 (the 15th day of the 8th lunar month) is a festival met "

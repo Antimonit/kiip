@@ -1237,7 +1237,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "여러 나라의 국기",
+   "topic": "[여러 나라의 국기]",
    "titleTranslation": "The flags of several countries"
   },
   {

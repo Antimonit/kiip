@@ -239,7 +239,7 @@ CHAPTER = dict(
         BULLET("(   )은 0세부터 5세까지 아이들의 보육과 교육을 담당하며 (   )에서 지정한 시설이다."),
         BULLET("(   )은 3세부터 초등학교 입학 전 (   )까지의 유아들이 다니는 교육부 관할 교육 " "기관이다."),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "태교와 산후조리 문화", translation="Taegyo and Postpartum Care Culture"
+        HEADING(3, "[태교와 산후조리 문화]", translation="Taegyo and Postpartum Care Culture"
           "\n\n" "In Korea, it has traditionally been believed that a "
           "mother's mindset and behavior during pregnancy greatly "
           "affect the fetus (태아, \"the child in the womb\") "

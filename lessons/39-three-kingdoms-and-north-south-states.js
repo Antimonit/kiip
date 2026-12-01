@@ -2028,7 +2028,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국의 명절 한가위의 뿌리는 신라 시대의 ‘가배’",
+   "topic": "[한국의 명절 한가위의 뿌리는 신라 시대의 ‘가배’]",
    "titleTranslation": "The root of 한가위, the Korean festival, is the ‘가배’ of the 신라 period"
   },
   {

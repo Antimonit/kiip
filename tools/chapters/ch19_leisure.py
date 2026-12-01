@@ -179,7 +179,7 @@ CHAPTER = dict(
           "증가할 것이다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국인의 여가활동의 목적은?", translation=
+        HEADING(3, "[한국인의 여가활동의 목적은?]", translation=
           "What do Koreans do leisure activities for?" "\n\n"
           "According to the 2022 National Leisure Activity Survey report, "
           "the main purpose of Koreans’ leisure activities turned out to be "

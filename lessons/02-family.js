@@ -865,7 +865,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국의 가족에서 ‘우리’와 ‘식구’의 의미는?",
+   "topic": "[한국의 가족에서 ‘우리’와 ‘식구’의 의미는?]",
    "titleTranslation": "What do ‘우리’ and ‘식구’ mean in the Korean family?"
   },
   {

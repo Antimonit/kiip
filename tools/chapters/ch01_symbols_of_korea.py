@@ -164,7 +164,7 @@ CHAPTER = dict(
         BULLET("한글은 ( 자음 ) 14개와 ( 모음 ) 10개 모두 24개의 문자로 구성되어 있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "여러 나라의 국기", translation="The flags of several countries"),
+        HEADING(3, "[여러 나라의 국기]", translation="The flags of several countries"),
         LABELS("중국", "베트남", "필리핀", "몽골", "캄보디아", "태국"),
         FIGURE("여섯 나라의 국기 — 중국, 베트남, 필리핀, 몽골, 캄보디아, 태국",
                image="flags.jpg", wide=True,

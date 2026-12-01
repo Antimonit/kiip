@@ -246,7 +246,7 @@ CHAPTER = dict(
         BULLET("개인용 컴퓨터 외에도 스마트 폰이나 태블릿 PC 등을 사용하는 사람들이 많아지면서 언제 어디서나 편리하게 "
           "연락을 주고받거나 필요한 ( 정보 )를 얻기 쉬워졌다."),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "지금은 1인 미디어 전성시대", translation=
+        HEADING(3, "[지금은 1인 미디어 전성시대]", translation=
           "Now is the golden age of solo media" "\n\n"
           "\"Among the countless genres of solo broadcasts, which "
           "content draws viewers' clicks? On the video platform "

@@ -153,7 +153,7 @@ CHAPTER = dict(
         BULLET("부모와 자녀 관계는 ( 1촌 ), 형제·자매 관계는 ( 2촌 ) 이다."),
         BULLET("형제자매의 자녀와 내 자녀의 관계는 ( 4촌 ) 이다."),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국의 가족에서 ‘우리’와 ‘식구’의 의미는?", translation=
+        HEADING(3, "[한국의 가족에서 ‘우리’와 ‘식구’의 의미는?]", translation=
           "What do ‘우리’ and ‘식구’ mean in the Korean family?" "\n\n"
           "‘우리’ is an expression that points to ‘you and I’ together, and it "
           "carries the sense that the person one is speaking with is thought "

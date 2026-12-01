@@ -1057,7 +1057,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "지금은 1인 미디어 전성시대",
+   "topic": "[지금은 1인 미디어 전성시대]",
    "titleTranslation": "Now is the golden age of solo media"
   },
   {

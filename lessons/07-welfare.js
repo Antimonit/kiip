@@ -1241,7 +1241,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "네팔 출신 1호 의사의 꿈",
+   "topic": "[네팔 출신 1호 의사의 꿈]",
    "titleTranslation": "The dream of the first doctor from Nepal"
   },
   {

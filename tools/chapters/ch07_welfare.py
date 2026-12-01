@@ -229,7 +229,7 @@ CHAPTER = dict(
         BULLET("다문화 가족과 외국인을 지원하는 기관으로는 (   ) 종합 안내센터, 다누리 콜센터, 다문화 가족 "
           "지원센터, 외국인 근로자 지원센터 등이 있다."),
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "네팔 출신 1호 의사의 꿈", translation=
+        HEADING(3, "[네팔 출신 1호 의사의 꿈]", translation=
           "The dream of the first doctor from Nepal" "\n\n"
           "Jeong Je-han, the first Korean doctor of Nepalese origin, has "
           "countless brothers to look after besides his own family. They are "

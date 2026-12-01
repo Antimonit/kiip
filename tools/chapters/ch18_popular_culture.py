@@ -182,7 +182,7 @@ CHAPTER = dict(
         BULLET("한국의 가수들이 해외로 진출하면서 ( 케이팝 )이 크게 성장하고 있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국인에게 사랑 받은 한국 영화", translation=
+        HEADING(3, "[한국인에게 사랑 받은 한국 영화]", translation=
           "Korean films Koreans have loved" "\n\n"
           "A film is brought to completion through the work of its "
           "director, its crew and its actors. It also carries the culture of "
