@@ -40,7 +40,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "임신한 여성의 모습 · 갓 태어난 아기의 모습 · 어린이집에서 노는 모습 · 유치원에서 함께 식사하는 모습"
+   "text": "임신한 여성의 모습 · 갓 태어난 아기의 모습 · 아빠와 아이가 노는 모습 · 유치원에서 함께 식사하는 모습",
+   "image": "figures/09-childcare/warmup.jpg",
+   "alt": "Four photographs: a pregnant woman in headphones resting on a bed, a newborn baby lying on a blanket, a father playing with building blocks with a small girl on a mat at home, and a teacher smiling over children eating at a table",
+   "wide": true
   },
   {
    "type": "heading",
@@ -132,16 +135,14 @@ KIIP.chapter({
      ],
      "annotation": "임산부 교육프로그램",
      "translation": "breastfeeding classes, exercise classes for expectant mothers, childbirth preparation classes, baby massage classes and so on"
-    },
-    {
-     "term": "보육",
-     "definition": [
-      "아이를 보살피고 돌봄"
-     ],
-     "annotation": "보육",
-     "translation": "looking after and caring for a child"
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "국민행복카드",
+   "image": "figures/09-childcare/card.jpg",
+   "alt": "A white National Happiness Card with a chip and a tree of small coloured circles held up by two hands"
   },
   {
    "type": "paragraph",
@@ -289,6 +290,22 @@ KIIP.chapter({
    "type": "glossary",
    "entries": [
     {
+     "term": "보육",
+     "definition": [
+      "아이를 보살피고 돌봄"
+     ],
+     "annotation": "보육",
+     "translation": "looking after and caring for a child"
+    },
+    {
+     "term": "유치원",
+     "definition": [
+      "자녀의 유치원 입학을 원할 경우 ‘처음학교로’에 온라인으로 접속하면 유치원에 대한 정보도 얻을 수 있고, 입학 신청도 할 수 있다."
+     ],
+     "annotation": "유치원",
+     "translation": "Where you want your child to start kindergarten, you can go online to ‘처음학교로’ (First School) to find information about kindergartens and also apply for a place."
+    },
+    {
      "term": "증진",
      "definition": [
       "기운이나 세력이 점점 더 늘어 가고 나아감"
@@ -301,12 +318,17 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "초등학교에 입학하기 전 어린이집이나 유치원을 다니는 국민의 ",
+    "초등학교에 입학하기 전 어린이집이나 ",
+    {
+     "word": "유치원",
+     "annotation": "유치원"
+    },
+    "을 다니는 국민의 ",
     {
      "word": "영·유아",
      "annotation": "영·유아"
     },
-    "(0~만 5세 이하) 자녀를 대상으로 ",
+    "(0~5세 이하) 자녀를 대상으로 ",
     {
      "word": "보육비",
      "annotation": "보육비"
@@ -321,68 +343,12 @@ KIIP.chapter({
      "word": "학비",
      "annotation": "학비"
     },
-    "가 지원된다. 은행을 방문하거나 인터넷, 전화로 ‘",
-    {
-     "word": "아이행복카드",
-     "annotation": "아이행복카드"
-    },
-    "’를 신청하고 이 카드로 어린이집 ",
+    "가 지원된다. 은행을 방문하거나 인터넷, 전화로 ‘국민행복카드’를 발급받고 거주지 주민센터나 복지로 홈페이지에서 지원을 신청하면 이 카드로 어린이집 ",
     {
      "word": "보육",
      "annotation": "보육"
     },
-    "비나 유치원 유아 학비를 결제할 수 있다."
-   ],
-   "translation": "Childcare fees or preschool tuition are supported for citizens' infant/toddler children (ages 0 to 5 and under) attending daycare centers or kindergartens before entering elementary school. You can apply for the 'Children's Happiness Card' at a bank, online, or by phone, and use this card to pay for daycare center childcare fees or kindergarten tuition.",
-   "sentences": [
-    {
-     "spans": [
-      "초등학교에 입학하기 전 어린이집이나 유치원을 다니는 국민의 ",
-      {
-       "word": "영·유아",
-       "annotation": "영·유아"
-      },
-      "(0~만 5세 이하) 자녀를 대상으로 ",
-      {
-       "word": "보육비",
-       "annotation": "보육비"
-      },
-      "나 ",
-      {
-       "word": "유아",
-       "annotation": "유아"
-      },
-      " ",
-      {
-       "word": "학비",
-       "annotation": "학비"
-      },
-      "가 지원된다. "
-     ],
-     "translation": "Childcare fees or preschool tuition are supported for citizens' infant/toddler children (ages 0 to 5 and under) attending daycare centers or kindergartens before entering elementary school."
-    },
-    {
-     "spans": [
-      "은행을 방문하거나 인터넷, 전화로 ‘",
-      {
-       "word": "아이행복카드",
-       "annotation": "아이행복카드"
-      },
-      "’를 신청하고 이 카드로 어린이집 ",
-      {
-       "word": "보육",
-       "annotation": "보육"
-      },
-      "비나 유치원 유아 학비를 결제할 수 있다."
-     ],
-     "translation": "You can apply for the 'Children's Happiness Card' at a bank, online, or by phone, and use this card to pay for daycare center childcare fees or kindergarten tuition."
-    }
-   ]
-  },
-  {
-   "type": "paragraph",
-   "spans": [
-    "자녀의 나이나 기관의 ",
+    "비나 유치원 유아 학비를 결제할 수 있다. 국민행복카드를 이미 소지하고 있는 경우, 카드발급절차 없이 곧바로 지원을 신청할 수 있다. 자녀의 나이나 기관의 ",
     {
      "word": "유형",
      "annotation": "유형"
@@ -404,8 +370,56 @@ KIIP.chapter({
     },
     "이 지원되고 있다."
    ],
-   "translation": "The support amount differs depending on the child's age or the type of institution (daycare center vs. kindergarten). Even if a child isn't sent to a daycare center or kindergarten and is raised at home instead, a childcare allowance is provided depending on the child's age.",
+   "translation": "Childcare fees or preschool tuition are supported for citizens' infant/toddler children (ages 0 to 5 and under) attending daycare centres or kindergartens before entering elementary school. You obtain the 'National Happiness Card' by visiting a bank, online or by phone, and once you apply for the support at the community centre where you live or on the Bokjiro website, you can use this card to pay daycare centre childcare fees or kindergarten tuition. If you already hold a National Happiness Card, you can apply for the support straight away, without going through the card issuing procedure. The support amount differs depending on the child's age or the type of institution (daycare centre or kindergarten). Even if a child isn't sent to a daycare centre or kindergarten and is raised at home instead, a childcare allowance is provided depending on the child's age.",
    "sentences": [
+    {
+     "spans": [
+      "초등학교에 입학하기 전 어린이집이나 ",
+      {
+       "word": "유치원",
+       "annotation": "유치원"
+      },
+      "을 다니는 국민의 ",
+      {
+       "word": "영·유아",
+       "annotation": "영·유아"
+      },
+      "(0~5세 이하) 자녀를 대상으로 ",
+      {
+       "word": "보육비",
+       "annotation": "보육비"
+      },
+      "나 ",
+      {
+       "word": "유아",
+       "annotation": "유아"
+      },
+      " ",
+      {
+       "word": "학비",
+       "annotation": "학비"
+      },
+      "가 지원된다. "
+     ],
+     "translation": "Childcare fees or preschool tuition are supported for citizens' infant/toddler children (ages 0 to 5 and under) attending daycare centres or kindergartens before entering elementary school."
+    },
+    {
+     "spans": [
+      "은행을 방문하거나 인터넷, 전화로 ‘국민행복카드’를 발급받고 거주지 주민센터나 복지로 홈페이지에서 지원을 신청하면 이 카드로 어린이집 ",
+      {
+       "word": "보육",
+       "annotation": "보육"
+      },
+      "비나 유치원 유아 학비를 결제할 수 있다. "
+     ],
+     "translation": "You obtain the 'National Happiness Card' by visiting a bank, online or by phone, and once you apply for the support at the community centre where you live or on the Bokjiro website, you can use this card to pay daycare centre childcare fees or kindergarten tuition."
+    },
+    {
+     "spans": [
+      "국민행복카드를 이미 소지하고 있는 경우, 카드발급절차 없이 곧바로 지원을 신청할 수 있다. "
+     ],
+     "translation": "If you already hold a National Happiness Card, you can apply for the support straight away, without going through the card issuing procedure."
+    },
     {
      "spans": [
       "자녀의 나이나 기관의 ",
@@ -415,7 +429,7 @@ KIIP.chapter({
       },
       "(어린이집, 유치원)에 따라 지원 금액이 다르다. "
      ],
-     "translation": "The support amount differs depending on the child's age or the type of institution (daycare center vs. kindergarten)."
+     "translation": "The support amount differs depending on the child's age or the type of institution (daycare centre or kindergarten)."
     },
     {
      "spans": [
@@ -436,7 +450,7 @@ KIIP.chapter({
       },
       "이 지원되고 있다."
      ],
-     "translation": "Even if a child isn't sent to a daycare center or kindergarten and is raised at home instead, a childcare allowance is provided depending on the child's age."
+     "translation": "Even if a child isn't sent to a daycare centre or kindergarten and is raised at home instead, a childcare allowance is provided depending on the child's age."
     }
    ]
   },
@@ -458,9 +472,9 @@ KIIP.chapter({
      "word": "아동 수당",
      "annotation": "아동 수당"
     },
-    "을 지급하고 있다. 아동 수당은 만 7세 미만 아동이 있는 가정에 지원하고 있다."
+    "을 지급하고 있다. 아동 수당은 8세 미만 아동이 있는 가정에 지원하고 있다."
    ],
-   "translation": "Besides supporting childcare fees or the childcare allowance, since September 2018 the government has also been paying a child allowance in order to reduce the economic burden of raising children and to promote (증진) children's rights and welfare. The child allowance is provided to households with a child under 7 years old.",
+   "translation": "Besides supporting childcare fees or the childcare allowance, since September 2018 the government has also been paying a child allowance in order to reduce the economic burden of raising children and to promote (증진) children's rights and welfare. The child allowance is provided to households with a child under 8 years old.",
    "sentences": [
     {
      "spans": [
@@ -485,15 +499,18 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "아동 수당은 만 7세 미만 아동이 있는 가정에 지원하고 있다."
+      "아동 수당은 8세 미만 아동이 있는 가정에 지원하고 있다."
      ],
-     "translation": "The child allowance is provided to households with a child under 7 years old."
+     "translation": "The child allowance is provided to households with a child under 8 years old."
     }
    ]
   },
   {
    "type": "figure",
-   "text": "보육 기관 보육료를 아이행복카드로 결제할 수 있다."
+   "text": "국민행복카드 — 정부에서 지원하는 국가바우처를 한 장의 카드로 이용할 수 있는 카드입니다.",
+   "image": "figures/09-childcare/happiness-card.jpg",
+   "alt": "A leaflet for the National Happiness Card: the card in the middle, two panels on wider choice of card company and one card for 17 vouchers, and a row of ten icons for the vouchers it carries, among them pregnancy and birth care, childcare and kindergarten fees",
+   "wide": true
   },
   {
    "type": "section",
@@ -520,9 +537,9 @@ KIIP.chapter({
      "word": "일시적",
      "annotation": "일시적"
     },
-    "인 돌봄이 필요할 경우, 아동의 질병으로 인해 보육 시설 이용이 어려운 경우에도 돌봄 서비스를 제공한다. 이를 통해 아동을 안전하게 보호하고 부모의 일과 가정 생활이 균형을 이룰 수 있도록 지원한다. 서비스 신청은 아이 돌봄 지원 사업 누리집(https://dolbom.go.kr)에서 가능하다."
+    "인 돌봄이 필요할 경우, 아동의 질병으로 인해 보육 시설 이용이 어려운 경우에도 돌봄 서비스를 제공한다. 이를 통해 아동을 안전하게 보호하고 부모의 일과 가정 생활이 균형을 이룰 수 있도록 지원한다. 서비스 신청은 아이 돌봄 지원 사업 누리집(https://idolbom.go.kr)에서 가능하다."
    ],
-   "translation": "The government provides a service in which a child carer comes to the home, for children aged 12 and under in households where a gap in care arises because both parents work. Care is also provided where it is needed temporarily because a parent is away on business or working late, and where a child’s illness makes using a childcare facility difficult. It keeps the child safe and helps parents balance work and family life. Applications can be made on the child care support website (https://dolbom.go.kr).",
+   "translation": "The government provides a service in which a child carer comes to the home, for children aged 12 and under in households where a gap in care arises because both parents work. Care is also provided where it is needed temporarily because a parent is away on business or working late, and where a child’s illness makes using a childcare facility difficult. It keeps the child safe and helps parents balance work and family life. Applications can be made on the child care support website (https://idolbom.go.kr).",
    "sentences": [
     {
      "spans": [
@@ -559,9 +576,9 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "서비스 신청은 아이 돌봄 지원 사업 누리집(https://dolbom.go.kr)에서 가능하다."
+      "서비스 신청은 아이 돌봄 지원 사업 누리집(https://idolbom.go.kr)에서 가능하다."
      ],
-     "translation": "Applications can be made on the child care support website (https://dolbom.go.kr)."
+     "translation": "Applications can be made on the child care support website (https://idolbom.go.kr)."
     }
    ]
   },
@@ -608,7 +625,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "어린이집은 0세부터 초등학교 입학 전(만 5세)까지의 영·유아의 보육과 교육을 담당하며 ",
+    "어린이집은 0세부터 초등학교 입학 전(5세)까지의 영·유아의 보육과 교육을 담당하며 ",
     {
      "word": "보건복지부",
      "annotation": "보건복지부"
@@ -658,6 +675,7 @@ KIIP.chapter({
      "word": "돌보는",
      "annotation": "돌보다"
     },
+    " ",
     {
      "word": "가정 어린이집",
      "annotation": "가정 어린이집"
@@ -668,7 +686,7 @@ KIIP.chapter({
    "sentences": [
     {
      "spans": [
-      "어린이집은 0세부터 초등학교 입학 전(만 5세)까지의 영·유아의 보육과 교육을 담당하며 ",
+      "어린이집은 0세부터 초등학교 입학 전(5세)까지의 영·유아의 보육과 교육을 담당하며 ",
       {
        "word": "보건복지부",
        "annotation": "보건복지부"
@@ -724,6 +742,7 @@ KIIP.chapter({
        "word": "돌보는",
        "annotation": "돌보다"
       },
+      " ",
       {
        "word": "가정 어린이집",
        "annotation": "가정 어린이집"
@@ -762,7 +781,7 @@ KIIP.chapter({
      "word": "거점",
      "annotation": "거점"
     },
-    "형 야간 보육 등의 보육 서비스 지원하기도 한다."
+    "형 야간 보육 등의 보육 서비스를 지원하기도 한다."
    ],
    "translation": "Daycare center hours operate as 'basic childcare' (기본 보육) from 9 a.m. to 4 p.m., and 'extended childcare' (연장 보육) from 4 p.m. to 7:30 p.m. — the homeroom teacher is in charge of the basic childcare class, and a dedicated extended-childcare teacher (연장 보육 전담 교사) is in charge of the extended childcare class. Depending on the institution, childcare services may also be offered such as 24-hour childcare, where both daytime childcare (07:30–19:30) and nighttime childcare (19:30–07:30 the next day) are provided, holiday childcare, and hub-based nighttime childcare (거점형 야간 보육).",
    "sentences": [
@@ -799,7 +818,7 @@ KIIP.chapter({
        "word": "거점",
        "annotation": "거점"
       },
-      "형 야간 보육 등의 보육 서비스 지원하기도 한다."
+      "형 야간 보육 등의 보육 서비스를 지원하기도 한다."
      ],
      "translation": "Depending on the institution, childcare services may also be offered such as 24-hour childcare, where both daytime childcare (07:30–19:30) and nighttime childcare (19:30–07:30 the next day) are provided, holiday childcare, and hub-based nighttime childcare (거점형 야간 보육)."
     }
@@ -835,7 +854,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "유치원은 만 3세부터 초등학교 입학 전(만 5세)까지의 유아의 교육을 담당하는 교육 기관으로 ",
+    "유치원은 3세부터 초등학교 입학 전(5세)까지의 유아의 교육을 담당하는 교육 기관으로 ",
     {
      "word": "교육부",
      "annotation": "교육부"
@@ -850,7 +869,7 @@ KIIP.chapter({
      "word": "법인",
      "annotation": "법인"
     },
-    ", 종교단체가 설립한 사립 유치원이 있다. 보통 평일 오전 9시~오후 2시 정도까지 운영 되며, 맞벌이 부모의 자녀를 위하여 오전 7시~오후 8시 정도까지 ",
+    ", 종교단체가 설립한 사립 유치원이 있다. 보통 평일 오전 9시~오후 2시 정도까지 운영되며, 맞벌이 부모의 자녀를 위하여 오전 7시~오후 8시 정도까지 ",
     {
      "word": "종일반",
      "annotation": "종일반"
@@ -861,7 +880,7 @@ KIIP.chapter({
    "sentences": [
     {
      "spans": [
-      "유치원은 만 3세부터 초등학교 입학 전(만 5세)까지의 유아의 교육을 담당하는 교육 기관으로 ",
+      "유치원은 3세부터 초등학교 입학 전(5세)까지의 유아의 교육을 담당하는 교육 기관으로 ",
       {
        "word": "교육부",
        "annotation": "교육부"
@@ -888,7 +907,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "보통 평일 오전 9시~오후 2시 정도까지 운영 되며, 맞벌이 부모의 자녀를 위하여 오전 7시~오후 8시 정도까지 ",
+      "보통 평일 오전 9시~오후 2시 정도까지 운영되며, 맞벌이 부모의 자녀를 위하여 오전 7시~오후 8시 정도까지 ",
       {
        "word": "종일반",
        "annotation": "종일반"
@@ -932,7 +951,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "어린이집이나 유치원에서 실시하는 여러 가지 활동"
+   "text": "어린이집이나 유치원에서 실시하는 여러 가지 활동",
+   "image": "figures/09-childcare/activities.jpg",
+   "alt": "Three photographs: four children holding up their drawings, children building with large foam blocks, and children running hand in hand across a grassy field",
+   "wide": true
   },
   {
    "type": "section",
@@ -954,7 +976,7 @@ KIIP.chapter({
      "word": "불가피",
      "annotation": "불가피"
     },
-    "한 경우 24시간 동안(07:30~다음날 07:30) 보육 서비스를 제공한다. 자녀를 24시간 어린이집에 보냈다 하더라도 부모(",
+    "한 경우 24시간 동안(07:30 ~ 다음날 07:30) 보육 서비스를 제공한다. 자녀를 24시간 어린이집에 보냈다 하더라도 부모(",
     {
      "word": "보호자",
      "annotation": "보호자"
@@ -980,7 +1002,7 @@ KIIP.chapter({
        "word": "불가피",
        "annotation": "불가피"
       },
-      "한 경우 24시간 동안(07:30~다음날 07:30) 보육 서비스를 제공한다. "
+      "한 경우 24시간 동안(07:30 ~ 다음날 07:30) 보육 서비스를 제공한다. "
      ],
      "translation": "A 24-hour nursery provides care around the clock (07:30 to 07:30 the next day) where it cannot be avoided — a parent working at night, a single-parent or grandparent-headed household."
     },
@@ -1091,7 +1113,7 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    "은 0세부터 만 5세까지 아이들의 보육과 교육을 담당하며 ",
+    "은 0세부터 5세까지 아이들의 보육과 교육을 담당하며 ",
     {
      "blank": ""
     },
@@ -1104,7 +1126,7 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    "은 만 3세부터 초등학교 입학 전 만 ",
+    "은 3세부터 초등학교 입학 전 ",
     {
      "blank": ""
     },
@@ -1306,7 +1328,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 산후 조리 음식 중 하나인 미역국"
+   "text": "한국의 산후 조리 음식 중 하나인 미역국",
+   "image": "figures/09-childcare/miyeokguk.jpg",
+   "alt": "A bowl of dark seaweed soup with pieces of beef"
   },
   {
    "type": "paragraph",
@@ -1333,7 +1357,7 @@ KIIP.chapter({
    "characters": [],
    "notes": [
     "The card through which the state's support for pregnancy and birth is paid. Obtainable at a bank with a certificate of pregnancy, or online or by telephone.",
-    "Its counterpart later in the chapter is the 아이행복카드, for nursery and kindergarten fees — the same naming, one step further on."
+    "The same card pays nursery fees and kindergarten tuition later in the chapter — one card for many state vouchers, as its leaflet says."
    ],
    "surfaces": []
   },
@@ -1992,13 +2016,29 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "아이행복카드": {
-   "headword": "아이행복카드",
-   "hanja": null,
-   "meaning": "the Child Happiness Card",
-   "characters": [],
+  "유치원": {
+   "headword": "유치원",
+   "hanja": "幼稚園",
+   "meaning": "a kindergarten",
+   "characters": [
+    {
+     "char": "幼",
+     "reading": "유",
+     "gloss": "young — the same 幼 as in 유아, 유년"
+    },
+    {
+     "char": "稚",
+     "reading": "치",
+     "gloss": "young, immature — as in 유치하다 “childish”"
+    },
+    {
+     "char": "園",
+     "reading": "원",
+     "gloss": "garden — as in 공원 “park”, 동물원"
+    }
+   ],
    "notes": [
-    "Pays nursery fees and kindergarten tuition. Applied for at a bank, online or by telephone, like the 국민행복카드 before it."
+    "A garden for the young, the same image as the German Kindergarten. Applied for online through 처음학교로, as the margin says."
    ],
    "surfaces": []
   },
@@ -2040,7 +2080,7 @@ KIIP.chapter({
     }
    ],
    "notes": [
-    "Paid since September 2018 to households with a child under seven, and paid regardless of how the child is cared for — which is what separates it from the 양육 수당."
+    "Paid since September 2018 to households with a child under eight, and paid regardless of how the child is cared for — which is what separates it from the 양육 수당."
    ],
    "surfaces": []
   },
@@ -2519,6 +2559,9 @@ KIIP.chapter({
   },
   {
    "why": "Pages 52-53, the opener for 제2편 교육, are not transcribed: they carry the part's name and nothing else."
+  },
+  {
+   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 54, the card in the margin of p. 55 or the 국민행복카드 leaflet beside the second article. Those captions are written here: a description of the four photos, the glossary term, and the leaflet's own headline."
   }
  ],
  "slug": "09-childcare"

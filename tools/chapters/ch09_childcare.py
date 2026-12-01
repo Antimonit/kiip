@@ -18,7 +18,12 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{영아} 0-2세", "{유아} 3-5세"),
         PARAGRAPH("다음은 한국의 출산 및 보육 제도 관련 사진입니다."),
-        FIGURE("임신한 여성의 모습 · 갓 태어난 아기의 모습 · 어린이집에서 노는 모습 · 유치원에서 함께 식사하는 " "모습"),
+        FIGURE("임신한 여성의 모습 · 갓 태어난 아기의 모습 · 아빠와 아이가 노는 모습 · 유치원에서 함께 식사하는 "
+               "모습", image="warmup.jpg", wide=True,
+               alt="Four photographs: a pregnant woman in headphones resting on a "
+                   "bed, a newborn baby lying on a blanket, a father playing with "
+                   "building blocks with a small girl on a mat at home, and a "
+                   "teacher smiling over children eating at a table"),
         HEADING(4, "01 한국에서 본인이나 주변의 가족(지인)이 이와 같은 상황과 관련하여 어떤 지원을 받았습니까?"),
         HEADING(4, "02 자신의 고향 나라에서 임신, 출산, 보육과 관련하여 이루어지고 있는 지원에 대해 말해 봅시다."),
         SECTION("goals", "학습목표"),
@@ -53,9 +58,10 @@ CHAPTER = dict(
                dict(en="before a child is born")),
               ("임산부 교육프로그램", "모유 수유 교실, 임산부 체조 교실, 출산 준비 교실, 아기 마사지 교실 등",
               "임산부 교육프로그램",
-               dict(en="breastfeeding classes, exercise classes for expectant mothers, childbirth preparation classes, baby massage classes and so on")),
-              ("보육", "아이를 보살피고 돌봄", "보육",
-               dict(en="looking after and caring for a child"))),
+               dict(en="breastfeeding classes, exercise classes for expectant mothers, childbirth preparation classes, baby massage classes and so on"))),
+        FIGURE("국민행복카드", image="card.jpg",
+               alt="A white National Happiness Card with a chip and a tree of "
+                   "small coloured circles held up by two hands"),
         PARAGRAPH("한국은 출산을 {장려하}고 {양육}에 대한 {경제}적 부담을 줄여주기 위해 임신, 출산, 양육에 필요한 "
           "비용을 지원하고 있다. 임신을 하게 되면 정부에서 임산부의 건강 관리와 출산에 필요한 비용의 일부를 "
           "‘국민행복카드’를 통해 지원한다."),
@@ -67,14 +73,18 @@ CHAPTER = dict(
           "Systems Supporting Childcare and Early Childhood Education" "\n\n"
           "Childcare fees or preschool tuition are supported for "
           "citizens' infant/toddler children (ages 0 to 5 and under) "
-          "attending daycare centers or kindergartens before entering "
-          "elementary school. You can apply for the 'Children's "
-          "Happiness Card' at a bank, online, or by phone, and use "
-          "this card to pay for daycare center childcare fees or "
-          "kindergarten tuition." "\n\n"
+          "attending daycare centres or kindergartens before entering "
+          "elementary school. You obtain the 'National Happiness Card' "
+          "by visiting a bank, online or by phone, and once you apply "
+          "for the support at the community centre where you live or "
+          "on the Bokjiro website, you can use this card to pay "
+          "daycare centre childcare fees or kindergarten tuition. If "
+          "you already hold a National Happiness Card, you can apply "
+          "for the support straight away, without going through the "
+          "card issuing procedure. "
           "The support amount differs depending on the child's age or "
-          "the type of institution (daycare center vs. kindergarten). "
-          "Even if a child isn't sent to a daycare center or "
+          "the type of institution (daycare centre or kindergarten). "
+          "Even if a child isn't sent to a daycare centre or "
           "kindergarten and is raised at home instead, a childcare "
           "allowance is provided depending on the child's age." "\n\n"
           "Besides supporting childcare fees or the childcare "
@@ -82,18 +92,30 @@ CHAPTER = dict(
           "been paying a child allowance in order to reduce the "
           "economic burden of raising children and to promote (증진) "
           "children's rights and welfare. The child allowance is "
-          "provided to households with a child under 7 years old."),
-        GLOSSARY(("증진", "기운이나 세력이 점점 더 늘어 가고 나아감", "증진",
-                  dict(en="energy or strength growing and advancing little by little"))),
-        PARAGRAPH("초등학교에 입학하기 전 어린이집이나 유치원을 다니는 국민의 영·유아(0~만 5세 이하) 자녀를 대상으로 "
-          "{보육비}나 유아 학비가 지원된다. 은행을 방문하거나 인터넷, 전화로 ‘아이행복카드’를 신청하고 이 "
-          "카드로 어린이집 보육비나 유치원 유아 학비를 결제할 수 있다."),
-        PARAGRAPH("자녀의 나이나 기관의 {유형}(어린이집, 유치원)에 따라 지원 금액이 다르다. 어린이집이나 유치원을 "
+          "provided to households with a child under 8 years old."),
+        GLOSSARY(("보육", "아이를 보살피고 돌봄", "보육",
+                  dict(en="looking after and caring for a child")),
+              ("유치원", "자녀의 유치원 입학을 원할 경우 ‘처음학교로’에 온라인으로 접속하면 유치원에 대한 정보도 얻을 수 "
+               "있고, 입학 신청도 할 수 있다.", "유치원",
+               dict(en="Where you want your child to start kindergarten, you can go online to ‘처음학교로’ (First School) to find information about kindergartens and also apply for a place.")),
+              ("증진", "기운이나 세력이 점점 더 늘어 가고 나아감", "증진",
+               dict(en="energy or strength growing and advancing little by little"))),
+        PARAGRAPH("초등학교에 입학하기 전 어린이집이나 유치원을 다니는 국민의 영·유아(0~5세 이하) 자녀를 대상으로 "
+          "{보육비}나 유아 학비가 지원된다. 은행을 방문하거나 인터넷, 전화로 ‘국민행복카드’를 발급받고 거주지 "
+          "주민센터나 복지로 홈페이지에서 지원을 신청하면 이 카드로 어린이집 보육비나 유치원 유아 학비를 결제할 수 "
+          "있다. 국민행복카드를 이미 소지하고 있는 경우, 카드발급절차 없이 곧바로 지원을 신청할 수 있다. "
+          "자녀의 나이나 기관의 {유형}(어린이집, 유치원)에 따라 지원 금액이 다르다. 어린이집이나 유치원을 "
           "이용하지 않고 집에서 {양육하}는 경우에도 자녀의 {연령}에 따라 양육 {수당}이 지원되고 있다."),
         PARAGRAPH("정부에서는 보육료나 양육 수당 지원 외에도 2018년 9월부터 아동 양육에 따른 경제적 부담을 줄이고 "
-          "아동의 권리와 복지 증진을 위해 아동 수당을 지급하고 있다. 아동 수당은 만 7세 미만 아동이 있는 "
+          "아동의 권리와 복지 증진을 위해 아동 수당을 지급하고 있다. 아동 수당은 8세 미만 아동이 있는 "
           "가정에 지원하고 있다."),
-        FIGURE("보육 기관 보육료를 아이행복카드로 결제할 수 있다."),
+        FIGURE("국민행복카드 — 정부에서 지원하는 국가바우처를 한 장의 카드로 이용할 수 있는 카드입니다.",
+               image="happiness-card.jpg", wide=True,
+               alt="A leaflet for the National Happiness Card: the card in the "
+                   "middle, two panels on wider choice of card company and one "
+                   "card for 17 vouchers, and a row of ten icons for the "
+                   "vouchers it carries, among them pregnancy and birth care, "
+                   "childcare and kindergarten fees"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "맞벌이, 출장이나 야근 등으로 급한 돌봄이 필요하다면?", translation=
           "What if you need care urgently — both parents working, a work "
@@ -106,12 +128,12 @@ CHAPTER = dict(
           "using a childcare facility difficult. It keeps the child safe "
           "and helps parents balance work and family life. Applications can "
           "be made on the child care support website "
-          "(https://dolbom.go.kr)."),
+          "(https://idolbom.go.kr)."),
         PARAGRAPH("정부에서는 부모의 맞벌이 등으로 양육 공백이 발생하는 가정의 만 12세 이하의 아동을 대상으로 아이 "
           "돌보미가 찾아가는 돌봄 서비스를 제공하고 있다. 부모의 출장이나 야근 등으로 일시적인 돌봄이 필요할 "
           "경우, 아동의 질병으로 인해 보육 시설 이용이 어려운 경우에도 돌봄 서비스를 제공한다. 이를 통해 아동을 "
           "안전하게 보호하고 부모의 일과 가정 생활이 균형을 이룰 수 있도록 지원한다. 서비스 신청은 아이 돌봄 "
-          "지원 사업 누리집(https://dolbom.go.kr)에서 가능하다."),
+          "지원 사업 누리집(https://idolbom.go.kr)에서 가능하다."),
         SECTION("part", "02 영·유아를 위한 보육과 교육은 어디에서 담당할까?"),
         HEADING(2, "어린이집", translation="Daycare Centers" "\n\n"
           "Daycare centers (어린이집) handle childcare and education for "
@@ -143,15 +165,15 @@ CHAPTER = dict(
                dict(en="taking something on as a specialist task")),
               ("거점", "어떤 활동의 근거가 되는 중요한 지점", "거점",
                dict(en="an important point that serves as the base for an activity"))),
-        PARAGRAPH("어린이집은 0세부터 초등학교 입학 전(만 5세)까지의 영·유아의 보육과 교육을 담당하며 {보건복지부}에서 "
+        PARAGRAPH("어린이집은 0세부터 초등학교 입학 전(5세)까지의 영·유아의 보육과 교육을 담당하며 {보건복지부}에서 "
           "지정한 보육 기관이다. 정부나 지방 자치 단체에서 {설립한} 국·공립 어린이집, 민간인이 설립한 {사립} "
           "어린이집, 회사의 직원 자녀를 대상으로 하는 직장 어린이집, 교회나 성당 등과 같은 종교 단체에서 "
-          "{세운} 어린이집, 일반 {가정}에서 영·유아를 {돌보는}가정 어린이집 등이 있다."),
+          "{세운} 어린이집, 일반 {가정}에서 영·유아를 {돌보는} 가정 어린이집 등이 있다."),
         PARAGRAPH("어린이집 보육 시간은 오전 9시부터 오후 4시까지의 ‘기본 보육’과 오후 4시부터 오후 7시 30분까지 "
           "‘연장 보육’으로 운영되며 ‘{기본 보육반}’은 {담임 교사가|담임} ‘연장 보육반’은 연장 보육 "
           "전담교사가 담당한다. 기관에 따라 주간 보육(07:30~19:30)과 야간 "
           "보육(19:30~익일07:30)이 모두 이루어지는 24시간 보육, 휴일 보육, 거점형 야간 보육 등의 "
-          "보육 서비스 지원하기도 한다."),
+          "보육 서비스를 지원하기도 한다."),
         HEADING(2, "유치원", translation="Kindergarten" "\n\n"
           "Kindergarten (유치원) is an educational institution handling "
           "the education of young children from age 3 up to before "
@@ -173,13 +195,16 @@ CHAPTER = dict(
                   dict(en="controlling or governing with a given authority")),
               ("법인", "법적으로 권리와 의무를 가지는 조직", "법인",
                dict(en="an organisation that has rights and duties in law"))),
-        PARAGRAPH("유치원은 만 3세부터 초등학교 입학 전(만 5세)까지의 유아의 교육을 담당하는 교육 기관으로 교육부의 "
+        PARAGRAPH("유치원은 3세부터 초등학교 입학 전(5세)까지의 유아의 교육을 담당하는 교육 기관으로 교육부의 "
           "관할 아래 있다. 정부나 지방 자치 단체에서 설립한 국·공립 유치원과 개인이나 법인, 종교단체가 설립한 "
-          "사립 유치원이 있다. 보통 평일 오전 9시~오후 2시 정도까지 운영 되며, 맞벌이 부모의 자녀를 위하여 "
+          "사립 유치원이 있다. 보통 평일 오전 9시~오후 2시 정도까지 운영되며, 맞벌이 부모의 자녀를 위하여 "
           "오전 7시~오후 8시 정도까지 종일반이 운영되기도 한다."),
         PARAGRAPH("유치원 교육비는 일반적으로 국·공립이 사립보다 저렴한 편이다. 그래서 국·공립 유치원에 자녀를 보내려면 "
           "신청을 한 이후에 오랫동안 기다려야 하는 경우가 많다."),
-        FIGURE("어린이집이나 유치원에서 실시하는 여러 가지 활동"),
+        FIGURE("어린이집이나 유치원에서 실시하는 여러 가지 활동", image="activities.jpg", wide=True,
+               alt="Three photographs: four children holding up their drawings, "
+                   "children building with large foam blocks, and children "
+                   "running hand in hand across a grassy field"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "야간 돌봄 서비스를 제공하는 24시간 어린이집", translation=
           "The 24-hour nursery, for care at night" "\n\n"
@@ -198,7 +223,7 @@ CHAPTER = dict(
           "looks after them, and the guardian collects the child from the "
           "hub nursery."),
         PARAGRAPH("24시간 어린이집은 부모의 야간 경제 활동, 한 부모 또는 조손 가정 등의 불가피한 경우 24시간 "
-          "동안(07:30~다음날 07:30) 보육 서비스를 제공한다. 자녀를 24시간 어린이집에 보냈다 하더라도 "
+          "동안(07:30 ~ 다음날 07:30) 보육 서비스를 제공한다. 자녀를 24시간 어린이집에 보냈다 하더라도 "
           "부모(보호자)는 최소한 주 3회 이상 아동과 전화 또는 방문 등의 방식으로 아동과 접촉해야 하고 최소한 "
           "주 1회 이상 아동을 가정에 데려가 보호해야 한다."),
         PARAGRAPH("이외에 야간 돌봄이 필요한 영유아들을 권역별로 지정된 거점형 야간보육 어린이집에서 전담 보육교사가 함께 "
@@ -211,8 +236,8 @@ CHAPTER = dict(
         BULLET("(   )이나 (   )을 다니는 영·유아를 대상으로 보육비나 유아 학비가 (   )를 통해 지급된다."),
         BULLET("집에서 양육하는 경우에도 자녀의 연령에 따라 (   )이 지원된다."),
         HEADING(2, "02 영·유아를 위한 보육과 교육은 어디에서 담당할까?"),
-        BULLET("(   )은 0세부터 만 5세까지 아이들의 보육과 교육을 담당하며 (   )에서 지정한 시설이다."),
-        BULLET("(   )은 만 3세부터 초등학교 입학 전 만 (   )까지의 유아들이 다니는 교육부 관할 교육 " "기관이다."),
+        BULLET("(   )은 0세부터 5세까지 아이들의 보육과 교육을 담당하며 (   )에서 지정한 시설이다."),
+        BULLET("(   )은 3세부터 초등학교 입학 전 (   )까지의 유아들이 다니는 교육부 관할 교육 " "기관이다."),
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "태교와 산후조리 문화", translation="Taegyo and Postpartum Care Culture"
           "\n\n" "In Korea, it has traditionally been believed that a "
@@ -244,7 +269,8 @@ CHAPTER = dict(
           "맑게 해 주고 모유가 잘 나오도록 한다. 출산 후 먹는 음식은 나라마다 다르다. 예를 들어 베트남에서는 "
           "닭고기, 새우, 쇠고기를 볶은 요리와 ‘샤오옷’이라는 채소를 많이 먹는데 이는 자궁 속 찌꺼기를 빼는 데 "
           "도움을 준다고 한다."),
-        FIGURE("한국의 산후 조리 음식 중 하나인 미역국"),
+        FIGURE("한국의 산후 조리 음식 중 하나인 미역국", image="miyeokguk.jpg",
+               alt="A bowl of dark seaweed soup with pieces of beef"),
         PARAGRAPH("★ 자신의 고향 나라와 한국의 태교 문화나 산후 조리 문화를 비교하여 이야기해 봅시다.",
           "Compare the 태교 customs or the postpartum-care customs of your "
           "home country with Korea’s and talk about them."),
@@ -350,7 +376,7 @@ CHAPTER = dict(
             meaning="infants and toddlers",
             notes=["嬰兒 (infant, 嬰 = infant/baby + 兒 = child)",
                 "幼兒 (toddler/young child, 幼 = young + 兒 = child)",
-                "영·유아(0~만 5세 이하) = \"infants and toddlers (age 0 to 5 and "
+                "영·유아(0~5세 이하) = \"infants and toddlers (age 0 to 5 and "
                 "under)\""],
         ),
         "연장": dict(
@@ -506,10 +532,12 @@ CHAPTER = dict(
                 "Childcare fees or early-years tuition are supported for the infant "
                 "and preschool children of nationals — from birth to the age of five "
                 "— who attend a nursery or a kindergarten before entering primary "
-                "school. One applies for the Child Happiness Card at a bank, over the "
-                "internet or by telephone, and can pay nursery fees or kindergarten "
-                "tuition with it.",
-
+                "school. One obtains the National Happiness Card by visiting a bank, "
+                "over the internet or by telephone, and once the support is applied for "
+                "at the community centre where one lives or on the Bokjiro website, "
+                "nursery fees or kindergarten tuition can be paid with the card. Those "
+                "who already hold a National Happiness Card can apply for the support "
+                "straight away, without going through the procedure for issuing a card. "
                 "The amount supported differs with the child's age and with the kind "
                 "of institution, nursery or kindergarten. Where a child is raised at "
                 "home rather than at a nursery or kindergarten, a home care allowance "
@@ -519,7 +547,7 @@ CHAPTER = dict(
                 "has since September 2018 paid a child benefit, to lessen the "
                 "financial burden of raising a child and to advance children's rights "
                 "and welfare. It is provided to households with a child under the age "
-                "of seven.",
+                "of eight.",
             ],
         ),
         "어린이집": dict(
@@ -615,9 +643,9 @@ CHAPTER = dict(
             notes=["The card through which the state's support for pregnancy and birth "
                    "is paid. Obtainable at a bank with a certificate of pregnancy, or "
                    "online or by telephone.",
-                   "Its counterpart later in the chapter is the 아이행복카드, for "
-                   "nursery and kindergarten fees — the same naming, one step further "
-                   "on."],
+                   "The same card pays nursery fees and kindergarten tuition later in "
+                   "the chapter — one card for many state vouchers, as its leaflet "
+                   "says."],
         ),
         "산전": dict(
             hanja="産前", meaning="antenatal, before the birth",
@@ -657,10 +685,14 @@ CHAPTER = dict(
                    "kindergarten — the fee is named after which institution it is "
                    "paid to."],
         ),
-        "아이행복카드": dict(
-            meaning="the Child Happiness Card",
-            notes=["Pays nursery fees and kindergarten tuition. Applied for at a bank, "
-                   "online or by telephone, like the 국민행복카드 before it."],
+        "유치원": dict(
+            hanja="幼稚園", meaning="a kindergarten",
+            characters=[("幼", "유", "young — the same 幼 as in 유아, 유년"),
+                        ("稚", "치", "young, immature — as in 유치하다 “childish”"),
+                        ("園", "원", "garden — as in 공원 “park”, 동물원")],
+            notes=["A garden for the young, the same image as the German "
+                   "Kindergarten. Applied for online through 처음학교로, as the "
+                   "margin says."],
         ),
         "유형": dict(
             hanja="類型", meaning="a type, a category",
@@ -687,7 +719,7 @@ CHAPTER = dict(
             hanja="兒童手當", meaning="child benefit",
             characters=[("兒", "아", "child — the same 兒 as in 영아, 유아"),
                         ("童", "동", "child — as in 아동, 동화 “fairy tale”")],
-            notes=["Paid since September 2018 to households with a child under seven, "
+            notes=["Paid since September 2018 to households with a child under eight, "
                    "and paid regardless of how the child is cared for — which is what "
                    "separates it from the 양육 수당."],
         ),
@@ -923,5 +955,9 @@ CHAPTER = dict(
         "and not the page furniture.",
         "Pages 52-53, the opener for 제2편 교육, are not transcribed: they carry "
         "the part's name and nothing else.",
+        "The book prints no caption under the four 생각해 봅시다 photos on p. 54, "
+        "the card in the margin of p. 55 or the 국민행복카드 leaflet beside the "
+        "second article. Those captions are written here: a description of the "
+        "four photos, the glossary term, and the leaflet's own headline.",
     ],
 )
