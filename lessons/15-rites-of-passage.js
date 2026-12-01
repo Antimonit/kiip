@@ -36,6 +36,13 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "한국의 대표적인 의례",
+   "image": "figures/15-rites-of-passage/rites.jpg",
+   "alt": "Four photographs: a bride and groom smiling under falling petals at a wedding, a small child in traditional dress seated behind a table laid for a first birthday, mourners in black bowing before a portrait and flowers in a funeral room, and hands in white gloves setting a wine cup among chestnuts and fruit at an ancestral rite",
+   "wide": true
+  },
+  {
    "type": "labels",
    "items": [
     [
@@ -193,7 +200,7 @@ KIIP.chapter({
      "word": "결혼식",
      "annotation": "결혼식"
     },
-    "이라고 한다. 한국에서는 남녀 모두 만 18세가 되면 결혼할 수 있지만, 만 19세가 안된 ",
+    "이라고 한다. 한국에서는 남녀 모두 18세가 되면 결혼할 수 있지만, 19세가 안된 ",
     {
      "word": "미성년자",
      "annotation": "미성년자"
@@ -245,7 +252,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "한국에서는 남녀 모두 만 18세가 되면 결혼할 수 있지만, 만 19세가 안된 ",
+      "한국에서는 남녀 모두 18세가 되면 결혼할 수 있지만, 19세가 안된 ",
       {
        "word": "미성년자",
        "annotation": "미성년자"
@@ -531,7 +538,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "한국에서는 만 19세가 된 ",
+    "한국에서는 19세가 된 ",
     {
      "word": "젊은이",
      "annotation": "젊은이"
@@ -551,12 +558,12 @@ KIIP.chapter({
      "word": "성년의 날",
      "annotation": "성년의 날"
     },
-    "’로 기념하고 있다. 대체로 고등학교를 졸업한 이후에 만 19세를 맞이하게 된다. 결혼이나 ",
+    "’로 기념하고 있다. 대체로 고등학교를 졸업한 이후에 19세를 맞이하게 된다. 결혼이나 ",
     {
      "word": "선거",
      "annotation": "선거"
     },
-    " 등은 만 18세부터 할 수 있지만 ",
+    " 등은 18세부터 할 수 있지만 ",
     {
      "word": "흡연",
      "annotation": "흡연"
@@ -566,7 +573,7 @@ KIIP.chapter({
      "word": "음주",
      "annotation": "음주"
     },
-    " 등은 법적으로 만 19세부터 가능하다. ‘성년의 날’ 선물로는 ",
+    " 등은 법적으로 19세부터 가능하다.‘성년의 날’ 선물로는 ",
     {
      "word": "장미꽃",
      "annotation": "장미꽃"
@@ -578,11 +585,11 @@ KIIP.chapter({
     },
     "가 대표적이다."
    ],
-   "translation": "Korea marks the third Monday in May as the Coming of Age Day, congratulating young people who have turned nineteen on becoming adults and raising their sense of their own worth. Nineteen is generally reached after leaving high school. Marriage and voting are open from eighteen, but smoking and drinking are lawful only from nineteen. The usual presents for the day are roses and perfume.",
+   "translation": "Korea marks the third Monday in May as the Coming of Age Day, congratulating young people who have turned nineteen on becoming adults and raising their sense of their own worth. Nineteen is generally reached after leaving high school. Marriage and voting are open from eighteen, but smoking and drinking are lawful only from nineteen; the usual presents for the day are roses and perfume.",
    "sentences": [
     {
      "spans": [
-      "한국에서는 만 19세가 된 ",
+      "한국에서는 19세가 된 ",
       {
        "word": "젊은이",
        "annotation": "젊은이"
@@ -608,7 +615,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "대체로 고등학교를 졸업한 이후에 만 19세를 맞이하게 된다. "
+      "대체로 고등학교를 졸업한 이후에 19세를 맞이하게 된다. "
      ],
      "translation": "Nineteen is generally reached after leaving high school."
     },
@@ -619,7 +626,7 @@ KIIP.chapter({
        "word": "선거",
        "annotation": "선거"
       },
-      " 등은 만 18세부터 할 수 있지만 ",
+      " 등은 18세부터 할 수 있지만 ",
       {
        "word": "흡연",
        "annotation": "흡연"
@@ -629,13 +636,7 @@ KIIP.chapter({
        "word": "음주",
        "annotation": "음주"
       },
-      " 등은 법적으로 만 19세부터 가능하다. "
-     ],
-     "translation": "Marriage and voting are open from eighteen, but smoking and drinking are lawful only from nineteen."
-    },
-    {
-     "spans": [
-      "‘성년의 날’ 선물로는 ",
+      " 등은 법적으로 19세부터 가능하다.‘성년의 날’ 선물로는 ",
       {
        "word": "장미꽃",
        "annotation": "장미꽃"
@@ -647,13 +648,15 @@ KIIP.chapter({
       },
       "가 대표적이다."
      ],
-     "translation": "The usual presents for the day are roses and perfume."
+     "translation": "Marriage and voting are open from eighteen, but smoking and drinking are lawful only from nineteen; the usual presents for the day are roses and perfume."
     }
    ]
   },
   {
    "type": "figure",
-   "text": "2019 성년의 날 기념식(여성가족부) (사진 출처: 〈연합뉴스〉)"
+   "text": "2019 성년의 날 기념식(여성가족부) (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/15-rites-of-passage/coming-of-age.jpg",
+   "alt": "A row of young people and a few officials standing on a stage and applauding, under a banner for the 2019 Coming of Age Day ceremony reading 새로운 출발, 희망찬 내일"
   },
   {
    "type": "section",
@@ -734,6 +737,12 @@ KIIP.chapter({
      "translation": "Photographs are also taken, to record the child’s growth and to keep a beautiful memory."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "백일 사진",
+   "image": "figures/15-rites-of-passage/baegil.jpg",
+   "alt": "A baby in a white dress sitting on a small chair before a window, among vases of white and purple flowers set out for a hundredth-day photograph"
   },
   {
    "type": "section",
@@ -926,7 +935,7 @@ KIIP.chapter({
      "word": "간결한",
      "annotation": "간결하다"
     },
-    " 인사말을 전한다. 셋째 날은 고인을 보내 드리는 날이다. 고인을 ",
+    " 인사말을 전한다. 장례 셋째 날은 고인을 보내드리는 날이다. 장례식장을 떠나 종교나 신념에 따라 고인을 ",
     {
      "word": "묘지",
      "annotation": "묘지"
@@ -953,7 +962,7 @@ KIIP.chapter({
     },
     "에 모시기도 한다."
    ],
-   "translation": "A caller comes soberly, in neat clothes of black or near-black, with a gift of condolence money. Entering the hall they bow twice to the deceased and once to the bereaved family. Practice differs a little with religion; Protestants may stand in silent prayer instead of bowing. The caller offers the family a few brief words of comfort. The third day is the day of parting. The deceased may be buried in a cemetery, or cremated and laid in a charnel house or a memorial park.",
+   "translation": "A caller comes soberly, in neat clothes of black or near-black, with a gift of condolence money. Entering the hall they bow twice to the deceased and once to the bereaved family. Practice differs a little with religion; Protestants may stand in silent prayer instead of bowing. The caller offers the family a few brief words of comfort. The third day of the funeral is the day of parting. Leaving the funeral hall, the deceased may, according to religion or belief, be buried in a cemetery, or cremated and laid in a charnel house or a memorial park.",
    "sentences": [
     {
      "spans": [
@@ -1025,13 +1034,13 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "셋째 날은 고인을 보내 드리는 날이다. "
+      "장례 셋째 날은 고인을 보내드리는 날이다. "
      ],
-     "translation": "The third day is the day of parting."
+     "translation": "The third day of the funeral is the day of parting."
     },
     {
      "spans": [
-      "고인을 ",
+      "장례식장을 떠나 종교나 신념에 따라 고인을 ",
       {
        "word": "묘지",
        "annotation": "묘지"
@@ -1058,13 +1067,15 @@ KIIP.chapter({
       },
       "에 모시기도 한다."
      ],
-     "translation": "The deceased may be buried in a cemetery, or cremated and laid in a charnel house or a memorial park."
+     "translation": "Leaving the funeral hall, the deceased may, according to religion or belief, be buried in a cemetery, or cremated and laid in a charnel house or a memorial park."
     }
    ]
   },
   {
    "type": "figure",
-   "text": "봉안당 모습"
+   "text": "봉안당 모습",
+   "image": "figures/15-rites-of-passage/bonandang.jpg",
+   "alt": "Walls of small square niches faced in pale stone and framed in black, some niches decorated with small pictures and flowers, in an open-air columbarium"
   },
   {
    "type": "heading",
@@ -1324,7 +1335,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "전통적인 제사상 모습"
+   "text": "전통적인 제사상 모습",
+   "image": "figures/15-rites-of-passage/jesasang.jpg",
+   "alt": "A low black table crowded with fruit, rice cakes, fish and other dishes, with two white candles behind it, before a folding screen covered in Chinese characters"
   },
   {
    "type": "section",
@@ -1499,6 +1512,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "자연장 모습",
+   "image": "figures/15-rites-of-passage/natural-burial.jpg",
+   "alt": "Rows of small pine trees on a sunny hillside beside a low stone wall"
+  },
+  {
    "type": "section",
    "kind": "review",
    "text": "주요 내용정리"
@@ -1511,7 +1530,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "한국에서는 남녀 모두 만 ",
+    "한국에서는 남녀 모두 ",
     {
      "blank": ""
     },
@@ -1531,7 +1550,7 @@ KIIP.chapter({
   {
    "type": "bullet",
    "spans": [
-    "만 19세가 된 젊은이들에게 성인이 되었음을 축하하기 위해 매년 5월 셋째 월요일을 ",
+    "19세가 된 젊은이들에게 성인이 되었음을 축하하기 위해 매년 5월 셋째 월요일을 ",
     {
      "blank": ""
     },
@@ -1577,7 +1596,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "부모님, 오래 오래 사세요!",
+   "topic": "[부모님, 오래 오래 사세요!]",
    "titleTranslation": "Mother, Father, may you live long!"
   },
   {
@@ -1705,7 +1724,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "칠순 잔치(고희연) 모습"
+   "text": "칠순 잔치(고희연) 모습",
+   "image": "figures/15-rites-of-passage/chilsun.jpg",
+   "alt": "An elderly couple in hanbok smiling behind a table piled with tangerines, rice cakes and fruit, under a banner reading 부모님, 사랑합니다"
+  },
+  {
+   "type": "figure",
+   "text": "[한국에서 나이를 일컫는 말]"
   },
   {
    "type": "table",
@@ -3350,13 +3375,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 장례식 article on p. 86 is hard to read: the sentences about the third day appear twice over, once faintly. I have taken the fainter run as show-through from the facing page and kept the darker one, but that paragraph is worth checking against the book."
+   "why": "The table of age names on p. 87 is printed as four age-and-name pairs across, three rows deep, under the title [한국에서 나이를 일컫는 말] and with no header row. It is set here as a single two-column table of twelve rows, which reads better on a narrow screen, with a header 나이 / 일컫는 말 that the book does not print."
   },
   {
-   "why": "The table of age names on p. 87 is printed as four age-and-name pairs across, three rows deep. It is set here as a single two-column table of twelve rows, which reads better on a narrow screen."
-  },
-  {
-   "why": "The 관련 단원 table on p. 84 merges 기본 and 문화 across its two rows. A merged cell cannot be expressed here, so both values repeat."
+   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 84, only a label under each; the caption 한국의 대표적인 의례 is written here from the line above them. The photos in the two 알아두면 좋아요 boxes have no caption either: 백일 사진 and 자연장 모습 are mine."
   }
  ],
  "slug": "15-rites-of-passage"

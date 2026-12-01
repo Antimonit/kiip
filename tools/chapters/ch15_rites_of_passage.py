@@ -17,6 +17,13 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{통과의례}"),
         PARAGRAPH("다음은 한국의 대표적인 {의례}와 관련된 사진입니다."),
+        FIGURE("한국의 대표적인 의례", image="rites.jpg", wide=True,
+               alt="Four photographs: a bride and groom smiling under falling "
+                   "petals at a wedding, a small child in traditional dress "
+                   "seated behind a table laid for a first birthday, mourners "
+                   "in black bowing before a portrait and flowers in a funeral "
+                   "room, and hands in white gloves setting a wine cup among "
+                   "chestnuts and fruit at an ancestral rite"),
         LABELS("{결혼식}", "{돌잔치}", "{장례식}", "{제사}"),
         HEADING(4, "01 한국에서 생활하면서 사진에 나온 의례 중에 직접 경험해 보았거나 TV, 영화 등을 "
              "통해 본 것이 있습니까?"),
@@ -42,7 +49,7 @@ CHAPTER = dict(
               ("축의금", "축하하는 마음을 나타내기 위해 내는 돈", "축의금",
                dict(en="money given to express congratulations"))),
         PARAGRAPH("남자와 여자가 부부가 되기로 {서약}하는 {의례}를 {결혼식}이라고 한다. 한국에서는 "
-          "남녀 모두 만 18세가 되면 결혼할 수 있지만, 만 19세가 안된 {미성년자}의 경우는 "
+          "남녀 모두 18세가 되면 결혼할 수 있지만, 19세가 안된 {미성년자}의 경우는 "
           "부모의 {동의}가 있어야 결혼할 수 있다. 결혼식을 한다고 해서 {정식}으로 부부가 되는 "
           "것은 아니다. 시·군·구청에 {혼인 신고}를 해야 {법적}인 부부로 인정받는다."),
         PARAGRAPH("일반적으로 {신랑}과 {신부}는 가족, 친척, 친구, 직장 동료 등 많은 사람들의 축하 "
@@ -62,12 +69,16 @@ CHAPTER = dict(
                   dict(en="a person who has become an adult. Generally means those aged 19 or over")),
               ("자부심", "자기 자신의 가치나 능력을 믿고 당당히 여기는 마음", "자부심",
                dict(en="the feeling of trusting in one's own worth or ability and holding oneself with confidence"))),
-        PARAGRAPH("한국에서는 만 19세가 된 {젊은이}에게 {성인}이 되었음을 축하하고 {자부심}을 높이기 "
+        PARAGRAPH("한국에서는 19세가 된 {젊은이}에게 {성인}이 되었음을 축하하고 {자부심}을 높이기 "
           "위해 매년 5월 셋째 월요일을 ‘{성년의 날}’로 기념하고 있다. 대체로 고등학교를 졸업한 "
-          "이후에 만 19세를 맞이하게 된다. 결혼이나 {선거} 등은 만 18세부터 할 수 있지만 "
-          "{흡연}이나 {음주} 등은 법적으로 만 19세부터 가능하다. ‘성년의 날’ 선물로는 "
+          "이후에 19세를 맞이하게 된다. 결혼이나 {선거} 등은 18세부터 할 수 있지만 "
+          "{흡연}이나 {음주} 등은 법적으로 19세부터 가능하다.‘성년의 날’ 선물로는 "
           "{장미꽃}과 {향수}가 대표적이다."),
-        FIGURE("2019 성년의 날 기념식(여성가족부) (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("2019 성년의 날 기념식(여성가족부) (사진 출처: 〈연합뉴스〉)",
+               image="coming-of-age.jpg",
+               alt="A row of young people and a few officials standing on a "
+                   "stage and applauding, under a banner for the 2019 Coming "
+                   "of Age Day ceremony reading 새로운 출발, 희망찬 내일"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "백일을 축하합니다!", translation=
@@ -86,6 +97,10 @@ CHAPTER = dict(
           "모여 아이의 백일을 축하해 주며, 이웃이나 친한 사람들에게 백일을 기념하는 떡을 "
           "{돌리기도|돌리다} 한다. 또한 아이의 성장과 아름다운 {추억}을 남기기 위해 백일 "
           "사진을 찍는다."),
+        FIGURE("백일 사진", image="baegil.jpg",
+               alt="A baby in a white dress sitting on a small chair before a "
+                   "window, among vases of white and purple flowers set out "
+                   "for a hundredth-day photograph"),
 
         SECTION("part", "02 장례식과 제사는 어떤 모습일까?"),
         HEADING(2, "죽은 사람을 떠나 보냄, 장례식"),
@@ -110,9 +125,13 @@ CHAPTER = dict(
           "{조의금}을 준비한다. 장례식장에 들어가면 고인에게 절을 두 번, {유족}에게는 한 번의 "
           "절을 한다. 종교에 따라 조금씩 차이가 있는데, {개신교}의 경우 절 대신에 {묵념}을 "
           "하기도 한다. 문상객은 유족에게 {위로}의 마음을 담아 {간결한|간결하다} 인사말을 "
-          "전한다. 셋째 날은 고인을 보내 드리는 날이다. 고인을 {묘지}에 {매장}하기도 하고, "
+          "전한다. 장례 셋째 날은 고인을 보내드리는 날이다. 장례식장을 떠나 종교나 신념에 따라 "
+          "고인을 {묘지}에 {매장}하기도 하고, "
           "{화장}을 거친 후 {봉안당}이나 {추모공원}에 모시기도 한다."),
-        FIGURE("봉안당 모습"),
+        FIGURE("봉안당 모습", image="bonandang.jpg",
+               alt="Walls of small square niches faced in pale stone and "
+                   "framed in black, some niches decorated with small "
+                   "pictures and flowers, in an open-air columbarium"),
 
         HEADING(2, "조상을 정성껏 섬김, 제사"),
         MARGIN("{음복}"),
@@ -125,7 +144,10 @@ CHAPTER = dict(
           "한다. 음복은 조상이 주는 {복}을 나누어 받는다는 의미가 담겨 있다."),
         PARAGRAPH("최근에는 종교나 가정의 {여건}에 따라 제사를 지내는 방식도 다양해지고 있다. "
           "{전반적}으로 제사를 드리는 {횟수}나 시간, 제사 음식의 종류가 {간소화}되고 있다."),
-        FIGURE("전통적인 제사상 모습"),
+        FIGURE("전통적인 제사상 모습", image="jesasang.jpg",
+               alt="A low black table crowded with fruit, rice cakes, fish and "
+                   "other dishes, with two white candles behind it, before a "
+                   "folding screen covered in Chinese characters"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "장례 문화가 바뀌고 있다", translation=
@@ -149,13 +171,16 @@ CHAPTER = dict(
           "방문한다. 최근에는 환경과 {생태}를 강조하는 {자연장}도 {주목}을 받고 있다. 자연장은 "
           "화장한 유골을 나무, {화초}, {잔디} 주변에 묻는 방식이다. 이를 통해 생활 공간 "
           "가까이에 고인을 모시면서 자연환경 {보존}에도 {기여}할 수 있다."),
+        FIGURE("자연장 모습", image="natural-burial.jpg",
+               alt="Rows of small pine trees on a sunny hillside beside a "
+                   "low stone wall"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 결혼식, 돌잔치, 성년식은 어떤 모습일까?"),
-        BULLET("한국에서는 남녀 모두 만 (        )세가 되면 결혼을 할 수 있다."),
+        BULLET("한국에서는 남녀 모두 (        )세가 되면 결혼을 할 수 있다."),
         BULLET("아이의 첫 생일에 여러 물건을 상 위에 올려놓고, 아이가 골라잡은 물건으로 아이의 "
           "미래를 예상해 보는 것을 (        )라고 한다."),
-        BULLET("만 19세가 된 젊은이들에게 성인이 되었음을 축하하기 위해 매년 5월 셋째 월요일을 "
+        BULLET("19세가 된 젊은이들에게 성인이 되었음을 축하하기 위해 매년 5월 셋째 월요일을 "
           "(        )로 지정하고 있다."),
         HEADING(3, "02 장례식과 제사는 어떤 모습일까?"),
         BULLET("장례는 일반적으로 (        )일 동안 절차를 진행한다."),
@@ -165,7 +190,7 @@ CHAPTER = dict(
           "한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "부모님, 오래 오래 사세요!", translation=
+        HEADING(3, "[부모님, 오래 오래 사세요!]", translation=
           "Mother, Father, may you live long!" "\n\n"
           "In Korea the sixtieth birthday one meets after being born is "
           "called 환갑, or 회갑. In the old days, when average life "
@@ -180,7 +205,11 @@ CHAPTER = dict(
           "그래서 부모가 환갑을 맞이하면 자녀들은 친척과 친구들을 초대하여 잔치를 열어 부모가 "
           "오래 사시기를 {기원하였다|기원하다}. 평균 수명이 길어진 요즘에는 환갑 잔치를 여는 "
           "경우는 {드물고|드물다} 70살을 축하하는 {칠순} 잔치({고희연})를 하는 경우가 많다."),
-        FIGURE("칠순 잔치(고희연) 모습"),
+        FIGURE("칠순 잔치(고희연) 모습", image="chilsun.jpg",
+               alt="An elderly couple in hanbok smiling behind a table piled "
+                   "with tangerines, rice cakes and fruit, under a banner "
+                   "reading 부모님, 사랑합니다"),
+        FIGURE("[한국에서 나이를 일컫는 말]"),
         TABLE(["나이", "일컫는 말"],
               [["15세", "지학"], ["20세", "약관/방년"], ["30세", "입지"],
                ["40세", "불혹"], ["50세", "지천명"], ["60세", "육순/이순"],
@@ -229,7 +258,7 @@ CHAPTER = dict(
                 "becoming adults and raising their sense of their own worth. "
                 "Nineteen is generally reached after leaving high school. "
                 "Marriage and voting are open from eighteen, but smoking and "
-                "drinking are lawful only from nineteen. The usual presents "
+                "drinking are lawful only from nineteen; the usual presents "
                 "for the day are roses and perfume.",
             ],
         ),
@@ -248,9 +277,10 @@ CHAPTER = dict(
                 "family. Practice differs a little with religion; Protestants "
                 "may stand in silent prayer instead of bowing. The caller "
                 "offers the family a few brief words of comfort. The third "
-                "day is the day of parting. The deceased may be buried in a "
-                "cemetery, or cremated and laid in a charnel house or a "
-                "memorial park.",
+                "day of the funeral is the day of parting. Leaving the "
+                "funeral hall, the deceased may, according to religion or "
+                "belief, be buried in a cemetery, or cremated and laid in a "
+                "charnel house or a memorial park.",
             ],
         ),
         "조상을 정성껏 섬김, 제사": dict(
@@ -759,15 +789,15 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The 장례식 article on p. 86 is hard to read: the sentences about the "
-        "third day appear twice over, once faintly. I have taken the fainter "
-        "run as show-through from the facing page and kept the darker one, "
-        "but that paragraph is worth checking against the book.",
         "The table of age names on p. 87 is printed as four age-and-name "
-        "pairs across, three rows deep. It is set here as a single "
+        "pairs across, three rows deep, under the title [한국에서 나이를 "
+        "일컫는 말] and with no header row. It is set here as a single "
         "two-column table of twelve rows, which reads better on a narrow "
-        "screen.",
-        "The 관련 단원 table on p. 84 merges 기본 and 문화 across its two rows. "
-        "A merged cell cannot be expressed here, so both values repeat.",
+        "screen, with a header 나이 / 일컫는 말 that the book does not print.",
+        "The book prints no caption under the four 생각해 봅시다 photos on "
+        "p. 84, only a label under each; the caption 한국의 대표적인 의례 is "
+        "written here from the line above them. The photos in the two "
+        "알아두면 좋아요 boxes have no caption either: 백일 사진 and 자연장 "
+        "모습 are mine.",
     ],
 )
