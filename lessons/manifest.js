@@ -283,5 +283,11 @@ KIIP.manifest([
   "slug": "47-chungcheong",
   "title": "충청 지역",
   "titleEn": "The 충청 region"
+ },
+ {
+  "number": 48,
+  "slug": "48-jeolla",
+  "title": "전라 지역",
+  "titleEn": "The 전라 region"
  }
 ]);
