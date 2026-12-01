@@ -25,27 +25,10 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     {
-      "word": "택배",
-      "annotation": "택배"
-     }
-    ],
-    [
-     {
-      "word": "야근",
-      "annotation": "야근"
-     }
-    ],
-    [
-     {
-      "word": "회식",
-      "annotation": "회식"
-     }
-    ]
-   ]
+   "type": "figure",
+   "text": "한국의 일터와 관련된 다양한 모습",
+   "image": "figures/03-workplace/workplace-scenes.jpg",
+   "alt": "Four photographs: three factory workers in work jackets talking, a courier carrying boxes up a stairwell, an office tower with its windows lit at night, and colleagues clinking beer glasses over a meal"
   },
   {
    "type": "heading",
@@ -173,7 +156,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "한국에서는 만 15세 이상부터 일을 하는 것이 가능하다. 그러나 일반적으로는 고등학교 졸업 후 20대 ",
+    "한국에서는 15세 이상부터 일을 하는 것이 가능하다. 그러나 일반적으로는 고등학교 졸업 후 20대 ",
     {
      "word": "초반",
      "annotation": "초반"
@@ -209,7 +192,7 @@ KIIP.chapter({
    "sentences": [
     {
      "spans": [
-      "한국에서는 만 15세 이상부터 일을 하는 것이 가능하다. "
+      "한국에서는 15세 이상부터 일을 하는 것이 가능하다. "
      ],
      "translation": "In Korea, it's possible to work from age 15 and up."
     },
@@ -442,7 +425,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "남편과 아내 모두가 일을 하는 맞벌이 부부도 증가하고 있으나(맞벌이 가구 비율 46.3%, 통계청, 2019) ",
+    "남편과 아내 모두가 일을 하는 맞벌이 부부도 증가하고 있으나(맞벌이 가구 비율 46.3%, 통계청, 2021) ",
     {
      "word": "기혼",
      "annotation": "기혼"
@@ -474,11 +457,11 @@ KIIP.chapter({
     },
     "되고 있다."
    ],
-   "translation": "Dual-income couples, where both husband and wife work, are also increasing (dual-income household rate: 46.3%, Statistics Korea, 2019), but a significant number of married women quit their jobs due to childbirth and childcare issues, which causes career interruptions (경력 단절). For women who want to return to work after raising their children to some extent, education and policies (정책) supporting reemployment and entrepreneurship are being implemented.",
+   "translation": "Dual-income couples, where both husband and wife work, are also increasing (dual-income household rate: 46.3%, Statistics Korea, 2021), but a significant number of married women quit their jobs due to childbirth and childcare issues, which causes career interruptions (경력 단절). For women who want to return to work after raising their children to some extent, education and policies (정책) supporting reemployment and entrepreneurship are being implemented.",
    "sentences": [
     {
      "spans": [
-      "남편과 아내 모두가 일을 하는 맞벌이 부부도 증가하고 있으나(맞벌이 가구 비율 46.3%, 통계청, 2019) ",
+      "남편과 아내 모두가 일을 하는 맞벌이 부부도 증가하고 있으나(맞벌이 가구 비율 46.3%, 통계청, 2021) ",
       {
        "word": "기혼",
        "annotation": "기혼"
@@ -500,7 +483,7 @@ KIIP.chapter({
       },
       "이 발생한다. "
      ],
-     "translation": "Dual-income couples, where both husband and wife work, are also increasing (dual-income household rate: 46.3%, Statistics Korea, 2019), but a significant number of married women quit their jobs due to childbirth and childcare issues, which causes career interruptions (경력 단절)."
+     "translation": "Dual-income couples, where both husband and wife work, are also increasing (dual-income household rate: 46.3%, Statistics Korea, 2021), but a significant number of married women quit their jobs due to childbirth and childcare issues, which causes career interruptions (경력 단절)."
     },
     {
      "spans": [
@@ -521,8 +504,15 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "남녀의 경제 활동 참가율(통계청, 2022)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 줄어들고 있다.",
+   "image": "figures/03-workplace/participation-chart.jpg",
+   "alt": "A line chart of men's and women's economic participation in 1985, 1995, 2005, 2011, 2012 and 2022: the men's line stays level at the top, the women's line rises below it, and the gap between them is marked 45.8%, 41.2%, 34.8%, 33.5%, 33.3% and 17.2%",
+   "wide": true
+  },
+  {
    "type": "chart",
-   "caption": "남녀의 경제 활동 참가율(통계청, 2019)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 줄어들고 있다. 막대는 각 해의 남녀 격차를 나타낸다.",
+   "caption": "남녀의 경제 활동 참가율(통계청, 2022)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 줄어들고 있다. 막대는 각 해의 남녀 격차를 나타낸다.",
    "unit": "%p",
    "rows": [
     [
@@ -546,8 +536,8 @@ KIIP.chapter({
      33.3
     ],
     [
-     "2019년",
-     20.7
+     "2022년",
+     17.2
     ]
    ]
   },
@@ -620,6 +610,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "대리운전",
+   "image": "figures/03-workplace/designated-driver.jpg",
+   "alt": "At night, one person hands something small, probably a car key, to another"
+  },
+  {
    "type": "section",
    "kind": "part",
    "text": "02 한국인의 직장 생활은 어떤 모습일까?"
@@ -667,7 +663,7 @@ KIIP.chapter({
      "word": "관공서",
      "annotation": "관공서"
     },
-    "나 회사는 일반적으로 오전 9시부터 오후 6시까지 일한다. 낮 12시 전후로 1시간 정도의 점심시간이 있으므로 하루에 8시간 정도 근무한다. 보통 오후 6시가 되면 퇴근을 하는데, 해야 할 일이 남았을 경우에는 직장에 남아 시간 외 근무를 하기도 한다. 그래도 일주일 동안의 총 근무 시간은 52시간 이내여야 한다(2020년 기준). 근무 시작 시간과 종료 시간이 ",
+    "나 회사는 일반적으로 오전 9시부터 오후 6시까지 일한다. 낮 12시 전후로 1시간 정도의 점심시간이 있으므로 하루에 8시간 정도 근무한다. 보통 오후 6시가 되면 퇴근을 하는데, 해야 할 일이 남았을 경우에는 직장에 남아 시간 외 근무를 하기도 한다. 그래도 일주일 동안의 총 근무 시간은 52시간 이내여야 한다(근로기준법 시행 2021.⁠ 11.⁠ 19.⁠ 기준). 근무 시작 시간과 종료 시간이 ",
     {
      "word": "명확하게",
      "annotation": "명확하다"
@@ -684,7 +680,7 @@ KIIP.chapter({
     },
     "를 운영하는 회사도 있다."
    ],
-   "translation": "Government offices and companies in Korea generally work from nine in the morning to six in the evening. There is about an hour for lunch around noon, so the working day comes to about eight hours. People usually leave at six, though where work is left over they may stay on and work outside hours. Even so, the total across the week has to be within 52 hours (as of 2020). Besides regular hours, with a fixed start and finish, some companies run flexible working time, where only the total to be worked over a set period is fixed and the time is left to be used efficiently.",
+   "translation": "Government offices and companies in Korea generally work from nine in the morning to six in the evening. There is about an hour for lunch around noon, so the working day comes to about eight hours. People usually leave at six, though where work is left over they may stay on and work outside hours. Even so, the total across the week has to be within 52 hours (under the Labour Standards Act as in force on 19 November 2021). Besides regular hours, with a fixed start and finish, some companies run flexible working time, where only the total to be worked over a set period is fixed and the time is left to be used efficiently.",
    "sentences": [
     {
      "spans": [
@@ -711,9 +707,9 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "그래도 일주일 동안의 총 근무 시간은 52시간 이내여야 한다(2020년 기준). "
+      "그래도 일주일 동안의 총 근무 시간은 52시간 이내여야 한다(근로기준법 시행 2021.⁠ 11.⁠ 19.⁠ 기준). "
      ],
-     "translation": "Even so, the total across the week has to be within 52 hours (as of 2020)."
+     "translation": "Even so, the total across the week has to be within 52 hours (under the Labour Standards Act as in force on 19 November 2021)."
     },
     {
      "spans": [
@@ -884,7 +880,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "직장 동료들과 함께 차를 마시거나 영화를 보며 회식을 하는 문화가 많아지고 있다."
+   "text": "직장 동료들과 함께 차를 마시거나 영화를 보며 회식을 하는 문화가 많아지고 있다.",
+   "image": "figures/03-workplace/colleagues.jpg",
+   "alt": "Four colleagues smiling round a laptop at an outdoor table with cups of coffee"
   },
   {
    "type": "section",
@@ -896,39 +894,33 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "한국 직장인은 2018년 한 해 평균 15일의 유급 휴가(쉬면서도 임금을 받는 휴가)를 받아 이 중 14일을 사용한 것으로 조사되었다. 평균 사용 일수가 8일이던 2016년보다 6일, 평균 10일이던 2017년보다 4일이 늘어났다. 이에 따라 조사 대상 국가 가운데 한국이 가장 높은 증가율을 보였다. 이러한 결과는 일과 삶의 균형을 추구하는 워라밸 문화 확산, 주 52시간 근로제 시행, 그리고 정부와 기업의 휴가 권장 분위기가 더해지면서 나타난 것으로 보인다."
+    "한국 직장인들의 유급휴가 사용 일수가 5년새 2배로 늘어난 것으로 조사됐다. 2020년은 ‘코로나19’의 영향으로 재택근무와 무급휴직 상황이 발생하면서 전년도인 2019년(15일)보다 약 3일 가량 줄었으나 2015년 6일, 2016년 8일, 2017년 10일, 2018년 14일, 2019년 15일로 5년 새 2배 이상 늘었다. 이러한 결과는 일과 삶의 균형을 추구하는 워라밸 문화 확산, 주 52시간 근로제 시행, 그리고 정부와 기업의 휴가 권장 분위기가 더해지면서 나타난 것으로 보인다."
    ],
-   "translation": "Korean employees were found to have received an average of 15 days of paid leave — leave on which wages are still paid — in 2018, and to have used 14 of them. That is six days more than in 2016, when the average used was eight, and four more than in 2017, when it was ten. Korea thus showed the highest rate of increase among the countries surveyed. The result appears to come from the spread of a work-life balance culture, the introduction of the 52-hour week, and government and companies encouraging leave.",
+   "translation": "The number of days of paid leave Korean employees use was found to have doubled in five years. In 2020, with working from home and unpaid leave brought on by ‘COVID-19’, it fell by about three days from the year before, 2019 (15 days), but from 6 days in 2015, 8 in 2016, 10 in 2017 and 14 in 2018 to 15 in 2019 it more than doubled in five years. The result appears to come from the spread of 워라밸, the culture of seeking balance between work and life, the introduction of the 52-hour week, and government and companies encouraging leave.",
    "sentences": [
     {
      "spans": [
-      "한국 직장인은 2018년 한 해 평균 15일의 유급 휴가(쉬면서도 임금을 받는 휴가)를 받아 이 중 14일을 사용한 것으로 조사되었다. "
+      "한국 직장인들의 유급휴가 사용 일수가 5년새 2배로 늘어난 것으로 조사됐다. "
      ],
-     "translation": "Korean employees were found to have received an average of 15 days of paid leave — leave on which wages are still paid — in 2018, and to have used 14 of them."
+     "translation": "The number of days of paid leave Korean employees use was found to have doubled in five years."
     },
     {
      "spans": [
-      "평균 사용 일수가 8일이던 2016년보다 6일, 평균 10일이던 2017년보다 4일이 늘어났다. "
+      "2020년은 ‘코로나19’의 영향으로 재택근무와 무급휴직 상황이 발생하면서 전년도인 2019년(15일)보다 약 3일 가량 줄었으나 2015년 6일, 2016년 8일, 2017년 10일, 2018년 14일, 2019년 15일로 5년 새 2배 이상 늘었다. "
      ],
-     "translation": "That is six days more than in 2016, when the average used was eight, and four more than in 2017, when it was ten."
-    },
-    {
-     "spans": [
-      "이에 따라 조사 대상 국가 가운데 한국이 가장 높은 증가율을 보였다. "
-     ],
-     "translation": "Korea thus showed the highest rate of increase among the countries surveyed."
+     "translation": "In 2020, with working from home and unpaid leave brought on by ‘COVID-19’, it fell by about three days from the year before, 2019 (15 days), but from 6 days in 2015, 8 in 2016, 10 in 2017 and 14 in 2018 to 15 in 2019 it more than doubled in five years."
     },
     {
      "spans": [
       "이러한 결과는 일과 삶의 균형을 추구하는 워라밸 문화 확산, 주 52시간 근로제 시행, 그리고 정부와 기업의 휴가 권장 분위기가 더해지면서 나타난 것으로 보인다."
      ],
-     "translation": "The result appears to come from the spread of a work-life balance culture, the introduction of the 52-hour week, and government and companies encouraging leave."
+     "translation": "The result appears to come from the spread of 워라밸, the culture of seeking balance between work and life, the introduction of the 52-hour week, and government and companies encouraging leave."
     }
    ]
   },
   {
    "type": "source",
-   "text": "(익스피디아, 2018, 국가별 유급 휴가 사용 현황, 한국경제 2018.11.25. 기사)"
+   "text": "(익스피디아, 세계 유급휴가 사용 현황 조사 2020, 헤럴드 경제 2021.02.03. 기사)"
   },
   {
    "type": "section",
@@ -993,7 +985,7 @@ KIIP.chapter({
     {
      "blank": ""
     },
-    "시간까지 일할 수 있다(2020년 기준)."
+    "시간까지 일할 수 있다(근로기준법 시행 2021. 11. 19. 기준)."
    ]
   },
   {
@@ -1020,7 +1012,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "직장인 80% 이상 “회사생활에서는 ‘일’보다 ‘사람’이 더 중요”",
+   "topic": "[직장인 80% 이상 “회사생활에서는 ‘일’보다 ‘사람’이 더 중요”]",
    "titleTranslation": "Over 80% of employees: “at work, ‘people’ matter more than ‘the job’”"
   },
   {
@@ -1671,48 +1663,6 @@ KIIP.chapter({
    ],
    "surfaces": [],
    "handwritten": "trend/tendency"
-  },
-  "택배": {
-   "headword": "택배",
-   "hanja": "宅配",
-   "meaning": "parcel delivery, courier service",
-   "characters": [
-    {
-     "char": "宅",
-     "reading": "택",
-     "gloss": "house, home — as in 주택 “housing”, 자택"
-    },
-    {
-     "char": "配",
-     "reading": "배",
-     "gloss": "to distribute, deliver — as in 배송, 배달"
-    }
-   ],
-   "notes": [
-    "Literally “home delivery”. 택배 is the parcel or the service; 택배 기사 is the driver."
-   ],
-   "surfaces": []
-  },
-  "야근": {
-   "headword": "야근",
-   "hanja": "夜勤",
-   "meaning": "working late, night duty",
-   "characters": [
-    {
-     "char": "夜",
-     "reading": "야",
-     "gloss": "night — as in 야식 “late-night snack”, 심야"
-    },
-    {
-     "char": "勤",
-     "reading": "근",
-     "gloss": "to work, duty — as in 근무, 출근, 퇴근"
-    }
-   ],
-   "notes": [
-    "Staying past normal hours, which the passage on p. 26 describes as 시간 외 근무를 하기도 한다."
-   ],
-   "surfaces": []
   },
   "회식": {
    "headword": "회식",

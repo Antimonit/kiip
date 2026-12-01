@@ -15,7 +15,11 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국의 {일터}와 관련된 다양한 모습입니다."),
-        LABELS("{택배}", "{야근}", "{회식}"),
+        FIGURE("한국의 일터와 관련된 다양한 모습", image="workplace-scenes.jpg",
+               alt="Four photographs: three factory workers in work jackets "
+                   "talking, a courier carrying boxes up a stairwell, an office "
+                   "tower with its windows lit at night, and colleagues "
+                   "clinking beer glasses over a meal"),
         HEADING(4, "01 한국 일터와 관련된 여러 가지 모습 중에서 본인의 고향과 비슷한 점, 다른 점은 무엇입니까?"),
         HEADING(4, "02 본인은 한국의 어떤 직장에서 일을 해 보고 싶습니까? 그 이유는 무엇입니까?"),
         SECTION("goals", "학습목표"),
@@ -66,7 +70,7 @@ CHAPTER = dict(
                dict(en="an enterprise run by the state or a local government to promote the public good")),
               ("임금", "어떤 직장에서 계속 일하는 사람이 일의 대가로 받는 돈", "임금", "wage/pay",
                dict(en="the money a person who works steadily at a workplace receives in return for the work"))),
-        PARAGRAPH("한국에서는 만 15세 이상부터 일을 하는 것이 가능하다. 그러나 일반적으로는 고등학교 졸업 후 20대 "
+        PARAGRAPH("한국에서는 15세 이상부터 일을 하는 것이 가능하다. 그러나 일반적으로는 고등학교 졸업 후 20대 "
           "{초반}이나, 대학교 졸업 후 20대 중후반쯤에 일을 시작하는 편이다. 최근에는 취업난으로 인해 일을 "
           "시작하는 나이가 더 늦어지는 경우도 많다. 취업 후에는 대체로 60세 전후까지 직장 생활을 한다. 요즘은 "
           "평균 {수명이} 길어져서 은퇴 이후에도 경제적 이유나 자아실현, 사회 공헌 등을 위해 새로운 직업을 "
@@ -87,7 +91,7 @@ CHAPTER = dict(
           "also gradually easing." "\n\n"
           "Dual-income couples, where both husband and wife work, are "
           "also increasing (dual-income household rate: 46.3%, "
-          "Statistics Korea, 2019), but a significant number of "
+          "Statistics Korea, 2021), but a significant number of "
           "married women quit their jobs due to childbirth and "
           "childcare issues, which causes career interruptions (경력 "
           "단절). For women who want to return to work after raising "
@@ -105,16 +109,23 @@ CHAPTER = dict(
           "{진출}이 {활발해|활발하다}지면서 일하는 남녀의 비율 차이가 크게 줄어들었다. 경제 활동을 하는 여성이 "
           "많아지면서 직업별 남녀 간 불균형도 조금씩 {완화|완화하다}되고 있다."),
         PARAGRAPH("남편과 아내 모두가 일을 하는 맞벌이 부부도 증가하고 있으나(맞벌이 가구 비율 46.3%, 통계청, "
-          "2019) 기혼 여성 중 {상당수}는 출산과 {양육} 문제로 직장을 그만두기도 하며, 이로 인해 경력 "
+          "2021) 기혼 여성 중 {상당수}는 출산과 {양육} 문제로 직장을 그만두기도 하며, 이로 인해 경력 "
           "{단절}이 발생한다. 자녀를 어느 정도 키운 후에 다시 일하기 원하는 여성들을 위해 재취업과 창업을 "
           "지원하는 교육 및 정책이 {시행|시행하다}되고 있다."),
-        CHART("남녀의 경제 활동 참가율(통계청, 2019)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 "
+        FIGURE("남녀의 경제 활동 참가율(통계청, 2022)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 "
+               "줄어들고 있다.", image="participation-chart.jpg", wide=True,
+               alt="A line chart of men's and women's economic participation in "
+                   "1985, 1995, 2005, 2011, 2012 and 2022: the men's line stays "
+                   "level at the top, the women's line rises below it, and the "
+                   "gap between them is marked 45.8%, 41.2%, 34.8%, 33.5%, "
+                   "33.3% and 17.2%"),
+        CHART("남녀의 경제 활동 참가율(통계청, 2022)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 "
               "줄어들고 있다. 막대는 각 해의 남녀 격차를 나타낸다.", "%p", [["1985년", 45.8],
               ["1995년", 41.2],
               ["2005년", 34.8],
               ["2011년", 33.5],
               ["2012년", 33.3],
-              ["2019년", 20.7]]),
+              ["2022년", 17.2]]),
         MARGIN("실시하다/시행하다"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(4, "한국에서 특별히 많이 볼 수 있는 직업은?", translation=
@@ -134,6 +145,9 @@ CHAPTER = dict(
           "있으면 일할 수 있어 본인의 직업 외에 {겸업|겸업하다}하는 사람들도 많다. 한편, 1인 가구와 맞벌이 "
           "가구가 증가하면서 인터넷으로 물건을 주문하면 새벽에 배송해주는 산업도 크게 성장하고 있다. 이에 따라 "
           "새벽배송 일에 종사하는 사람들의 수도 많아졌다."),
+        FIGURE("대리운전", image="designated-driver.jpg",
+               alt="At night, one person hands something small, probably a car "
+                   "key, to another"),
         SECTION("part", "02 한국인의 직장 생활은 어떤 모습일까?"),
         HEADING(2, "직장 근무 시간과 근무 유형"),
         GLOSSARY(("관공서", "국가 또는 지방자치단체의 사무를 처리하는 기관", "관공서",
@@ -142,10 +156,13 @@ CHAPTER = dict(
                dict(en="dealing with things in the way that suits the situation")),
               ("교대", "어떤 일을 여럿이 나누어서 차례에 따라 맡아 함", "교대",
                dict(en="several people sharing a task and taking it on in turn"))),
+        # A word joiner (U+2060, written \u2060) after each stop of the date keeps the
+        # sentence pairing from cutting the sentence at 2021. and 11. and 19.;
+        # it is invisible, so the line still reads as the book prints it.
         PARAGRAPH("한국의 관공서나 회사는 일반적으로 오전 9시부터 오후 6시까지 일한다. 낮 12시 전후로 1시간 정도의 "
           "점심시간이 있으므로 하루에 8시간 정도 근무한다. 보통 오후 6시가 되면 퇴근을 하는데, 해야 할 일이 "
           "남았을 경우에는 직장에 남아 시간 외 근무를 하기도 한다. 그래도 일주일 동안의 총 근무 시간은 52시간 "
-          "이내여야 한다(2020년 기준). 근무 시작 시간과 종료 시간이 {명확하게|명확하다} 정해진 정규 근무 "
+          "이내여야 한다(근로기준법 시행 2021.\u2060 11.\u2060 19.\u2060 기준). 근무 시작 시간과 종료 시간이 {명확하게|명확하다} 정해진 정규 근무 "
           "외에 일정한 기간 동안 근로해야 할 총 근로 시간만 정하고 시간을 효율적으로 활용하도록 하는 탄력적 근로 "
           "{시간제}를 운영하는 회사도 있다."),
         PARAGRAPH("대부분의 직장에서는 월요일에서 금요일까지 5일을 일하는 ‘주 5일제’가 적용되지만 일터의 특성상 주말에 "
@@ -165,25 +182,28 @@ CHAPTER = dict(
         PARAGRAPH("최근에는 일과 삶의 균형을 추구하는 문화, 개인의 의사를 존중하는 문화가 확산되면서 회식의 빈도가 "
           "줄어드는 경향이 있다. 그리고 회식을 하더라도 술이나 식사 대신 직장 동료들과 함께 영화나 공연, "
           "스포츠를 즐기는 등 모두가 참여해서 즐길 수 있는 방식이 늘어나고 있다."),
-        FIGURE("직장 동료들과 함께 차를 마시거나 영화를 보며 회식을 하는 문화가 많아지고 있다."),
+        FIGURE("직장 동료들과 함께 차를 마시거나 영화를 보며 회식을 하는 문화가 많아지고 있다.",
+               image="colleagues.jpg",
+               alt="Four colleagues smiling round a laptop at an outdoor table "
+                   "with cups of coffee"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(4, "한국 직장인들은 일 년에 휴가를 며칠 정도 사용할까?", translation=
           "How many days of leave do Korean employees take in a year?" "\n\n"
-          "Korean employees were found to have received an average of 15 "
-          "days of paid leave — leave on which wages are still paid — in "
-          "2018, and to have used 14 of them. That is six days more than in "
-          "2016, when the average used was eight, and four more than in "
-          "2017, when it was ten. Korea thus showed the highest rate of "
-          "increase among the countries surveyed. The result appears to "
-          "come from the spread of a work-life balance culture, the "
-          "introduction of the 52-hour week, and government and companies "
-          "encouraging leave."),
-        PARAGRAPH("한국 직장인은 2018년 한 해 평균 15일의 유급 휴가(쉬면서도 임금을 받는 휴가)를 받아 이 중 "
-          "14일을 사용한 것으로 조사되었다. 평균 사용 일수가 8일이던 2016년보다 6일, 평균 10일이던 "
-          "2017년보다 4일이 늘어났다. 이에 따라 조사 대상 국가 가운데 한국이 가장 높은 증가율을 보였다. "
-          "이러한 결과는 일과 삶의 균형을 추구하는 워라밸 문화 확산, 주 52시간 근로제 시행, 그리고 정부와 "
-          "기업의 휴가 권장 분위기가 더해지면서 나타난 것으로 보인다."),
-        SOURCE("(익스피디아, 2018, 국가별 유급 휴가 사용 현황, 한국경제 2018.11.25. 기사)"),
+          "The number of days of paid leave Korean employees use was found "
+          "to have doubled in five years. In 2020, with working from home "
+          "and unpaid leave brought on by ‘COVID-19’, it fell by about three "
+          "days from the year before, 2019 (15 days), but from 6 days in "
+          "2015, 8 in 2016, 10 in 2017 and 14 in 2018 to 15 in 2019 it more "
+          "than doubled in five years. The result appears to come from the "
+          "spread of 워라밸, the culture of seeking balance between work and "
+          "life, the introduction of the 52-hour week, and government and "
+          "companies encouraging leave."),
+        PARAGRAPH("한국 직장인들의 유급휴가 사용 일수가 5년새 2배로 늘어난 것으로 조사됐다. 2020년은 "
+          "‘코로나19’의 영향으로 재택근무와 무급휴직 상황이 발생하면서 전년도인 2019년(15일)보다 약 "
+          "3일 가량 줄었으나 2015년 6일, 2016년 8일, 2017년 10일, 2018년 14일, 2019년 15일로 "
+          "5년 새 2배 이상 늘었다. 이러한 결과는 일과 삶의 균형을 추구하는 워라밸 문화 확산, 주 "
+          "52시간 근로제 시행, 그리고 정부와 기업의 휴가 권장 분위기가 더해지면서 나타난 것으로 보인다."),
+        SOURCE("(익스피디아, 세계 유급휴가 사용 현황 조사 2020, 헤럴드 경제 2021.02.03. 기사)"),
     ],
     annotations={
         "일터": dict(
@@ -383,7 +403,8 @@ CHAPTER = dict(
                 "lunch around noon, so the working day comes to about eight hours. "
                 "People usually leave at six, though where work is left over they may "
                 "stay on and work outside hours. Even so, the total across the week "
-                "has to be within 52 hours (as of 2020). Besides regular hours, with "
+                "has to be within 52 hours (under the Labour Standards Act as in force "
+                "on 19 November 2021). Besides regular hours, with "
                 "a fixed start and finish, some companies run flexible working time, "
                 "where only the total to be worked over a set period is fixed and the "
                 "time is left to be used efficiently.",
@@ -425,14 +446,14 @@ CHAPTER = dict(
         HEADING(3, "02 한국인의 직장 생활은 어떤 모습일까?"),
         BULLET("일반적으로 한국의 직장에서는 월요일부터 금요일까지 하루에 8시간씩 주 (    )일 "
           "근무를 하고 필요한 경우에 한하여 일주일에 최대 (    )시간까지 일할 수 있다"
-          "(2020년 기준)."),
+          "(근로기준법 시행 2021. 11. 19. 기준)."),
         BULLET("서비스가 24시간 제공되어야 하는 곳에서 일하는 경우는 직원들이 서로 차례를 바꾸어 "
           "(        ) 근무를 한다."),
         BULLET("동료들끼리 친밀한 관계를 형성하기 위해서 또는 축하나 위로를 받아야 할 직장 동료가 "
           "있을 때 근무를 마친 후 회사 직원들끼리 (        )을 한다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "직장인 80% 이상 “회사생활에서는 ‘일’보다 ‘사람’이 더 중요”", translation=
+        HEADING(3, "[직장인 80% 이상 “회사생활에서는 ‘일’보다 ‘사람’이 더 중요”]", translation=
           "Over 80% of employees: “at work, ‘people’ matter more than "
           "‘the job’”" "\n\n"
           "In a survey of office workers about ‘work and relationships "
@@ -492,20 +513,6 @@ CHAPTER = dict(
             notes=["Literally a leaning in some direction, which is the page's gloss: "
                    "현상이나 행동이 어떤 방향으로 기울어짐. Usually ~는 경향이 있다, “there is a "
                    "tendency to ~”."],
-        ),
-        "택배": dict(
-            hanja="宅配", meaning="parcel delivery, courier service",
-            characters=[("宅", "택", "house, home — as in 주택 “housing”, 자택"),
-                        ("配", "배", "to distribute, deliver — as in 배송, 배달")],
-            notes=["Literally “home delivery”. 택배 is the parcel or the service; "
-                   "택배 기사 is the driver."],
-        ),
-        "야근": dict(
-            hanja="夜勤", meaning="working late, night duty",
-            characters=[("夜", "야", "night — as in 야식 “late-night snack”, 심야"),
-                        ("勤", "근", "to work, duty — as in 근무, 출근, 퇴근")],
-            notes=["Staying past normal hours, which the passage on p. 26 describes as "
-                   "시간 외 근무를 하기도 한다."],
         ),
         "회식": dict(
             hanja="會食", meaning="a company dinner, eating together as a team",
