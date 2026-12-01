@@ -250,9 +250,6 @@ CHAPTER = dict(
           "home country with Korea’s and talk about them."),
     ],
     annotations={
-        "교육": dict(
-            meaning="보호+ 교육",
-        ),
         "국민행복카드": dict(
             meaning="\"National Happiness Card\"",
             notes=["國民 (citizens)", "幸福 (happiness)",
@@ -480,7 +477,6 @@ CHAPTER = dict(
                 "mindset believed to positively influence the unborn child"],
         ),
     },
-    chapterGlossary=["교육"],
     headwords={"불가피한": "불가피하다", "저렴한": "저렴하다", "풍부한": "풍부하다",
                "담임 교사가": "담임"},
     english={

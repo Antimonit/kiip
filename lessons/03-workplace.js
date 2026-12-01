@@ -6,9 +6,7 @@ KIIP.chapter({
  "unit": "사회",
  "title": "일터",
  "titleEnglish": "The workplace",
- "chapterGlossary": [
-  "일터"
- ],
+ "chapterGlossary": [],
  "blocks": [
   {
    "type": "section",
@@ -18,7 +16,12 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "다음은 한국의 일터와 관련된 다양한 모습입니다."
+    "다음은 한국의 ",
+    {
+     "word": "일터",
+     "annotation": "일터"
+    },
+    "와 관련된 다양한 모습입니다."
    ]
   },
   {

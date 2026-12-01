@@ -14,7 +14,7 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국의 일터와 관련된 다양한 모습입니다."),
+        PARAGRAPH("다음은 한국의 {일터}와 관련된 다양한 모습입니다."),
         LABELS("{택배}", "{야근}", "{회식}"),
         HEADING(4, "01 한국 일터와 관련된 여러 가지 모습 중에서 본인의 고향과 비슷한 점, 다른 점은 무엇입니까?"),
         HEADING(4, "02 본인은 한국의 어떤 직장에서 일을 해 보고 싶습니까? 그 이유는 무엇입니까?"),
@@ -372,7 +372,6 @@ CHAPTER = dict(
             meaning="time-based system / by-the-hour system",
         ),
     },
-    chapterGlossary=["일터"],
     headwords={"활발해": "활발하다", "완화": "완화하다", "시행": "시행하다",
                "겸업": "겸업하다", "명확하게": "명확하다", "점차": "점차"},
     english={

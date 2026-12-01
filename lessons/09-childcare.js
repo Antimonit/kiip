@@ -6,9 +6,7 @@ KIIP.chapter({
  "unit": "교육",
  "title": "보육 제도",
  "titleEnglish": "Childcare",
- "chapterGlossary": [
-  "교육"
- ],
+ "chapterGlossary": [],
  "blocks": [
   {
    "type": "section",
@@ -1328,14 +1326,6 @@ KIIP.chapter({
   }
  ],
  "annotations": {
-  "교육": {
-   "headword": "교육",
-   "hanja": null,
-   "meaning": "보호+ 교육",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
   "국민행복카드": {
    "headword": "국민행복카드",
    "hanja": null,
