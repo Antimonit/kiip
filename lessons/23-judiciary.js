@@ -31,7 +31,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "법정에서 재판이 열리는 모습 — 판사석에 세 사람, 옆에 검사와 변호인, 앞에 앉은 피고인"
+   "text": "법정에서 재판이 열리는 모습",
+   "image": "figures/23-judiciary/courtroom.jpg",
+   "alt": "A drawing of a courtroom: three judges in robes at the raised bench under the court emblem, the Korean flag beside them, a man in glasses at a desk on the left, a woman standing with a paper at a desk on the right, and a man seated with his back to us in front"
   },
   {
    "type": "heading",
@@ -582,11 +584,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "서울특별시 서초구 대법원 청사"
+   "text": "서울특별시 서초구 대법원 청사",
+   "image": "figures/23-judiciary/supreme-court.jpg",
+   "alt": "The Supreme Court building in Seocho, a tall pale tower flanked by two lower wings, behind a round flower bed with a dark sculpture at its centre"
   },
   {
    "type": "figure",
-   "text": "대법원장 임명장 수여 모습 (사진출처: 〈연합뉴스〉)"
+   "text": "대법원장 임명장 수여 모습 (사진출처: 대통령실)",
+   "image": "figures/23-judiciary/appointment.jpg",
+   "alt": "The president shaking hands with a grey-haired man in a dark suit as officials applaud behind them, at the Chief Justice's appointment"
   },
   {
    "type": "section",
@@ -785,6 +791,12 @@ KIIP.chapter({
    "text": "[출처] 법률신문뉴스(2019.08.28)"
   },
   {
+   "type": "figure",
+   "text": "소송구조제도 안내 책자 표지",
+   "image": "figures/23-judiciary/legal-aid.jpg",
+   "alt": "The cover of the court's legal aid guide: the title 소송구조제도 안내 repeated in many languages above a drawing of a large book marked LAW with a keyhole, a golden key and small figures on a green hill, and the 법원행정처 name at the foot"
+  },
+  {
    "type": "section",
    "kind": "part",
    "text": "02 법원은 어떤 일을 할까?"
@@ -890,7 +902,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "공개 재판 방청 모습 (사진 출처: 〈연합뉴스〉)"
+   "text": "공개 재판 방청 모습 (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/23-judiciary/open-trial.jpg",
+   "alt": "Young people in dark coats seen from behind in the public seats of a courtroom, watching three judges at the bench and the parties at their desks"
   },
   {
    "type": "heading",
@@ -1637,7 +1651,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "피의자(범죄를 저질렀을 것으로 의심받는 사람)의 인권도 보호해요!",
+   "topic": "[피의자(범죄를 저질렀을 것으로 의심받는 사람)의 인권도 보호해요!]",
    "titleTranslation": "The human rights of a suspect — someone suspected of having committed a crime — are protected too!"
   },
   {
@@ -1863,7 +1877,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "미란다 원칙 고지 — “당신은 묵비권을 행사할 권리가 있고…”"
+   "text": "미란다 원칙 고지",
+   "image": "figures/23-judiciary/miranda.jpg",
+   "alt": "A drawing of two police officers in a park, one pointing a pistol, telling a man with his hands on his head “당신은 묵비권을 행사할 권리가 있고 …” (you have the right to remain silent …)"
   },
   {
    "type": "paragraph",
@@ -3538,6 +3554,9 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 125 are blank in the book and left blank here."
+  },
+  {
+   "why": "The warm-up drawing on p. 122 and the legal aid guide cover in the 알아두면 좋아요 box on p. 123 carry no caption in the book; their captions here are mine."
   }
  ],
  "slug": "23-judiciary"

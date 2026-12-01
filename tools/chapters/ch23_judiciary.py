@@ -14,8 +14,12 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음 그림은 {법원}에서 {재판}하는 모습입니다."),
-        FIGURE("법정에서 재판이 열리는 모습 — 판사석에 세 사람, 옆에 검사와 변호인, 앞에 앉은 "
-            "피고인"),
+        FIGURE("법정에서 재판이 열리는 모습", image="courtroom.jpg",
+               alt="A drawing of a courtroom: three judges in robes at the "
+                   "raised bench under the court emblem, the Korean flag "
+                   "beside them, a man in glasses at a desk on the left, a "
+                   "woman standing with a paper at a desk on the right, and "
+                   "a man seated with his back to us in front"),
         HEADING(4, "01 재판에서 누가 어떤 일을 할까요?"),
         HEADING(4, "02 사람들 사이에 {다툼}이 있을 때, 어디에 도움을 구할 수 있을까요?"),
 
@@ -55,8 +59,14 @@ CHAPTER = dict(
           "대법원은 사법부에서 가장 높은 기관으로 {대법원장} 1명과 그 외 {대법관} 13명으로 "
           "구성되어 있다. 대법원에서 판결한 내용은 법원의 {최종적}인 판단으로 {인정받으며|인정받다} "
           "{변경}할 수 없다."),
-        FIGURE("서울특별시 서초구 대법원 청사"),
-        FIGURE("대법원장 임명장 수여 모습 (사진출처: 〈연합뉴스〉)"),
+        FIGURE("서울특별시 서초구 대법원 청사", image="supreme-court.jpg",
+               alt="The Supreme Court building in Seocho, a tall pale tower "
+                   "flanked by two lower wings, behind a round flower bed "
+                   "with a dark sculpture at its centre"),
+        FIGURE("대법원장 임명장 수여 모습 (사진출처: 대통령실)", image="appointment.jpg",
+               alt="The president shaking hands with a grey-haired man in a "
+                   "dark suit as officials applaud behind them, at the "
+                   "Chief Justice's appointment"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "소송 구조 제도 안내책, 이젠 16개국 언어로 읽자!", translation=
@@ -80,6 +90,12 @@ CHAPTER = dict(
           "소송 구조 제도가 {활성화}되고 권리 {구제} 기회가 늘어날 것으로 {기대}된다.”라고 "
           "{밝혔다|밝히다}."),
         SOURCE("[출처] 법률신문뉴스(2019.08.28)"),
+        FIGURE("소송구조제도 안내 책자 표지", image="legal-aid.jpg",
+               alt="The cover of the court's legal aid guide: the title "
+                   "소송구조제도 안내 repeated in many languages above a "
+                   "drawing of a large book marked LAW with a keyhole, a "
+                   "golden key and small figures on a green hill, and the "
+                   "법원행정처 name at the foot"),
 
         SECTION("part", "02 법원은 어떤 일을 할까?"),
         HEADING(2, "재판을 통한 권리 보호와 질서 유지"),
@@ -88,7 +104,10 @@ CHAPTER = dict(
           "사회에 피해를 {끼치는|끼치다} 일도 발생한다. 이러한 경우에 법원은 법에 따른 재판을 "
           "통해 다툼을 해결하고 잘못을 바로잡는다. 이는 국민의 권리와 이익을 보호하고 사회 "
           "{질서}를 {유지}하기 위한 것이다."),
-        FIGURE("공개 재판 방청 모습 (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("공개 재판 방청 모습 (사진 출처: 〈연합뉴스〉)", image="open-trial.jpg",
+               alt="Young people in dark coats seen from behind in the public "
+                   "seats of a courtroom, watching three judges at the bench "
+                   "and the parties at their desks"),
 
         HEADING(2, "공정한 재판을 위한 제도"),
         GLOSSARY(("공정", "공평하고 올바름", "공정",
@@ -157,7 +176,7 @@ CHAPTER = dict(
           "형벌에 관한 재판이다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "피의자(범죄를 저질렀을 것으로 의심받는 사람)의 인권도 보호해요!", translation=
+        HEADING(3, "[피의자(범죄를 저질렀을 것으로 의심받는 사람)의 인권도 보호해요!]", translation=
           "The human rights of a suspect — someone suspected of having "
           "committed a crime — are protected too!"),
         BULLET("{영장주의}: 사람을 체포하거나 {구속}할 때, 누군가의 물건을 {압수}하거나 어떤 장소를 "
@@ -180,7 +199,11 @@ CHAPTER = dict(
           translation="The presumption of innocence: until a verdict of "
                       "guilt is finally settled through a trial, one is "
                       "taken to be innocent."),
-        FIGURE("미란다 원칙 고지 — “당신은 묵비권을 행사할 권리가 있고…”"),
+        FIGURE("미란다 원칙 고지", image="miranda.jpg",
+               alt="A drawing of two police officers in a park, one pointing "
+                   "a pistol, telling a man with his hands on his head "
+                   "“당신은 묵비권을 행사할 권리가 있고 …” (you have the right "
+                   "to remain silent …)"),
         PARAGRAPH("★ {피의자}의 인권을 보호해야 하는 이유는 무엇일까요? 자신의 고향 나라에서는 피의자의 "
           "인권을 어떻게 보호하는지 이야기해 봅시다.",
           "Why must a suspect’s human rights be protected? Talk about how "
@@ -734,5 +757,8 @@ CHAPTER = dict(
         "table with no header; they are set here as a list, each principle "
         "naming itself.",
         "The review gaps on p. 125 are blank in the book and left blank here.",
+        "The warm-up drawing on p. 122 and the legal aid guide cover in the "
+        "알아두면 좋아요 box on p. 123 carry no caption in the book; their "
+        "captions here are mine.",
     ],
 )
