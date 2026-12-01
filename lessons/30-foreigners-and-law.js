@@ -30,7 +30,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "길가에 놓인 분리배출 자루 넷 — 일반쓰레기, 플라스틱/비닐류, 유리병류, 캔/고철류"
+   "text": "길가에 놓인 분리배출 자루 넷 — 일반쓰레기류, 플라스틱류·PET병류, 유리병류, 일반쓰레기류",
+   "image": "figures/30-foreigners-and-law/recycling.jpg",
+   "alt": "Four clear plastic sacks on green wire stands on a paved pavement before a hedge, each with a blue label: general rubbish, plastics and PET bottles, glass bottles, and general rubbish again",
+   "wide": true
   },
   {
    "type": "heading",
@@ -425,7 +428,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 대법원 앞 정의의 여신상"
+   "text": "한국의 대법원 앞 정의의 여신상",
+   "image": "figures/30-foreigners-and-law/justice.jpg",
+   "alt": "A bronze statue of Lady Justice, seated, holding up a pair of scales in her right hand and a book in her left"
   },
   {
    "type": "heading",
@@ -485,45 +490,6 @@ KIIP.chapter({
      "translation": "Foreigners living in Korea, as well as Korean citizens, can understand and keep the law and so protect their own rights and those of others, and live more safely."
     }
    ]
-  },
-  {
-   "type": "table",
-   "header": [
-    "연도",
-    "체류외국인 수(명)",
-    "외국인 피의자 수(명)"
-   ],
-   "rows": [
-    [
-     "2014",
-     "1,797,618",
-     "28,456"
-    ],
-    [
-     "2015",
-     "1,899,519",
-     "35,443"
-    ],
-    [
-     "2016",
-     "2,049,441",
-     "41,044"
-    ],
-    [
-     "2017",
-     "2,180,498",
-     "33,905"
-    ],
-    [
-     "2018",
-     "2,367,607",
-     "32,313"
-    ]
-   ]
-  },
-  {
-   "type": "source",
-   "text": "▶ 경찰청 범죄 통계"
   },
   {
    "type": "section",
@@ -677,7 +643,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "순천경찰서, 외국인 유학생 자율방범대 발대식"
+   "text": "순천경찰서, 외국인 유학생 자율방범대 발대식",
+   "image": "figures/30-foreigners-and-law/suncheon.jpg",
+   "alt": "A group photograph of international students in fluorescent yellow vests with police officers, seated and standing beneath a banner for the launch of the international student neighbourhood watch"
   },
   {
    "type": "section",
@@ -929,7 +897,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국내 외국인의 지방선거 참여 모습 — 해외문화홍보원(kocis.go.kr) (사진 출처: 〈연합뉴스〉)"
+   "text": "국내 외국인의 지방선거 참여 모습 - 해외문화홍보원(kocis.go.kr) (사진 출처: 〈연합뉴스〉)",
+   "image": "figures/30-foreigners-and-law/election.jpg",
+   "alt": "A woman in a yellow cardigan drops her ballot into a ballot box marked 투표함 while two women wait behind her; rainbow umbrellas in front spell out 6월 13일, the date of the local elections"
   },
   {
    "type": "heading",
@@ -985,7 +955,7 @@ KIIP.chapter({
      "word": "강제퇴거",
      "annotation": "강제퇴거"
     },
-    "될 수도 있다. 예를 들어, 2020년 한국에서는 코로나19 의심 증상으로 ",
+    "될 수도 있다. 예를 들어, 2020년 한국에서는 코로나 19 의심 증상으로 ",
     {
      "word": "자가 격리",
      "annotation": "자가 격리"
@@ -1069,7 +1039,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "예를 들어, 2020년 한국에서는 코로나19 의심 증상으로 ",
+      "예를 들어, 2020년 한국에서는 코로나 19 의심 증상으로 ",
       {
        "word": "자가 격리",
        "annotation": "자가 격리"
@@ -1094,26 +1064,30 @@ KIIP.chapter({
    "type": "table",
    "header": [
     "연도",
-    "외국인 세금 납부액(억 원)"
+    "외국인 소득세 납부액(억원)"
    ],
    "rows": [
     [
-     "2015년",
-     "11,909"
+     "2019년",
+     "5,101"
     ],
     [
-     "2016년",
-     "12,399"
+     "2020년",
+     "5,712"
     ],
     [
-     "2017년",
-     "13,178"
+     "2021년",
+     "5,878"
+    ],
+    [
+     "2022년",
+     "8,659"
     ]
    ]
   },
   {
    "type": "source",
-   "text": "▲ 외국인의 근로소득세/종합소득세 금액 — 세금 납부는 기본적인 의무이며 외국인도 한국의 법에 따라 세금을 내고 있다."
+   "text": "▲ 외국인의 소득세 신고 현황(국세청, 2024) 세금 납부는 기본적인 의무이며, 외국인도 한국의 법에 따라 세금을 내고 있다."
   },
   {
    "type": "section",
@@ -1227,7 +1201,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘대한민국의 학교는 모두에게 열려 있습니다!’ 안내 포스터"
+   "text": "‘대한민국의 학교는 모두에게 열려 있습니다!’ 안내 포스터",
+   "image": "figures/30-foreigners-and-law/school-poster.jpg",
+   "alt": "A blue poster headed ‘Korea’s schools are open to everyone!’, asking whether the household has a child aged 6 to 17 and urging parents to seek admission advice at a nearby school, with two cartoon children running hand in hand",
+   "wide": true
   },
   {
    "type": "section",
@@ -1316,7 +1293,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국에 거주하는 외국인도 국민연금에 가입해야 합니다",
+   "topic": "[한국에 거주하는 외국인도 국민연금에 가입해야 합니다]",
    "titleTranslation": "Foreigners living in Korea must join the national pension too"
   },
   {
@@ -1434,7 +1411,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘외국인 근로자도 국민연금 가입이 의무입니다!’ 안내 그림"
+   "text": "‘외국인 근로자도 국민연금 가입이 의무입니다!’ 안내 그림",
+   "image": "figures/30-foreigners-and-law/pension.jpg",
+   "alt": "An illustration of seven people of different backgrounds embracing in a ring of flowers, above a ribbon reading ‘Foreign workers too are required to join the national pension!’"
   },
   {
    "type": "paragraph",
@@ -2792,10 +2771,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 정의의 여신상 photograph on p. 163 and the 순천 자율방범대 group photograph are not reproduced; their captions are."
+   "why": "The 외국인 소득세 납부액 table on p. 164 is set as a table, with the note under it as a source line."
   },
   {
-   "why": "The 경찰청 범죄 통계 table on p. 163 and the 외국인 세금 납부액 table on p. 164 are set as tables, with the note under each as a source line."
+   "why": "The book prints no caption under the 생각해 봅시다 photograph on p. 162, the school poster in the p. 164 알아두면 좋아요 or the pension picture on p. 165. Their captions are written here, from the labels on the sacks and the words on the poster and the picture."
   },
   {
    "why": "The review gaps on p. 165 are blank in the book and left blank here."

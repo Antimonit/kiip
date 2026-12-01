@@ -17,7 +17,12 @@ CHAPTER = dict(
         PARAGRAPH("다음은 한국에서 쓰레기 및 재활용품을 분리하여 배출한 모습입니다.",
                   "Below is what separating rubbish and recyclables for "
                   "collection looks like in Korea."),
-        FIGURE("길가에 놓인 분리배출 자루 넷 — 일반쓰레기, 플라스틱/비닐류, 유리병류, 캔/고철류"),
+        FIGURE("길가에 놓인 분리배출 자루 넷 — 일반쓰레기류, 플라스틱류·PET병류, 유리병류, "
+               "일반쓰레기류", image="recycling.jpg", wide=True,
+               alt="Four clear plastic sacks on green wire stands on a paved "
+                   "pavement before a hedge, each with a blue label: general "
+                   "rubbish, plastics and PET bottles, glass bottles, and "
+                   "general rubbish again"),
         HEADING(4, "01 사진을 통해 한국에서 쓰레기와 재활용품을 어떻게 분리배출하는지 말해봅시다.",
                 translation="From the photograph, say how rubbish and "
                             "recyclables are separated for collection in "
@@ -77,7 +82,9 @@ CHAPTER = dict(
                   "위해 {끊임없이} 노력하고 있다. 법이 시대에 맞지 않거나 잘못된 내용을 포함하고 있을 "
                   "때는 {국회의원}을 비롯한 {정치인}과 시민들이 그에 대해 문제를 {제기하고|제기하다} "
                   "{고쳐|고치다} 나가고 있다."),
-        FIGURE("한국의 대법원 앞 정의의 여신상"),
+        FIGURE("한국의 대법원 앞 정의의 여신상", image="justice.jpg",
+               alt="A bronze statue of Lady Justice, seated, holding up a "
+                   "pair of scales in her right hand and a book in her left"),
 
         HEADING(2, "준법의 중요성", translation=
                 "Why keeping the law matters" "\n\n"
@@ -95,13 +102,6 @@ CHAPTER = dict(
                   "않는다면 소용이 없다. 한국에서는 법을 지키고 다른 사람이나 사회에 피해를 주지 않는 "
                   "것을 중요하게 생각한다. 대한민국 국민뿐만 아니라 한국에서 생활하는 외국인 또한 법을 "
                   "잘 이해하고 지킴으로써 자신과 타인의 권리를 보호하며 더욱 안전하게 생활할 수 있다."),
-        TABLE(["연도", "체류외국인 수(명)", "외국인 피의자 수(명)"],
-              [["2014", "1,797,618", "28,456"],
-               ["2015", "1,899,519", "35,443"],
-               ["2016", "2,049,441", "41,044"],
-               ["2017", "2,180,498", "33,905"],
-               ["2018", "2,367,607", "32,313"]]),
-        SOURCE("▶ 경찰청 범죄 통계"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "순천의 외국인 유학생 자율방범대", translation=
@@ -124,7 +124,11 @@ CHAPTER = dict(
                   "{협력하여|협력하다} 범죄 예방 활동에 나서고 있다. 이들의 활동은 지역의 {치안}을 "
                   "{개선하여|개선하다} 많은 주민들의 {호응}을 얻고 있으며, 외국인들의 어려움을 해결하는 "
                   "데도 도움을 주고 있다."),
-        FIGURE("순천경찰서, 외국인 유학생 자율방범대 발대식"),
+        FIGURE("순천경찰서, 외국인 유학생 자율방범대 발대식", image="suncheon.jpg",
+               alt="A group photograph of international students in "
+                   "fluorescent yellow vests with police officers, seated and "
+                   "standing beneath a banner for the launch of the "
+                   "international student neighbourhood watch"),
 
         SECTION("part", "02 외국인에게는 어떤 법적 권리와 의무가 있을까?"),
         HEADING(2, "외국인의 권리", translation=
@@ -173,7 +177,12 @@ CHAPTER = dict(
                   "있으며, 6개월 이상 체류하는 외국인은 건강보험을 통한 의료 서비스를 받을 수 있다. 또한 "
                   "한국에서는 {감염병} 예방법에 따라 외국인 감염병 환자의 치료 비용 등을 지원하여 국내 "
                   "방문 외국인의 건강을 보호하고 감염병 {확산}을 {방지하고|방지하다} 있다."),
-        FIGURE("국내 외국인의 지방선거 참여 모습 — 해외문화홍보원(kocis.go.kr) (사진 출처: 〈연합뉴스〉)"),
+        FIGURE("국내 외국인의 지방선거 참여 모습 - 해외문화홍보원(kocis.go.kr) (사진 출처: 〈연합뉴스〉)",
+               image="election.jpg",
+               alt="A woman in a yellow cardigan drops her ballot into a "
+                   "ballot box marked 투표함 while two women wait behind her; "
+                   "rainbow umbrellas in front spell out 6월 13일, the date of "
+                   "the local elections"),
 
         HEADING(2, "외국인의 의무", translation=
                 "The duties of foreigners" "\n\n"
@@ -191,15 +200,16 @@ CHAPTER = dict(
                   "기본적으로 외국인도 한국의 법과 {공공질서}를 잘 지키고 법이 정하는 세금을 내야 한다. "
                   "특히 {출입국관리법}에 따라 대한민국의 이익, {공공안전}, 사회질서 등을 "
                   "{해칠|해치다} {우려}가 있는 외국인은 입국이 {금지되거나|금지되다} "
-                  "{강제퇴거}될 수도 있다. 예를 들어, 2020년 한국에서는 코로나19 의심 증상으로 "
+                  "{강제퇴거}될 수도 있다. 예를 들어, 2020년 한국에서는 코로나 19 의심 증상으로 "
                   "{자가 격리} 권고를 받고도 이를 따르지 않은 외국인에 대해 {범칙금}을 "
                   "{부과하고|부과하다} 출국하도록 하였다."),
-        TABLE(["연도", "외국인 세금 납부액(억 원)"],
-              [["2015년", "11,909"],
-               ["2016년", "12,399"],
-               ["2017년", "13,178"]]),
-        SOURCE("▲ 외국인의 근로소득세/종합소득세 금액 — 세금 납부는 기본적인 의무이며 외국인도 한국의 법에 "
-               "따라 세금을 내고 있다."),
+        TABLE(["연도", "외국인 소득세 납부액(억원)"],
+              [["2019년", "5,101"],
+               ["2020년", "5,712"],
+               ["2021년", "5,878"],
+               ["2022년", "8,659"]]),
+        SOURCE("▲ 외국인의 소득세 신고 현황(국세청, 2024) 세금 납부는 기본적인 의무이며, 외국인도 한국의 "
+               "법에 따라 세금을 내고 있다."),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "외국인 자녀의 교육받을 권리를 보장하고 있어요", translation=
@@ -223,7 +233,13 @@ CHAPTER = dict(
                   "있다. 아동이 기존 {학력}을 {증명하기|증명하다} 어려운 경우에는 교육청에 문의하여 학력 "
                   "{심의}를 거친 후에 입학이 가능하다. 아동이 한국어를 모르는 경우 {예비학교} 등을 통해 "
                   "한국어 교육을 지원하기도 한다."),
-        FIGURE("‘대한민국의 학교는 모두에게 열려 있습니다!’ 안내 포스터"),
+        FIGURE("‘대한민국의 학교는 모두에게 열려 있습니다!’ 안내 포스터",
+               image="school-poster.jpg", wide=True,
+               alt="A blue poster headed ‘Korea’s schools are open to "
+                   "everyone!’, asking whether the household has a child aged "
+                   "6 to 17 and urging parents to seek admission advice at a "
+                   "nearby school, with two cartoon children running hand in "
+                   "hand"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국에서 법은 어떤 의미를 가지고 있을까?"),
@@ -243,7 +259,7 @@ CHAPTER = dict(
                "알아두어야 하는 법이다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국에 거주하는 외국인도 국민연금에 가입해야 합니다", translation=
+        HEADING(3, "[한국에 거주하는 외국인도 국민연금에 가입해야 합니다]", translation=
                 "Foreigners living in Korea must join the national pension "
                 "too" "\n\n"
                 "A foreigner living in Korea must join the national "
@@ -263,7 +279,12 @@ CHAPTER = dict(
                   "근로자와 {동등한|동등하다} 권리와 의무를 누리게 하는 정책이라고 할 수 있다. 다만, "
                   "외국인의 {본국}에서 대한민국 국민에게 연금 가입을 보장하지 않을 경우 또는 한국과 "
                   "외국인의 본국 사이에 연금과 관련한 별도의 {협정}이 있는 경우에는 해당되지 않는다."),
-        FIGURE("‘외국인 근로자도 국민연금 가입이 의무입니다!’ 안내 그림"),
+        FIGURE("‘외국인 근로자도 국민연금 가입이 의무입니다!’ 안내 그림",
+               image="pension.jpg",
+               alt="An illustration of seven people of different backgrounds "
+                   "embracing in a ring of flowers, above a ribbon reading "
+                   "‘Foreign workers too are required to join the national "
+                   "pension!’"),
         PARAGRAPH("★ 한국에서 외국인에게 제공하는 권리에는 어떤 것이 있는지, 어떤 권리를 더 제공해야 "
                   "한다고 생각하는지 이야기해 봅시다.",
                   "Talk about what rights Korea provides to foreigners, and "
@@ -652,10 +673,12 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The 정의의 여신상 photograph on p. 163 and the 순천 자율방범대 group "
-        "photograph are not reproduced; their captions are.",
-        "The 경찰청 범죄 통계 table on p. 163 and the 외국인 세금 납부액 table on "
-        "p. 164 are set as tables, with the note under each as a source line.",
+        "The 외국인 소득세 납부액 table on p. 164 is set as a table, with the "
+        "note under it as a source line.",
+        "The book prints no caption under the 생각해 봅시다 photograph on "
+        "p. 162, the school poster in the p. 164 알아두면 좋아요 or the "
+        "pension picture on p. 165. Their captions are written here, from the "
+        "labels on the sacks and the words on the poster and the picture.",
         "The review gaps on p. 165 are blank in the book and left blank here.",
     ],
 )
