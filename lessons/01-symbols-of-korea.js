@@ -21,7 +21,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "차세대 전자여권 — 남색 표지에 나라 문장과 대한민국 여권, REPUBLIC OF KOREA, PASSPORT"
+   "text": "차세대 전자여권",
+   "image": "figures/01-symbols-of-korea/passport.jpg",
+   "alt": "The navy-blue cover of the new Korean passport, with the national emblem and the words 대한민국 여권, Republic of Korea, Passport"
   },
   {
    "type": "heading",
@@ -31,7 +33,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 3,
-   "text": "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다!"
+   "text": "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다."
   },
   {
    "type": "section",
@@ -182,39 +184,6 @@ KIIP.chapter({
    "level": 3,
    "text": "한국의 국기",
    "titleTranslation": "The 태극기"
-  },
-  {
-   "type": "figure",
-   "text": "태극기"
-  },
-  {
-   "type": "labels",
-   "items": [
-    [
-     "건 : 하늘"
-    ],
-    [
-     "감 : 물"
-    ],
-    [
-     "리 : 불"
-    ],
-    [
-     "곤 : 땅"
-    ],
-    [
-     {
-      "word": "양",
-      "annotation": "양"
-     }
-    ],
-    [
-     {
-      "word": "음",
-      "annotation": "음"
-     }
-    ]
-   ]
   },
   {
    "type": "glossary",
@@ -402,6 +371,42 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "태극기",
+   "image": "figures/01-symbols-of-korea/taegeukgi.jpg",
+   "alt": "The Korean flag: a red and blue 태극 in the centre of a white field, with a black trigram in each corner labelled 건 : 하늘, 감 : 물, 리 : 불 and 곤 : 땅",
+   "wide": true
+  },
+  {
+   "type": "labels",
+   "items": [
+    [
+     "건 : 하늘"
+    ],
+    [
+     "감 : 물"
+    ],
+    [
+     "리 : 불"
+    ],
+    [
+     "곤 : 땅"
+    ],
+    [
+     {
+      "word": "양",
+      "annotation": "양"
+     }
+    ],
+    [
+     {
+      "word": "음",
+      "annotation": "음"
+     }
+    ]
+   ]
+  },
+  {
    "type": "heading",
    "level": 2,
    "text": "한국의 국가",
@@ -413,7 +418,7 @@ KIIP.chapter({
     {
      "term": "국가",
      "definition": [
-      "국가는 '나라'라는 의미와 '나라를 대표하는 노래'라는 두 가지 의미가 있다."
+      "국가는 ‘나라’라는 의미와 ‘나라를 대표하는 노래’라는 두 가지 의미가 있다."
      ],
      "annotation": "국가",
      "translation": "국가 has two meanings: “a country” and “the song that represents a country”."
@@ -428,7 +433,7 @@ KIIP.chapter({
      "word": "국가",
      "annotation": "국가"
     },
-    "가 있다. 한국에서는 국가를 애국가라고 하는데, '나라를 사랑하는 마음을 담은 노래'라는 뜻이다. 1900년대 초에 만들어진 ",
+    "가 있다. 한국에서는 국가를 애국가라고 하는데, ‘나라를 사랑하는 마음을 담은 노래’라는 뜻이다. 1900년대 초에 만들어진 ",
     {
      "word": "애국가",
      "annotation": "애국가"
@@ -450,7 +455,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "한국에서는 국가를 애국가라고 하는데, '나라를 사랑하는 마음을 담은 노래'라는 뜻이다. "
+      "한국에서는 국가를 애국가라고 하는데, ‘나라를 사랑하는 마음을 담은 노래’라는 뜻이다. "
      ],
      "translation": "In Korea the anthem is called the 애국가, which means “a song holding the love of one's country”."
     },
@@ -480,7 +485,10 @@ KIIP.chapter({
      "3절: 가을 하늘 공활한데 높고 구름 없이 밝은 달은 우리 가슴 일편단심일세"
     ],
     [
-     "4절: 이 기상과 이 맘으로 충성을 다하여 괴로우나 즐거우나 나라 사랑하세 후렴(각 절마다): 무궁화 ",
+     "4절: 이 기상과 이 맘으로 충성을 다하여 괴로우나 즐거우나 나라 사랑하세"
+    ],
+    [
+     "후렴(각 절마다): 무궁화 ",
      {
       "word": "삼천리",
       "annotation": "삼천리"
@@ -513,13 +521,13 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "태극기는 매일 달아도 되는데 특히 다음과 같은 날에는 더 많이 볼 수 있다."
+    "태극기는 매일 달아도 되는데 특히 다음과 같은 날에는 더 많이 볼 수 있다"
    ],
    "translation": "The 태극기 may be flown any day, but it is seen most on the days below.",
    "sentences": [
     {
      "spans": [
-      "태극기는 매일 달아도 되는데 특히 다음과 같은 날에는 더 많이 볼 수 있다."
+      "태극기는 매일 달아도 되는데 특히 다음과 같은 날에는 더 많이 볼 수 있다"
      ],
      "translation": "The 태극기 may be flown any day, but it is seen most on the days below."
     }
@@ -553,6 +561,12 @@ KIIP.chapter({
      "세종대왕이 훈민정음(한글)을 반포한 것을 기념하고, 한글의 연구·보급을 장려하기 위하여 정한 날"
     ]
    ]
+  },
+  {
+   "type": "figure",
+   "text": "경축일 및 평일 · 조의(弔意)를 표하는 날",
+   "image": "figures/01-symbols-of-korea/flag-days.jpg",
+   "alt": "Two drawings of the 태극기 on a pole: on the left flown at the top of the pole, on the right lowered by the width of the flag, at half-mast"
   },
   {
    "type": "labels",
@@ -623,7 +637,7 @@ KIIP.chapter({
      "word": "무궁화",
      "annotation": "무궁화"
     },
-    "이다. 무궁화는 '영원히 피고 또 피어서 지지 않는 꽃'이라는 뜻을 담고 있다."
+    "이다. 무궁화는 ‘영원히 피고 또 피어서 지지 않는 꽃’이라는 뜻을 담고 있다."
    ],
    "translation": "The flower that stands for Korea is the 무궁화, the rose of Sharon. Its name carries the sense of “a flower that blooms and blooms forever and never falls”.",
    "sentences": [
@@ -645,7 +659,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "무궁화는 '영원히 피고 또 피어서 지지 않는 꽃'이라는 뜻을 담고 있다."
+      "무궁화는 ‘영원히 피고 또 피어서 지지 않는 꽃’이라는 뜻을 담고 있다."
      ],
      "translation": "Its name carries the sense of “a flower that blooms and blooms forever and never falls”."
     }
@@ -664,7 +678,7 @@ KIIP.chapter({
      "word": "훈장",
      "annotation": "훈장"
     },
-    ", 대통령 표창장, 여권 등에 활용되고 있다."
+    ",대통령 표창장, 여권 등에 활용되고 있다."
    ],
    "translation": "In fact the 무궁화 flowers every day from about July to October, and a single tree will put out some two thousand blooms. It has been loved as the flower of the country since long ago. The national emblem, which stands for the authority of the state, was designed from the shapes of the 무궁화 and the 태극기, and it is used on important state documents, medals, presidential citations and passports.",
    "sentences": [
@@ -692,11 +706,23 @@ KIIP.chapter({
        "word": "훈장",
        "annotation": "훈장"
       },
-      ", 대통령 표창장, 여권 등에 활용되고 있다."
+      ",대통령 표창장, 여권 등에 활용되고 있다."
      ],
      "translation": "The national emblem, which stands for the authority of the state, was designed from the shapes of the 무궁화 and the 태극기, and it is used on important state documents, medals, presidential citations and passports."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "무궁화",
+   "image": "figures/01-symbols-of-korea/mugunghwa.jpg",
+   "alt": "Pale pink 무궁화 flowers with deep red centres among green leaves"
+  },
+  {
+   "type": "figure",
+   "text": "대한민국 문장",
+   "image": "figures/01-symbols-of-korea/emblem.jpg",
+   "alt": "The national emblem: a red and blue 태극 inside the five petals of a 무궁화, held in a blue ribbon reading 대한민국"
   },
   {
    "type": "heading",
@@ -754,6 +780,7 @@ KIIP.chapter({
      "word": "고유",
      "annotation": "고유"
     },
+    " ",
     {
      "word": "문자",
      "annotation": "문자"
@@ -763,14 +790,14 @@ KIIP.chapter({
      "word": "발음기관",
      "annotation": "발음기관"
     },
-    "의 모양을, 모음은 하늘(•), 땅(ㅡ), 사람(ㅣ)의 모양을 ",
+    "의 모양을, 모음은 하늘(·), 땅(ㅡ), 사람(ㅣ)의 모양을 ",
     {
      "word": "본떠",
      "annotation": "본뜨다"
     },
     " 만들었다."
    ],
-   "translation": "한글, Korea's own script, was created in 1443 by King Sejong of Joseon. Its consonants were shaped after the speech organs — the tongue, the throat, the lips — and its vowels after the shapes of heaven (•), earth (ㅡ) and man (ㅣ).",
+   "translation": "한글, Korea's own script, was created in 1443 by King Sejong of Joseon. Its consonants were shaped after the speech organs — the tongue, the throat, the lips — and its vowels after the shapes of heaven (·), earth (ㅡ) and man (ㅣ).",
    "sentences": [
     {
      "spans": [
@@ -779,6 +806,7 @@ KIIP.chapter({
        "word": "고유",
        "annotation": "고유"
       },
+      " ",
       {
        "word": "문자",
        "annotation": "문자"
@@ -794,14 +822,14 @@ KIIP.chapter({
        "word": "발음기관",
        "annotation": "발음기관"
       },
-      "의 모양을, 모음은 하늘(•), 땅(ㅡ), 사람(ㅣ)의 모양을 ",
+      "의 모양을, 모음은 하늘(·), 땅(ㅡ), 사람(ㅣ)의 모양을 ",
       {
        "word": "본떠",
        "annotation": "본뜨다"
       },
       " 만들었다."
      ],
-     "translation": "Its consonants were shaped after the speech organs — the tongue, the throat, the lips — and its vowels after the shapes of heaven (•), earth (ㅡ) and man (ㅣ)."
+     "translation": "Its consonants were shaped after the speech organs — the tongue, the throat, the lips — and its vowels after the shapes of heaven (·), earth (ㅡ) and man (ㅣ)."
     }
    ]
   },
@@ -859,7 +887,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "세종대왕이 학자들과 함께 만든 책 「",
+    "세종대왕이 학자들과 함께 만든 책 『",
     {
      "word": "훈민정음",
      "annotation": "훈민정음"
@@ -869,7 +897,7 @@ KIIP.chapter({
      "word": "해례본",
      "annotation": "해례본"
     },
-    "」에는 한글을 만든 목적을 밝히고 있는데, 그것은 글을 읽을 줄 모르는 ",
+    "』에는 한글을 만든 목적을 밝히고 있는데, 그것은 글을 읽을 줄 모르는 ",
     {
      "word": "백성",
      "annotation": "백성"
@@ -894,13 +922,13 @@ KIIP.chapter({
      "word": "공",
      "annotation": "공"
     },
-    "이 큰 사람이나 단체에게 '세종대왕상'이라는 이름의 상을 주고 있다."
+    "이 큰 사람이나 단체에게 ‘세종대왕상’이라는 이름의 상을 주고 있다."
    ],
    "translation": "The book King Sejong made with his scholars, the 훈민정음 해례본, sets out why 한글 was created: to make a script that common people who could not read would be able to learn and use easily. October 9th is kept as 한글날 in commemoration of the day that book was completed. UNESCO has listed it as a Memory of the World, and an award named the King Sejong Prize is given to people and organisations around the world who have done much to end illiteracy.",
    "sentences": [
     {
      "spans": [
-      "세종대왕이 학자들과 함께 만든 책 「",
+      "세종대왕이 학자들과 함께 만든 책 『",
       {
        "word": "훈민정음",
        "annotation": "훈민정음"
@@ -910,7 +938,7 @@ KIIP.chapter({
        "word": "해례본",
        "annotation": "해례본"
       },
-      "」에는 한글을 만든 목적을 밝히고 있는데, 그것은 글을 읽을 줄 모르는 ",
+      "』에는 한글을 만든 목적을 밝히고 있는데, 그것은 글을 읽을 줄 모르는 ",
       {
        "word": "백성",
        "annotation": "백성"
@@ -947,7 +975,7 @@ KIIP.chapter({
        "word": "공",
        "annotation": "공"
       },
-      "이 큰 사람이나 단체에게 '세종대왕상'이라는 이름의 상을 주고 있다."
+      "이 큰 사람이나 단체에게 ‘세종대왕상’이라는 이름의 상을 주고 있다."
      ],
      "translation": "UNESCO has listed it as a Memory of the World, and an award named the King Sejong Prize is given to people and organisations around the world who have done much to end illiteracy."
     }
@@ -955,7 +983,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한글 자음과 모음으로 글을 구성할 수 있는 휴대폰 자판"
+   "text": "한글 자음과 모음으로 글을 구성할 수 있는 휴대폰 자판",
+   "image": "figures/01-symbols-of-korea/keyboard.jpg",
+   "alt": "A mobile phone keyboard laid out with the 한글 consonants and vowels"
   },
   {
    "type": "margin",
@@ -1073,6 +1103,12 @@ KIIP.chapter({
      ]
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "국기에 대한 경례",
+   "image": "figures/01-symbols-of-korea/salute.jpg",
+   "alt": "Three people standing to attention, each with the right hand laid flat on the left side of the chest"
   },
   {
    "type": "section",
@@ -1229,7 +1265,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "여섯 나라의 국기 — 중국, 베트남, 필리핀, 몽골, 캄보디아, 태국"
+   "text": "여섯 나라의 국기 — 중국, 베트남, 필리핀, 몽골, 캄보디아, 태국",
+   "image": "figures/01-symbols-of-korea/flags.jpg",
+   "alt": "The flags of China, Vietnam and the Philippines above those of Mongolia, Cambodia and Thailand, each named beneath",
+   "wide": true
   },
   {
    "type": "paragraph",

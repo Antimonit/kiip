@@ -15,10 +15,12 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 대한민국 여권 사진입니다."),
-        FIGURE("차세대 전자여권 — 남색 표지에 나라 문장과 대한민국 여권, "
-               "REPUBLIC OF KOREA, PASSPORT"),
+        FIGURE("차세대 전자여권", image="passport.jpg",
+               alt="The navy-blue cover of the new Korean passport, with the "
+                   "national emblem and the words 대한민국 여권, Republic of "
+                   "Korea, Passport"),
         HEADING(3, "01 여권에서 찾을 수 있는 한국의 상징은 무엇입니까?"),
-        HEADING(3, "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다!"),
+        HEADING(3, "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다."),
         SECTION("goals", "학습목표"),
         BULLET("한국의 {공식} 국가명과 그 의미를 설명할 수 있다.", ordered=True),
         BULLET("한국의 상징과 한글의 특징을 설명할 수 있다.", ordered=True),
@@ -33,9 +35,6 @@ CHAPTER = dict(
           "국가명을 줄여서 한국이라고 한다. 한자로는 大韓民國, 영어로는 Republic of Korea라고 한다. "
           "남한이나 South Korea라고 하는 경우도 있는데, 이것은 북한과 {구별}하여 부르는 {명칭}이다."),
         HEADING(3, "한국의 국기"),
-        FIGURE("태극기"),
-        LABELS("건 : 하늘", "감 : 물", "리 : 불", "곤 : 땅", "양 (positive)",
-               "음 (negative)"),
         GLOSSARY(("국기", "나라를 상징하는 깃발",
                   dict(en="the flag that stands for a country")),
               ("존귀", "높고 귀함", None, "(nobility) (존댓말 귀하다)",
@@ -51,23 +50,29 @@ CHAPTER = dict(
           "희망을, 빨강과 파랑이 합쳐진 태극은 {조화로운|조화롭다} 우주를 나타낸다. 4괘는 각각 하늘(건), "
           "땅(곤), 물(감), 불(리)을 가리키며 자연의 조화를 의미한다. 이를 통해 태극기는 평화와 화합을 "
           "{강조}하고 있음을 알 수 있다. {국경일}이나 {국가기념일에}는 태극기를 집 대문이나 창문 등에 " "단다."),
+        FIGURE("태극기", image="taegeukgi.jpg", wide=True,
+               alt="The Korean flag: a red and blue 태극 in the centre of a "
+                   "white field, with a black trigram in each corner labelled "
+                   "건 : 하늘, 감 : 물, 리 : 불 and 곤 : 땅"),
+        LABELS("건 : 하늘", "감 : 물", "리 : 불", "곤 : 땅", "양 (positive)",
+               "음 (negative)"),
         HEADING(2, "한국의 국가"),
-        GLOSSARY(("국가", "국가는 '나라'라는 의미와 '나라를 대표하는 노래'라는 두 가지 의미가 있다.",
+        GLOSSARY(("국가", "국가는 ‘나라’라는 의미와 ‘나라를 대표하는 노래’라는 두 가지 의미가 있다.",
                   dict(en="국가 has two meanings: “a country” and “the song that represents a country”."))),
-        PARAGRAPH("나라마다 그 나라를 대표하는 노래인 {국가}가 있다. 한국에서는 국가를 애국가라고 하는데, '나라를 사랑하는 "
-          "마음을 담은 노래'라는 뜻이다. 1900년대 초에 만들어진 {애국가}는 4절로 구성되어 있다."),
+        PARAGRAPH("나라마다 그 나라를 대표하는 노래인 {국가}가 있다. 한국에서는 국가를 애국가라고 하는데, ‘나라를 사랑하는 "
+          "마음을 담은 노래’라는 뜻이다. 1900년대 초에 만들어진 {애국가}는 4절로 구성되어 있다."),
         VERSE("1절: 동해물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세",
               "2절: 남산 위에 저 소나무 철갑을 두른 듯 바람서리 불변함은 우리 기상일세",
               "3절: 가을 하늘 공활한데 높고 구름 없이 밝은 달은 우리 가슴 일편단심일세",
-              "4절: 이 기상과 이 맘으로 충성을 다하여 괴로우나 즐거우나 나라 사랑하세 후렴(각 절마다): 무궁화 "
-              "{삼천리} 화려강산 대한사람 대한으로 길이 보전하세"),
+              "4절: 이 기상과 이 맘으로 충성을 다하여 괴로우나 즐거우나 나라 사랑하세",
+              "후렴(각 절마다): 무궁화 {삼천리} 화려강산 대한사람 대한으로 길이 보전하세"),
         MARGIN("추석", "서울 X", "남산- 앞산"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "태극기는 언제 달까?", translation=
           "When is the 태극기 flown?" "\n\n"
           "The 태극기 may be flown any day, but it is seen most on the days "
           "below."),
-        PARAGRAPH("태극기는 매일 달아도 되는데 특히 다음과 같은 날에는 더 많이 볼 수 있다."),
+        PARAGRAPH("태극기는 매일 달아도 되는데 특히 다음과 같은 날에는 더 많이 볼 수 있다"),
         TABLE([["3월 1일(삼일절)", "일본의 지배에 저항하여 일어난 독립 만세 운동을 기념하는 날"],
               ["6월 6일(현충일)", "국가를 위해 자신의 목숨을 바친 분들을 기리는 날(조의를 표하는 날)"],
               ["7월 17일(제헌절)", "대한민국 최초의 헌법이 제정된 날을 기념하는 날"],
@@ -75,6 +80,10 @@ CHAPTER = dict(
               ["10월 3일(개천절)", "한국 최초의 국가인 고조선이 만들어진 것을 기념하는 날"],
               ["10월 9일(한글날)",
               "세종대왕이 훈민정음(한글)을 반포한 것을 기념하고, 한글의 연구·보급을 장려하기 위하여 정한 날"]]),
+        FIGURE("경축일 및 평일 · 조의(弔意)를 표하는 날", image="flag-days.jpg",
+               alt="Two drawings of the 태극기 on a pole: on the left flown at "
+                   "the top of the pole, on the right lowered by the width of "
+                   "the flag, at half-mast"),
         LABELS("경축일 및 평일", "{조기 깃발}", "{조의}(弔意)를 표하는 날", "> 조의금"),
         SECTION("part", "02 한국의 국화와 문자는 무엇일까?"),
         HEADING(2, "한국의 국화"),
@@ -83,12 +92,18 @@ CHAPTER = dict(
               ("훈장", "국가나 사회에 공로(노력과 수고)가 큰 사람에게 국가에서 표창(널리 알려 칭찬)하기 위하여 주는 것",
               "훈장",
                dict(en="what the state gives to honour (praise publicly) a person who has done great service (effort and toil) for the country or society"))),
-        PARAGRAPH("한국을 {상징하|상징하다}는 꽃은 무궁화이다. 무궁화는 '영원히 피고 또 피어서 지지 않는 꽃'이라는 "
+        PARAGRAPH("한국을 {상징하|상징하다}는 꽃은 무궁화이다. 무궁화는 ‘영원히 피고 또 피어서 지지 않는 꽃’이라는 "
           "뜻을 담고 있다."),
         PARAGRAPH("실제로 무궁화는 보통 7월에서 10월 사이에 매일 꽃을 피우는데 나무 하나에서 약 2천여 개의 꽃송이가 "
           "핀다. 무궁화는 오래전부터 나라를 상징하는 꽃으로 사랑받아 왔다. 무궁화와 태극기 모양을 기초로 하여 "
-          "국가의 권위를 상징하는 국가 문장이 만들어졌으며 나라의 중요한 문서, 훈장, 대통령 표창장, 여권 등에 "
+          "국가의 권위를 상징하는 국가 문장이 만들어졌으며 나라의 중요한 문서, 훈장,대통령 표창장, 여권 등에 "
           "활용되고 있다."),
+        FIGURE("무궁화", image="mugunghwa.jpg",
+               alt="Pale pink 무궁화 flowers with deep red centres among green "
+                   "leaves"),
+        FIGURE("대한민국 문장", image="emblem.jpg",
+               alt="The national emblem: a red and blue 태극 inside the five "
+                   "petals of a 무궁화, held in a blue ribbon reading 대한민국"),
         HEADING(2, "한국의 문자"),
         GLOSSARY(("발음기관", "말의 소리를 내는 데 쓰이는 몸의 부분", "발음기관",
                   dict(en="the parts of the body used to make the sounds of speech")),
@@ -98,16 +113,19 @@ CHAPTER = dict(
                dict(en="a book that explains by giving examples")),
               ("문맹", "글을 읽거나 쓸 줄 모름", "문맹",
                dict(en="not knowing how to read or write"))),
-        PARAGRAPH("대한민국 {고유}{문자}인 한글은 1443년 조선의 세종대왕이 만들었다. 한글의 자음은 혀, 목, 입술 "
-          "등 발음기관의 모양을, 모음은 하늘(•), 땅(ㅡ), 사람(ㅣ)의 모양을 {본떠|본뜨다} 만들었다."),
+        PARAGRAPH("대한민국 {고유} {문자}인 한글은 1443년 조선의 세종대왕이 만들었다. 한글의 자음은 혀, 목, 입술 "
+          "등 발음기관의 모양을, 모음은 하늘(·), 땅(ㅡ), 사람(ㅣ)의 모양을 {본떠|본뜨다} 만들었다."),
         PARAGRAPH("자음(14개)과 모음(10개) 모두 24개의 문자를 {조합}하여 모든 글자를 만들 수 있다. 글자를 "
           "만드는 {원리}가 간단하고 과학적이어서 한글은 배우기 쉽고 사용하기에 편리하다는 {평가}를 받고 있다."),
-        PARAGRAPH("세종대왕이 학자들과 함께 만든 책 「훈민정음 해례본」에는 한글을 만든 목적을 밝히고 있는데, 그것은 "
+        PARAGRAPH("세종대왕이 학자들과 함께 만든 책 『훈민정음 해례본』에는 한글을 만든 목적을 밝히고 있는데, 그것은 "
           "글을 읽을 줄 모르는 {백성}이 쉽게 배워 쓸 수 있는 글자를 만드는 것이다. 훈민정음 해례본이 만들어진 "
           "날을 기념하여 10월 9일을 한글날로 정해 기념하고 있다. 유네스코에서도 이 책을 세계기록유산으로 "
           "{지정하|지정하다}였고 세계 {곳곳}에서 문맹을 없애는 데 {공}이 큰 사람이나 단체에게 "
-          "'세종대왕상'이라는 이름의 상을 주고 있다."),
-        FIGURE("한글 자음과 모음으로 글을 구성할 수 있는 휴대폰 자판"),
+          "‘세종대왕상’이라는 이름의 상을 주고 있다."),
+        FIGURE("한글 자음과 모음으로 글을 구성할 수 있는 휴대폰 자판",
+               image="keyboard.jpg",
+               alt="A mobile phone keyboard laid out with the 한글 consonants "
+                   "and vowels"),
         MARGIN("세계기록  world record"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "국경일, 기념식, 국제행사, 스포츠 경기는 어떻게 시작할까?", translation=
@@ -124,6 +142,9 @@ CHAPTER = dict(
             COLUMN("국기에 대한 {맹세}",
                    "나는 자랑스러운 태극기 앞에 자유롭고 정의로운 대한민국의 무궁한 {영광}을 "
                    "위하여 {충성}을 다할 것을 굳게 {다짐}합니다.")),
+        FIGURE("국기에 대한 경례", image="salute.jpg",
+               alt="Three people standing to attention, each with the right "
+                   "hand laid flat on the left side of the chest"),
     ],
 
     # p. 19 is not in the Doc, which stops at the foot of p. 18
@@ -145,7 +166,11 @@ CHAPTER = dict(
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "여러 나라의 국기", translation="The flags of several countries"),
         LABELS("중국", "베트남", "필리핀", "몽골", "캄보디아", "태국"),
-        FIGURE("여섯 나라의 국기 — 중국, 베트남, 필리핀, 몽골, 캄보디아, 태국"),
+        FIGURE("여섯 나라의 국기 — 중국, 베트남, 필리핀, 몽골, 캄보디아, 태국",
+               image="flags.jpg", wide=True,
+               alt="The flags of China, Vietnam and the Philippines above "
+                   "those of Mongolia, Cambodia and Thailand, each named "
+                   "beneath"),
         PARAGRAPH("★ 자신의 고향 나라 국기의 의미나 특징을 소개해 봅시다.",
           "Introduce the meaning or the distinctive features of your home "
           "country’s flag."),
@@ -422,7 +447,7 @@ CHAPTER = dict(
                 "한글, Korea's own script, was created in 1443 by King Sejong of "
                 "Joseon. Its consonants were shaped after the speech organs — the "
                 "tongue, the throat, the lips — and its vowels after the shapes of "
-                "heaven (•), earth (ㅡ) and man (ㅣ).",
+                "heaven (·), earth (ㅡ) and man (ㅣ).",
 
                 "From 24 letters in all, 14 consonants and 10 vowels, every syllable "
                 "can be composed. Because the principle behind forming a letter is "
