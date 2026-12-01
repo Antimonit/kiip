@@ -25,8 +25,15 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017) — 90개 국가에서 33,499개의 한식당이 운영되고 있음. 전 세계 한식당 중 아시아 대륙에 약 84%인 28,151개가 있으며, 북중미 3,850개(11.5%), 유럽 864개(2.6%) 순임",
+   "image": "figures/14-food-dress-and-housing/map.jpg",
+   "alt": "A world map with a coloured bubble over each region giving its number of Korean restaurants in 2017 and its share, and beside each a small bar chart for 2009, 2014 and 2017: Asia 7,456, 9,249 and 28,151 (84.0%), with China 15,985 (47.7%) and Japan 9,238 (27.6%) split out; North and Central America 1,144, 1,517 and 3,850 (11.5%); Europe 371, 514 and 864 (2.6%); Oceania 186, 413 and 392 (1.2%); South America 80, 132 and 157 (0.5%); the Middle East 18, 33 and 57 (0.2%); Africa 48, 47 and 28 (0.1%)",
+   "wide": true
+  },
+  {
    "type": "chart",
-   "caption": "전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017)(단위: 개) — 90개 국가에서 33,499개의 한식당이 운영되고 있음. 아시아 안에서는 중국이 15,985개(47.7%), 일본이 9,238개(27.6%)를 차지한다.",
+   "caption": "전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017)(단위: 개) — 90개 국가에서 33,499개의 한식당이 운영되고 있음. 전 세계 한식당 중 아시아 대륙에 약 84%인 28,151개가 있으며, 북중미 3,850개(11.5%), 유럽 864개(2.6%) 순임. 아시아 안에서는 중국이 15,985개(47.7%), 일본이 9,238개(27.6%)를 차지한다.",
    "unit": "개",
    "rows": [
     [
@@ -661,11 +668,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한상차림"
+   "text": "한상차림",
+   "image": "figures/14-food-dress-and-housing/hansang.jpg",
+   "alt": "A Korean table seen from above on a dark wooden surface: grilled marinated meat on a sizzling platter in the middle, bulgogi with lettuce, bibimbap, dumplings, a noodle dish, cabbage kimchi and many small white dishes of side dishes and sauces, with chopsticks on a rest"
   },
   {
    "type": "figure",
-   "text": "김치"
+   "text": "김치",
+   "image": "figures/14-food-dress-and-housing/kimchi.jpg",
+   "alt": "Two folded heads of red cabbage kimchi in their seasoning on a white plate, with wooden chopsticks on a striped cloth beside it"
   },
   {
    "type": "heading",
@@ -965,6 +976,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "떡",
+   "image": "figures/14-food-dress-and-housing/tteok.jpg",
+   "alt": "A square white steamed rice cake with a pale pink heart on its top and a thin brown layer near its base, on a dark plate"
+  },
+  {
    "type": "section",
    "kind": "part",
    "text": "02 한복과 한옥의 특징은 무엇일까?"
@@ -1257,7 +1274,15 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "여자 한복과 남자 한복"
+   "text": "여자 한복과 남자 한복",
+   "image": "figures/14-food-dress-and-housing/hanbok.jpg",
+   "alt": "A smiling young man and woman standing side by side in 한복: he in a white 저고리 with a purple tie and dark 바지, she in a white 저고리 and a long pale blue 치마"
+  },
+  {
+   "type": "figure",
+   "text": "생활한복",
+   "image": "figures/14-food-dress-and-housing/saenghwal.jpg",
+   "alt": "A drawing of a young couple walking hand in hand in everyday 한복: both in grey wrap jackets tied with dark ribbons, she in a white pleated skirt with a handbag, he in dark shorts and trainers with a shoulder bag"
   },
   {
    "type": "heading",
@@ -1283,8 +1308,21 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "온돌",
+   "image": "figures/14-food-dress-and-housing/ondol.jpg",
+   "alt": "A cut-away drawing of an 온돌: a woman crouches feeding a fire in the firebox under a cooking pot, and the smoke runs through channels under the stone floor of the room beside it and out of a chimney at the far end. The parts are labelled in very small print",
+   "wide": true
+  },
+  {
    "type": "source",
    "text": "* 출처: 두산백과"
+  },
+  {
+   "type": "figure",
+   "text": "대청마루",
+   "image": "figures/14-food-dress-and-housing/daecheong.jpg",
+   "alt": "The dim interior of a 대청마루: a wide wooden-floored hall between wooden pillars hung with inscribed boards, under an open beamed ceiling"
   },
   {
    "type": "paragraph",
@@ -1521,7 +1559,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "기와집의 모습"
+   "text": "기와집의 모습",
+   "image": "figures/14-food-dress-and-housing/giwajip.jpg",
+   "alt": "A long single-storey 한옥 with a dark grey tiled roof and upturned eaves, wooden pillars and paper-panelled doors, on a stone platform reached by a few stone steps"
   },
   {
    "type": "section",
@@ -1574,12 +1614,12 @@ KIIP.chapter({
      "word": "땔감",
      "annotation": "땔감"
     },
-    "을 쉽게 구할 수 있으며 생활이나 농사에 필요한 물을 쉽게 구할 수 있어서 편리했다. 이런 곳은 좋은 장소라는 의미에서 ",
+    "을 쉽게 구할 수 있으며 생활이나 농사에 필요한 물을 쉽게 구할 수 있어서 편리했다. 이런 곳은 좋은 장소라는 의미에서 ‘",
     {
      "word": "명당",
      "annotation": "명당"
     },
-    "이라고 불렸다."
+    "’이라고 불렸다."
    ],
    "translation": "Koreans like a house built facing south. That is because the sun reaches a south-facing house well. In the past they also preferred a place with a river or a stream running in front of the house and a mountain behind. The hill at the back kept off the cold winter wind and made firewood easy to get, and water for the household and for farming was close at hand, which was convenient. Such a spot was called a 명당, meaning a good place.",
    "sentences": [
@@ -1638,16 +1678,23 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "이런 곳은 좋은 장소라는 의미에서 ",
+      "이런 곳은 좋은 장소라는 의미에서 ‘",
       {
        "word": "명당",
        "annotation": "명당"
       },
-      "이라고 불렸다."
+      "’이라고 불렸다."
      ],
      "translation": "Such a spot was called a 명당, meaning a good place."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "명당의 위치",
+   "image": "figures/14-food-dress-and-housing/myeongdang.jpg",
+   "alt": "A drawn map of a village of tiled houses in a bowl of green hills: a main hill behind it, ridges on either side, a smaller hill in front, and streams running past the houses into a river along the bottom. The hills, the village and the river carry small labels, among them 명당 at the houses",
+   "wide": true
   },
   {
    "type": "section",
@@ -1755,7 +1802,7 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "한국의 식사예절에는 무엇이 있을까?",
+   "topic": "[한국의 식사예절에는 무엇이 있을까?]",
    "titleTranslation": "What table manners does Korea have?"
   },
   {
@@ -1877,6 +1924,13 @@ KIIP.chapter({
      "translation": "Do not root around too much in the side dishes with the spoon or chopsticks you have been eating from; take a piece cleanly and eat it."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "식사예절",
+   "image": "figures/14-food-dress-and-housing/manners.jpg",
+   "alt": "The six table-manners rules as printed, in two columns of three, each beside a small drawing: a child waiting at a table while two adults talk; a child drinking from a bowl held up to the face, crossed out; a girl sneezing towards a boy, crossed out; a boy picturing himself holding spoon and chopsticks together, crossed out; a boy talking with his mouth full, crossed out; a boy picturing himself poking through a side dish, crossed out",
+   "wide": true
   },
   {
    "type": "paragraph",
@@ -3264,10 +3318,13 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The warm-up on p. 80 is a world map with a bubble over each region and a small bar chart of 2009, 2014 and 2017 beside it. Only the 2017 totals are drawn here, as one bar per region; the China and Japan figures are given in the caption."
+   "why": "The warm-up on p. 80 is a world map with a bubble over each region and a small bar chart of 2009, 2014 and 2017 beside it. The picture gives all three years; the bars beside it give only the 2017 totals, one per region, and the China and Japan figures are added to their caption from the map."
   },
   {
-   "why": "The six rules of table manners on p. 83 each sit beside a drawing. The drawings are not reproduced, so the rules are set as a list."
+   "why": "The book prints no caption under the 떡 photo beside the 알아두면 좋아요 on p. 81, the map beside the one on p. 82, or the drawings of the table-manners rules on p. 83; those captions are written here. The 생활한복, 온돌 and 대청마루 pictures in the p. 82 margin take the word printed above each as their caption."
+  },
+  {
+   "why": "The six rules of table manners on p. 83 each sit beside a drawing. The rules are set as a list, and the six drawings follow it as one picture."
   }
  ],
  "slug": "14-food-dress-and-housing"

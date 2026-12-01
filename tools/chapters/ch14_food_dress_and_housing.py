@@ -16,9 +16,23 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 세계 여러 지역에 있는 {한식당}의 개수와 변화를 나타낸 것입니다."),
+        FIGURE("전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017) — 90개 국가에서 "
+               "33,499개의 한식당이 운영되고 있음. 전 세계 한식당 중 아시아 대륙에 약 84%인 "
+               "28,151개가 있으며, 북중미 3,850개(11.5%), 유럽 864개(2.6%) 순임",
+               image="map.jpg", wide=True,
+               alt="A world map with a coloured bubble over each region giving "
+                   "its number of Korean restaurants in 2017 and its share, "
+                   "and beside each a small bar chart for 2009, 2014 and 2017: "
+                   "Asia 7,456, 9,249 and 28,151 (84.0%), with China 15,985 "
+                   "(47.7%) and Japan 9,238 (27.6%) split out; North and "
+                   "Central America 1,144, 1,517 and 3,850 (11.5%); Europe "
+                   "371, 514 and 864 (2.6%); Oceania 186, 413 and 392 (1.2%); "
+                   "South America 80, 132 and 157 (0.5%); the Middle East 18, "
+                   "33 and 57 (0.2%); Africa 48, 47 and 28 (0.1%)"),
         CHART("전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017)(단위: 개) — 90개 "
-              "국가에서 33,499개의 한식당이 운영되고 있음. 아시아 안에서는 중국이 "
-              "15,985개(47.7%), 일본이 9,238개(27.6%)를 차지한다.", "개",
+              "국가에서 33,499개의 한식당이 운영되고 있음. 전 세계 한식당 중 아시아 대륙에 "
+              "약 84%인 28,151개가 있으며, 북중미 3,850개(11.5%), 유럽 864개(2.6%) 순임. "
+              "아시아 안에서는 중국이 15,985개(47.7%), 일본이 9,238개(27.6%)를 차지한다.", "개",
               [("아시아", 28151), ("북중미", 3850), ("유럽", 864),
                ("오세아니아", 392), ("남미", 157), ("중동", 57), ("아프리카", 28)]),
         HEADING(4, "01 자신의 고향 나라에 있는 한식당에서 먹어 본 한국 음식은 무엇입니까? "
@@ -61,8 +75,16 @@ CHAPTER = dict(
           "등의 {젓갈류}도 반찬으로 먹거나 다른 반찬을 만드는 데 많이 사용된다. 또한 채소를 "
           "양념과 섞어 만든 {나물}, {김}이나 생선 구이, 고기류를 재료로 해서 만든 음식도 "
           "한국인이 많이 먹는 반찬이다."),
-        FIGURE("한상차림"),
-        FIGURE("김치"),
+        FIGURE("한상차림", image="hansang.jpg",
+               alt="A Korean table seen from above on a dark wooden surface: "
+                   "grilled marinated meat on a sizzling platter in the "
+                   "middle, bulgogi with lettuce, bibimbap, dumplings, a "
+                   "noodle dish, cabbage kimchi and many small white dishes "
+                   "of side dishes and sauces, with chopsticks on a rest"),
+        FIGURE("김치", image="kimchi.jpg",
+               alt="Two folded heads of red cabbage kimchi in their "
+                   "seasoning on a white plate, with wooden chopsticks on a "
+                   "striped cloth beside it"),
 
         HEADING(2, "다양한 한국 음식과 한식의 세계화"),
         GLOSSARY(("K-Food", "Korean-Food의 약자로, 한국 음식, 한국 식품 및 한식 문화를 포함한 것",
@@ -92,6 +114,10 @@ CHAPTER = dict(
           "떡의 종류는 매우 다양한데 {인절미}, {송편}, {가래떡} 등이 대표적이다. 아기가 태어난 "
           "지 {백일}이 되거나 1년이 된 것을 기념할 때는 {백설기}를, 새로운 곳으로 이사를 간 "
           "사람은 이웃에게 {시루떡}을 나누어 주기도 한다."),
+        FIGURE("떡", image="tteok.jpg",
+               alt="A square white steamed rice cake with a pale pink heart on "
+                   "its top and a thin brown layer near its base, on a dark "
+                   "plate"),
 
         SECTION("part", "02 한복과 한옥의 특징은 무엇일까?"),
         HEADING(2, "한복의 특징"),
@@ -107,11 +133,29 @@ CHAPTER = dict(
           "입는 옷이 되었다. 대부분의 사람들이 집 밖에서 활동하는 시간이 많기 때문에 한복보다는 "
           "활동하기에 더 편한 옷을 많이 입는다. 한편, 한복의 전통적인 디자인을 따르면서도 "
           "{활동성}과 {실용성}을 높인 {생활한복}도 꾸준히 인기를 끌고 있다."),
-        FIGURE("여자 한복과 남자 한복"),
+        FIGURE("여자 한복과 남자 한복", image="hanbok.jpg",
+               alt="A smiling young man and woman standing side by side in "
+                   "한복: he in a white 저고리 with a purple tie and dark 바지, "
+                   "she in a white 저고리 and a long pale blue 치마"),
+        FIGURE("생활한복", image="saenghwal.jpg",
+               alt="A drawing of a young couple walking hand in hand in "
+                   "everyday 한복: both in grey wrap jackets tied with dark "
+                   "ribbons, she in a white pleated skirt with a handbag, he "
+                   "in dark shorts and trainers with a shoulder bag"),
 
         HEADING(2, "한옥의 특징"),
         MARGIN("{온돌}", "{대청마루}"),
+        FIGURE("온돌", image="ondol.jpg", wide=True,
+               alt="A cut-away drawing of an 온돌: a woman crouches feeding a "
+                   "fire in the firebox under a cooking pot, and the smoke "
+                   "runs through channels under the stone floor of the room "
+                   "beside it and out of a chimney at the far end. The parts "
+                   "are labelled in very small print"),
         SOURCE("* 출처: 두산백과"),
+        FIGURE("대청마루", image="daecheong.jpg",
+               alt="The dim interior of a 대청마루: a wide wooden-floored hall "
+                   "between wooden pillars hung with inscribed boards, under "
+                   "an open beamed ceiling"),
         PARAGRAPH("{한옥}은 한국의 전통적인 생활 모습이 {반영}된 집이다."),
         PARAGRAPH("한옥은 {지붕}을 만드는 재료에 따라 {기와집}과 {초가집}으로 나뉜다. 기와집은 흙으로 "
           "만들어 구운 {기와}를 지붕에 {얹은|얹다} 집으로 과거에 주로 {신분}이 높은 사람이 "
@@ -121,7 +165,10 @@ CHAPTER = dict(
           "{난방} 장치에 해당한다. 대청마루는 방과 방 사이에 긴 {널빤지}를 깔아 만든 공간이다. "
           "겨울에는 온돌을 이용해 따뜻하게 만든 방에서 주로 생활하고, 여름에는 시원하고 바람이 "
           "잘 통하는 대청마루에서 더위를 피했다."),
-        FIGURE("기와집의 모습"),
+        FIGURE("기와집의 모습", image="giwajip.jpg",
+               alt="A long single-storey 한옥 with a dark grey tiled roof and "
+                   "upturned eaves, wooden pillars and paper-panelled doors, "
+                   "on a stone platform reached by a few stone steps"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "한국의 조상들이 선호했던 집의 위치", translation=
@@ -139,7 +186,14 @@ CHAPTER = dict(
           "또한 과거에는 집 앞에 강이나 {냇물}이 흐르고, 뒤에는 산이 있는 곳을 "
           "{선호하였다|선호하다}. {뒷산} 덕분에 겨울철 찬 바람을 막고 {땔감}을 쉽게 구할 수 "
           "있으며 생활이나 농사에 필요한 물을 쉽게 구할 수 있어서 편리했다. 이런 곳은 좋은 "
-          "장소라는 의미에서 {명당}이라고 불렸다."),
+          "장소라는 의미에서 ‘{명당}’이라고 불렸다."),
+        FIGURE("명당의 위치", image="myeongdang.jpg", wide=True,
+               alt="A drawn map of a village of tiled houses in a bowl of "
+                   "green hills: a main hill behind it, ridges on either side, "
+                   "a smaller hill in front, and streams running past the "
+                   "houses into a river along the bottom. The hills, the "
+                   "village and the river carry small labels, among them "
+                   "명당 at the houses"),
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국 음식의 종류와 특징은 무엇일까?"),
@@ -155,7 +209,7 @@ CHAPTER = dict(
           "여름을 시원하게 보낼 수 있는 (        )가 있다."),
 
         SECTION("discuss", "이야기 나누기"),
-        HEADING(3, "한국의 식사예절에는 무엇이 있을까?",
+        HEADING(3, "[한국의 식사예절에는 무엇이 있을까?]",
           translation="What table manners does Korea have?"),
         BULLET("웃어른이 먼저 수저를 들 때까지 기다린다.",
           translation="Wait until the eldest present has picked up their "
@@ -176,6 +230,15 @@ CHAPTER = dict(
           translation="Do not root around too much in the side dishes with "
                       "the spoon or chopsticks you have been eating from; "
                       "take a piece cleanly and eat it."),
+        FIGURE("식사예절", image="manners.jpg", wide=True,
+               alt="The six table-manners rules as printed, in two columns of "
+                   "three, each beside a small drawing: a child waiting at a "
+                   "table while two adults talk; a child drinking from a bowl "
+                   "held up to the face, crossed out; a girl sneezing towards "
+                   "a boy, crossed out; a boy picturing himself holding spoon "
+                   "and chopsticks together, crossed out; a boy talking with "
+                   "his mouth full, crossed out; a boy picturing himself "
+                   "poking through a side dish, crossed out"),
         PARAGRAPH("★ 자신의 고향 나라와 한국의 식사예절의 공통점과 차이점에 대해 이야기해 봅시다.",
           "Talk about what the table manners of your home country and "
           "Korea’s have in common and how they differ."),
@@ -742,10 +805,17 @@ CHAPTER = dict(
 
     extraNotes=[
         "The warm-up on p. 80 is a world map with a bubble over each region "
-        "and a small bar chart of 2009, 2014 and 2017 beside it. Only the "
-        "2017 totals are drawn here, as one bar per region; the China and "
-        "Japan figures are given in the caption.",
+        "and a small bar chart of 2009, 2014 and 2017 beside it. The picture "
+        "gives all three years; the bars beside it give only the 2017 totals, "
+        "one per region, and the China and Japan figures are added to their "
+        "caption from the map.",
+        "The book prints no caption under the 떡 photo beside the 알아두면 "
+        "좋아요 on p. 81, the map beside the one on p. 82, or the drawings of "
+        "the table-manners rules on p. 83; those captions are written here. "
+        "The 생활한복, 온돌 and 대청마루 pictures in the p. 82 margin take the "
+        "word printed above each as their caption.",
         "The six rules of table manners on p. 83 each sit beside a drawing. "
-        "The drawings are not reproduced, so the rules are set as a list.",
+        "The rules are set as a list, and the six drawings follow it as one "
+        "picture.",
     ],
 )
