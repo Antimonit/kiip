@@ -222,17 +222,17 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 충청 지역의 모습은 어떠할까?"),
-        BULLET("충청 지역은 수도권과 경상 지역, 전라 지역을 이어주는 (        )의 중심지로서의 역할을 "
+        BULLET("충청 지역은 수도권과 경상 지역, 전라 지역을 이어주는 ( 교통 )의 중심지로서의 역할을 "
                "하고 있다."),
-        BULLET("충청도에는 (        )의 도읍지였던 공주와 부여가 있어 많은 문화유산을 찾아볼 수 있다."),
-        BULLET("(                )는 국토의 균형 발전과 수도권의 인구 집중을 해결하기 위하여 "
+        BULLET("충청도에는 ( 백제 )의 도읍지였던 공주와 부여가 있어 많은 문화유산을 찾아볼 수 있다."),
+        BULLET("( 세종특별자치시 )는 국토의 균형 발전과 수도권의 인구 집중을 해결하기 위하여 "
                "만들어진 도시이다."),
-        BULLET("대전광역시는 대덕연구단지가 있는 곳으로 (        ) 기술 발전에 중요한 역할을 담당하는 "
+        BULLET("대전광역시는 대덕연구단지가 있는 곳으로 ( 과학 ) 기술 발전에 중요한 역할을 담당하는 "
                "도시이다."),
         HEADING(3, "02 충청지역의 관광 명소와 축제에는 무엇이 있을까?"),
-        BULLET("(        )에서는 진흙을 이용한 머드 축제가 열린다."),
-        BULLET("(        )에서는 과학과 예술 문화가 함께하는 사이언스 페스티벌이 열린다."),
-        BULLET("충청남도 공주와 부여에서는 역사·문화 축제인 (        )가 열린다."),
+        BULLET("( 보령 )에서는 진흙을 이용한 머드 축제가 열린다."),
+        BULLET("( 대전 )에서는 과학과 예술 문화가 함께하는 사이언스 페스티벌이 열린다."),
+        BULLET("충청남도 공주와 부여에서는 역사·문화 축제인 ( 백제문화제 )가 열린다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[꽃이 떨어진 절벽, 낙화암(落花岩)의 전설]", translation=
@@ -894,7 +894,11 @@ CHAPTER = dict(
         "In the boxes the words explained in the margin (왕릉, 진흙, 명승지) "
         "carry an asterisk, as 도읍지 carries a red dot on p. 243; the marks "
         "are left out here.",
-        "The review gaps on p. 245 are blank in the book and left blank here. "
+        "The review gaps on p. 245 are blank in the book; the answers are filled in from the answer key on p. 266. "
+        "For the second part the key lists four answers, 단양 팔경, 보령, 대전 and 백제, "
+        "but the page has only three gaps; 단양 팔경 matches none of them and is left out. "
+        "The key gives the last answer as 백제; the festival is named in full, 백제문화제, "
+        "as on the map on p. 244. "
         "Its second heading is printed 충청지역, closed up.",
     ],
 )
