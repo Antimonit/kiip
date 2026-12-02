@@ -1861,7 +1861,7 @@ KIIP.chapter({
    "spans": [
     "이른 봄에는 갑자기 추워지는 ",
     {
-     "blank": ""
+     "blank": "꽃샘추위"
     },
     "가 찾아온다."
    ]
@@ -1871,7 +1871,7 @@ KIIP.chapter({
    "spans": [
     "여름철에는 밤에도 기온이 25도 이상을 넘는 ",
     {
-     "blank": ""
+     "blank": "열대야"
     },
     " 현상이 나타나기도 한다."
    ]
@@ -1881,7 +1881,7 @@ KIIP.chapter({
    "spans": [
     "가을은 화창한 날씨가 지속되며 울긋불긋한 ",
     {
-     "blank": ""
+     "blank": "단풍"
     },
     " 구경을 가는 사람들이 많다."
    ]
@@ -1891,7 +1891,7 @@ KIIP.chapter({
    "spans": [
     "겨울에는 지역에 따라 눈이 내리는데 일부 지역에는 ",
     {
-     "blank": ""
+     "blank": "폭설"
     },
     "과 같은 자연재해도 발생한다."
    ]
@@ -1906,7 +1906,7 @@ KIIP.chapter({
    "spans": [
     "한국은 국토의 65%가 ",
     {
-     "blank": ""
+     "blank": "산지"
     },
     "이며 ‘동고서저’의 형태이다."
    ]
@@ -1916,7 +1916,7 @@ KIIP.chapter({
    "spans": [
     "강 하류는 넓은 ",
     {
-     "blank": ""
+     "blank": "평야"
     },
     "가 발달해 있는데 김포평야, 호남평야, 나주평야 등이 그 예이다."
    ]
@@ -1925,11 +1925,11 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "동해안"
     },
     "은 해안선이 단순하며 섬이 거의 없고, 서해안과 남해안은 해안선이 복잡하고 섬이 많다. 서해안에는 매우 넓은 ",
     {
-     "blank": ""
+     "blank": "갯벌"
     },
     "이 발달해 있다."
    ]
@@ -4080,7 +4080,7 @@ KIIP.chapter({
    "why": "Each map is followed by the labels printed on it. The lettering on the map of mountains on p. 236 is very small in the photograph: 남포태산, 북수백산 and their heights are a best reading, and the height printed for 낭림산 could not be read and is left out."
   },
   {
-   "why": "The review gaps on p. 237 are blank in the book and left blank here."
+   "why": "The review gaps on p. 237 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "45-climate-and-terrain"

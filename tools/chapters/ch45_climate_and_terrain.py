@@ -289,15 +289,15 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국의 기후와 계절은 어떠할까?"),
-        BULLET("이른 봄에는 갑자기 추워지는 (        )가 찾아온다."),
-        BULLET("여름철에는 밤에도 기온이 25도 이상을 넘는 (        ) 현상이 나타나기도 한다."),
-        BULLET("가을은 화창한 날씨가 지속되며 울긋불긋한 (        ) 구경을 가는 사람들이 많다."),
-        BULLET("겨울에는 지역에 따라 눈이 내리는데 일부 지역에는 (        )과 같은 자연재해도 발생한다."),
+        BULLET("이른 봄에는 갑자기 추워지는 ( 꽃샘추위 )가 찾아온다."),
+        BULLET("여름철에는 밤에도 기온이 25도 이상을 넘는 ( 열대야 ) 현상이 나타나기도 한다."),
+        BULLET("가을은 화창한 날씨가 지속되며 울긋불긋한 ( 단풍 ) 구경을 가는 사람들이 많다."),
+        BULLET("겨울에는 지역에 따라 눈이 내리는데 일부 지역에는 ( 폭설 )과 같은 자연재해도 발생한다."),
         HEADING(3, "02 한국의 지형은 어떠할까?"),
-        BULLET("한국은 국토의 65%가 (        )이며 ‘동고서저’의 형태이다."),
-        BULLET("강 하류는 넓은 (        )가 발달해 있는데 김포평야, 호남평야, 나주평야 등이 그 예이다."),
-        BULLET("(        )은 해안선이 단순하며 섬이 거의 없고, 서해안과 남해안은 해안선이 복잡하고 섬이 "
-               "많다. 서해안에는 매우 넓은 (        )이 발달해 있다."),
+        BULLET("한국은 국토의 65%가 ( 산지 )이며 ‘동고서저’의 형태이다."),
+        BULLET("강 하류는 넓은 ( 평야 )가 발달해 있는데 김포평야, 호남평야, 나주평야 등이 그 예이다."),
+        BULLET("( 동해안 )은 해안선이 단순하며 섬이 거의 없고, 서해안과 남해안은 해안선이 복잡하고 섬이 "
+               "많다. 서해안에는 매우 넓은 ( 갯벌 )이 발달해 있다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[제비가 낮게 날면 비가 올까?]", translation=
@@ -941,6 +941,6 @@ CHAPTER = dict(
         "the map of mountains on p. 236 is very small in the photograph: "
         "남포태산, 북수백산 and their heights are a best reading, and the "
         "height printed for 낭림산 could not be read and is left out.",
-        "The review gaps on p. 237 are blank in the book and left blank here.",
+        "The review gaps on p. 237 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )
