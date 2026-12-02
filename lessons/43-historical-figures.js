@@ -222,12 +222,7 @@ KIIP.chapter({
      "word": "을지문덕",
      "annotation": "을지문덕"
     },
-    "은 ",
-    {
-     "word": "일부러",
-     "annotation": "일부러"
-    },
-    " ",
+    "은 일부러 ",
     {
      "word": "패하는",
      "annotation": "패하다"
@@ -314,12 +309,7 @@ KIIP.chapter({
        "word": "을지문덕",
        "annotation": "을지문덕"
       },
-      "은 ",
-      {
-       "word": "일부러",
-       "annotation": "일부러"
-      },
-      " ",
+      "은 일부러 ",
       {
        "word": "패하는",
        "annotation": "패하다"
@@ -2194,14 +2184,6 @@ KIIP.chapter({
      "gloss": "문덕, the given name — 文 letters, 德 virtue"
     }
    ],
-   "notes": [],
-   "surfaces": []
-  },
-  "일부러": {
-   "headword": "일부러",
-   "hanja": null,
-   "meaning": "on purpose, deliberately",
-   "characters": [],
    "notes": [],
    "surfaces": []
   },

@@ -163,7 +163,7 @@ CHAPTER = dict(
           "점심시간이 있으므로 하루에 8시간 정도 근무한다. 보통 오후 6시가 되면 퇴근을 하는데, 해야 할 일이 "
           "남았을 경우에는 직장에 남아 시간 외 근무를 하기도 한다. 그래도 일주일 동안의 총 근무 시간은 52시간 "
           "이내여야 한다(근로기준법 시행 2021.\u2060 11.\u2060 19.\u2060 기준). 근무 시작 시간과 종료 시간이 {명확하게|명확하다} 정해진 정규 근무 "
-          "외에 일정한 기간 동안 근로해야 할 총 근로 시간만 정하고 시간을 효율적으로 활용하도록 하는 탄력적 근로 "
+          "외에 일정한 기간 동안 근로해야 할 총 근로 시간만 정하고 시간을 {효율적으로|효율적} 활용하도록 하는 탄력적 근로 "
           "{시간제}를 운영하는 회사도 있다."),
         PARAGRAPH("대부분의 직장에서는 월요일에서 금요일까지 5일을 일하는 ‘주 5일제’가 적용되지만 일터의 특성상 주말에 "
           "일을 해야 하는 경우는 평일에 쉬기도 한다. 24시간 운영하는 찜질방, 편의점, PC방이나 경찰서, "
@@ -482,6 +482,13 @@ CHAPTER = dict(
           "that you found hard."),
     ],
     extraAnnotations={
+        "효율적": dict(
+            hanja="效率的", meaning="efficient; 효율적으로 — efficiently",
+            characters=[("效", "효", "effect — as in 효과, 효도"),
+                        ("率", "율", "a rate — as in 비율, 확률"),
+                        ("的", "적", "-ic, -al (makes an adjective) — as in 적극적, 탄력적")],
+            notes=["시간을 효율적으로 활용하다 — to use one's time efficiently."],
+        ),
         "경력 단절": dict(
             hanja="經歷斷絶", meaning="a career interrupted",
             characters=[("經", "경", "to pass through, undergo — as in 경험 “experience”, 경제"),

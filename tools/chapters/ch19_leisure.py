@@ -60,8 +60,8 @@ CHAPTER = dict(
           "시간이 꾸준히 증가하는 추세이며, {월평균} 여가 {비용} 역시 {상승}하고 있는 것으로 나타났다. "
           "이는 과거보다 여가를 더 중요하게 여기고 있음을 보여준다."),
         PARAGRAPH("한국인이 가장 많이 참여한 여가활동은 {휴식}활동으로 TV 시청, {낮잠}, {산책}, 찜질방 "
-          "등이 여기에 해당한다. 또한, 쇼핑, {외식}, 인터넷 {검색}, {1인 미디어}, SNS 등과 같은 "
-          "{취미}·{오락}활동 {비중}도 높다. 한편, 친구를 만나 이야기를 나누기도 하고, {친지} 및 "
+          "등이 여기에 해당한다. 또한, 쇼핑, {외식}, 인터넷 검색, {1인 미디어}, SNS 등과 같은 "
+          "취미·{오락}활동 {비중}도 높다. 한편, 친구를 만나 이야기를 나누기도 하고, {친지} 및 "
           "친척을 방문하여 {오붓한|오붓하다} 시간을 보내기도 한다. 또한, 운동이나 {악기}, "
           "{독서}, 외국어 등 여러 분야에서 자신이 좋아하거나 배우고 싶은 것을 다른 사람들과 함께 "
           "공유할 수 있는 {동호회}가 {활성화} 되어 있다. 스포츠·{문화예술} {관람}도 한국에서 "
@@ -467,20 +467,10 @@ CHAPTER = dict(
             characters=[("外", "외", "outside — as in 외국, 국내외"),
                         ("食", "식", "food, to eat — as in 식사, 한식")],
         ),
-        "검색": dict(
-            hanja="檢索", meaning="a search",
-            characters=[("檢", "검", "to examine — as in 검사 “inspection”, 검진"),
-                        ("索", "색", "to search for")],
-        ),
         "1인 미디어": dict(
             meaning="one-person media",
             notes=["A channel made and run by one person — a streamer, a "
                    "YouTuber. Chapter 4's 1인 방송 is the same idea."],
-        ),
-        "취미": dict(
-            hanja="趣味", meaning="a hobby",
-            characters=[("趣", "취", "interest, taste"),
-                        ("味", "미", "taste — as in 흥미, 의미")],
         ),
         "오락": dict(
             hanja="娛樂", meaning="amusement, entertainment",

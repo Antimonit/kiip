@@ -780,12 +780,7 @@ KIIP.chapter({
      "word": "통합",
      "annotation": "통합"
     },
-    " 일자리 서비스를 통해 지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 ",
-    {
-     "word": "검색",
-     "annotation": "검색"
-    },
-    "할 수 있다. 여기서는 온라인 구직 신청, 이메일 ",
+    " 일자리 서비스를 통해 지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 검색할 수 있다. 여기서는 온라인 구직 신청, 이메일 ",
     {
      "word": "입사",
      "annotation": "입사"
@@ -851,12 +846,7 @@ KIIP.chapter({
        "word": "통합",
        "annotation": "통합"
       },
-      " 일자리 서비스를 통해 지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 ",
-      {
-       "word": "검색",
-       "annotation": "검색"
-      },
-      "할 수 있다. "
+      " 일자리 서비스를 통해 지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 검색할 수 있다. "
      ],
      "translation": "Through Worknet’s combined jobs service, job information from local authorities and companies can be searched easily and quickly."
     },
@@ -2287,25 +2277,6 @@ KIIP.chapter({
    "hanja": "統合",
    "meaning": "integration, unified",
    "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "검색": {
-   "headword": "검색",
-   "hanja": "檢索",
-   "meaning": "a search",
-   "characters": [
-    {
-     "char": "檢",
-     "reading": "검",
-     "gloss": "to inspect — as in 검사, 검토"
-    },
-    {
-     "char": "索",
-     "reading": "색",
-     "gloss": "to seek — as in 탐색, 수색"
-    }
-   ],
    "notes": [],
    "surfaces": []
   },

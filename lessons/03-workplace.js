@@ -668,7 +668,12 @@ KIIP.chapter({
      "word": "명확하게",
      "annotation": "명확하다"
     },
-    " 정해진 정규 근무 외에 일정한 기간 동안 근로해야 할 총 근로 시간만 정하고 시간을 효율적으로 활용하도록 하는 ",
+    " 정해진 정규 근무 외에 일정한 기간 동안 근로해야 할 총 근로 시간만 정하고 시간을 ",
+    {
+     "word": "효율적으로",
+     "annotation": "효율적"
+    },
+    " 활용하도록 하는 ",
     {
      "word": "탄력적",
      "annotation": "탄력적"
@@ -718,7 +723,12 @@ KIIP.chapter({
        "word": "명확하게",
        "annotation": "명확하다"
       },
-      " 정해진 정규 근무 외에 일정한 기간 동안 근로해야 할 총 근로 시간만 정하고 시간을 효율적으로 활용하도록 하는 ",
+      " 정해진 정규 근무 외에 일정한 기간 동안 근로해야 할 총 근로 시간만 정하고 시간을 ",
+      {
+       "word": "효율적으로",
+       "annotation": "효율적"
+      },
+      " 활용하도록 하는 ",
       {
        "word": "탄력적",
        "annotation": "탄력적"
@@ -1564,6 +1574,32 @@ KIIP.chapter({
    "meaning": "time-based system / by-the-hour system",
    "characters": [],
    "notes": [],
+   "surfaces": []
+  },
+  "효율적": {
+   "headword": "효율적",
+   "hanja": "效率的",
+   "meaning": "efficient; 효율적으로 — efficiently",
+   "characters": [
+    {
+     "char": "效",
+     "reading": "효",
+     "gloss": "effect — as in 효과, 효도"
+    },
+    {
+     "char": "率",
+     "reading": "율",
+     "gloss": "a rate — as in 비율, 확률"
+    },
+    {
+     "char": "的",
+     "reading": "적",
+     "gloss": "-ic, -al (makes an adjective) — as in 적극적, 탄력적"
+    }
+   ],
+   "notes": [
+    "시간을 효율적으로 활용하다 — to use one's time efficiently."
+   ],
    "surfaces": []
   },
   "경력 단절": {

@@ -198,27 +198,7 @@ KIIP.chapter({
      "word": "안부",
      "annotation": "안부"
     },
-    " 인사를 대신하기도 할 만큼 일상생활에서 음식 먹는 것을 중요하게 여긴다. 한국 음식은 기본적으로 밥, ",
-    {
-     "word": "국",
-     "annotation": "국"
-    },
-    ", ",
-    {
-     "word": "반찬",
-     "annotation": "반찬"
-    },
-    " 등으로 구성된다. 밥과 국은 ",
-    {
-     "word": "숟가락",
-     "annotation": "숟가락"
-    },
-    "으로, 반찬은 ",
-    {
-     "word": "젓가락",
-     "annotation": "젓가락"
-    },
-    "으로 먹는 것이 일반적이다."
+    " 인사를 대신하기도 할 만큼 일상생활에서 음식 먹는 것을 중요하게 여긴다. 한국 음식은 기본적으로 밥, 국, 반찬 등으로 구성된다. 밥과 국은 숟가락으로, 반찬은 젓가락으로 먹는 것이 일반적이다."
    ],
    "translation": "Koreans set enough store by eating in daily life that “Have you eaten?” or “Have you had your meal?” can stand in for asking how someone is. A Korean meal is made up basically of rice, soup and side dishes. The rice and the soup are generally eaten with a spoon, the side dishes with chopsticks.",
    "sentences": [
@@ -235,33 +215,13 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "한국 음식은 기본적으로 밥, ",
-      {
-       "word": "국",
-       "annotation": "국"
-      },
-      ", ",
-      {
-       "word": "반찬",
-       "annotation": "반찬"
-      },
-      " 등으로 구성된다. "
+      "한국 음식은 기본적으로 밥, 국, 반찬 등으로 구성된다. "
      ],
      "translation": "A Korean meal is made up basically of rice, soup and side dishes."
     },
     {
      "spans": [
-      "밥과 국은 ",
-      {
-       "word": "숟가락",
-       "annotation": "숟가락"
-      },
-      "으로, 반찬은 ",
-      {
-       "word": "젓가락",
-       "annotation": "젓가락"
-      },
-      "으로 먹는 것이 일반적이다."
+      "밥과 국은 숟가락으로, 반찬은 젓가락으로 먹는 것이 일반적이다."
      ],
      "translation": "The rice and the soup are generally eaten with a spoon, the side dishes with chopsticks."
     }
@@ -295,12 +255,12 @@ KIIP.chapter({
      "word": "적합하다",
      "annotation": "적합하다"
     },
-    ". 밥을 먹을 때는 국이나 반찬과 함께 먹는다. 국은 고기, 해물, 채소 등 ",
+    ". 밥을 먹을 때는 국이나 반찬과 함께 먹는다. 국은 고기, 해물, 채소 등 재료를 물에 넣고 ",
     {
-     "word": "재료",
-     "annotation": "재료"
+     "word": "푹 끓여",
+     "annotation": "푹 끓이다"
     },
-    "를 물에 넣고 푹 끓여 만든 음식으로, 그 재료에 따라 ",
+    " 만든 음식으로, 그 재료에 따라 ",
     {
      "word": "특유",
      "annotation": "특유"
@@ -379,12 +339,12 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "국은 고기, 해물, 채소 등 ",
+      "국은 고기, 해물, 채소 등 재료를 물에 넣고 ",
       {
-       "word": "재료",
-       "annotation": "재료"
+       "word": "푹 끓여",
+       "annotation": "푹 끓이다"
       },
-      "를 물에 넣고 푹 끓여 만든 음식으로, 그 재료에 따라 ",
+      " 만든 음식으로, 그 재료에 따라 ",
       {
        "word": "특유",
        "annotation": "특유"
@@ -434,12 +394,7 @@ KIIP.chapter({
      "word": "배추",
      "annotation": "배추"
     },
-    ", ",
-    {
-     "word": "무",
-     "annotation": "무"
-    },
-    ", 오이 등의 채소를 소금에 ",
+    ", 무, 오이 등의 채소를 소금에 ",
     {
      "word": "절이고",
      "annotation": "절이다"
@@ -464,7 +419,12 @@ KIIP.chapter({
      "word": "영양소",
      "annotation": "영양소"
     },
-    "를 골고루 갖추고 있어 전 세계에서 ",
+    "를 ",
+    {
+     "word": "골고루",
+     "annotation": "골고루"
+    },
+    " 갖추고 있어 전 세계에서 ",
     {
      "word": "인정받는",
      "annotation": "인정받다"
@@ -496,12 +456,7 @@ KIIP.chapter({
        "word": "배추",
        "annotation": "배추"
       },
-      ", ",
-      {
-       "word": "무",
-       "annotation": "무"
-      },
-      ", 오이 등의 채소를 소금에 ",
+      ", 무, 오이 등의 채소를 소금에 ",
       {
        "word": "절이고",
        "annotation": "절이다"
@@ -532,7 +487,12 @@ KIIP.chapter({
        "word": "영양소",
        "annotation": "영양소"
       },
-      "를 골고루 갖추고 있어 전 세계에서 ",
+      "를 ",
+      {
+       "word": "골고루",
+       "annotation": "골고루"
+      },
+      " 갖추고 있어 전 세계에서 ",
       {
        "word": "인정받는",
        "annotation": "인정받다"
@@ -603,12 +563,7 @@ KIIP.chapter({
      "word": "나물",
      "annotation": "나물"
     },
-    ", ",
-    {
-     "word": "김",
-     "annotation": "김"
-    },
-    "이나 생선 구이, 고기류를 재료로 해서 만든 음식도 한국인이 많이 먹는 반찬이다."
+    ", 김이나 생선 구이, 고기류를 재료로 해서 만든 음식도 한국인이 많이 먹는 반찬이다."
    ],
    "translation": "Other fermented foods are used as side dishes or in making them: the pastes, such as 된장, 간장 and 고추장, and the salted seafoods, such as 새우젓 and 오징어젓. Vegetables dressed with seasoning as 나물, laver, grilled fish and dishes made from meat are also side dishes Koreans eat a great deal of.",
    "sentences": [
@@ -655,12 +610,7 @@ KIIP.chapter({
        "word": "나물",
        "annotation": "나물"
       },
-      ", ",
-      {
-       "word": "김",
-       "annotation": "김"
-      },
-      "이나 생선 구이, 고기류를 재료로 해서 만든 음식도 한국인이 많이 먹는 반찬이다."
+      ", 김이나 생선 구이, 고기류를 재료로 해서 만든 음식도 한국인이 많이 먹는 반찬이다."
      ],
      "translation": "Vegetables dressed with seasoning as 나물, laver, grilled fish and dishes made from meat are also side dishes Koreans eat a great deal of."
     }
@@ -1950,23 +1900,24 @@ KIIP.chapter({
   }
  ],
  "annotations": {
-  "숟가락": {
-   "headword": "숟가락",
+  "푹 끓이다": {
+   "headword": "푹 끓이다",
    "hanja": null,
-   "meaning": "a spoon",
+   "meaning": "to boil well, to simmer for a long time",
    "characters": [],
    "notes": [
-    "Together with 젓가락 it makes 수저. The Korean spoon is for rice and soup; almost everything else is picked up with chopsticks."
+    "푹 — thoroughly, deeply, as in 푹 자다 “to sleep soundly” and 푹 쉬다 “to have a good rest”.",
+    "끓이다 — to boil (something), the causative of 끓다 “to boil”. 푹 끓여 — “boiled well and”."
    ],
    "surfaces": []
   },
-  "젓가락": {
-   "headword": "젓가락",
+  "골고루": {
+   "headword": "골고루",
    "hanja": null,
-   "meaning": "chopsticks",
+   "meaning": "evenly, all alike, a bit of everything",
    "characters": [],
    "notes": [
-    "Korean chopsticks are metal and flat, unlike the wooden Chinese and Japanese kinds."
+    "Short for 고루고루; a native word. 골고루 먹다 — to eat a balanced diet. 영양소를 골고루 갖추다 — to have all the nutrients in good measure."
    ],
    "surfaces": []
   },
@@ -1989,25 +1940,6 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "재료": {
-   "headword": "재료",
-   "hanja": "材料",
-   "meaning": "an ingredient, material",
-   "characters": [
-    {
-     "char": "材",
-     "reading": "재",
-     "gloss": "material, timber — as in 인재 “talent”"
-    },
-    {
-     "char": "料",
-     "reading": "료",
-     "gloss": "material, fee — as in 요리 “cooking”, 수수료"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
   "배추": {
    "headword": "배추",
    "hanja": null,
@@ -2015,16 +1947,6 @@ KIIP.chapter({
    "characters": [],
    "notes": [
     "The cabbage of 김장 kimchi. 배추김치 is what is meant when someone says kimchi without qualifying it."
-   ],
-   "surfaces": []
-  },
-  "무": {
-   "headword": "무",
-   "hanja": null,
-   "meaning": "Korean radish",
-   "characters": [],
-   "notes": [
-    "Short, thick and white, not the small red radish. Used in kimchi, in soups and pickled on its own as 깍두기."
    ],
    "surfaces": []
   },
@@ -2112,16 +2034,6 @@ KIIP.chapter({
    "characters": [],
    "notes": [
     "Used as a seasoning rather than eaten alone — a spoonful goes into kimchi and into soups."
-   ],
-   "surfaces": []
-  },
-  "김": {
-   "headword": "김",
-   "hanja": null,
-   "meaning": "laver, dried seaweed sheets",
-   "characters": [],
-   "notes": [
-    "Toasted and salted, eaten with rice. The same syllable is also “steam” and a common surname."
    ],
    "surfaces": []
   },
@@ -2447,16 +2359,6 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "국": {
-   "headword": "국",
-   "hanja": null,
-   "meaning": "soup",
-   "characters": [],
-   "notes": [
-    "The thinnest of the three: 국 is a clear soup eaten with rice, 찌개 is thicker and shared from the pot, 전골 is cooked at the table."
-   ],
-   "surfaces": []
-  },
   "찌개": {
    "headword": "찌개",
    "hanja": null,
@@ -2505,25 +2407,6 @@ KIIP.chapter({
    "notes": [
     "Rice served in the broth rather than beside it — the quickest of Korean meals."
    ],
-   "surfaces": []
-  },
-  "반찬": {
-   "headword": "반찬",
-   "hanja": "飯饌",
-   "meaning": "a side dish",
-   "characters": [
-    {
-     "char": "飯",
-     "reading": "반",
-     "gloss": "cooked rice"
-    },
-    {
-     "char": "饌",
-     "reading": "찬",
-     "gloss": "a prepared dish"
-    }
-   ],
-   "notes": [],
    "surfaces": []
   },
   "정착": {

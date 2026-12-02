@@ -57,23 +57,23 @@ CHAPTER = dict(
               ("발효", "효모 등과 같은 미생물의 작용으로 분해하는 것", "발효",
                dict(en="breaking down through the action of micro-organisms such as yeast"))),
         PARAGRAPH("한국인은 “밥 먹었어?”, “식사는 하셨어요?”라는 질문으로 {안부} 인사를 대신하기도 할 "
-          "만큼 일상생활에서 음식 먹는 것을 중요하게 여긴다. 한국 음식은 기본적으로 밥, {국}, "
-          "{반찬} 등으로 구성된다. 밥과 국은 {숟가락}으로, 반찬은 {젓가락}으로 먹는 것이 "
+          "만큼 일상생활에서 음식 먹는 것을 중요하게 여긴다. 한국 음식은 기본적으로 밥, 국, "
+          "반찬 등으로 구성된다. 밥과 국은 숟가락으로, 반찬은 젓가락으로 먹는 것이 "
           "일반적이다."),
         PARAGRAPH("한국의 {주식}은 쌀로 만든 밥이다. 한국의 {토양}과 {기후}는 {벼농사}에 "
           "{적합하다}. 밥을 먹을 때는 국이나 반찬과 함께 먹는다. 국은 고기, 해물, 채소 등 "
-          "{재료}를 물에 넣고 푹 끓여 만든 음식으로, 그 재료에 따라 {특유}의 맛이 난다. 그 "
+          "재료를 물에 넣고 {푹 끓여|푹 끓이다} 만든 음식으로, 그 재료에 따라 {특유}의 맛이 난다. 그 "
           "밖에 {탕}, {찌개}, {전골} 등을 먹기도 하며, 국에 밥을 말아 먹는 ‘{국밥}’도 하나의 "
           "요리로 {정착}되었다."),
         PARAGRAPH("반찬은 밥을 먹을 때 함께 먹는 음식으로 가장 대표적인 것은 김치다. 김치는 {배추}, "
-          "{무}, 오이 등의 채소를 소금에 {절이고|절이다} {양념}을 {버무려|버무리다} "
-          "{발효}시킨 음식이다. 몸에 좋은 {영양소}를 골고루 갖추고 있어 전 세계에서 "
+          "무, 오이 등의 채소를 소금에 {절이고|절이다} {양념}을 {버무려|버무리다} "
+          "{발효}시킨 음식이다. 몸에 좋은 {영양소}를 {골고루} 갖추고 있어 전 세계에서 "
           "{인정받는|인정받다} 건강 식품이다. 김치는 지역에 따라 넣는 재료와 만드는 방식이 "
           "다양하다. 겨울이 되기 전 11월말~12월초에 많은 양의 김치를 한꺼번에 "
           "{담그는|담그다} {김장}의 풍습은 지금까지 이어져 내려오고 있다."),
         PARAGRAPH("또 다른 발효 음식인 {된장}, {간장}, {고추장} 같은 {장류}나 {새우젓}, 오징어젓 "
           "등의 {젓갈류}도 반찬으로 먹거나 다른 반찬을 만드는 데 많이 사용된다. 또한 채소를 "
-          "양념과 섞어 만든 {나물}, {김}이나 생선 구이, 고기류를 재료로 해서 만든 음식도 "
+          "양념과 섞어 만든 {나물}, 김이나 생선 구이, 고기류를 재료로 해서 만든 음식도 "
           "한국인이 많이 먹는 반찬이다."),
         FIGURE("한상차림", image="hansang.jpg",
                alt="A Korean table seen from above on a dark wooden surface: "
@@ -341,36 +341,25 @@ CHAPTER = dict(
     },
 
     extraAnnotations={
-        "숟가락": dict(
-            meaning="a spoon",
-            notes=["Together with 젓가락 it makes 수저. The Korean spoon is "
-                   "for rice and soup; almost everything else is picked up "
-                   "with chopsticks."],
+        "푹 끓이다": dict(
+            meaning="to boil well, to simmer for a long time",
+            notes=["푹 — thoroughly, deeply, as in 푹 자다 “to sleep soundly” and 푹 쉬다 “to have a good rest”.",
+                   "끓이다 — to boil (something), the causative of 끓다 “to boil”. 푹 끓여 — “boiled well and”."],
         ),
-        "젓가락": dict(
-            meaning="chopsticks",
-            notes=["Korean chopsticks are metal and flat, unlike the wooden "
-                   "Chinese and Japanese kinds."],
+        "골고루": dict(
+            meaning="evenly, all alike, a bit of everything",
+            notes=["Short for 고루고루; a native word. 골고루 먹다 — to eat a balanced diet. "
+                   "영양소를 골고루 갖추다 — to have all the nutrients in good measure."],
         ),
         "적합하다": dict(
             hanja="適合하다", meaning="to be suited to",
             characters=[("適", "적", "suitable — as in 적성 “aptitude”, 적응"),
                         ("合", "합", "to join, fit — as in 통합, 조합원")],
         ),
-        "재료": dict(
-            hanja="材料", meaning="an ingredient, material",
-            characters=[("材", "재", "material, timber — as in 인재 “talent”"),
-                        ("料", "료", "material, fee — as in 요리 “cooking”, 수수료")],
-        ),
         "배추": dict(
             meaning="Chinese cabbage",
             notes=["The cabbage of 김장 kimchi. 배추김치 is what is meant when "
                    "someone says kimchi without qualifying it."],
-        ),
-        "무": dict(
-            meaning="Korean radish",
-            notes=["Short, thick and white, not the small red radish. Used in "
-                   "kimchi, in soups and pickled on its own as 깍두기."],
         ),
         "절이다": dict(
             meaning="to salt down, to pickle",
@@ -406,11 +395,6 @@ CHAPTER = dict(
             meaning="salted fermented shrimp",
             notes=["Used as a seasoning rather than eaten alone — a spoonful "
                    "goes into kimchi and into soups."],
-        ),
-        "김": dict(
-            meaning="laver, dried seaweed sheets",
-            notes=["Toasted and salted, eaten with rice. The same syllable is "
-                   "also “steam” and a common surname."],
         ),
         "비빔밥": dict(
             meaning="bibimbap, rice mixed with vegetables",
@@ -516,12 +500,6 @@ CHAPTER = dict(
             characters=[("特", "특", "special — as in 특별 “special”, 특징"),
                         ("有", "유", "to have — as in 유명 “famous”, 고유")],
         ),
-        "국": dict(
-            meaning="soup",
-            notes=["The thinnest of the three: 국 is a clear soup eaten with "
-                   "rice, 찌개 is thicker and shared from the pot, 전골 is "
-                   "cooked at the table."],
-        ),
         "찌개": dict(
             meaning="a thick stew",
             notes=["Saltier and thicker than 국, set in the middle of the "
@@ -545,11 +523,6 @@ CHAPTER = dict(
             meaning="rice in soup",
             notes=["Rice served in the broth rather than beside it — the "
                    "quickest of Korean meals."],
-        ),
-        "반찬": dict(
-            hanja="飯饌", meaning="a side dish",
-            characters=[("飯", "반", "cooked rice"),
-                        ("饌", "찬", "a prepared dish")],
         ),
         "정착": dict(
             hanja="定着", meaning="to settle, to take hold",

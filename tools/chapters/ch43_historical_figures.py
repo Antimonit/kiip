@@ -53,7 +53,7 @@ CHAPTER = dict(
                 "across the river beforehand and routed the Sui army."),
         PARAGRAPH("중국의 {수나라}가 113만 명의 큰 {군대}를 {이끌고|이끌다} 고구려에 "
                   "{쳐들어왔다|쳐들어오다}. 그중 30만 명을 뽑아 고구려의 수도 평양을 "
-                  "{공격하려고|공격하다} 하자 고구려의 {장군} {을지문덕}은 {일부러} {패하는|패하다} "
+                  "{공격하려고|공격하다} 하자 고구려의 {장군} {을지문덕}은 일부러 {패하는|패하다} "
                   "{척하며|척하다} 수나라 군대를 평양 가까이로 {끌어들였다|끌어들이다}. 수나라 군대가 "
                   "{살수}(청천강)의 가운데를 건너갈 때까지 기다리던 고구려군은 미리 막아 두었던 강의 "
                   "{둑}을 {한꺼번에} {터뜨려|터뜨리다} 수나라 군대를 크게 {물리쳤다|물리치다}."),
@@ -319,7 +319,6 @@ CHAPTER = dict(
                         ("文德", None, "문덕, the given name — 文 letters, "
                                        "德 virtue")],
         ),
-        "일부러": dict(meaning="on purpose, deliberately"),
         "패하다": dict(
             hanja="敗하다", meaning="to be defeated, to lose",
             characters=[("敗", "패", "to be defeated — as in 실패, 부패")],

@@ -475,22 +475,12 @@ KIIP.chapter({
      "word": "외식",
      "annotation": "외식"
     },
-    ", 인터넷 ",
-    {
-     "word": "검색",
-     "annotation": "검색"
-    },
-    ", ",
+    ", 인터넷 검색, ",
     {
      "word": "1인 미디어",
      "annotation": "1인 미디어"
     },
-    ", SNS 등과 같은 ",
-    {
-     "word": "취미",
-     "annotation": "취미"
-    },
-    "·",
+    ", SNS 등과 같은 취미·",
     {
      "word": "오락",
      "annotation": "오락"
@@ -617,22 +607,12 @@ KIIP.chapter({
        "word": "외식",
        "annotation": "외식"
       },
-      ", 인터넷 ",
-      {
-       "word": "검색",
-       "annotation": "검색"
-      },
-      ", ",
+      ", 인터넷 검색, ",
       {
        "word": "1인 미디어",
        "annotation": "1인 미디어"
       },
-      ", SNS 등과 같은 ",
-      {
-       "word": "취미",
-       "annotation": "취미"
-      },
-      "·",
+      ", SNS 등과 같은 취미·",
       {
        "word": "오락",
        "annotation": "오락"
@@ -2377,25 +2357,6 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "검색": {
-   "headword": "검색",
-   "hanja": "檢索",
-   "meaning": "a search",
-   "characters": [
-    {
-     "char": "檢",
-     "reading": "검",
-     "gloss": "to examine — as in 검사 “inspection”, 검진"
-    },
-    {
-     "char": "索",
-     "reading": "색",
-     "gloss": "to search for"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
   "1인 미디어": {
    "headword": "1인 미디어",
    "hanja": null,
@@ -2404,25 +2365,6 @@ KIIP.chapter({
    "notes": [
     "A channel made and run by one person — a streamer, a YouTuber. Chapter 4's 1인 방송 is the same idea."
    ],
-   "surfaces": []
-  },
-  "취미": {
-   "headword": "취미",
-   "hanja": "趣味",
-   "meaning": "a hobby",
-   "characters": [
-    {
-     "char": "趣",
-     "reading": "취",
-     "gloss": "interest, taste"
-    },
-    {
-     "char": "味",
-     "reading": "미",
-     "gloss": "taste — as in 흥미, 의미"
-    }
-   ],
-   "notes": [],
    "surfaces": []
   },
   "오락": {

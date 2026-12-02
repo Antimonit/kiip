@@ -103,7 +103,7 @@ CHAPTER = dict(
         PARAGRAPH("{워크넷}은 고용노동부와 {한국고용정보원}이 {운영}하는 구직(직장을 구하는 것) "
                   "및 {구인}(일할 사람을 구하는 것) 정보와 직업·{진로정보}를 제공하는 "
                   "{누리집}(www.work.go.kr)이다. 워크넷의 {통합} 일자리 서비스를 통해 "
-                  "지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 {검색}할 수 있다. "
+                  "지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 검색할 수 있다. "
                   "여기서는 온라인 구직 신청, 이메일 {입사}(회사에 들어가는 것) 지원, {맞춤} "
                   "정보 서비스, 구직 활동 사항 {조회}/{출력} 등의 서비스를 이용할 수 있다."),
         FIGURE("워크넷 누리집", image="worknet.jpg",
@@ -514,11 +514,6 @@ CHAPTER = dict(
                    "집 “house”. Government sites use it by policy."],
         ),
         "통합": dict(hanja="統合", meaning="integration, unified"),
-        "검색": dict(
-            hanja="檢索", meaning="a search",
-            characters=[("檢", "검", "to inspect — as in 검사, 검토"),
-                        ("索", "색", "to seek — as in 탐색, 수색")],
-        ),
         "입사": dict(
             hanja="入社", meaning="joining a company",
             notes=["Its opposite is 퇴사, leaving one."],
