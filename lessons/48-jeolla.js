@@ -1095,7 +1095,14 @@ KIIP.chapter({
     ],
     [
      {
-      "text": "광주 디자인 비엔날레(9~10월)",
+      "spans": [
+       "광주 디자인 ",
+       {
+        "word": "비엔날레",
+        "annotation": "비엔날레"
+       },
+       "(9~10월)"
+      ],
       "translation": "광주 Design Biennale (September–October)"
      },
      {
@@ -1610,7 +1617,7 @@ KIIP.chapter({
    "spans": [
     "전라 지역은 한국의 서남부에 위치하고 있으며 ",
     {
-     "blank": ""
+     "blank": "호남"
     },
     "지역이라고 불리기도 한다."
    ]
@@ -1620,7 +1627,7 @@ KIIP.chapter({
    "spans": [
     "전라 지역은 다양한 농산물, 수산물 등 식량 자원을 바탕으로 ",
     {
-     "blank": ""
+     "blank": "음식 문화"
     },
     "가 크게 발달하였다."
    ]
@@ -1629,7 +1636,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "광주광역시"
     },
     "는 전라 지역 최대의 도시로 자동차, 타이어, 첨단 산업 등이 발달하였다."
    ]
@@ -1643,7 +1650,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "고인돌"
     },
     "은 청동기 시대의 무덤으로 전북 고창군과 전남 화순군에 많이 분포되어 있다."
    ]
@@ -1652,7 +1659,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "전주"
     },
     "의 한옥 마을은 600여 채의 한옥이 있는 곳으로 한국의 전통 집을 볼 수 있다."
    ]
@@ -1661,7 +1668,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "광주"
     },
     " 디자인 비엔날레는 2년마다 열리는 세계 종합 디자인 축제이다."
    ]
@@ -1671,7 +1678,7 @@ KIIP.chapter({
    "spans": [
     "전주 ",
     {
-     "blank": ""
+     "blank": "세계소리축제"
     },
     "는 한국 전통음악을 알리고, 세계의 음악과 소통하기 위해 열리는 축제이다."
    ]
@@ -3890,7 +3897,7 @@ KIIP.chapter({
    "why": "The song on p. 249 is printed in two columns, read here down the left column and then the right, with the closing line last."
   },
   {
-   "why": "The review gaps on p. 249 are blank in the book and left blank here."
+   "why": "The review gaps on p. 249 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "48-jeolla"
