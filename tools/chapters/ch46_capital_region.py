@@ -244,17 +244,17 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 수도권의 모습은 어떠할까?"),
-        BULLET("(      )은 한국의 수도로 정치·경제·문화·역사의 중심지이다. 한국 전체 인구의 약 1/5 "
+        BULLET("( 서울 )은 한국의 수도로 정치·경제·문화·역사의 중심지이다. 한국 전체 인구의 약 1/5 "
                "정도가 서울에 살고 있다."),
-        BULLET("(        )는 한국의 9개 도 중에서 가장 많은 인구를 가진 곳으로 농업, 공업, 축산업, "
+        BULLET("( 경기도 )는 한국의 9개 도 중에서 가장 많은 인구를 가진 곳으로 농업, 공업, 축산업, "
                "어업 등이 골고루 발달하였다."),
-        BULLET("인천은 한국 제2의 항구 도시로 한국 최대의 공항인 (                )이 자리 잡고 "
+        BULLET("인천은 한국 제2의 항구 도시로 한국 최대의 공항인 ( 인천국제공항 )이 자리 잡고 "
                "있다."),
         HEADING(3, "02 수도권의 관광 명소와 축제에는 무엇이 있을까?(※ 맞으면 O, 틀리면 X 하시오.)"),
-        BULLET("서울의 국회의사당은 한국의 역사를 대표하는 장소이다. (    )"),
-        BULLET("수원 화성은 세계문화유산이다. (    )"),
+        BULLET("서울의 국회의사당은 한국의 역사를 대표하는 장소이다. ( X )"),
+        BULLET("수원 화성은 세계문화유산이다. ( O )"),
         BULLET("인천의 강화도 갯벌은 넓은 규모와 아름다움을 자랑하는 곳으로 철새들이 많이 모이는 "
-               "곳이기도 하다. (    )"),
+               "곳이기도 하다. ( O )"),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[걸어서 서울을 여행해 볼까? - 서울 두드림길]", translation=
@@ -874,6 +874,6 @@ CHAPTER = dict(
         "point to the margin glossary and are left off.",
         "The small lettering on the 서울 둘레길 map on p. 241 is too fine to "
         "read in the photographs.",
-        "The review gaps on p. 241 are blank in the book and left blank here.",
+        "The review gaps on p. 241 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )
