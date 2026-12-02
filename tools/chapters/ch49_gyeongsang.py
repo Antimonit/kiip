@@ -72,7 +72,7 @@ CHAPTER = dict(
                 "Confucian cultural heritage around 안동. 독도, the island "
                 "furthest to the right in Korea, belongs to 경상북도."),
         PARAGRAPH("경상 지역은 경상남도와 경상북도, {대구광역시}, 울산광역시, 부산광역시를 "
-                  "{포함하는|포함하다} 지역이다. {경상도}는 과거에 이 지역의 큰 도시였던 경주와 상주의 "
+                  "포함하는 지역이다. {경상도}는 과거에 이 지역의 큰 도시였던 경주와 상주의 "
                   "{앞글자}를 합하여 만들어졌다. 경상 지역에는 자동차, {조선|조선(造船)}, {철강}, 기계 "
                   "등을 만드는 {공업 단지}가 많이 {들어서|들어서다} 있다. 한편, 경상북도에서는 경주를 "
                   "중심으로 신라의 불교 {문화유산}을, 안동을 중심으로 조선의 유교 문화유산을 많이 찾아볼 "
@@ -374,12 +374,6 @@ CHAPTER = dict(
             notes=["A 광역시 is a large city that stands apart from its "
                    "province and ranks with one. 울산 and 부산 are 광역시 "
                    "too."],
-        ),
-        "포함하다": dict(
-            hanja="包含하다", meaning="to include, to take in",
-            characters=[("包", "포", "to wrap — as in 포장"),
-                        ("含", "함", "to hold within")],
-            surfaces=["포함하는"],
         ),
         "경상도": dict(
             hanja="慶尙道", meaning="경상도, the province of 경상",

@@ -81,7 +81,7 @@ CHAPTER = dict(
         GLOSSARY(("도읍지", "(옛날에) 한 나라의 수도인 곳", "도읍지",
                   dict(en="(in the old days) the place that is a country’s "
                           "capital"))),
-        PARAGRAPH("충청 지역은 충청남도, 충청북도, {대전광역시}, {세종특별자치시}를 {포함하는|포함하다} "
+        PARAGRAPH("충청 지역은 충청남도, 충청북도, {대전광역시}, {세종특별자치시}를 포함하는 "
                   "지역이다. {충청도}의 이름은 과거에 이 지역의 큰 도시였던 충주와 청주의 {앞글자}에서 "
                   "{따왔다|따오다}. 충청남도는 {삼국 시대}에 {백제}의 중심 지역이었다. 백제의 "
                   "{도읍지}였던 공주와 부여에서는 {수많은|수많다} 백제 {문화유산}을 "
@@ -348,12 +348,6 @@ CHAPTER = dict(
                         ("自治", "자치", "self-government — 自 self, "
                                          "治 to govern"),
                         ("市", "시", "a city")],
-        ),
-        "포함하다": dict(
-            hanja="包含하다", meaning="to include, to take in",
-            characters=[("包", "포", "to wrap — as in 포장"),
-                        ("含", "함", "to hold in")],
-            surfaces=["포함하는"],
         ),
         "충청도": dict(
             hanja="忠淸道", meaning="충청도, the 충청 provinces",

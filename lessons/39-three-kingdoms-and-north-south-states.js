@@ -684,12 +684,7 @@ KIIP.chapter({
      "word": "만주",
      "annotation": "만주"
     },
-    " 지역을, 남쪽으로는 한강 유역을 ",
-    {
-     "word": "포함한",
-     "annotation": "포함하다"
-    },
-    " 한반도 ",
+    " 지역을, 남쪽으로는 한강 유역을 포함한 한반도 ",
     {
      "word": "중부",
      "annotation": "중부"
@@ -736,12 +731,7 @@ KIIP.chapter({
        "word": "만주",
        "annotation": "만주"
       },
-      " 지역을, 남쪽으로는 한강 유역을 ",
-      {
-       "word": "포함한",
-       "annotation": "포함하다"
-      },
-      " 한반도 ",
+      " 지역을, 남쪽으로는 한강 유역을 포함한 한반도 ",
       {
        "word": "중부",
        "annotation": "중부"
@@ -2968,27 +2958,6 @@ KIIP.chapter({
    ],
    "notes": [],
    "surfaces": []
-  },
-  "포함하다": {
-   "headword": "포함하다",
-   "hanja": "包含하다",
-   "meaning": "to include",
-   "characters": [
-    {
-     "char": "包",
-     "reading": "포",
-     "gloss": "to wrap — as in 포장, 소포"
-    },
-    {
-     "char": "含",
-     "reading": "함",
-     "gloss": "to contain — as in 함량"
-    }
-   ],
-   "notes": [],
-   "surfaces": [
-    "포함한"
-   ]
   },
   "중부": {
    "headword": "중부",

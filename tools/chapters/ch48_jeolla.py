@@ -97,7 +97,7 @@ CHAPTER = dict(
                  ("간척", "바다나 호수를 막아 그 안의 물을 빼내어 육지로 만드는 일", "간척",
                   dict(en="damming off a sea or a lake and draining the water "
                           "inside it to turn it into land"))),
-        PARAGRAPH("전라 지역은 전라남도와 전라북도, {광주광역시}를 {포함하는|포함하다} 지역이다. 전라도는 "
+        PARAGRAPH("전라 지역은 전라남도와 전라북도, {광주광역시}를 포함하는 지역이다. 전라도는 "
                   "과거에 이 지역의 큰 도시였던 전주와 나주의 {앞글자}를 합하여 만든 이름이다. 전라도는 "
                   "{평야} 지역에서 쌀을 많이 생산하고 서해와 남해의 {양식장}에서는 다양한 {해산물}을 "
                   "생산하고 있다. 전라도는 이와 같이 {풍부한|풍부하다} {식량} {자원}을 {바탕}으로 음식 "
@@ -370,12 +370,6 @@ CHAPTER = dict(
                         ("市", "시", "a city — as in 도시, 시민")],
             notes=["A 광역시 is a large city that stands on its own beside "
                    "the provinces."],
-        ),
-        "포함하다": dict(
-            hanja="包含하다", meaning="to include, to take in",
-            characters=[("包", "포", "to wrap — as in 포장"),
-                        ("含", "함", "to hold in, to contain")],
-            surfaces=["포함하는"],
         ),
         "앞글자": dict(
             hanja="앞글字", meaning="the first letter, the first syllable",

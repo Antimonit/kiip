@@ -313,12 +313,7 @@ KIIP.chapter({
      "word": "광주광역시",
      "annotation": "광주광역시"
     },
-    "를 ",
-    {
-     "word": "포함하는",
-     "annotation": "포함하다"
-    },
-    " 지역이다. 전라도는 과거에 이 지역의 큰 도시였던 전주와 나주의 ",
+    "를 포함하는 지역이다. 전라도는 과거에 이 지역의 큰 도시였던 전주와 나주의 ",
     {
      "word": "앞글자",
      "annotation": "앞글자"
@@ -384,12 +379,7 @@ KIIP.chapter({
        "word": "광주광역시",
        "annotation": "광주광역시"
       },
-      "를 ",
-      {
-       "word": "포함하는",
-       "annotation": "포함하다"
-      },
-      " 지역이다. "
+      "를 포함하는 지역이다. "
      ],
      "translation": "The 전라 region is the area that takes in 전라남도, 전라북도 and 광주광역시."
     },
@@ -2238,27 +2228,6 @@ KIIP.chapter({
     "A 광역시 is a large city that stands on its own beside the provinces."
    ],
    "surfaces": []
-  },
-  "포함하다": {
-   "headword": "포함하다",
-   "hanja": "包含하다",
-   "meaning": "to include, to take in",
-   "characters": [
-    {
-     "char": "包",
-     "reading": "포",
-     "gloss": "to wrap — as in 포장"
-    },
-    {
-     "char": "含",
-     "reading": "함",
-     "gloss": "to hold in, to contain"
-    }
-   ],
-   "notes": [],
-   "surfaces": [
-    "포함하는"
-   ]
   },
   "앞글자": {
    "headword": "앞글자",

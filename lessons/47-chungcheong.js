@@ -318,12 +318,7 @@ KIIP.chapter({
      "word": "세종특별자치시",
      "annotation": "세종특별자치시"
     },
-    "를 ",
-    {
-     "word": "포함하는",
-     "annotation": "포함하다"
-    },
-    " 지역이다. ",
+    "를 포함하는 지역이다. ",
     {
      "word": "충청도",
      "annotation": "충청도"
@@ -404,12 +399,7 @@ KIIP.chapter({
        "word": "세종특별자치시",
        "annotation": "세종특별자치시"
       },
-      "를 ",
-      {
-       "word": "포함하는",
-       "annotation": "포함하다"
-      },
-      " 지역이다. "
+      "를 포함하는 지역이다. "
      ],
      "translation": "The 충청 region is the region that takes in 충청남도, 충청북도, 대전광역시 and 세종특별자치시."
     },
@@ -2076,27 +2066,6 @@ KIIP.chapter({
    ],
    "notes": [],
    "surfaces": []
-  },
-  "포함하다": {
-   "headword": "포함하다",
-   "hanja": "包含하다",
-   "meaning": "to include, to take in",
-   "characters": [
-    {
-     "char": "包",
-     "reading": "포",
-     "gloss": "to wrap — as in 포장"
-    },
-    {
-     "char": "含",
-     "reading": "함",
-     "gloss": "to hold in"
-    }
-   ],
-   "notes": [],
-   "surfaces": [
-    "포함하는"
-   ]
   },
   "충청도": {
    "headword": "충청도",

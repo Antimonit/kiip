@@ -282,12 +282,7 @@ KIIP.chapter({
      "word": "대구광역시",
      "annotation": "대구광역시"
     },
-    ", 울산광역시, 부산광역시를 ",
-    {
-     "word": "포함하는",
-     "annotation": "포함하다"
-    },
-    " 지역이다. ",
+    ", 울산광역시, 부산광역시를 포함하는 지역이다. ",
     {
      "word": "경상도",
      "annotation": "경상도"
@@ -343,12 +338,7 @@ KIIP.chapter({
        "word": "대구광역시",
        "annotation": "대구광역시"
       },
-      ", 울산광역시, 부산광역시를 ",
-      {
-       "word": "포함하는",
-       "annotation": "포함하다"
-      },
-      " 지역이다. "
+      ", 울산광역시, 부산광역시를 포함하는 지역이다. "
      ],
      "translation": "The 경상 region is the area that takes in 경상남도 and 경상북도, 대구광역시, 울산광역시 and 부산광역시."
     },
@@ -2097,27 +2087,6 @@ KIIP.chapter({
     "A 광역시 is a large city that stands apart from its province and ranks with one. 울산 and 부산 are 광역시 too."
    ],
    "surfaces": []
-  },
-  "포함하다": {
-   "headword": "포함하다",
-   "hanja": "包含하다",
-   "meaning": "to include, to take in",
-   "characters": [
-    {
-     "char": "包",
-     "reading": "포",
-     "gloss": "to wrap — as in 포장"
-    },
-    {
-     "char": "含",
-     "reading": "함",
-     "gloss": "to hold within"
-    }
-   ],
-   "notes": [],
-   "surfaces": [
-    "포함하는"
-   ]
   },
   "경상도": {
    "headword": "경상도",
