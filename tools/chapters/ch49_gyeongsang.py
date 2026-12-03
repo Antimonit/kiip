@@ -262,17 +262,17 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 경상 지역의 모습은 어떠할까?"),
-        BULLET("경상 지역은 한국의 동남부에 위치하고 있으며 (        )지역이라고도 불린다."),
-        BULLET("경상 지역에는 공업 단지가 많이 들어서 있고 (        )에서는 신라의 불교 문화유산을, "
+        BULLET("경상 지역은 한국의 동남부에 위치하고 있으며 ( 영남 )지역이라고도 불린다."),
+        BULLET("경상 지역에는 공업 단지가 많이 들어서 있고 ( 경주 )에서는 신라의 불교 문화유산을, "
                "안동에서는 조선의 유교 문화유산을 많이 찾아볼 수 있다."),
-        BULLET("(                )는 분지 지형으로 다른 지역에 비해 더운 편이다."),
-        BULLET("(                )는 한국에서 가장 큰 중화학 공업 도시이다."),
-        BULLET("(                )는 한국에서 두 번째로 큰 도시이고 제1의 무역항이다."),
+        BULLET("( 대구광역시 )는 분지 지형으로 다른 지역에 비해 더운 편이다."),
+        BULLET("( 울산광역시 )는 한국에서 가장 큰 중화학 공업 도시이다."),
+        BULLET("( 부산광역시 )는 한국에서 두 번째로 큰 도시이고 제1의 무역항이다."),
         HEADING(3, "02 경상 지역의 관광 명소와 축제에는 무엇이 있을까?"),
-        BULLET("(                )에서는 매년 10월 아시아 최대의 국제 영화제가 열린다."),
-        BULLET("합천 (        )에는 고려 시대에 만든 팔만대장경판이 보관되어 있다."),
-        BULLET("안동 (        )은 조선 시대 유교 문화를 살펴볼 수 있는 역사 마을이다."),
-        BULLET("통영의 한산대첩축제는 (        ) 장군의 애국 정신과 한산대첩을 기념하는 축제이다."),
+        BULLET("( 부산 )에서는 매년 10월 아시아 최대의 국제 영화제가 열린다."),
+        BULLET("합천 ( 해인사 )에는 고려 시대에 만든 팔만대장경판이 보관되어 있다."),
+        BULLET("안동 ( 하회마을 )은 조선 시대 유교 문화를 살펴볼 수 있는 역사 마을이다."),
+        BULLET("통영의 한산대첩축제는 ( 이순신 ) 장군의 애국 정신과 한산대첩을 기념하는 축제이다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[10월이 되면 국제 영화제로 뜨거워지는 부산]", translation=
@@ -998,6 +998,6 @@ CHAPTER = dict(
         "likewise 수산물 시장 and 전통 시장.",
         "진주 남강 유등 in the margin of p. 252 is the caption of the "
         "photograph under it, not a glossary row.",
-        "The review gaps on p. 253 are blank in the book and left blank here.",
+        "The review gaps on p. 253 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

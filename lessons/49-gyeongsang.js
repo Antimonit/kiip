@@ -1632,7 +1632,7 @@ KIIP.chapter({
    "spans": [
     "경상 지역은 한국의 동남부에 위치하고 있으며 ",
     {
-     "blank": ""
+     "blank": "영남"
     },
     "지역이라고도 불린다."
    ]
@@ -1642,7 +1642,7 @@ KIIP.chapter({
    "spans": [
     "경상 지역에는 공업 단지가 많이 들어서 있고 ",
     {
-     "blank": ""
+     "blank": "경주"
     },
     "에서는 신라의 불교 문화유산을, 안동에서는 조선의 유교 문화유산을 많이 찾아볼 수 있다."
    ]
@@ -1651,7 +1651,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "대구광역시"
     },
     "는 분지 지형으로 다른 지역에 비해 더운 편이다."
    ]
@@ -1660,7 +1660,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "울산광역시"
     },
     "는 한국에서 가장 큰 중화학 공업 도시이다."
    ]
@@ -1669,7 +1669,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "부산광역시"
     },
     "는 한국에서 두 번째로 큰 도시이고 제1의 무역항이다."
    ]
@@ -1683,7 +1683,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "부산"
     },
     "에서는 매년 10월 아시아 최대의 국제 영화제가 열린다."
    ]
@@ -1693,7 +1693,7 @@ KIIP.chapter({
    "spans": [
     "합천 ",
     {
-     "blank": ""
+     "blank": "해인사"
     },
     "에는 고려 시대에 만든 팔만대장경판이 보관되어 있다."
    ]
@@ -1703,7 +1703,7 @@ KIIP.chapter({
    "spans": [
     "안동 ",
     {
-     "blank": ""
+     "blank": "하회마을"
     },
     "은 조선 시대 유교 문화를 살펴볼 수 있는 역사 마을이다."
    ]
@@ -1713,7 +1713,7 @@ KIIP.chapter({
    "spans": [
     "통영의 한산대첩축제는 ",
     {
-     "blank": ""
+     "blank": "이순신"
     },
     " 장군의 애국 정신과 한산대첩을 기념하는 축제이다."
    ]
@@ -4155,7 +4155,7 @@ KIIP.chapter({
    "why": "진주 남강 유등 in the margin of p. 252 is the caption of the photograph under it, not a glossary row."
   },
   {
-   "why": "The review gaps on p. 253 are blank in the book and left blank here."
+   "why": "The review gaps on p. 253 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "49-gyeongsang"
