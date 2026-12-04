@@ -280,7 +280,12 @@ KIIP.chapter({
      "word": "앞글자",
      "annotation": "앞글자"
     },
-    "를 따서 ",
+    "를 ",
+    {
+     "word": "따서",
+     "annotation": "따다"
+    },
+    " ",
     {
      "word": "지어진",
      "annotation": "지어지다"
@@ -361,7 +366,12 @@ KIIP.chapter({
        "word": "앞글자",
        "annotation": "앞글자"
       },
-      "를 따서 ",
+      "를 ",
+      {
+       "word": "따서",
+       "annotation": "따다"
+      },
+      " ",
       {
        "word": "지어진",
        "annotation": "지어지다"
@@ -2093,6 +2103,16 @@ KIIP.chapter({
    "surfaces": [
     "비해"
    ]
+  },
+  "따다": {
+   "headword": "따다",
+   "hanja": null,
+   "meaning": "to take (from); here, to take the first syllables of names",
+   "characters": [],
+   "notes": [
+    "A native word with several uses: 사과를 따다 “to pick an apple”, 자격증을 따다 “to get a certificate”, and here 앞글자를 따서 짓다 “to name by taking the first syllables”. The common idea is taking something off a larger whole."
+   ],
+   "surfaces": []
   },
   "앞글자": {
    "headword": "앞글자",

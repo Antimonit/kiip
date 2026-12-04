@@ -91,7 +91,7 @@ CHAPTER = dict(
                           "is high and the temperature low. Cabbages, "
                           "potatoes, radishes and the like are planted and "
                           "tended"))),
-        PARAGRAPH("강원도는 강릉과 원주의 {앞글자}를 따서 {지어진|지어지다} 이름이다. 강원도의 80% "
+        PARAGRAPH("강원도는 강릉과 원주의 {앞글자}를 {따서|따다} {지어진|지어지다} 이름이다. 강원도의 80% "
                   "정도는 산이고 농사를 지을 수 있는 땅은 10% 정도밖에 되지 않아 인구가 많지 않다. "
                   "강원도는 {산지}가 많아 {밭농사}를 많이 하는 편이고 {고랭지 농업}이 발달하였다. "
                   "대관령 {목장} 등을 중심으로 한 {목축업}도 발달하였다. 강원도는 {자연 경관}이 "
@@ -403,6 +403,13 @@ CHAPTER = dict(
             characters=[("比", "비", "to compare — as in 비교, 비율")],
             notes=["A에 비해 “compared with A”."],
             surfaces=["비해"],
+        ),
+        "따다": dict(
+            meaning="to take (from); here, to take the first syllables of names",
+            notes=["A native word with several uses: 사과를 따다 “to pick an "
+                   "apple”, 자격증을 따다 “to get a certificate”, and here "
+                   "앞글자를 따서 짓다 “to name by taking the first syllables”. "
+                   "The common idea is taking something off a larger whole."],
         ),
         "앞글자": dict(
             hanja="앞글字", meaning="the first letter, the first syllable",
