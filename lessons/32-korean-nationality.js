@@ -1457,11 +1457,11 @@ KIIP.chapter({
    "spans": [
     "한국 국민은 대한민국 ",
     {
-     "blank": ""
+     "blank": "국적"
     },
     "을 가진 사람을 말한다. 한국 국적을 가지고 있는 사람은 대한민국 ",
     {
-     "blank": ""
+     "blank": "헌법"
     },
     "이 보장하는 자유와 권리를 누릴 수 있고 일정한 의무도 수행해야 한다."
    ]
@@ -1470,7 +1470,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "영주권"
     },
     "은 외국인이 어떤 나라에 영구적으로 거주할 수 있는 권리를 의미한다."
    ]
@@ -1480,7 +1480,7 @@ KIIP.chapter({
    "spans": [
     "한국은 아이가 태어난 장소보다 아이 부모의 국적이 어디인가를 중시한다. 이것을 ",
     {
-     "blank": ""
+     "blank": "속인주의"
     },
     " 또는 혈통주의라고 한다."
    ]
@@ -1495,7 +1495,7 @@ KIIP.chapter({
    "spans": [
     "외국인은 본인의 의지와 노력에 의해 요건을 갖춘 후, ",
     {
-     "blank": ""
+     "blank": "법무부 장관"
     },
     "으로부터 허가를 받아 한국 국민이 될 수 있다."
    ]
@@ -1505,15 +1505,15 @@ KIIP.chapter({
    "spans": [
     "일반귀화를 신청하려면 한국에서 ",
     {
-     "blank": ""
+     "blank": "5년"
     },
     " 이상 생활한 주소가 있어야 하고 ",
     {
-     "blank": ""
+     "blank": "영주"
     },
     " 자격을 가지고 있어야 한다. 또한, 귀화 신청 당시 ",
     {
-     "blank": ""
+     "blank": "19"
     },
     "세 이상의 성인으로서 품행이 단정하고 생계유지 능력과 국민으로서 기본적인 소양을 갖추어야 한다."
    ]
@@ -1523,15 +1523,15 @@ KIIP.chapter({
    "spans": [
     "혼인을 통한 귀화는 ",
     {
-     "blank": ""
+     "blank": "간이귀화"
     },
     "에 해당한다. 한국 국민의 배우자이거나 배우자였던 외국인의 경우 일반적으로 한국에 ",
     {
-     "blank": ""
+     "blank": "2"
     },
     "년 이상 계속 거주하는 경우 ",
     {
-     "blank": ""
+     "blank": "간이귀화"
     },
     "를 신청할 수 있다."
    ]
@@ -3033,7 +3033,7 @@ KIIP.chapter({
    "why": "The eight steps of the 귀화 절차 on p. 172 are printed as one box with arrows between them; they are set here as a single item with the arrows kept. The book numbers them 1-8 but prints no 6."
   },
   {
-   "why": "The review gaps on p. 173 are blank in the book and left blank here."
+   "why": "The review gaps on p. 173 are blank in the book; the answers are filled in from the answer key on p. 265."
   }
  ],
  "slug": "32-korean-nationality"
