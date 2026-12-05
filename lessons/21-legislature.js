@@ -1488,7 +1488,7 @@ KIIP.chapter({
    "spans": [
     "국민의 대표인 ",
     {
-     "blank": ""
+     "blank": "국회의원"
     },
     "은 지역구 의원과 비례대표 의원으로 구성된다."
    ]
@@ -1532,7 +1532,7 @@ KIIP.chapter({
    "spans": [
     "국회에서는 정부가 법에 따라 일을 잘하고 있는지 확인하기 위해 ",
     {
-     "blank": "감사"
+     "blank": "국정 감사"
     },
     "를 실시한다."
    ]
@@ -3366,7 +3366,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The review gaps on p. 117 carry your own answers, written in by hand — 입법부, 법, 예산, 감사. Those are set as the covered answers; the one you left blank, 국회의원, is left blank here too. The new printing drops “2020년 기준으로” from the number-of-members sentence; the answer, 300, still stands."
+   "why": "The review gaps on p. 117 carry your own answers, written in by hand — 입법부, 법, 예산, 감사. The answers are now those of the answer key on p. 264: it fills the gap you left blank with 국회의원 and gives 국정 감사 where you wrote 감사. The new printing drops “2020년 기준으로” from the number-of-members sentence; the answer, 300, still stands."
   },
   {
    "why": "The 알아두면 좋아요 box on p. 115 no longer prints the table of seats by party (2020년 11월); the new printing shows sample ballot papers in its place, so the table is gone here too."

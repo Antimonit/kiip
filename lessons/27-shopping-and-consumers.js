@@ -1486,7 +1486,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "전통 시장"
     },
     "은 작은 상점들이 모여 있는 곳으로 상점 주인과 가격 흥정을 하는 모습도 흔히 볼 수 있고 국내외 관광객들이 많이 찾기도 한다."
    ]
@@ -1495,7 +1495,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "편의점"
     },
     "은 24시간 문을 여는 상점으로 특히 젊은 층이 많이 찾는 곳이다."
    ]
@@ -1504,11 +1504,11 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "홈쇼핑"
     },
     "이나 ",
     {
-     "blank": ""
+     "blank": "온라인 쇼핑"
     },
     "을 이용할 때는 물품을 직접 볼 수 없으므로 먼저 구매한 사람들의 상품평 등을 참고하여 신중하게 결정할 필요가 있다."
    ]
@@ -1523,7 +1523,7 @@ KIIP.chapter({
    "spans": [
     "구입한 상품에서 문제가 발생해 전문가의 협조가 필요한 경우에는 ",
     {
-     "blank": ""
+     "blank": "한국소비자원"
     },
     "과 소비자 단체 등 소비자를 지원하는 전문기관의 도움을 받을 수 있다."
    ]
@@ -1533,7 +1533,7 @@ KIIP.chapter({
    "spans": [
     "한국에서는 소비자가 상품을 구입하고 사용할 때 누릴 수 있는 권리를 ",
     {
-     "blank": ""
+     "blank": "소비자기본법"
     },
     "으로 정해 놓고 있다."
    ]
@@ -1543,7 +1543,7 @@ KIIP.chapter({
    "spans": [
     "소비자는 상품을 구입할 때 가격과 품질을 비교하고, 음식물의 경우 ",
     {
-     "blank": ""
+     "blank": "유통기한"
     },
     "을 반드시 확인해야 한다."
    ]
@@ -2833,7 +2833,7 @@ KIIP.chapter({
    "why": "The three consumer-protection arrangements of 이야기 나누기 are printed as a table with the names as its header, which is how they are set here."
   },
   {
-   "why": "The review gaps on p. 147 are blank in the book and left blank here."
+   "why": "The review gaps on p. 147 are blank in the book; the answers are filled in from the answer key on p. 264."
   }
  ],
  "slug": "27-shopping-and-consumers"

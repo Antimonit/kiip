@@ -256,18 +256,18 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 재판은 분쟁 해결에 어떤 도움을 줄까?"),
-        BULLET("법을 통해 분쟁을 해결하고 권리를 보호하는 대표적인 방법은 소송이다. 소송은 (        )에 "
+        BULLET("법을 통해 분쟁을 해결하고 권리를 보호하는 대표적인 방법은 소송이다. 소송은 ( 법원 )에 "
                "분쟁에 대한 판결을 요구하는 것을 가리킨다."),
-        BULLET("일반적으로 개인이 혼자서 재판을 준비하기는 어려우므로 (        )와 같은 법률전문가의 도움을 "
+        BULLET("일반적으로 개인이 혼자서 재판을 준비하기는 어려우므로 ( 변호사 )와 같은 법률전문가의 도움을 "
                "받는 것이 좋다."),
-        BULLET("재판과 관련한 비용이 많이 들기 때문에 경제적 형편이 어려운 경우 (                )을 통해 "
+        BULLET("재판과 관련한 비용이 많이 들기 때문에 경제적 형편이 어려운 경우 ( 대한법률구조공단 )을 통해 "
                "무료로 도움을 받을 수 있다."),
         HEADING(3, "02 재판 외에 분쟁을 해결하는 방법에는 어떤 것이 있을까?"),
         BULLET("한국에서는 재판까지 가지 않고 분쟁을 해결하도록 돕는 대안적 분쟁 해결 제도를 마련해 두고 "
-               "있다. 예를 들면 당사자들이 합의하고 대화로 해결하는 (        ), 제3자가 조언하는 조정, "
+               "있다. 예를 들면 당사자들이 합의하고 대화로 해결하는 ( 협상 ), 제3자가 조언하는 조정, "
                "제3자가 강제로 해결하는 중재가 있다."),
-        BULLET("(            )는 모든 사람들의 기본적인 인권을 보호하기 위한 독립된 국가기관이다."),
-        BULLET("(            )는 부패 방지와 국민의 권익 보호, 권리 구제를 위한 활동을 수행한다."),
+        BULLET("( 국가인권위원회 )는 모든 사람들의 기본적인 인권을 보호하기 위한 독립된 국가기관이다."),
+        BULLET("( 국민권익위원회 )는 부패 방지와 국민의 권익 보호, 권리 구제를 위한 활동을 수행한다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[한국말이 서툴러도 119 도움을 받을 수 있어요]", translation=
@@ -737,6 +737,6 @@ CHAPTER = dict(
         "written here.",
         "The interpreters' recruitment notice on p. 191 is too small on the "
         "page for its text to be read; it is shown as printed.",
-        "The review gaps on p. 193 are blank in the book and left blank here.",
+        "The review gaps on p. 193 are blank in the book; the answers are filled in from the answer key on p. 265.",
     ],
 )

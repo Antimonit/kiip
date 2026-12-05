@@ -1717,7 +1717,7 @@ KIIP.chapter({
    "spans": [
     "한국은 6·25 전쟁 이후 경제 성장을 위해 특히 ",
     {
-     "blank": ""
+     "blank": "수출"
     },
     "에 많은 노력을 기울였다."
    ]
@@ -1727,7 +1727,7 @@ KIIP.chapter({
    "spans": [
     "한국이 가난을 극복하고 빠르게 경제 성장을 한 것을 가리켜 ",
     {
-     "blank": ""
+     "blank": "한강의 기적"
     },
     "이라고 부른다."
    ]
@@ -1737,11 +1737,11 @@ KIIP.chapter({
    "spans": [
     "한국이 빠르게 경제 성장을 할 수 있었던 요인으로는 풍부한 ",
     {
-     "blank": ""
+     "blank": "노동력"
     },
     ", 뜨거운 ",
     {
-     "blank": ""
+     "blank": "교육열"
     },
     ", 경제적 위기를 극복하겠다는 의지 등을 꼽을 수 있다."
    ]
@@ -1756,7 +1756,7 @@ KIIP.chapter({
    "spans": [
     "한국은 제품을 수출할 해외 시장을 확보하고 경제의 경쟁력을 강화하기 위해 여러 나라와 ",
     {
-     "blank": ""
+     "blank": "자유무역협정"
     },
     "을 적극 추진해 왔다."
    ]
@@ -1766,11 +1766,11 @@ KIIP.chapter({
    "spans": [
     "한국은 과거에 국제사회의 ",
     {
-     "blank": ""
+     "blank": "원조"
     },
     "를 받았다가 이제는 ",
     {
-     "blank": ""
+     "blank": "원조"
     },
     "를 하게 된 최초의 나라라는 평가를 받는다."
    ]
@@ -3694,7 +3694,7 @@ KIIP.chapter({
    "why": "The margin on p. 142 heads its OECD entry 경제협력기구, one word short of 경제협력개발기구, which is how the article itself writes it. Both stand as printed, and the entry is filed under the full name."
   },
   {
-   "why": "The review gaps on p. 143 are blank in the book and left blank here."
+   "why": "The review gaps on p. 143 are blank in the book; the answers are filled in from the answer key on p. 264."
   },
   {
    "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 140, only their labels, nor under the two photographs in the p. 141 알아두면 좋아요. The captions 세계 여러 나라로 수출하는 한국의 주요 품목, 독일 광산의 한국인 광부들 and 독일 병원의 한국인 간호사들 are mine."

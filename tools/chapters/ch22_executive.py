@@ -186,14 +186,14 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 법은 누가 집행할까?"),
-        BULLET("행정부의 최고 책임자는 (          )으로 나라의 중요한 일을 결정하며 국가를 대표한다."),
-        BULLET("대통령의 임기는 (    )년이며, 중임은 할 수 없다."),
-        BULLET("정부가 국가의 중요한 정책에 대해 의논하고 결정할 때 (          )를 연다. "
-          "(          )의 의장은 대통령이고 부의장은 국무총리이다."),
+        BULLET("행정부의 최고 책임자는 ( 대통령 )으로 나라의 중요한 일을 결정하며 국가를 대표한다."),
+        BULLET("대통령의 임기는 ( 5 )년이며, 중임은 할 수 없다."),
+        BULLET("정부가 국가의 중요한 정책에 대해 의논하고 결정할 때 ( 국무 회의 )를 연다. "
+          "( 국무 회의 )의 의장은 대통령이고 부의장은 국무총리이다."),
         HEADING(3, "02 정부는 어떤 일을 할까?"),
-        BULLET("대통령이 가진 권한에는 (        )을 지휘하는 권한, 주요 공무원을 임명하는 권한, "
+        BULLET("대통령이 가진 권한에는 ( 국군 )을 지휘하는 권한, 주요 공무원을 임명하는 권한, "
           "외국과 조약을 맺을 수 있는 권한 등이 있다."),
-        BULLET("정부의 여러 부처 중 (          )에서는 법질서와 이민 정책 등에 관한 일을, "
+        BULLET("정부의 여러 부처 중 ( 법무부 )에서는 법질서와 이민 정책 등에 관한 일을, "
           "고용노동부에서는 취업과 노동 등에 관한 일을 담당한다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -830,7 +830,7 @@ CHAPTER = dict(
     extraNotes=[
         "The thirteen portraits on p. 120 are set as a table of names and "
         "terms as well as shown as a picture.",
-        "The review gaps on p. 121 are blank in the book and left blank here.",
+        "The review gaps on p. 121 are blank in the book; the answers are filled in from the answer key on p. 264.",
         "The book prints no caption under the four drawings on p. 118; the "
         "caption is written here from the line above them.",
         "The aside on p. 119 prints 집무를 보왔던 (for 보았던); it is left as "

@@ -256,17 +256,17 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 근대 국가 수립을 위해 어떤 노력을 펼쳤을까?"),
-        BULLET("(            )은 서양 국가의 무역 요구를 거절하며 척화비를 세우는 등 나라의 문을 열지 "
+        BULLET("( 흥선 대원군 )은 서양 국가의 무역 요구를 거절하며 척화비를 세우는 등 나라의 문을 열지 "
                "않았다."),
-        BULLET("일본이 조선에 나라의 문을 열 것을 요구하였고 조선은 (        ) 조약을 통해 "
+        BULLET("일본이 조선에 나라의 문을 열 것을 요구하였고 조선은 ( 강화도 ) 조약을 통해 "
                "개항하였다."),
-        BULLET("서재필을 비롯한 지식인들은 한글과 영어로 된 (        )을 통해 나라 안팎의 소식을 알렸고 "
+        BULLET("서재필을 비롯한 지식인들은 한글과 영어로 된 ( 독립신문 )을 통해 나라 안팎의 소식을 알렸고 "
                "독립협회를 만들어 자주적인 나라를 만들기 위해 노력하였다."),
         HEADING(3, "02 한국인은 독립운동을 어떻게 펼쳐 나갔을까?"),
         BULLET("일본은 전쟁으로 인해 물자가 부족해지자 한국에서 많은 사람들을 데려갔다. 일부 한국 여성은 "
-               "일본군 ‘(        )’로 끌려 가기도 했다."),
-        BULLET("1919년에 일어난 (        )에는 수백만 명의 사람들이 참여하여 독립을 요구하였다."),
-        BULLET("중국 상하이에 세워진 (                )는 한국이 독립 국가임을 세계에 알리며 "
+               "일본군 ‘( 위안부 )’로 끌려 가기도 했다."),
+        BULLET("1919년에 일어난 ( 3·1 운동 )에는 수백만 명의 사람들이 참여하여 독립을 요구하였다."),
+        BULLET("중국 상하이에 세워진 ( 대한민국 임시 정부 )는 한국이 독립 국가임을 세계에 알리며 "
                "독립운동을 이끌었다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -1147,6 +1147,6 @@ CHAPTER = dict(
         "개항 is printed once in the margin of p. 217, beside the second "
         "article, though the first article marks the word too; it is set "
         "with the first.",
-        "The review gaps on p. 219 are blank in the book and left blank here.",
+        "The review gaps on p. 219 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

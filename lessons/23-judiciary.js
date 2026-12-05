@@ -1585,7 +1585,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "사법부"
     },
     "는 법을 해석하고 적용하여 문제를 해결하고 사회 질서를 유지한다."
    ]
@@ -1594,7 +1594,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "가정법원"
     },
     "은 가족이나 친척 관계, 소년 문제 등에 관한 재판을 전문적으로 담당한다."
    ]
@@ -1604,7 +1604,7 @@ KIIP.chapter({
    "spans": [
     "사법부에서 가장 높은 기관은 ",
     {
-     "blank": ""
+     "blank": "대법원"
     },
     "으로 여기서는 최종적인 판결을 내린다."
    ]
@@ -1619,7 +1619,7 @@ KIIP.chapter({
    "spans": [
     "법원은 법에 따른 재판을 통해 다툼을 해결하고 잘못을 바로잡는다. 이는 국민의 ",
     {
-     "blank": ""
+     "blank": "권리"
     },
     "와 이익을 보호하고 사회 질서 유지를 위한 것이다."
    ]
@@ -1629,7 +1629,7 @@ KIIP.chapter({
    "spans": [
     "공정한 재판을 위해 같은 사건에 대해 일반적으로 ",
     {
-     "blank": ""
+     "blank": "3"
     },
     "번까지 재판을 받을 수 있다."
    ]
@@ -1638,11 +1638,11 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "민사"
     },
     " 재판은 사람들 간의 다툼을 해결하기 위한 재판이고, ",
     {
-     "blank": ""
+     "blank": "형사"
     },
     " 재판은 범죄와 형벌에 관한 재판이다."
    ]
@@ -3553,7 +3553,7 @@ KIIP.chapter({
    "why": "The three principles of 이야기 나누기 are printed as a two-column table with no header; they are set here as a list, each principle naming itself."
   },
   {
-   "why": "The review gaps on p. 125 are blank in the book and left blank here."
+   "why": "The review gaps on p. 125 are blank in the book; the answers are filled in from the answer key on p. 264."
   },
   {
    "why": "The warm-up drawing on p. 122 and the legal aid guide cover in the 알아두면 좋아요 box on p. 123 carry no caption in the book; their captions here are mine."

@@ -1392,7 +1392,7 @@ KIIP.chapter({
    "spans": [
     "한국은 유럽의 여러 나라에 비해 자영업자의 비율이 높고 여성의 경제 활동 참가 비율이 낮아 ",
     {
-     "blank": ""
+     "blank": "실업률"
     },
     "이 낮게 나타나는 편이다."
    ]
@@ -1402,7 +1402,7 @@ KIIP.chapter({
    "spans": [
     "최근에는 전체 근로자 중에서 ",
     {
-     "blank": ""
+     "blank": "비정규직"
     },
     " 근로자의 비중이 높아져 임금이나 근로 조건 등에서 상대적으로 불리함을 겪는 사례도 많아지고 있다."
    ]
@@ -1417,7 +1417,7 @@ KIIP.chapter({
    "spans": [
     "일자리를 구할 때 자신이 어떤 분야에 전문성을 가지고 있다는 것을 보여주는 ",
     {
-     "blank": ""
+     "blank": "자격증"
     },
     "을 따면 큰 도움이 된다."
    ]
@@ -1427,7 +1427,7 @@ KIIP.chapter({
    "spans": [
     "자신이 가지고 있는 자격증이나 경력 등을 ",
     {
-     "blank": ""
+     "blank": "이력서"
     },
     "에 꼼꼼히 기록해 두는 것이 취업에 유리하다."
    ]
@@ -1437,7 +1437,7 @@ KIIP.chapter({
    "spans": [
     "취업을 하게 되면 ",
     {
-     "blank": ""
+     "blank": "근로 계약서"
     },
     "를 반드시 작성하여 임금이나 근로 조건 등과 관련한 근로자의 권리를 보호 받을 수 있도록 한다."
    ]
@@ -2870,7 +2870,7 @@ KIIP.chapter({
    "why": "The closing story is set as a quoted passage, paragraph by paragraph, which is how the book boxes it."
   },
   {
-   "why": "The review gaps on p. 155 are blank in the book and left blank here."
+   "why": "The review gaps on p. 155 are blank in the book; the answers are filled in from the answer key on p. 264."
   }
  ],
  "slug": "29-finding-work"

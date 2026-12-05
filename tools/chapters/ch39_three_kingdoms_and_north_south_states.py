@@ -262,14 +262,14 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 삼국은 어떻게 발전했을까?"),
-        BULLET("삼국 중 고구려는 (        )이, (        )는 주몽의 아들로 알려진 온조가 세웠다. "
-               "(        )를 세운 사람은 박혁거세이다."),
-        BULLET("삼국 중 가장 먼저 전성기를 맞이한 나라는 (        )이다."),
-        BULLET("고구려, 백제, 신라가 각각 가장 발전했을 때 공통적으로 차지한 지역은 (        ) 유역이다."),
+        BULLET("삼국 중 고구려는 ( 주몽 )이, ( 백제 )는 주몽의 아들로 알려진 온조가 세웠다. "
+               "( 신라 )를 세운 사람은 박혁거세이다."),
+        BULLET("삼국 중 가장 먼저 전성기를 맞이한 나라는 ( 백제 )이다."),
+        BULLET("고구려, 백제, 신라가 각각 가장 발전했을 때 공통적으로 차지한 지역은 ( 한강 ) 유역이다."),
         HEADING(3, "02 남북국 시대에는 어떤 나라들이 발전했을까?"),
-        BULLET("신라는 중국의 (        )과 연합하여 백제와 고구려를 멸망시켰다."),
-        BULLET("고구려의 장군 출신인 (        )이 고구려 유민을 모아 발해를 세웠다."),
-        BULLET("남쪽의 통일 신라, 북쪽의 발해가 함께 존재했던 시기를 가리켜 (        ) 시대라고 한다."),
+        BULLET("신라는 중국의 ( 당 )과 연합하여 백제와 고구려를 멸망시켰다."),
+        BULLET("고구려의 장군 출신인 ( 대조영 )이 고구려 유민을 모아 발해를 세웠다."),
+        BULLET("남쪽의 통일 신라, 북쪽의 발해가 함께 존재했던 시기를 가리켜 ( 남북국 ) 시대라고 한다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[한국의 명절 한가위의 뿌리는 신라 시대의 ‘가배’]", translation=
@@ -975,6 +975,6 @@ CHAPTER = dict(
         "as one.",
         "The title of 이야기 나누기 on p. 207 is printed in square brackets, "
         "which are left off here.",
-        "The review gaps on p. 207 are blank in the book and left blank here.",
+        "The review gaps on p. 207 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

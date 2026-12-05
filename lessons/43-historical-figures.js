@@ -1669,7 +1669,7 @@ KIIP.chapter({
    "spans": [
     "고구려의 ",
     {
-     "blank": ""
+     "blank": "을지문덕"
     },
     "은 중국 수나라의 침입을 살수(청천강)에서 크게 물리쳤다."
    ]
@@ -1678,7 +1678,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "고려"
     },
     "는 서희의 외교 덕분에 거란의 침입을 물리치고 압록강 동쪽의 땅까지 차지하였다."
    ]
@@ -1688,7 +1688,7 @@ KIIP.chapter({
    "spans": [
     "조선의 ",
     {
-     "blank": ""
+     "blank": "이순신"
     },
     "은 임진왜란 당시 수군을 이끌고 일본의 침입을 막아냈다."
    ]
@@ -1703,7 +1703,7 @@ KIIP.chapter({
    "spans": [
     "조선 시대 허균의 누나인 ",
     {
-     "blank": ""
+     "blank": "허난설헌"
     },
     "의 시를 모은 책은 중국과 일본에서 큰 인기를 얻었다."
    ]
@@ -1712,7 +1712,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "김만덕"
     },
     "은 자신이 모은 재산을 내놓아 큰 흉년으로 어려움을 겪던 제주도의 백성을 구했다."
    ]
@@ -1722,7 +1722,7 @@ KIIP.chapter({
    "spans": [
     "3·1 운동 당시 이화학당 학생이었던 ",
     {
-     "blank": ""
+     "blank": "유관순"
     },
     "은 고향에 내려가 만세 운동을 벌였다."
    ]
@@ -4056,7 +4056,7 @@ KIIP.chapter({
    "why": "On p. 222 허난설헌 초상 and 유관순 are printed in the margin with the red dot of a glossary term, but they caption the two portraits and are set as captions. 흉년 is the page’s one glossary term."
   },
   {
-   "why": "The review gaps on p. 223 are blank in the book and left blank here."
+   "why": "The review gaps on p. 223 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "43-historical-figures"

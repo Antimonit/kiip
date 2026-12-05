@@ -1264,11 +1264,11 @@ KIIP.chapter({
    "spans": [
     "형법은 사람들에게 큰 피해를 주고 사회에 위협이 되는 행위를 ",
     {
-     "blank": ""
+     "blank": "범죄"
     },
     "로 규정하고 그러한 행위를 한 사람들에 대한 ",
     {
-     "blank": ""
+     "blank": "형벌"
     },
     "을 정해 놓았다."
    ]
@@ -1277,7 +1277,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "죄형 법정주의"
     },
     "는 어떤 행위가 범죄인지, 그 범죄에 대해 어떤 처벌을 할 것인지를 미리 법으로 정해 두어야 한다는 원칙이다."
    ]
@@ -1292,7 +1292,7 @@ KIIP.chapter({
    "spans": [
     "법에 따라 범죄 행위를 예방하고 수사하며 사회질서를 유지하는 국가기관을 ",
     {
-     "blank": ""
+     "blank": "법집행기관"
     },
     "이라고 한다."
    ]
@@ -1301,11 +1301,11 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "경찰"
     },
     "은 국민의 생명과 신체, 재산을 보호하는 일, 범죄를 예방하고 수사하는 일, 교통 단속, 음주운전 단속 등을 실시한다. 국번 없이 ",
     {
-     "blank": ""
+     "blank": "112"
     },
     "에 전화하면 경찰의 도움을 받을 수 있다."
    ]
@@ -1315,11 +1315,11 @@ KIIP.chapter({
    "spans": [
     "범죄에 대한 수사 이후 최종적으로 재판에 넘길 수 있는 권한은 ",
     {
-     "blank": ""
+     "blank": "검찰"
     },
     "이 가지고 있다. 검사는 ",
     {
-     "blank": ""
+     "blank": "형사"
     },
     " 재판에 직접 참여한다."
    ]
@@ -2712,7 +2712,7 @@ KIIP.chapter({
    "why": "The 형법 조항 table on p. 187 is set as a table, with the words it marks clickable in the cells."
   },
   {
-   "why": "The review gaps on p. 189 are blank in the book and left blank here."
+   "why": "The review gaps on p. 189 are blank in the book; the answers are filled in from the answer key on p. 265."
   }
  ],
  "slug": "36-crime-and-law"

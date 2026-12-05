@@ -973,7 +973,7 @@ KIIP.chapter({
    "spans": [
     "한국에서는 ",
     {
-     "blank": ""
+     "blank": "18"
     },
     "세 이상의 국민이면 선거에 참여할 수 있다."
    ]
@@ -983,7 +983,7 @@ KIIP.chapter({
    "spans": [
     "성별, 재산, 학력, 권력 등의 조건에 관계없이 공평하게 1인 1표씩 투표하는 원칙은 ",
     {
-     "blank": ""
+     "blank": "평등"
     },
     " 선거이다."
    ]
@@ -993,11 +993,11 @@ KIIP.chapter({
    "spans": [
     "영주권을 얻은 지 ",
     {
-     "blank": ""
+     "blank": "3"
     },
     "년이 지난 18세 이상의 외국인 중 지방자치단체의 외국인 등록 대장에 올라 있는 사람은 ",
     {
-     "blank": ""
+     "blank": "지방"
     },
     " 선거에 참여할 수 있다."
    ]
@@ -1011,7 +1011,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "지방자치제"
     },
     "는 지역 주민이 스스로 자기 지역의 대표자를 뽑아서 지역의 정치를 담당하도록 하는 것이다."
    ]
@@ -1021,7 +1021,7 @@ KIIP.chapter({
    "spans": [
     "지방자치제는 지역 주민의 삶에 매우 가까이 붙어 있다는 점에서 ",
     {
-     "blank": ""
+     "blank": "풀뿌리"
     },
     " 민주주의라고도 불린다."
    ]
@@ -1031,11 +1031,11 @@ KIIP.chapter({
    "spans": [
     "지방자치단체는 ",
     {
-     "blank": ""
+     "blank": "광역자치단체"
     },
     "와 ",
     {
-     "blank": ""
+     "blank": "기초자치단체"
     },
     "로 구분한다."
    ]
@@ -1927,7 +1927,7 @@ KIIP.chapter({
    "why": "The 지방자치 table on p. 128 prints 예 in a column of its own; here the examples are folded into the row below each kind, prefixed 예)."
   },
   {
-   "why": "The review gaps on p. 129 are blank in the book and left blank here."
+   "why": "The review gaps on p. 129 are blank in the book; the answers are filled in from the answer key on p. 264."
   },
   {
    "why": "The early-voting notice on p. 127 and the two council photos on p. 128 have no printed caption; their captions here (사전 투표 홍보물, …모습) are our own."

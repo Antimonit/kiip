@@ -1679,7 +1679,7 @@ KIIP.chapter({
    "spans": [
     "한국의 역사학자이자 독립운동가였던 ",
     {
-     "blank": ""
+     "blank": "박은식"
     },
     "은 “나라의 교육과 역사가 없어지지 아니하면 그 나라는 망하지 않는다.”라는 말을 통해 역사의 중요성을 강조하였다."
    ]
@@ -1689,7 +1689,7 @@ KIIP.chapter({
    "spans": [
     "현대 한국의 모습뿐 아니라 한국의 ",
     {
-     "blank": ""
+     "blank": "역사"
     },
     "를 공부하는 이유는 한국의 어제와 오늘을 정확하게 이해하고 한국을 올바른 방향으로 이끌어가기 위해서이다."
    ]
@@ -1704,7 +1704,7 @@ KIIP.chapter({
    "spans": [
     "한국인이 세운 첫 번째 국가는 ",
     {
-     "blank": ""
+     "blank": "고조선"
     },
     "이다."
    ]
@@ -1714,7 +1714,7 @@ KIIP.chapter({
    "spans": [
     "고조선을 세운 사람은 ",
     {
-     "blank": ""
+     "blank": "단군왕검"
     },
     "이다."
    ]
@@ -1724,7 +1724,7 @@ KIIP.chapter({
    "spans": [
     "고조선의 사회 질서를 유지하기 위해 ",
     {
-     "blank": ""
+     "blank": "8조법"
     },
     "을 만들었는데, 현재는 그중 3가지만 전해지고 있다."
    ]
@@ -3991,7 +3991,7 @@ KIIP.chapter({
    "why": "The two shaded passages on p. 202 — the 삼국유사 story and the three surviving provisions of the 8조법 — are set as a quotation and a numbered list."
   },
   {
-   "why": "The review gaps on p. 203 are blank in the book and left blank here."
+   "why": "The review gaps on p. 203 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "38-founding-of-gojoseon"

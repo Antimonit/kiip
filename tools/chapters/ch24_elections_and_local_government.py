@@ -159,17 +159,17 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 선거는 어떻게 이루어지고 있을까?"),
-        BULLET("한국에서는 (      )세 이상의 국민이면 선거에 참여할 수 있다."),
+        BULLET("한국에서는 ( 18 )세 이상의 국민이면 선거에 참여할 수 있다."),
         BULLET("성별, 재산, 학력, 권력 등의 조건에 관계없이 공평하게 1인 1표씩 투표하는 원칙은 "
-          "(      ) 선거이다."),
-        BULLET("영주권을 얻은 지 (    )년이 지난 18세 이상의 외국인 중 지방자치단체의 외국인 등록 "
-          "대장에 올라 있는 사람은 (      ) 선거에 참여할 수 있다."),
+          "( 평등 ) 선거이다."),
+        BULLET("영주권을 얻은 지 ( 3 )년이 지난 18세 이상의 외국인 중 지방자치단체의 외국인 등록 "
+          "대장에 올라 있는 사람은 ( 지방 ) 선거에 참여할 수 있다."),
         HEADING(3, "02 우리 지역을 위한 정치는 어떻게 할까?"),
-        BULLET("(            )는 지역 주민이 스스로 자기 지역의 대표자를 뽑아서 지역의 정치를 "
+        BULLET("( 지방자치제 )는 지역 주민이 스스로 자기 지역의 대표자를 뽑아서 지역의 정치를 "
           "담당하도록 하는 것이다."),
-        BULLET("지방자치제는 지역 주민의 삶에 매우 가까이 붙어 있다는 점에서 (        ) 민주주의라고도 "
+        BULLET("지방자치제는 지역 주민의 삶에 매우 가까이 붙어 있다는 점에서 ( 풀뿌리 ) 민주주의라고도 "
           "불린다."),
-        BULLET("지방자치단체는 (            )와 (            )로 구분한다."),
+        BULLET("지방자치단체는 ( 광역자치단체 )와 ( 기초자치단체 )로 구분한다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[‘우리동네 시민경찰’로 임명된 외국인 자율방범대!]", translation=
@@ -468,7 +468,7 @@ CHAPTER = dict(
         "it likewise.",
         "The 지방자치 table on p. 128 prints 예 in a column of its own; here "
         "the examples are folded into the row below each kind, prefixed 예).",
-        "The review gaps on p. 129 are blank in the book and left blank here.",
+        "The review gaps on p. 129 are blank in the book; the answers are filled in from the answer key on p. 264.",
         "The early-voting notice on p. 127 and the two council photos on "
         "p. 128 have no printed caption; their captions here (사전 투표 "
         "홍보물, …모습) are our own.",

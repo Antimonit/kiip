@@ -1487,11 +1487,11 @@ KIIP.chapter({
    "spans": [
     "한국의 은행 업무 시간은 일반적으로 평일 오전 ",
     {
-     "blank": ""
+     "blank": "9시"
     },
     "부터 오후 ",
     {
-     "blank": ""
+     "blank": "4시"
     },
     "까지이다."
    ]
@@ -1501,7 +1501,7 @@ KIIP.chapter({
    "spans": [
     "시중은행이나 지방은행은 대체로 안정성은 높은 반면 ",
     {
-     "blank": ""
+     "blank": "금리"
     },
     "가 낮은 편이다."
    ]
@@ -1511,7 +1511,7 @@ KIIP.chapter({
    "spans": [
     "최근에는 지점을 따로 만들지 않고 온라인 네트워크를 통해 금융서비스를 제공하는 ",
     {
-     "blank": ""
+     "blank": "인터넷 전문 은행"
     },
     "이 인기를 끌고 있다."
    ]
@@ -1526,7 +1526,7 @@ KIIP.chapter({
    "spans": [
     "은행 계좌를 만들기 위해서는 반드시 본인이 ",
     {
-     "blank": ""
+     "blank": "신분증"
     },
     "을 가지고 직접 은행을 방문해야 한다."
    ]
@@ -1536,7 +1536,7 @@ KIIP.chapter({
    "spans": [
     "한국에서는 모든 금융 거래를 본인 자신의 이름으로만 하도록 하는 ",
     {
-     "blank": ""
+     "blank": "금융 실명제"
     },
     "가 실시되고 있다."
    ]
@@ -1546,7 +1546,7 @@ KIIP.chapter({
    "spans": [
     "인터넷 뱅킹이나 스마트폰 뱅킹은 ",
     {
-     "blank": ""
+     "blank": "컴퓨터"
     },
     "나 스마트폰을 통해 어디에서든 자유롭게 은행 관련 업무를 볼 수 있다."
    ]
@@ -3176,7 +3176,7 @@ KIIP.chapter({
    "why": "The five rules against messenger phishing are printed numbered in their own box, and set here as a numbered list; the case study is set as a quoted passage."
   },
   {
-   "why": "The review gaps on p. 151 are blank in the book and left blank here."
+   "why": "The review gaps on p. 151 are blank in the book; the answers are filled in from the answer key on p. 264."
   },
   {
    "why": "The book prints no caption under the four 생각해 봅시다 drawings on p. 148, only their labels; under the drawing in the p. 149 알아두면 좋아요; or under the ATM photo on p. 150, which sits in the margin beneath the ATM(현금자동입출금기) gloss. The captions 은행에서 볼 수 있는 모습, ‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람 and ATM(현금자동입출금기)을 이용하는 모습 are my own."

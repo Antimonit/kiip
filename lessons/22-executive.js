@@ -1674,7 +1674,7 @@ KIIP.chapter({
    "spans": [
     "행정부의 최고 책임자는 ",
     {
-     "blank": ""
+     "blank": "대통령"
     },
     "으로 나라의 중요한 일을 결정하며 국가를 대표한다."
    ]
@@ -1684,7 +1684,7 @@ KIIP.chapter({
    "spans": [
     "대통령의 임기는 ",
     {
-     "blank": ""
+     "blank": "5"
     },
     "년이며, 중임은 할 수 없다."
    ]
@@ -1694,11 +1694,11 @@ KIIP.chapter({
    "spans": [
     "정부가 국가의 중요한 정책에 대해 의논하고 결정할 때 ",
     {
-     "blank": ""
+     "blank": "국무 회의"
     },
     "를 연다. ",
     {
-     "blank": ""
+     "blank": "국무 회의"
     },
     "의 의장은 대통령이고 부의장은 국무총리이다."
    ]
@@ -1713,7 +1713,7 @@ KIIP.chapter({
    "spans": [
     "대통령이 가진 권한에는 ",
     {
-     "blank": ""
+     "blank": "국군"
     },
     "을 지휘하는 권한, 주요 공무원을 임명하는 권한, 외국과 조약을 맺을 수 있는 권한 등이 있다."
    ]
@@ -1723,7 +1723,7 @@ KIIP.chapter({
    "spans": [
     "정부의 여러 부처 중 ",
     {
-     "blank": ""
+     "blank": "법무부"
     },
     "에서는 법질서와 이민 정책 등에 관한 일을, 고용노동부에서는 취업과 노동 등에 관한 일을 담당한다."
    ]
@@ -3761,7 +3761,7 @@ KIIP.chapter({
    "why": "The thirteen portraits on p. 120 are set as a table of names and terms as well as shown as a picture."
   },
   {
-   "why": "The review gaps on p. 121 are blank in the book and left blank here."
+   "why": "The review gaps on p. 121 are blank in the book; the answers are filled in from the answer key on p. 264."
   },
   {
    "why": "The book prints no caption under the four drawings on p. 118; the caption is written here from the line above them."

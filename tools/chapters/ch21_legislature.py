@@ -183,12 +183,12 @@ CHAPTER = dict(
         HEADING(3, "01 법은 누가, 어디서 만들까?"),
         BULLET("국민의 대표가 모여서 나라의 중요한 일을 논의하고 관련된 법을 만드는 곳을 "
           "( 입법부 )라고 한다."),
-        BULLET("국민의 대표인 (        )은 지역구 의원과 비례대표 의원으로 구성된다."),
+        BULLET("국민의 대표인 ( 국회의원 )은 지역구 의원과 비례대표 의원으로 구성된다."),
         BULLET("한국 국회의원의 수는 ( 300 )명이다."),
         HEADING(3, "02 국회는 어떤 일을 할까?"),
         BULLET("( 법 )을 만드는 것은 국회의 가장 기본적인 일이다."),
         BULLET("국회는 나라의 살림에 필요한 ( 예산 )을 확정하는 일을 한다."),
-        BULLET("국회에서는 정부가 법에 따라 일을 잘하고 있는지 확인하기 위해 ( 감사 )를 실시한다."),
+        BULLET("국회에서는 정부가 법에 따라 일을 잘하고 있는지 확인하기 위해 ( 국정 감사 )를 실시한다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[나의 의견도 법에 반영될 수 있다]", translation=
@@ -777,8 +777,9 @@ CHAPTER = dict(
 
     extraNotes=[
         "The review gaps on p. 117 carry your own answers, written in by "
-        "hand — 입법부, 법, 예산, 감사. Those are set as the covered "
-        "answers; the one you left blank, 국회의원, is left blank here too. "
+        "hand — 입법부, 법, 예산, 감사. The answers are now those of the "
+        "answer key on p. 264: it fills the gap you left blank with 국회의원 "
+        "and gives 국정 감사 where you wrote 감사. "
         "The new printing drops “2020년 기준으로” from the number-of-members "
         "sentence; the answer, 300, still stands.",
         "The 알아두면 좋아요 box on p. 115 no longer prints the table of seats "

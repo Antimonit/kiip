@@ -165,14 +165,14 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 재판은 누가 할까?"),
-        BULLET("(          )는 법을 해석하고 적용하여 문제를 해결하고 사회 질서를 유지한다."),
-        BULLET("(          )은 가족이나 친척 관계, 소년 문제 등에 관한 재판을 전문적으로 담당한다."),
-        BULLET("사법부에서 가장 높은 기관은 (        )으로 여기서는 최종적인 판결을 내린다."),
+        BULLET("( 사법부 )는 법을 해석하고 적용하여 문제를 해결하고 사회 질서를 유지한다."),
+        BULLET("( 가정법원 )은 가족이나 친척 관계, 소년 문제 등에 관한 재판을 전문적으로 담당한다."),
+        BULLET("사법부에서 가장 높은 기관은 ( 대법원 )으로 여기서는 최종적인 판결을 내린다."),
         HEADING(3, "02 법원은 어떤 일을 할까?"),
         BULLET("법원은 법에 따른 재판을 통해 다툼을 해결하고 잘못을 바로잡는다. 이는 국민의 "
-          "(      )와 이익을 보호하고 사회 질서 유지를 위한 것이다."),
-        BULLET("공정한 재판을 위해 같은 사건에 대해 일반적으로 (  )번까지 재판을 받을 수 있다."),
-        BULLET("(      ) 재판은 사람들 간의 다툼을 해결하기 위한 재판이고, (      ) 재판은 범죄와 "
+          "( 권리 )와 이익을 보호하고 사회 질서 유지를 위한 것이다."),
+        BULLET("공정한 재판을 위해 같은 사건에 대해 일반적으로 ( 3 )번까지 재판을 받을 수 있다."),
+        BULLET("( 민사 ) 재판은 사람들 간의 다툼을 해결하기 위한 재판이고, ( 형사 ) 재판은 범죄와 "
           "형벌에 관한 재판이다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -756,7 +756,7 @@ CHAPTER = dict(
         "The three principles of 이야기 나누기 are printed as a two-column "
         "table with no header; they are set here as a list, each principle "
         "naming itself.",
-        "The review gaps on p. 125 are blank in the book and left blank here.",
+        "The review gaps on p. 125 are blank in the book; the answers are filled in from the answer key on p. 264.",
         "The warm-up drawing on p. 122 and the legal aid guide cover in the "
         "알아두면 좋아요 box on p. 123 carry no caption in the book; their "
         "captions here are mine.",

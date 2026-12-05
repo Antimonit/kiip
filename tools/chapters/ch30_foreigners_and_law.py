@@ -243,19 +243,19 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국에서 법은 어떤 의미를 가지고 있을까?"),
-        BULLET("법은 사회 구성원의 지혜와 합의를 통해 만들어진 규범으로 (        )를 실현하는 것을 "
+        BULLET("법은 사회 구성원의 지혜와 합의를 통해 만들어진 규범으로 ( 정의 )를 실현하는 것을 "
                "목적으로 한다."),
-        BULLET("법을 통해 각 사람의 자유와 (        )를 보호할 수 있고 사회 (        )도 "
+        BULLET("법을 통해 각 사람의 자유와 ( 권리 )를 보호할 수 있고 사회 ( 질서 )도 "
                "안정적으로 유지할 수 있다."),
         BULLET("법이 본래의 목적과 역할을 잘 수행하도록 하기 위해서는 좋은 법을 만드는 노력과 함께 "
-               "(        ) 정신이 필요하다."),
+               "( 준법 ) 정신이 필요하다."),
         HEADING(3, "02 외국인에게는 어떤 법적 권리와 의무가 있을까?"),
-        BULLET("한국에서 외국인은 인간으로서 누려야 할 기본적 권리인 (        )을 보장받으며, "
-               "(        )에 따라 외국인의 기본적 지위와 권리를 보장받는다."),
-        BULLET("한국에서 (        )을 얻고 나서 3년이 지난 외국인 중 일정 조건을 갖춘 경우에는 "
+        BULLET("한국에서 외국인은 인간으로서 누려야 할 기본적 권리인 ( 인권 )을 보장받으며, "
+               "( 국제법 )에 따라 외국인의 기본적 지위와 권리를 보장받는다."),
+        BULLET("한국에서 ( 영주권 )을 얻고 나서 3년이 지난 외국인 중 일정 조건을 갖춘 경우에는 "
                "지역 주민의 대표를 뽑는 선거에 참여할 수 있다."),
         BULLET("한국에 입국하거나 한국에서 출국하는 외국인이 주의해야 할 사항이나 외국인 등록에 관한 "
-               "내용 등을 정해 놓은 (            )은 한국에 체류하는 외국인이라면 특히 잘 "
+               "내용 등을 정해 놓은 ( 출입국관리법 )은 한국에 체류하는 외국인이라면 특히 잘 "
                "알아두어야 하는 법이다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -679,6 +679,6 @@ CHAPTER = dict(
         "p. 162, the school poster in the p. 164 알아두면 좋아요 or the "
         "pension picture on p. 165. Their captions are written here, from the "
         "labels on the sacks and the words on the poster and the picture.",
-        "The review gaps on p. 165 are blank in the book and left blank here.",
+        "The review gaps on p. 165 are blank in the book; the answers are filled in from the answer key on p. 265.",
     ],
 )

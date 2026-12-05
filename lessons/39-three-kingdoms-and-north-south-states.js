@@ -1946,15 +1946,15 @@ KIIP.chapter({
    "spans": [
     "삼국 중 고구려는 ",
     {
-     "blank": ""
+     "blank": "주몽"
     },
     "이, ",
     {
-     "blank": ""
+     "blank": "백제"
     },
     "는 주몽의 아들로 알려진 온조가 세웠다. ",
     {
-     "blank": ""
+     "blank": "신라"
     },
     "를 세운 사람은 박혁거세이다."
    ]
@@ -1964,7 +1964,7 @@ KIIP.chapter({
    "spans": [
     "삼국 중 가장 먼저 전성기를 맞이한 나라는 ",
     {
-     "blank": ""
+     "blank": "백제"
     },
     "이다."
    ]
@@ -1974,7 +1974,7 @@ KIIP.chapter({
    "spans": [
     "고구려, 백제, 신라가 각각 가장 발전했을 때 공통적으로 차지한 지역은 ",
     {
-     "blank": ""
+     "blank": "한강"
     },
     " 유역이다."
    ]
@@ -1989,7 +1989,7 @@ KIIP.chapter({
    "spans": [
     "신라는 중국의 ",
     {
-     "blank": ""
+     "blank": "당"
     },
     "과 연합하여 백제와 고구려를 멸망시켰다."
    ]
@@ -1999,7 +1999,7 @@ KIIP.chapter({
    "spans": [
     "고구려의 장군 출신인 ",
     {
-     "blank": ""
+     "blank": "대조영"
     },
     "이 고구려 유민을 모아 발해를 세웠다."
    ]
@@ -2009,7 +2009,7 @@ KIIP.chapter({
    "spans": [
     "남쪽의 통일 신라, 북쪽의 발해가 함께 존재했던 시기를 가리켜 ",
     {
-     "blank": ""
+     "blank": "남북국"
     },
     " 시대라고 한다."
    ]
@@ -4797,7 +4797,7 @@ KIIP.chapter({
    "why": "The title of 이야기 나누기 on p. 207 is printed in square brackets, which are left off here."
   },
   {
-   "why": "The review gaps on p. 207 are blank in the book and left blank here."
+   "why": "The review gaps on p. 207 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "39-three-kingdoms-and-north-south-states"

@@ -1914,7 +1914,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "흥선 대원군"
     },
     "은 서양 국가의 무역 요구를 거절하며 척화비를 세우는 등 나라의 문을 열지 않았다."
    ]
@@ -1924,7 +1924,7 @@ KIIP.chapter({
    "spans": [
     "일본이 조선에 나라의 문을 열 것을 요구하였고 조선은 ",
     {
-     "blank": ""
+     "blank": "강화도"
     },
     " 조약을 통해 개항하였다."
    ]
@@ -1934,7 +1934,7 @@ KIIP.chapter({
    "spans": [
     "서재필을 비롯한 지식인들은 한글과 영어로 된 ",
     {
-     "blank": ""
+     "blank": "독립신문"
     },
     "을 통해 나라 안팎의 소식을 알렸고 독립협회를 만들어 자주적인 나라를 만들기 위해 노력하였다."
    ]
@@ -1949,7 +1949,7 @@ KIIP.chapter({
    "spans": [
     "일본은 전쟁으로 인해 물자가 부족해지자 한국에서 많은 사람들을 데려갔다. 일부 한국 여성은 일본군 ‘",
     {
-     "blank": ""
+     "blank": "위안부"
     },
     "’로 끌려 가기도 했다."
    ]
@@ -1959,7 +1959,7 @@ KIIP.chapter({
    "spans": [
     "1919년에 일어난 ",
     {
-     "blank": ""
+     "blank": "3·1 운동"
     },
     "에는 수백만 명의 사람들이 참여하여 독립을 요구하였다."
    ]
@@ -1969,7 +1969,7 @@ KIIP.chapter({
    "spans": [
     "중국 상하이에 세워진 ",
     {
-     "blank": ""
+     "blank": "대한민국 임시 정부"
     },
     "는 한국이 독립 국가임을 세계에 알리며 독립운동을 이끌었다."
    ]
@@ -4936,7 +4936,7 @@ KIIP.chapter({
    "why": "개항 is printed once in the margin of p. 217, beside the second article, though the first article marks the word too; it is set with the first."
   },
   {
-   "why": "The review gaps on p. 219 are blank in the book and left blank here."
+   "why": "The review gaps on p. 219 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "42-japanese-occupation-and-independence"

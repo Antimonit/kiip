@@ -239,14 +239,14 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국 역사는 어떻게 변해 왔을까?"),
-        BULLET("한국의 역사학자이자 독립운동가였던 (        )은 “나라의 교육과 역사가 없어지지 "
+        BULLET("한국의 역사학자이자 독립운동가였던 ( 박은식 )은 “나라의 교육과 역사가 없어지지 "
                "아니하면 그 나라는 망하지 않는다.”라는 말을 통해 역사의 중요성을 강조하였다."),
-        BULLET("현대 한국의 모습뿐 아니라 한국의 (        )를 공부하는 이유는 한국의 어제와 오늘을 "
+        BULLET("현대 한국의 모습뿐 아니라 한국의 ( 역사 )를 공부하는 이유는 한국의 어제와 오늘을 "
                "정확하게 이해하고 한국을 올바른 방향으로 이끌어가기 위해서이다."),
         HEADING(3, "02 고조선의 생활 모습은 어떠했을까?"),
-        BULLET("한국인이 세운 첫 번째 국가는 (        )이다."),
-        BULLET("고조선을 세운 사람은 (        )이다."),
-        BULLET("고조선의 사회 질서를 유지하기 위해 (        )을 만들었는데, 현재는 그중 3가지만 "
+        BULLET("한국인이 세운 첫 번째 국가는 ( 고조선 )이다."),
+        BULLET("고조선을 세운 사람은 ( 단군왕검 )이다."),
+        BULLET("고조선의 사회 질서를 유지하기 위해 ( 8조법 )을 만들었는데, 현재는 그중 3가지만 "
                "전해지고 있다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -917,7 +917,7 @@ CHAPTER = dict(
         "The two shaded passages on p. 202 — the 삼국유사 story and the "
         "three surviving provisions of the 8조법 — are set as a quotation "
         "and a numbered list.",
-        "The review gaps on p. 203 are blank in the book and left blank "
-        "here.",
+        "The review gaps on p. 203 are blank in the book; the answers are "
+        "filled in from the answer key on p. 266.",
     ],
 )

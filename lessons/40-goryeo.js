@@ -1927,7 +1927,7 @@ KIIP.chapter({
    "spans": [
     "고려의 ",
     {
-     "blank": ""
+     "blank": "왕건"
     },
     "은 신라와 후백제의 항복을 받아 후삼국을 통일하였다."
    ]
@@ -1937,11 +1937,11 @@ KIIP.chapter({
    "spans": [
     "고려는 원래 문신 중심의 귀족 사회였는데 ",
     {
-     "blank": ""
+     "blank": "무신"
     },
     "들의 반란으로 인해 한동안 지배층이 ",
     {
-     "blank": ""
+     "blank": "무신"
     },
     "으로 바뀌기도 하였다."
    ]
@@ -1951,7 +1951,7 @@ KIIP.chapter({
    "spans": [
     "고려는 몽골의 침략에 맞서 수도를 개경에서 ",
     {
-     "blank": ""
+     "blank": "강화도"
     },
     "로 옮겨 저항하였다."
    ]
@@ -1965,7 +1965,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "벽란도"
     },
     "는 중국인, 일본인뿐만 아니라 아라비아 상인들까지 와서 물건을 사고파는 등 국제적인 무역항으로 이름이 높았다."
    ]
@@ -1975,7 +1975,7 @@ KIIP.chapter({
    "spans": [
     "아라비아 상인들이 부른 고려의 외국식 발음인 ",
     {
-     "blank": ""
+     "blank": "코리아"
     },
     "가 세계에 알려지게 되었다."
    ]
@@ -1985,7 +1985,7 @@ KIIP.chapter({
    "spans": [
     "고려 시대에 ",
     {
-     "blank": ""
+     "blank": "불교"
     },
     "는 귀족부터 백성에 이르기까지 많은 사람들이 믿는 종교였다."
    ]
@@ -4859,7 +4859,7 @@ KIIP.chapter({
    "why": "The maps and photographs on pp. 208-211 are cut from the photographs of the pages. The three photographs on p. 211 are one picture, with their captions run together under it."
   },
   {
-   "why": "The review gaps on p. 211 are blank in the book and left blank here."
+   "why": "The review gaps on p. 211 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "40-goryeo"

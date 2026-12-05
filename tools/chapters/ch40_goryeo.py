@@ -251,15 +251,15 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 고려는 어떻게 발전했을까?"),
-        BULLET("고려의 (        )은 신라와 후백제의 항복을 받아 후삼국을 통일하였다."),
-        BULLET("고려는 원래 문신 중심의 귀족 사회였는데 (        )들의 반란으로 인해 한동안 지배층이 "
-               "(        )으로 바뀌기도 하였다."),
-        BULLET("고려는 몽골의 침략에 맞서 수도를 개경에서 (            )로 옮겨 저항하였다."),
+        BULLET("고려의 ( 왕건 )은 신라와 후백제의 항복을 받아 후삼국을 통일하였다."),
+        BULLET("고려는 원래 문신 중심의 귀족 사회였는데 ( 무신 )들의 반란으로 인해 한동안 지배층이 "
+               "( 무신 )으로 바뀌기도 하였다."),
+        BULLET("고려는 몽골의 침략에 맞서 수도를 개경에서 ( 강화도 )로 옮겨 저항하였다."),
         HEADING(3, "02 고려 시대 사람들은 어떻게 살았을까?"),
-        BULLET("(            )는 중국인, 일본인뿐만 아니라 아라비아 상인들까지 와서 물건을 사고파는 등 "
+        BULLET("( 벽란도 )는 중국인, 일본인뿐만 아니라 아라비아 상인들까지 와서 물건을 사고파는 등 "
                "국제적인 무역항으로 이름이 높았다."),
-        BULLET("아라비아 상인들이 부른 고려의 외국식 발음인 (            )가 세계에 알려지게 되었다."),
-        BULLET("고려 시대에 (        )는 귀족부터 백성에 이르기까지 많은 사람들이 믿는 종교였다."),
+        BULLET("아라비아 상인들이 부른 고려의 외국식 발음인 ( 코리아 )가 세계에 알려지게 되었다."),
+        BULLET("고려 시대에 ( 불교 )는 귀족부터 백성에 이르기까지 많은 사람들이 믿는 종교였다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[대외 교류(다른 나라와의 교류)로 더욱 풍성해진 고려의 문화]", translation=
@@ -1043,6 +1043,6 @@ CHAPTER = dict(
         "The maps and photographs on pp. 208-211 are cut from the "
         "photographs of the pages. The three photographs on p. 211 are one "
         "picture, with their captions run together under it.",
-        "The review gaps on p. 211 are blank in the book and left blank here.",
+        "The review gaps on p. 211 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

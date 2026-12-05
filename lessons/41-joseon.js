@@ -1811,7 +1811,7 @@ KIIP.chapter({
    "spans": [
     "조선을 세운 태조 이성계는 나라의 모습과 분위기를 새롭게 하기 위해 수도를 개경에서 ",
     {
-     "blank": ""
+     "blank": "한양"
     },
     "으로 옮겼다."
    ]
@@ -1820,7 +1820,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "세종"
     },
     "은 농사에 도움을 주기 위해 측우기, 해시계, 물시계 등을 만들었고 백성이 글을 쉽게 배울 수 있도록 훈민정음을 만들었다."
    ]
@@ -1830,7 +1830,7 @@ KIIP.chapter({
    "spans": [
     "성종 때에는 나라를 다스리는 기본 법전인 ",
     {
-     "blank": ""
+     "blank": "경국대전"
     },
     "을 완성하였다."
    ]
@@ -1845,7 +1845,7 @@ KIIP.chapter({
    "spans": [
     "조선 시대에 일본이 조선을 침략한 사건을 ",
     {
-     "blank": ""
+     "blank": "임진왜란"
     },
     "이라고 하고, 중국 청나라가 조선을 침략한 사건을 병자호란이라고 한다."
    ]
@@ -1855,7 +1855,7 @@ KIIP.chapter({
    "spans": [
     "정조가 왕이던 시기에 지어진 수원 ",
     {
-     "blank": ""
+     "blank": "화성"
     },
     "은 유네스코 세계문화유산의 하나로, 뛰어난 건축물로 평가 받는다."
    ]
@@ -1865,7 +1865,7 @@ KIIP.chapter({
    "spans": [
     "조선 후기에 신분제가 흔들리면서 ",
     {
-     "blank": ""
+     "blank": "양반"
     },
     "이 많아지고 상민과 천민이 줄어들었다."
    ]
@@ -4573,7 +4573,7 @@ KIIP.chapter({
    "why": "The 수궁가 passage on p. 215 is set by speaker, three lines, where the book runs it over five."
   },
   {
-   "why": "The review gaps on p. 215 are blank in the book and left blank here."
+   "why": "The review gaps on p. 215 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "41-joseon"

@@ -1322,7 +1322,7 @@ KIIP.chapter({
    "spans": [
     "결혼한 두 사람이 법적인 부부로 인정받기 위해서는 시청, 구청, 군청 등에 ",
     {
-     "blank": ""
+     "blank": "혼인신고"
     },
     "를 해야 한다."
    ]
@@ -1332,7 +1332,7 @@ KIIP.chapter({
    "spans": [
     "한국에서는 남편과 아내가 각자 자기 재산을 가질 수 있고 자신의 뜻에 따라 그 재산을 처분할 수 있다. 그러나 결혼 후 부부가 함께 노력하여 얻은 재산은 ",
     {
-     "blank": ""
+     "blank": "공동"
     },
     " 재산으로 본다."
    ]
@@ -1342,7 +1342,7 @@ KIIP.chapter({
    "spans": [
     "부부는 기본적으로 함께 살아야 하며 생활 비용을 공동으로 부담해야 한다. 부부 중 한 사람은 직장 생활을 하고 다른 사람은 ",
     {
-     "blank": ""
+     "blank": "가사노동"
     },
     "을 하는 경우라도 둘이 함께 생활비를 번 것으로 인정된다."
    ]
@@ -1357,7 +1357,7 @@ KIIP.chapter({
    "spans": [
     "가족에게 신체적, 정신적, 재산적 피해를 주는 것은 ",
     {
-     "blank": ""
+     "blank": "가정폭력"
     },
     "으로 간주되어 법에 따라 처벌을 받는다."
    ]
@@ -1367,11 +1367,11 @@ KIIP.chapter({
    "spans": [
     "두 사람이 합의하여 이혼하는 것을 ",
     {
-     "blank": ""
+     "blank": "협의"
     },
     " 이혼이라고 하고, 부부 중 한쪽이 이혼에 동의하지 않을 때 법원의 판결을 통해 이혼하는 것을 ",
     {
-     "blank": ""
+     "blank": "재판상"
     },
     " 이혼이라고 한다."
    ]
@@ -1381,7 +1381,7 @@ KIIP.chapter({
    "spans": [
     "이혼에 책임이 있는 배우자는 상대방에게 ",
     {
-     "blank": ""
+     "blank": "위자료"
     },
     "를 줘야 한다."
    ]
@@ -2886,7 +2886,7 @@ KIIP.chapter({
    "why": "The book prints no caption under the four 생각해 봅시다 photographs on p. 174, only their labels, nor under the two posters on pp. 176 and 177. The captions 결혼 관련 사진 넷, ‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 홍보물 and ‘이주여성 인권 사각지대 해결방안 모색’ 홍보물 are written here, the posters' from their own titles."
   },
   {
-   "why": "The review gaps on p. 177 are blank in the book and left blank here."
+   "why": "The review gaps on p. 177 are blank in the book; the answers are filled in from the answer key on p. 265."
   }
  ],
  "slug": "33-family-and-law"

@@ -1596,11 +1596,11 @@ KIIP.chapter({
    "spans": [
     "강원 지역은 태백산맥을 경계로 동쪽을 ",
     {
-     "blank": ""
+     "blank": "영동"
     },
     " 지방, 서쪽을 ",
     {
-     "blank": ""
+     "blank": "영서"
     },
     " 지방으로 구분한다."
    ]
@@ -1610,7 +1610,7 @@ KIIP.chapter({
    "spans": [
     "강원도는 산지가 많아 밭농사와 고랭지 농업이 발달하였고 대관령 목장 등을 중심으로 ",
     {
-     "blank": ""
+     "blank": "목축업"
     },
     "도 발달하였다."
    ]
@@ -1620,7 +1620,7 @@ KIIP.chapter({
    "spans": [
     "2018년에는 강원도 평창에서 ",
     {
-     "blank": ""
+     "blank": "동계 올림픽"
     },
     "을 개최하였다."
    ]
@@ -1630,7 +1630,7 @@ KIIP.chapter({
    "spans": [
     "강릉 ",
     {
-     "blank": ""
+     "blank": "단오제"
     },
     "는 단오를 전후하여 강원도에서 벌이는 축제로 풍년과 집안의 태평을 기원하였다."
    ]
@@ -1644,7 +1644,7 @@ KIIP.chapter({
    "type": "bullet",
    "spans": [
     {
-     "blank": ""
+     "blank": "제주도"
     },
     "는 한국에서 가장 큰 섬으로 한반도 남쪽에 위치하고 있다."
    ]
@@ -1654,7 +1654,7 @@ KIIP.chapter({
    "spans": [
     "제주도 중앙에는 ",
     {
-     "blank": ""
+     "blank": "한라산"
     },
     "이 있는데 한국에서 가장 높은 산이다."
    ]
@@ -1664,7 +1664,7 @@ KIIP.chapter({
    "spans": [
     "제주도는 아름다운 자연 경관과 따뜻한 날씨 덕분에 한국의 대표적인 ",
     {
-     "blank": ""
+     "blank": "관광지"
     },
     "가 되었다."
    ]
@@ -4329,7 +4329,7 @@ KIIP.chapter({
    "why": "화천 산천어 축제 in the margin of p. 255 has both a definition and a photograph, so it is a glossary row and a picture; 성산일출봉 in the margin of p. 256 is only a name over a photograph, so it is a caption."
   },
   {
-   "why": "The review gaps on p. 257 are blank in the book and left blank here."
+   "why": "The review gaps on p. 257 are blank in the book; the answers are filled in from the answer key on p. 266."
   },
   {
    "why": "The matching exercise on p. 257 keeps both columns in the order printed, so a row of the table is not a matching pair. The English of the dialect column only names the region, so as not to give the answers away."

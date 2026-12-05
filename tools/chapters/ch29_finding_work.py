@@ -178,15 +178,15 @@ CHAPTER = dict(
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 한국의 일자리 상황은 어떠할까?"),
         BULLET("한국은 유럽의 여러 나라에 비해 자영업자의 비율이 높고 여성의 경제 활동 참가 "
-               "비율이 낮아 (        )이 낮게 나타나는 편이다."),
-        BULLET("최근에는 전체 근로자 중에서 (          ) 근로자의 비중이 높아져 임금이나 근로 "
+               "비율이 낮아 ( 실업률 )이 낮게 나타나는 편이다."),
+        BULLET("최근에는 전체 근로자 중에서 ( 비정규직 ) 근로자의 비중이 높아져 임금이나 근로 "
                "조건 등에서 상대적으로 불리함을 겪는 사례도 많아지고 있다."),
         HEADING(3, "02 취업하기 위해서는 무엇을 준비해야 할까?"),
         BULLET("일자리를 구할 때 자신이 어떤 분야에 전문성을 가지고 있다는 것을 보여주는 "
-               "(        )을 따면 큰 도움이 된다."),
-        BULLET("자신이 가지고 있는 자격증이나 경력 등을 (        )에 꼼꼼히 기록해 두는 것이 "
+               "( 자격증 )을 따면 큰 도움이 된다."),
+        BULLET("자신이 가지고 있는 자격증이나 경력 등을 ( 이력서 )에 꼼꼼히 기록해 두는 것이 "
                "취업에 유리하다."),
-        BULLET("취업을 하게 되면 (            )를 반드시 작성하여 임금이나 근로 조건 등과 관련한 "
+        BULLET("취업을 하게 되면 ( 근로 계약서 )를 반드시 작성하여 임금이나 근로 조건 등과 관련한 "
                "근로자의 권리를 보호 받을 수 있도록 한다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -682,6 +682,6 @@ CHAPTER = dict(
         "the book prints them, with the caption kept as a figure beneath.",
         "The closing story is set as a quoted passage, paragraph by "
         "paragraph, which is how the book boxes it.",
-        "The review gaps on p. 155 are blank in the book and left blank here.",
+        "The review gaps on p. 155 are blank in the book; the answers are filled in from the answer key on p. 264.",
     ],
 )

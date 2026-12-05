@@ -156,14 +156,14 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 불교와 유교 관련 문화유산에는 어떤 것들이 있을까?"),
-        BULLET("삼국 시대에 들어온 (        )는 종교는 물론 학문과 음악, 공예, 건축 등 여러 문화에 영향을 "
+        BULLET("삼국 시대에 들어온 ( 불교 )는 종교는 물론 학문과 음악, 공예, 건축 등 여러 문화에 영향을 "
                "주었다. 특히 탑, 절, 불상 등이 많이 만들어졌다."),
-        BULLET("(        )에서 삼강오륜을 통해 백성은 나라에 충성하고, 부모와 웃어른을 공경하며, 남녀 간에 "
+        BULLET("( 유교 )에서 삼강오륜을 통해 백성은 나라에 충성하고, 부모와 웃어른을 공경하며, 남녀 간에 "
                "도리를 지켜야 한다고 가르쳤다."),
         HEADING(3, "02 과학기술을 알 수 있는 문화유산에는 어떤 것들이 있을까?"),
         BULLET("통일 신라와 고려 시대에는 나무에 글자를 새겨 종이로 찍어내는 목판 인쇄술이 발달하였다. "
-               "신라의 무구정광대다라니경과 고려의 (                )이 대표적인 문화유산이다."),
-        BULLET("조선 시대 (        ) 때에는 앙부일구, 자격루, 측우기 등과 같은 과학 기구가 많이 "
+               "신라의 무구정광대다라니경과 고려의 ( 팔만대장경판 )이 대표적인 문화유산이다."),
+        BULLET("조선 시대 ( 세종 ) 때에는 앙부일구, 자격루, 측우기 등과 같은 과학 기구가 많이 "
                "만들어졌다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -876,6 +876,6 @@ CHAPTER = dict(
         "p. 224 have no caption in the book.",
         "The map of the nine 서원 on p. 227 is followed by the nine names "
         "printed on it.",
-        "The review gaps on p. 227 are blank in the book and left blank here.",
+        "The review gaps on p. 227 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

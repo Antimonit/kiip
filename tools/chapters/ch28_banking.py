@@ -174,16 +174,16 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 금융기관에는 어떤 것이 있을까?"),
-        BULLET("한국의 은행 업무 시간은 일반적으로 평일 오전 (      )부터 오후 (      )까지이다."),
-        BULLET("시중은행이나 지방은행은 대체로 안정성은 높은 반면 (        )가 낮은 편이다."),
+        BULLET("한국의 은행 업무 시간은 일반적으로 평일 오전 ( 9시 )부터 오후 ( 4시 )까지이다."),
+        BULLET("시중은행이나 지방은행은 대체로 안정성은 높은 반면 ( 금리 )가 낮은 편이다."),
         BULLET("최근에는 지점을 따로 만들지 않고 온라인 네트워크를 통해 금융서비스를 제공하는 "
-               "(              )이 인기를 끌고 있다."),
+               "( 인터넷 전문 은행 )이 인기를 끌고 있다."),
         HEADING(3, "02 금융 거래는 어떻게 하면 될까?"),
-        BULLET("은행 계좌를 만들기 위해서는 반드시 본인이 (          )을 가지고 직접 은행을 "
+        BULLET("은행 계좌를 만들기 위해서는 반드시 본인이 ( 신분증 )을 가지고 직접 은행을 "
                "방문해야 한다."),
-        BULLET("한국에서는 모든 금융 거래를 본인 자신의 이름으로만 하도록 하는 (            )가 "
+        BULLET("한국에서는 모든 금융 거래를 본인 자신의 이름으로만 하도록 하는 ( 금융 실명제 )가 "
                "실시되고 있다."),
-        BULLET("인터넷 뱅킹이나 스마트폰 뱅킹은 (        )나 스마트폰을 통해 어디에서든 자유롭게 "
+        BULLET("인터넷 뱅킹이나 스마트폰 뱅킹은 ( 컴퓨터 )나 스마트폰을 통해 어디에서든 자유롭게 "
                "은행 관련 업무를 볼 수 있다."),
 
         SECTION("discuss", "이야기 나누기"),
@@ -705,7 +705,7 @@ CHAPTER = dict(
         "The five rules against messenger phishing are printed numbered in "
         "their own box, and set here as a numbered list; the case study is "
         "set as a quoted passage.",
-        "The review gaps on p. 151 are blank in the book and left blank here.",
+        "The review gaps on p. 151 are blank in the book; the answers are filled in from the answer key on p. 264.",
         "The book prints no caption under the four 생각해 봅시다 drawings on "
         "p. 148, only their labels; under the drawing in the p. 149 알아두면 "
         "좋아요; or under the ATM photo on p. 150, which sits in the margin "

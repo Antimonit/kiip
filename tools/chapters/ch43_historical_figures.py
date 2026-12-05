@@ -206,16 +206,16 @@ CHAPTER = dict(
 
         SECTION("review", "주요 내용정리"),
         HEADING(3, "01 국가를 위기에서 구한 사람들에는 누가 있을까?"),
-        BULLET("고구려의 (        )은 중국 수나라의 침입을 살수(청천강)에서 크게 물리쳤다."),
-        BULLET("(        )는 서희의 외교 덕분에 거란의 침입을 물리치고 압록강 동쪽의 땅까지 "
+        BULLET("고구려의 ( 을지문덕 )은 중국 수나라의 침입을 살수(청천강)에서 크게 물리쳤다."),
+        BULLET("( 고려 )는 서희의 외교 덕분에 거란의 침입을 물리치고 압록강 동쪽의 땅까지 "
                "차지하였다."),
-        BULLET("조선의 (        )은 임진왜란 당시 수군을 이끌고 일본의 침입을 막아냈다."),
+        BULLET("조선의 ( 이순신 )은 임진왜란 당시 수군을 이끌고 일본의 침입을 막아냈다."),
         HEADING(3, "02 한국 역사에서 여성들은 어떤 활동을 했을까?"),
-        BULLET("조선 시대 허균의 누나인 (        )의 시를 모은 책은 중국과 일본에서 큰 인기를 "
+        BULLET("조선 시대 허균의 누나인 ( 허난설헌 )의 시를 모은 책은 중국과 일본에서 큰 인기를 "
                "얻었다."),
-        BULLET("(        )은 자신이 모은 재산을 내놓아 큰 흉년으로 어려움을 겪던 제주도의 백성을 "
+        BULLET("( 김만덕 )은 자신이 모은 재산을 내놓아 큰 흉년으로 어려움을 겪던 제주도의 백성을 "
                "구했다."),
-        BULLET("3·1 운동 당시 이화학당 학생이었던 (        )은 고향에 내려가 만세 운동을 벌였다."),
+        BULLET("3·1 운동 당시 이화학당 학생이었던 ( 유관순 )은 고향에 내려가 만세 운동을 벌였다."),
 
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[한국의 지폐에 있는 여러 인물들]", translation=
@@ -920,6 +920,6 @@ CHAPTER = dict(
         "On p. 222 허난설헌 초상 and 유관순 are printed in the margin with the "
         "red dot of a glossary term, but they caption the two portraits and "
         "are set as captions. 흉년 is the page’s one glossary term.",
-        "The review gaps on p. 223 are blank in the book and left blank here.",
+        "The review gaps on p. 223 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )
