@@ -6,10 +6,9 @@ crossword — 대단원 정리 is a ladder game over the old kingdoms and three
 tables by century — then 단원 종합 평가, then two pages of pictures: 한국의
 대표적인 문화유산 and 지도로 살펴보는 한국 역사. Transcribed from the photos.
 
-The answers to the 종합 평가 are mine, worked out from the chapters. The book
-keeps its own in 정답보기, which is not photographed, so if one of mine is
-wrong the book is not to blame. The ladder's boxes (가)-(마) are left open,
-as the page leaves them.
+The answers to the quizzes and to the 종합 평가 agree with the book's
+answer key, 정답보기 on pp. 267-271. The ladder's boxes (가)-(마) are blank on the page;
+the answer key fills them.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE, CELL,
@@ -32,6 +31,7 @@ PART = dict(
                 "온조에 의해 나라가 세워짐 / 4세기에 전성기를 맞이함",
                 "화랑도를 육성함 / 삼국 통일을 이룩함",
                 "(마)와 함께 남북국이라 불림 / 석굴암, 불국사를 만들었음"]]),
+        PARAGRAPH("정답 ( (가) 고구려, (나) 백제, (다) 신라, (라) 고구려, (마) 발해 )"),
         HEADING(4, "3. 고려 시대"),
         TABLE(["10세기", "11세기", "12세기", "13세기", "14세기"],
               [["후삼국 통일 / 불교 강조 / 서희의 외교 담판",
@@ -185,11 +185,12 @@ PART = dict(
         "rows, in the order the page prints them from left to right; which "
         "lower box each upper one leads to is what the ladder decides, so a "
         "box does not belong to the one set over it there. The boxes (가) to "
-        "(마) are left open, as on the page.",
+        "(마) are blank on the page; the answers under the ladder are "
+        "the book's own, from the answer key on p. 267.",
         "The tables of 대단원 정리 print each cell's points as bullets; they "
         "are joined here with a slash, as a cell holds one run of text.",
-        "The answers to the 종합 평가 are mine — worked out from the chapters, "
-        "since 정답보기 is not photographed.",
+        "The answers to the 종합 평가 agree with the book's answer key on "
+        "p. 270.",
         "The pictures on pp. 229-231 are cut from the photographs of the "
         "pages, each under its printed caption, and a map is followed by the "
         "names printed on it. The river names on the 고조선 map and the city "

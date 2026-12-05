@@ -5,9 +5,8 @@
 days the country marks: 5대 국경일 and the 국가 기념일. Transcribed from the
 photos.
 
-The answers to the quiz and to the 종합 평가 are mine, worked out from the
-chapters; the book keeps its own in 정답보기 on p. 262, which is not
-photographed.
+The answers to the quizzes and to the 종합 평가 agree with the book's
+answer key, 정답보기 on pp. 267-271.
 """
 
 from . import SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE, VERSE
@@ -503,8 +502,8 @@ PART = dict(
         "itself does not have.",
         "The 대단원 정리 box for chapter 4 reads 교통와 통신, where the chapter "
         "is 교통과 통신. That is the book's own slip and stands as printed.",
-        "The quiz's answers and the 종합 평가's are mine, worked out from the "
-        "chapters, since 정답보기 on p. 262 is not photographed. The quiz "
+        "The quiz's answers and the 종합 평가's agree with the book's answer "
+        "key on p. 267. The quiz "
         "wants the three words that are symbols of Korea — 무궁화, 애국가, "
         "태극기 — and their partners spell 인천 사일로 벽화.",
         "Pages 52-53, the opener for 제2편 교육, carry the part's name and "

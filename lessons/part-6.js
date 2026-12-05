@@ -1336,7 +1336,7 @@ KIIP.chapter({
    "why": "제6편's closing spread runs pp. 194-197."
   },
   {
-   "why": "The crossword grid is not reproduced; its clues are, with the answers covered. Those answers, and the answers to the 종합 평가, are mine — worked out from chapters 30-37, since 정답보기 on p. 262 is not photographed."
+   "why": "The crossword grid is not reproduced; its clues are, with the answers covered. Those answers, and the answers to the 종합 평가, agree with the book's answer key on pp. 267 and 270."
   },
   {
    "why": "대단원 정리 prints 가족와 법 for chapter 33, where the chapter itself is 가족과 법. It is set as printed."

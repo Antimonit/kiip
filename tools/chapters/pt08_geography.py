@@ -7,8 +7,8 @@ addresses, and a stepping-stones game — then 단원 종합 평가, then two pa
 of photographs: 음식 이야기 and 명소 이야기. Transcribed from the photos.
 
 The answers to the 종합 평가 are the book's own, taken from 정답보기 on
-p. 271 (the block headed 지리). The stepping-stones game is left open, as
-the page leaves it.
+p. 271 (the block headed 지리). The stepping-stones game is answered from
+the answer key on p. 267.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE, VERSE)
@@ -41,6 +41,7 @@ PART = dict(
                wide=True),
         TABLE([["스키장", "청계천", "한라산", "성산일출봉"],
                ["국회의사당", "해운대", "인천국제공항", "강화도 갯벌"]]),
+        PARAGRAPH("정답 ( 국회의사당 – 청계천 – 인천국제공항 – 강화도 갯벌 )"),
 
         SECTION("exam", "단원 종합 평가"),
         HEADING(4, "01 〈보기〉에서 설명하는 지역으로 옳은 것은?"),
@@ -225,8 +226,8 @@ PART = dict(
         "The stepping-stones game is shown as it is printed. Its eight "
         "stones are also set as two rows of four, in the order the page has "
         "them from left to right; on the page they are scattered across the "
-        "water rather than set in a grid. Which stones to step on is left "
-        "open, as on the page.",
+        "water rather than set in a grid. The answer under them, the stones "
+        "to step on, is the book's own, from the answer key on p. 267.",
         "The answers to the 종합 평가 are the book's own, from 정답보기 on "
         "p. 271.",
         "The 〈보기〉 boxes of questions 01, 02 and 06 are set as quoted "

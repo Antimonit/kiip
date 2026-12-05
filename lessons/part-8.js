@@ -91,6 +91,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "paragraph",
+   "spans": [
+    "정답 ( 국회의사당 – 청계천 – 인천국제공항 – 강화도 갯벌 )"
+   ]
+  },
+  {
    "type": "section",
    "kind": "exam",
    "text": "단원 종합 평가"
@@ -835,7 +841,7 @@ KIIP.chapter({
    "why": "The map of 대단원 정리 is shown as it is printed, with its six boxes. The boxes are also set as a table under it, the region in one cell and its lines in the next, joined with a slash, as a cell holds one run of text. The two web addresses printed beside the map are set as two lines, each joining its name, its address and its description with a dash."
   },
   {
-   "why": "The stepping-stones game is shown as it is printed. Its eight stones are also set as two rows of four, in the order the page has them from left to right; on the page they are scattered across the water rather than set in a grid. Which stones to step on is left open, as on the page."
+   "why": "The stepping-stones game is shown as it is printed. Its eight stones are also set as two rows of four, in the order the page has them from left to right; on the page they are scattered across the water rather than set in a grid. The answer under them, the stones to step on, is the book's own, from the answer key on p. 267."
   },
   {
    "why": "The answers to the 종합 평가 are the book's own, from 정답보기 on p. 271."

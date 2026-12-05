@@ -6,10 +6,8 @@ Not a chapter: every 편 ends with four pages of its own — 대단원 정리 an
 from the photos.
 
 Your worked answers on p. 105 are carried: ④ for question 3 and ② for
-question 5, which you marked. The rest of the 종합 평가 answers and the
-crossword answers are mine, worked out from chapters 13-19. The book keeps
-its own in 정답보기 on p. 262, which is not photographed, so if one of mine is
-wrong the book is not to blame.
+question 5, which you marked. The answers to the quizzes and to the 종합 평가 agree with the book's
+answer key, 정답보기 on pp. 267-271.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE,
@@ -311,11 +309,10 @@ PART = dict(
     extraNotes=[
         "제3편's closing spread runs pp. 104-107.",
         "The crossword grid is not reproduced; its clues are, with the "
-        "answers covered. Those answers are mine, worked out from chapters "
-        "13-19.",
-        "The 종합 평가 answers to questions 3 and 5 are the ones you marked on "
-        "p. 105; the rest are mine, since 정답보기 on p. 262 is not "
-        "photographed. Your English glosses on that page are the entries for "
+        "answers covered. They agree with the book's answer key on p. 267.",
+        "The 종합 평가 answers agree with the book's answer key on p. 268; "
+        "those to questions 3 and 5 are also the ones you marked on p. 105. "
+        "Your English glosses on that page are the entries for "
         "조상, 차례, 조부모님, 윗사람, 덕담, 성묘, 세배, 벌초, 연날리기, 웃어른, 수저, "
         "가급적, 유교, 원불교, 대종교, 천도교 and 도입되다.",
         "The photographs on pp. 106-107 are not reproduced; their captions "

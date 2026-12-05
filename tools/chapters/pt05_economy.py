@@ -5,9 +5,8 @@
 money itself: 화폐 이야기, the coins and the notes with what is pictured on
 each. Transcribed from the photos.
 
-The answers to the crossword and to the 종합 평가 are mine, worked out from
-the chapters; the book keeps its own in 정답보기 on p. 262, which is not
-photographed.
+The answers to the quizzes and to the 종합 평가 agree with the book's
+answer key, 정답보기 on pp. 267-271.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE,
@@ -231,9 +230,8 @@ PART = dict(
 
     extraNotes=[
         "The crossword grid is not reproduced; its clues are, with the "
-        "answers covered. Those answers, and the answers to the 종합 평가, are "
-        "mine — worked out from the chapters, since 정답보기 on p. 262 is not "
-        "photographed.",
+        "answers covered. Those answers, and the answers to the 종합 평가, "
+        "agree with the book's answer key on pp. 267 and 269.",
         "Clue ㉲ prints 반듯이 where 반드시 is the word. That is the book's own "
         "slip and stands as printed.",
         "대단원 정리 prints each chapter's points as two bullets in a table "

@@ -7,9 +7,8 @@ photos.
 
 제2편's quiz is not a crossword: nine statements are listed with a syllable
 beside each, and the four that are true of Korean primary school combine into
-the answer. The answers to it and to the 종합 평가 are mine, worked out from
-chapters 9-12. The book keeps its own in 정답보기 on p. 262, which is not
-photographed, so if one of mine is wrong the book is not to blame.
+the answer. The answers to the quizzes and to the 종합 평가 agree with the book's
+answer key, 정답보기 on pp. 267-271.
 """
 
 from . import SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE
@@ -197,7 +196,7 @@ PART = dict(
         "The quiz is not a crossword. Nine statements are listed with a "
         "syllable beside each; the four true of primary school — 6년, 40분, "
         "취학 통지서, 알림장 — give 정동진역. That answer and the 종합 평가 answers "
-        "are mine, since 정답보기 on p. 262 is not photographed.",
+        "agree with the book's answer key on pp. 267-268.",
         "The screenshots and posters on pp. 72-73 are not reproduced; their "
         "captions and the text beside them are.",
     ],

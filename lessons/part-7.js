@@ -56,6 +56,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "paragraph",
+   "spans": [
+    "정답 ( (가) 고구려, (나) 백제, (다) 신라, (라) 고구려, (마) 발해 )"
+   ]
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "3. 고려 시대"
@@ -855,13 +861,13 @@ KIIP.chapter({
    "why": "제7편's closing spread runs pp. 228-231. It has no crossword."
   },
   {
-   "why": "The ladder game of 대단원 정리 is shown as it is printed, boxes and all. Its five boxes above and five boxes below are also set as two rows, in the order the page prints them from left to right; which lower box each upper one leads to is what the ladder decides, so a box does not belong to the one set over it there. The boxes (가) to (마) are left open, as on the page."
+   "why": "The ladder game of 대단원 정리 is shown as it is printed, boxes and all. Its five boxes above and five boxes below are also set as two rows, in the order the page prints them from left to right; which lower box each upper one leads to is what the ladder decides, so a box does not belong to the one set over it there. The boxes (가) to (마) are blank on the page; the answers under the ladder are the book's own, from the answer key on p. 267."
   },
   {
    "why": "The tables of 대단원 정리 print each cell's points as bullets; they are joined here with a slash, as a cell holds one run of text."
   },
   {
-   "why": "The answers to the 종합 평가 are mine — worked out from the chapters, since 정답보기 is not photographed."
+   "why": "The answers to the 종합 평가 agree with the book's answer key on p. 270."
   },
   {
    "why": "The pictures on pp. 229-231 are cut from the photographs of the pages, each under its printed caption, and a map is followed by the names printed on it. The river names on the 고조선 map and the city names on the 현대 map are too small in the photographs to read."

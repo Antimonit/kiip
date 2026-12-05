@@ -5,9 +5,8 @@ Not a chapter: every 편 ends with four pages of its own — 대단원 정리 an
 가로세로 퀴즈, then 단원 종합 평가, then two illustrated features. Transcribed
 from the photos.
 
-The answers to the crossword and to the 종합 평가 are mine, worked out from
-the chapters. The book keeps its own in 정답보기 on p. 262, which is not
-photographed, so if one of mine is wrong the book is not to blame.
+The answers to the quizzes and to the 종합 평가 agree with the book's
+answer key, 정답보기 on pp. 267-271.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE, VERSE,
@@ -451,9 +450,8 @@ PART = dict(
 
     extraNotes=[
         "The crossword grid is not reproduced; its clues are, with the "
-        "answers covered. Those answers, and the answers to the 종합 평가, are "
-        "mine — worked out from the chapters. The book keeps its own in "
-        "정답보기 on p. 262, which is not photographed.",
+        "answers covered. Those answers, and the answers to the 종합 평가, "
+        "agree with the book's answer key on pp. 267 and 269.",
         "The 〈보기〉 boxes of questions 04 to 06 are set as quoted lines, "
         "which is how the book boxes them. Question 04's stem names ㉠ and ㉡ "
         "while its box is labelled ㄱ and ㄴ; that is the book's own slip and "

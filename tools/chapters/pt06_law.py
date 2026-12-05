@@ -5,9 +5,8 @@ Not a chapter: every 편 ends with four pages of its own — 대단원 정리 an
 가로세로 퀴즈, then 단원 종합 평가, then an illustrated feature. Transcribed
 from the photos.
 
-The answers to the crossword and to the 종합 평가 are mine, worked out from
-chapters 30-37. The book keeps its own in 정답보기 on p. 262, which is not
-photographed, so if one of mine is wrong the book is not to blame.
+The answers to the quizzes and to the 종합 평가 agree with the book's
+answer key, 정답보기 on pp. 267-271.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE,
@@ -181,9 +180,8 @@ PART = dict(
     extraNotes=[
         "제6편's closing spread runs pp. 194-197.",
         "The crossword grid is not reproduced; its clues are, with the "
-        "answers covered. Those answers, and the answers to the 종합 평가, are "
-        "mine — worked out from chapters 30-37, since 정답보기 on p. 262 is "
-        "not photographed.",
+        "answers covered. Those answers, and the answers to the 종합 평가, "
+        "agree with the book's answer key on pp. 267 and 270.",
         "대단원 정리 prints 가족와 법 for chapter 33, where the chapter itself is "
         "가족과 법. It is set as printed.",
         "The eight buildings on pp. 196-197 are photographs; they are not "

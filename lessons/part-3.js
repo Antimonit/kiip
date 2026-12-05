@@ -1460,10 +1460,10 @@ KIIP.chapter({
    "why": "제3편's closing spread runs pp. 104-107."
   },
   {
-   "why": "The crossword grid is not reproduced; its clues are, with the answers covered. Those answers are mine, worked out from chapters 13-19."
+   "why": "The crossword grid is not reproduced; its clues are, with the answers covered. They agree with the book's answer key on p. 267."
   },
   {
-   "why": "The 종합 평가 answers to questions 3 and 5 are the ones you marked on p. 105; the rest are mine, since 정답보기 on p. 262 is not photographed. Your English glosses on that page are the entries for 조상, 차례, 조부모님, 윗사람, 덕담, 성묘, 세배, 벌초, 연날리기, 웃어른, 수저, 가급적, 유교, 원불교, 대종교, 천도교 and 도입되다."
+   "why": "The 종합 평가 answers agree with the book's answer key on p. 268; those to questions 3 and 5 are also the ones you marked on p. 105. Your English glosses on that page are the entries for 조상, 차례, 조부모님, 윗사람, 덕담, 성묘, 세배, 벌초, 연날리기, 웃어른, 수저, 가급적, 유교, 원불교, 대종교, 천도교 and 도입되다."
   },
   {
    "why": "The photographs on pp. 106-107 are not reproduced; their captions and the text beside them are."
