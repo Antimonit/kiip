@@ -681,7 +681,5 @@ CHAPTER = dict(
         "photograph; the second is printed small and may be another figure.",
         "The five steps of 이야기 나누기 are printed as boxes joined by arrows; "
         "they are set here as a numbered list.",
-        "The review gaps on p. 139 carry your own pencilled answers — 경제 "
-        "활동, 물가, 싼/비싼, 화폐, 오만 원, 수표, 합리적.",
     ],
 )

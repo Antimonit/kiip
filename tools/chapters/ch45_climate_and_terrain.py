@@ -937,6 +937,5 @@ CHAPTER = dict(
         "the map of mountains on p. 236 is very small in the photograph: "
         "남포태산, 북수백산 and their heights are a best reading, and the "
         "height printed for 낭림산 could not be read and is left out.",
-        "The review gaps on p. 237 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

@@ -678,6 +678,5 @@ CHAPTER = dict(
         "the book prints them, with the caption kept as a figure beneath.",
         "The closing story is set as a quoted passage, paragraph by "
         "paragraph, which is how the book boxes it.",
-        "The review gaps on p. 155 are blank in the book; the answers are filled in from the answer key on p. 264.",
     ],
 )

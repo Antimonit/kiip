@@ -1925,9 +1925,6 @@ KIIP.chapter({
   },
   {
    "why": "The 지방자치 table on p. 128 prints 예 in a column of its own; here the examples are folded into the row below each kind, prefixed 예)."
-  },
-  {
-   "why": "The review gaps on p. 129 are blank in the book; the answers are filled in from the answer key on p. 264."
   }
  ],
  "slug": "24-elections-and-local-government"

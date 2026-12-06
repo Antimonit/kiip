@@ -3989,9 +3989,6 @@ KIIP.chapter({
   },
   {
    "why": "The two shaded passages on p. 202 — the 삼국유사 story and the three surviving provisions of the 8조법 — are set as a quotation and a numbered list."
-  },
-  {
-   "why": "The review gaps on p. 203 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "38-founding-of-gojoseon"

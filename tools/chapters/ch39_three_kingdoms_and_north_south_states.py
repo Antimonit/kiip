@@ -975,6 +975,5 @@ CHAPTER = dict(
         "as one.",
         "The title of 이야기 나누기 on p. 207 is printed in square brackets, "
         "which are left off here.",
-        "The review gaps on p. 207 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

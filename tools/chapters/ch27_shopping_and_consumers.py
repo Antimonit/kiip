@@ -625,6 +625,5 @@ CHAPTER = dict(
         "The three consumer-protection arrangements of 이야기 나누기 are printed "
         "as a table with the names as its header, which is how they are set "
         "here.",
-        "The review gaps on p. 147 are blank in the book; the answers are filled in from the answer key on p. 264.",
     ],
 )

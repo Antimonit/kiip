@@ -875,6 +875,5 @@ CHAPTER = dict(
         "the two are joined here with a dash.",
         "The map of the nine 서원 on p. 227 is followed by the nine names "
         "printed on it.",
-        "The review gaps on p. 227 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

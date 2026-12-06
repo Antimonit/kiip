@@ -2383,7 +2383,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The crossword grid is not reproduced; its clues are, with the answers covered. Those answers, and the answers to the 종합 평가, agree with the book's answer key on pp. 267 and 269."
+   "why": "The crossword grid is not reproduced; its clues are, with the answers covered."
   },
   {
    "why": "The 〈보기〉 boxes of questions 04 to 06 are set as quoted lines, which is how the book boxes them. Question 04's stem names ㉠ and ㉡ while its box is labelled ㄱ and ㄴ; that is the book's own slip and stands as printed."

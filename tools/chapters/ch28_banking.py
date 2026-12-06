@@ -704,6 +704,5 @@ CHAPTER = dict(
         "The five rules against messenger phishing are printed numbered in "
         "their own box, and set here as a numbered list; the case study is "
         "set as a quoted passage.",
-        "The review gaps on p. 151 are blank in the book; the answers are filled in from the answer key on p. 264.",
     ],
 )

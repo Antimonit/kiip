@@ -3761,9 +3761,6 @@ KIIP.chapter({
    "why": "The thirteen portraits on p. 120 are set as a table of names and terms as well as shown as a picture."
   },
   {
-   "why": "The review gaps on p. 121 are blank in the book; the answers are filled in from the answer key on p. 264."
-  },
-  {
    "why": "The aside on p. 119 prints 집무를 보왔던 (for 보았던); it is left as printed."
   },
   {

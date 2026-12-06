@@ -4857,9 +4857,6 @@ KIIP.chapter({
   },
   {
    "why": "The maps and photographs on pp. 208-211 are cut from the photographs of the pages. The three photographs on p. 211 are one picture, with their captions run together under it."
-  },
-  {
-   "why": "The review gaps on p. 211 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "40-goryeo"

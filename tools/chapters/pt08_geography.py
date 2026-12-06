@@ -223,11 +223,10 @@ PART = dict(
         "run of text. The two web addresses printed beside the map are set "
         "as two lines, each joining its name, its address and its "
         "description with a dash.",
-        "The stepping-stones game is shown as it is printed. Its eight "
-        "stones are also set as two rows of four, in the order the page has "
-        "them from left to right; on the page they are scattered across the "
-        "water rather than set in a grid. The answer under them, the stones "
-        "to step on, is the book's own, from the answer key on p. 267.",
+        "The stepping-stones game is shown as it is printed. Its eight stones are "
+        "also set as two rows of four, in the order the page has them from left "
+        "to right; on the page they are scattered across the water rather than "
+        "set in a grid.",
         "The answers to the 종합 평가 are the book's own, from 정답보기 on "
         "p. 271.",
         "The 〈보기〉 boxes of questions 01, 02 and 06 are set as quoted "

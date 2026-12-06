@@ -1075,7 +1075,6 @@ CHAPTER = dict(
         "a photograph, so it is a glossary row and a picture; 성산일출봉 in "
         "the margin of p. 256 is only a name over a photograph, so it is a "
         "caption.",
-        "The review gaps on p. 257 are blank in the book; the answers are filled in from the answer key on p. 266.",
         "The matching exercise on p. 257 keeps both columns in the order "
         "printed, so a row of the table is not a matching pair. The English "
         "of the dialect column only names the region, so as not to give the "

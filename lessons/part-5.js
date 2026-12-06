@@ -1397,7 +1397,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The crossword grid is not reproduced; its clues are, with the answers covered. Those answers, and the answers to the 종합 평가, agree with the book's answer key on pp. 267 and 269."
+   "why": "The crossword grid is not reproduced; its clues are, with the answers covered."
   },
   {
    "why": "Clue ㉲ prints 반듯이 where 반드시 is the word. That is the book's own slip and stands as printed."

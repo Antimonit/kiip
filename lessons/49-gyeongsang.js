@@ -4153,9 +4153,6 @@ KIIP.chapter({
   },
   {
    "why": "진주 남강 유등 in the margin of p. 252 is the caption of the photograph under it, not a glossary row."
-  },
-  {
-   "why": "The review gaps on p. 253 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "49-gyeongsang"

@@ -871,6 +871,5 @@ CHAPTER = dict(
         "point to the margin glossary and are left off.",
         "The small lettering on the 서울 둘레길 map on p. 241 is too fine to "
         "read in the photographs.",
-        "The review gaps on p. 241 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

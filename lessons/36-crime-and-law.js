@@ -2704,9 +2704,6 @@ KIIP.chapter({
   },
   {
    "why": "The 형법 조항 table on p. 187 is set as a table, with the words it marks clickable in the cells."
-  },
-  {
-   "why": "The review gaps on p. 189 are blank in the book; the answers are filled in from the answer key on p. 265."
   }
  ],
  "slug": "36-crime-and-law"

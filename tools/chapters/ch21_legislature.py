@@ -776,12 +776,8 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The review gaps on p. 117 carry your own answers, written in by "
-        "hand — 입법부, 법, 예산, 감사. The answers are now those of the "
-        "answer key on p. 264: it fills the gap you left blank with 국회의원 "
-        "and gives 국정 감사 where you wrote 감사. "
-        "The new printing drops “2020년 기준으로” from the number-of-members "
-        "sentence; the answer, 300, still stands.",
+        "The new printing drops “2020년 기준으로” from the number-of-members sentence "
+        "in the review; the answer, 300, still stands.",
         "The 알아두면 좋아요 box on p. 115 no longer prints the table of seats "
         "by party (2020년 11월); the new printing shows sample ballot papers "
         "in its place, so the table is gone here too.",

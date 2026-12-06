@@ -3551,9 +3551,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The three principles of 이야기 나누기 are printed as a two-column table with no header; they are set here as a list, each principle naming itself."
-  },
-  {
-   "why": "The review gaps on p. 125 are blank in the book; the answers are filled in from the answer key on p. 264."
   }
  ],
  "slug": "23-judiciary"

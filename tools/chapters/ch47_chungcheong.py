@@ -888,11 +888,10 @@ CHAPTER = dict(
         "In the boxes the words explained in the margin (왕릉, 진흙, 명승지) "
         "carry an asterisk, as 도읍지 carries a red dot on p. 243; the marks "
         "are left out here.",
-        "The review gaps on p. 245 are blank in the book; the answers are filled in from the answer key on p. 266. "
-        "For the second part the key lists four answers, 단양 팔경, 보령, 대전 and 백제, "
-        "but the page has only three gaps; 단양 팔경 matches none of them and is left out. "
-        "The key gives the last answer as 백제; the festival is named in full, 백제문화제, "
-        "as on the map on p. 244. "
-        "Its second heading is printed 충청지역, closed up.",
+        "For the second part of the review the answer key lists four answers, 단양 "
+        "팔경, 보령, 대전 and 백제, but the page has only three gaps; 단양 팔경 matches none "
+        "of them and is left out. The key gives the last answer as 백제; the "
+        "festival is named in full, 백제문화제, as on the map on p. 244. Its second "
+        "heading is printed 충청지역, closed up.",
     ],
 )

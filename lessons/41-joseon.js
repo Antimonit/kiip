@@ -4571,9 +4571,6 @@ KIIP.chapter({
   },
   {
    "why": "The 수궁가 passage on p. 215 is set by speaker, three lines, where the book runs it over five."
-  },
-  {
-   "why": "The review gaps on p. 215 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "41-joseon"

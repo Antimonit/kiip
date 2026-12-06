@@ -4931,9 +4931,6 @@ KIIP.chapter({
   },
   {
    "why": "개항 is printed once in the margin of p. 217, beside the second article, though the first article marks the word too; it is set with the first."
-  },
-  {
-   "why": "The review gaps on p. 219 are blank in the book; the answers are filled in from the answer key on p. 266."
   }
  ],
  "slug": "42-japanese-occupation-and-independence"

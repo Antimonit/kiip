@@ -919,6 +919,5 @@ CHAPTER = dict(
         "On p. 222 허난설헌 초상 and 유관순 are printed in the margin with the "
         "red dot of a glossary term, but they caption the two portraits and "
         "are set as captions. 흉년 is the page’s one glossary term.",
-        "The review gaps on p. 223 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )

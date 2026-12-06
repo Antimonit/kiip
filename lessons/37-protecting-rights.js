@@ -3133,9 +3133,6 @@ KIIP.chapter({
   },
   {
    "why": "The interpreters' recruitment notice on p. 191 is too small on the page for its text to be read; it is shown as printed."
-  },
-  {
-   "why": "The review gaps on p. 193 are blank in the book; the answers are filled in from the answer key on p. 265."
   }
  ],
  "slug": "37-protecting-rights"

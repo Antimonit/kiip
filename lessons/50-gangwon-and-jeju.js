@@ -4329,9 +4329,6 @@ KIIP.chapter({
    "why": "화천 산천어 축제 in the margin of p. 255 has both a definition and a photograph, so it is a glossary row and a picture; 성산일출봉 in the margin of p. 256 is only a name over a photograph, so it is a caption."
   },
   {
-   "why": "The review gaps on p. 257 are blank in the book; the answers are filled in from the answer key on p. 266."
-  },
-  {
    "why": "The matching exercise on p. 257 keeps both columns in the order printed, so a row of the table is not a matching pair. The English of the dialect column only names the region, so as not to give the answers away."
   }
  ],

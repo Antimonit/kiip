@@ -3028,9 +3028,6 @@ KIIP.chapter({
   },
   {
    "why": "The eight steps of the 귀화 절차 on p. 172 are printed as one box with arrows between them; they are set here as a single item with the arrows kept. The book numbers them 1-8 but prints no 6."
-  },
-  {
-   "why": "The review gaps on p. 173 are blank in the book; the answers are filled in from the answer key on p. 265."
   }
  ],
  "slug": "32-korean-nationality"

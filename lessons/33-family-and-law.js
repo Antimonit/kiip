@@ -2881,10 +2881,6 @@ KIIP.chapter({
    ]
   }
  },
- "notes": [
-  {
-   "why": "The review gaps on p. 177 are blank in the book; the answers are filled in from the answer key on p. 265."
-  }
- ],
+ "notes": [],
  "slug": "33-family-and-law"
 });

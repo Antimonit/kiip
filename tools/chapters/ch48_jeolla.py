@@ -882,6 +882,5 @@ CHAPTER = dict(
         "margin glossary; the asterisks are left out here.",
         "The song on p. 249 is printed in two columns, read here down the "
         "left column and then the right, with the closing line last.",
-        "The review gaps on p. 249 are blank in the book; the answers are filled in from the answer key on p. 266.",
     ],
 )
