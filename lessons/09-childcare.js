@@ -40,7 +40,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "임신한 여성의 모습 · 갓 태어난 아기의 모습 · 아빠와 아이가 노는 모습 · 유치원에서 함께 식사하는 모습",
+   "text": "",
    "image": "figures/09-childcare/warmup.jpg",
    "alt": "Four photographs: a pregnant woman in headphones resting on a bed, a newborn baby lying on a blanket, a father playing with building blocks with a small girl on a mat at home, and a teacher smiling over children eating at a table",
    "wide": true
@@ -140,7 +140,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국민행복카드",
+   "text": "",
    "image": "figures/09-childcare/card.jpg",
    "alt": "A white National Happiness Card with a chip and a tree of small coloured circles held up by two hands"
   },
@@ -507,7 +507,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국민행복카드 — 정부에서 지원하는 국가바우처를 한 장의 카드로 이용할 수 있는 카드입니다.",
+   "text": "",
    "image": "figures/09-childcare/happiness-card.jpg",
    "alt": "A leaflet for the National Happiness Card: the card in the middle, two panels on wider choice of card company and one card for 17 vouchers, and a row of ten icons for the vouchers it carries, among them pregnancy and birth care, childcare and kindergarten fees",
    "wide": true
@@ -2559,9 +2559,6 @@ KIIP.chapter({
   },
   {
    "why": "Pages 52-53, the opener for 제2편 교육, are not transcribed: they carry the part's name and nothing else."
-  },
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 54, the card in the margin of p. 55 or the 국민행복카드 leaflet beside the second article. Those captions are written here: a description of the four photos, the glossary term, and the leaflet's own headline."
   }
  ],
  "slug": "09-childcare"

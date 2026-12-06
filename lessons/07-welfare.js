@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "일하다가 다친 모습 · 회사에서 해고된 모습 · 장애가 있는 사람의 모습 · 나이가 들어 걷기 어려운 모습",
+   "text": "",
    "image": "figures/07-welfare/situations.jpg",
    "alt": "Four photographs: a worker hurt in a fall from a ladder, an office worker leaving with a box of his things, an older man in a wheelchair, and an elderly man walking with a stick, helped by another"
   },
@@ -82,17 +82,6 @@ KIIP.chapter({
    "type": "section",
    "kind": "part",
    "text": "01 한국의 사회 복지 제도에는 어떤 것들이 있을까?"
-  },
-  {
-   "type": "margin",
-   "items": [
-    [
-     {
-      "word": "4대 보험",
-      "annotation": "4대 보험"
-     }
-    ]
-   ]
   },
   {
    "type": "heading",
@@ -323,67 +312,6 @@ KIIP.chapter({
      }
     ]
    ]
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "개인보험"
-   ]
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "생명보험"
-   ],
-   "level": 2
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "손해보험"
-   ],
-   "level": 2
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "교육보험"
-   ],
-   "level": 2
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "사회보험"
-   ]
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "연금보험"
-   ],
-   "level": 2
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "국민건강보험"
-   ],
-   "level": 2
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "고용보험"
-   ],
-   "level": 2
-  },
-  {
-   "type": "bullet",
-   "spans": [
-    "산재"
-   ],
-   "level": 2
   },
   {
    "type": "margin",
@@ -1748,28 +1676,6 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "4대 보험": {
-   "headword": "4대 보험",
-   "hanja": "四大保險",
-   "meaning": "the four major insurances",
-   "characters": [
-    {
-     "char": "四",
-     "reading": "사",
-     "gloss": "four"
-    },
-    {
-     "char": "大",
-     "reading": "대",
-     "gloss": "great, major"
-    }
-   ],
-   "notes": [
-    "The four the law requires: 국민연금, 건강보험, 고용보험 and 산재보험. Your note at the top of p. 41 names them, and every Korean employment contract turns on them.",
-    "Set against 개인 보험, the private policies one takes out by choice — 생명 보험, 손해 보험, 교육 보험."
-   ],
-   "surfaces": []
-  },
   "사회보험": {
    "headword": "사회보험",
    "hanja": "社會保險",
@@ -2522,10 +2428,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 사회보험 table on p. 41 and the 생계급여 thresholds on p. 42 are set as tables. The four photographs in 생각해 봅시다 are described in one caption rather than four, since the page gives them no labels."
-  },
-  {
-   "why": "Your bracketed taxonomy at the top of p. 41 — 개인 보험 over 사회 보험, with three and four under them — is set as a two-level list. 4대 보험 names the four under 사회 보험."
+   "why": "The 사회보험 table on p. 41 and the 생계급여 thresholds on p. 42 are set as tables."
   }
  ],
  "slug": "07-welfare"

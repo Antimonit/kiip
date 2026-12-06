@@ -31,7 +31,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "세계 여러 나라로 수출하는 한국의 주요 품목",
+   "text": "",
    "image": "figures/26-economic-growth/warmup.jpg",
    "alt": "Four photographs, each labelled: a flat-screen television showing two footballers, two smartphones lying on a table, rows of new cars parked on a quay by the sea seen from above, and sheets of dried laver tied in a bundle on a wooden board",
    "wide": true
@@ -888,13 +888,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "독일 광산의 한국인 광부들",
+   "text": "",
    "image": "figures/26-economic-growth/miners.jpg",
    "alt": "An old black-and-white group photograph of Korean miners in work clothes and caps, standing and sitting in front of a pithead shed on a hillside"
   },
   {
    "type": "figure",
-   "text": "독일 병원의 한국인 간호사들",
+   "text": "",
    "image": "figures/26-economic-growth/nurses.jpg",
    "alt": "An old black-and-white photograph of five smiling Korean nurses in caps and white aprons, arm in arm in front of a building signed Krupp-Krankenanstalten"
   },
@@ -3695,9 +3695,6 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 143 are blank in the book; the answers are filled in from the answer key on p. 264."
-  },
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 140, only their labels, nor under the two photographs in the p. 141 알아두면 좋아요. The captions 세계 여러 나라로 수출하는 한국의 주요 품목, 독일 광산의 한국인 광부들 and 독일 병원의 한국인 간호사들 are mine."
   },
   {
    "why": "The two charts of 이야기 나누기 are read off the page; the world rank printed inside each bar of the first is folded into its label."

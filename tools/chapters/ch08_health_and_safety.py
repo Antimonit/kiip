@@ -18,7 +18,7 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 우리가 일상생활에서 갑자기 겪을 수 있는 상황입니다."),
-        FIGURE("일상생활에서 갑자기 겪을 수 있는 상황", image="situations.jpg", wide=True,
+        FIGURE(None, image="situations.jpg", wide=True,
                alt="Four photographs: a worker in a hi-vis vest spraying a fire "
                    "extinguisher at flames, a woman ill in bed holding her head "
                    "with a phone in her hand, a worker in a white protective suit "
@@ -70,9 +70,9 @@ CHAPTER = dict(
                dict(en="a plant used as medicine")),
               ("응급 처치", "위급한 상황에 있는 환자에게 당장 필요한 치료를 하는 것", "응급 처치",
                dict(en="giving a patient in a critical situation the treatment needed straight away"))),
-        FIGURE("침", image="acupuncture.jpg",
+        FIGURE(None, image="acupuncture.jpg",
                alt="A hand inserting a fine acupuncture needle into a patient's wrist"),
-        FIGURE("뜸", image="moxibustion.jpg",
+        FIGURE(None, image="moxibustion.jpg",
                alt="Small cones of moxa burning on a surface"),
         PARAGRAPH("의료 기관의 종류에는 {동네 의원}, {보건소}, {종합 병원} 등이 있다. 감기에 걸렸거나 소화가 잘 "
           "안 되는 등 병이 심하지 않은 경우에는 동네 의원에 가서 진료를 받는다. 보건소는 지역 주민의 건강과 "
@@ -258,7 +258,7 @@ CHAPTER = dict(
           "차량 번호 등을 지능적으로 포착해서 분석하게 되면 누가 잘못을 했고 누가 피해를 입었는지 알 수 있다. "
           "한국 정부와 각 지방의 시, 군, 구에서 설치한 스마트 CCTV 시스템은 단지 범죄자 추적만이 아니라 "
           "안전을 해치는 행위를 사전에 발견하여 예방하는 데도 기여할 수 있다."),
-        FIGURE("지켜드릴게요!", image="cctv-poster.jpg",
+        FIGURE(None, image="cctv-poster.jpg",
                alt="A government poster headed 지켜드릴게요! (We'll keep you safe!), "
                    "with a CCTV camera, a speech bubble about CCTV, and cartoon "
                    "hero characters in masks standing on grass before a city "
@@ -296,7 +296,7 @@ CHAPTER = dict(
           "16.1%인 반면 외국인노동자는 26.8%(이 중 81.8%는 건설업종)로 상대적으로 높게 나타났다. 사고 "
           "발생이 상대적으로 많은 이유 중 하나는 언어나 문화적 차이를 충분히 고려하지 않은 채 사업장 안전 "
           "교육이 이루어지기 때문인 것으로 보인다. 이에 대한 대책이 필요하다."),
-        FIGURE("건설 현장에서 용접하는 노동자", image="welder.jpg",
+        FIGURE(None, image="welder.jpg",
                alt="A worker in a welding mask crouching on a construction site, "
                    "welding a steel beam, with a steel frame and a yellow crane "
                    "behind"),
@@ -1219,10 +1219,5 @@ CHAPTER = dict(
         "The 생각해 봅시다 photos on p. 44 carry three labels in your hand — 화재, 소독, "
         "지진 — for four pictures. The second picture, of someone ill in bed with a "
         "telephone, has none, and is left out of the labels.",
-        "The book prints no caption under the four 생각해 봅시다 photos, the 침 and 뜸 "
-        "photos in the margin of p. 45, the CCTV poster on p. 46 or the photo beside "
-        "the 이야기 나누기 article. Those captions are written here: the "
-        "situations from the line above the photos, the glossary terms, the "
-        "poster's own headline and a description of the photo.",
     ],
 )

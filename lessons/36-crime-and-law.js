@@ -40,7 +40,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "밤늦게 피아노를 쳐서 옆집 사람이 잠을 못 자는 그림 · 뉴스에서 범죄 사건을 보며 검찰의 처벌을 떠올리는 그림",
+   "text": "",
    "image": "figures/36-crime-and-law/warmup.jpg",
    "alt": "Two drawings: a girl playing the piano at midnight while the boy next door covers his ears at his desk; and a boy watching a television news report of a murder case, picturing prison bars, the word 검찰 and a judge’s gavel"
   },
@@ -476,7 +476,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "범죄와 형벌이 저울에 균형을 이루는 그림",
+   "text": "",
    "image": "figures/36-crime-and-law/scales.jpg",
    "alt": "A pair of scales in balance, one pan labelled 범죄 and the other 형벌"
   },
@@ -658,7 +658,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘4월 2일은 사이버범죄 예방의 날, 4.2데이’ 홍보물",
+   "text": "",
    "image": "figures/36-crime-and-law/poster.jpg",
    "alt": "A pink police agency poster reading 4월 2일은 사이버범죄 예방의 날 4.2데이, over a computer screen showing a padlock shield"
   },
@@ -2699,12 +2699,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The two 생각해 봅시다 illustrations on p. 186 are described in the caption; the words you wrote beside them — 민법 for the first and 형법 for the second — are the answer to the first question."
-  },
-  {
-   "why": "The book prints no caption under the two 생각해 봅시다 drawings on p. 186, the scales on p. 187 or the cyber crime poster in the p. 187 알아두면 좋아요; the captions for those three are written here."
-  },
   {
    "why": "The 형사재판의 모습 drawing on p. 188 labels five seats: 배심원석, 증인석, 검사석, 변호인석 and 피고인석."
   },

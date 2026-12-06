@@ -31,7 +31,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국인이 여가 시간에 즐기는 주요 활동",
+   "text": "",
    "image": "figures/19-leisure/warmup.jpg",
    "alt": "Four photographs: a family on a sofa watching television from behind, cinema-goers in red seats seen from above, two hikers with rucksacks and poles on a rocky woodland path, and two older men playing badminton in a park",
    "wide": true
@@ -869,7 +869,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘대한민국 구석구석’ 누리집",
+   "text": "",
    "image": "figures/19-leisure/visitkorea.jpg",
    "alt": "A screenshot of the 대한민국 구석구석 website: a search bar, a list of regions, and two rows of travel photographs"
   },
@@ -3513,9 +3513,6 @@ KIIP.chapter({
   },
   {
    "why": "The 여가활동의 목적 figure on p. 103 gives three years side by side, which one bar chart cannot show, so it is set as a table of 2020, 2021 and 2022. The three 기타 values are barely legible on the photograph and are the likeliest reading."
-  },
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 100, only their labels, nor under the website picture in the p. 101 알아두면 좋아요. The captions 한국인이 여가 시간에 즐기는 주요 활동 and ‘대한민국 구석구석’ 누리집 are written here, from the line above the photos and from the box's own text."
   },
   {
    "why": "The p. 101 paragraph says leisure time on working days and holidays is rising steadily, while the 2022 graph beside it shows holiday leisure time lower in 2022 (5.5 hours) than in 2006 (6.5). It is set as printed."

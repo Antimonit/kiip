@@ -134,7 +134,7 @@ CHAPTER = dict(
                   "했고, 대한 제국의 정치에 {간섭하였다|간섭하다}. 한국인들은 {의병}을 일으켜 일본의 "
                   "침략에 맞서 싸웠지만 결국 1910년 {주권}을 {빼앗기고|빼앗기다} 말았다."),
         FIGURE("독립문(서울 서대문구)", image="dongnimmun.jpg"),
-        FIGURE("만민 공동회", image="manmin-gongdonghoe.jpg",
+        FIGURE(None, image="manmin-gongdonghoe.jpg",
                alt="낱말 풀이에 딸린 흑백 사진, 깃대 아래 모인 군중"),
 
         SECTION("aside", "알아두면 좋아요"),
@@ -229,7 +229,7 @@ CHAPTER = dict(
         PARAGRAPH("국내에서는 {언론}, 교육, 경제 활동을 통해 한국인의 {실력}을 키우고자 하였다. 이처럼 "
                   "{국내외}에서 계속된 독립운동은 한국이 독립하는 데 큰 도움이 되었다. 마침내 1945년 "
                   "8월 15일 한국은 주권을 되찾았다."),
-        FIGURE("김구(1876~1949)", image="kim-gu.jpg",
+        FIGURE(None, image="kim-gu.jpg",
                alt="낱말 풀이에 딸린 인물 사진"),
 
         SECTION("aside", "알아두면 좋아요"),
@@ -1142,8 +1142,6 @@ CHAPTER = dict(
         "The pictures on pp. 216-218 are cut from the photographs of the "
         "pages. The passage printed on a slip of paper over 독립신문 is also "
         "set as a quotation.",
-        "만민 공동회 and 김구 have no caption of their own beyond the "
-        "glossary row they stand under.",
         "개항 is printed once in the margin of p. 217, beside the second "
         "article, though the first article marks the word too; it is set "
         "with the first.",

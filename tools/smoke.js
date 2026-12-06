@@ -356,8 +356,10 @@ async function checkChapter(file) {
   // a caption has something to caption
   d.querySelectorAll("figure.figure").forEach(function (f) {
     if (!f.querySelector(".figure-slot, .figure-img")) problems.push("a caption has no figure above it");
-    if (!f.querySelector("figcaption").textContent.trim()) {
-      problems.push("an empty caption");
+    var cap = f.querySelector("figcaption");
+    if (cap && !cap.textContent.trim()) problems.push("an empty caption");
+    if (!cap && !f.querySelector(".figure-img")) {
+      problems.push("a figure with neither picture nor caption");
     }
   });
 

@@ -15,7 +15,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 {은행}에서 볼 수 있는 모습입니다."),
-        FIGURE("은행에서 볼 수 있는 모습", image="warmup.jpg", wide=True,
+        FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four drawings of customers at a bank counter, each with "
                    "a speech bubble: banknotes and coins with a bankbook "
                    "(deposit), a bank building with money passing to a "
@@ -109,8 +109,7 @@ CHAPTER = dict(
         BULLET("[정기 적금의 예] 10만원씩 매달 같은 날에 저축하는 것",
           translation="[Example of instalment savings] Saving 100,000 won "
                       "on the same day every month."),
-        FIGURE("‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람",
-               image="savings.jpg",
+        FIGURE(None, image="savings.jpg",
                alt="A drawing of a woman and a man digging with spades "
                    "either side of a flagpole flying two flags, 적금 and "
                    "예금, with gold coins and money bags around them"),
@@ -149,7 +148,7 @@ CHAPTER = dict(
                   "들어오고 나가는 것을 스마트폰을 통해 {곧바로} 확인할 수 있다. 만약 자신이 "
                   "모르는 돈이 들어오거나 {빠져나갔을|빠져나가다} 경우에는 반드시 은행이나 "
                   "경찰서에 신고해야 한다."),
-        FIGURE("ATM(현금자동입출금기)을 이용하는 모습", image="atm.jpg",
+        FIGURE(None, image="atm.jpg",
                alt="A young man in a dark suit using a cash machine set "
                    "into a wall"),
         FIGURE("OTP (토큰형, 카드형)", image="otp.jpg",
@@ -706,11 +705,5 @@ CHAPTER = dict(
         "their own box, and set here as a numbered list; the case study is "
         "set as a quoted passage.",
         "The review gaps on p. 151 are blank in the book; the answers are filled in from the answer key on p. 264.",
-        "The book prints no caption under the four 생각해 봅시다 drawings on "
-        "p. 148, only their labels; under the drawing in the p. 149 알아두면 "
-        "좋아요; or under the ATM photo on p. 150, which sits in the margin "
-        "beneath the ATM(현금자동입출금기) gloss. The captions 은행에서 볼 수 "
-        "있는 모습, ‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람 and "
-        "ATM(현금자동입출금기)을 이용하는 모습 are my own.",
     ],
 )

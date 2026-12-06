@@ -149,7 +149,7 @@ CHAPTER = dict(
                  ("인삼", "건강에 도움을 주는 약초로 뿌리를 먹는 두릅나뭇과의 여러해살이풀. 또는 그 뿌리",
                   "인삼",
                   dict(en="a perennial plant of the Araliaceae family, a medicinal herb good for the health whose root is eaten. Or that root"))),
-        FIGURE("인삼", image="ginseng.jpg",
+        FIGURE(None, image="ginseng.jpg",
                alt="A ginseng root with its long fine rootlets, on a dark "
                    "ground"),
         FIGURE("수도권의 명소와 축제", image="map.jpg", wide=True,
@@ -862,10 +862,7 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 238-241 are cut from the photographs of the "
-        "pages. The photograph of a ginseng root on p. 240 stands under the "
-        "margin glossary with no caption; it takes the glossary’s word, 인삼, "
-        "as its caption here.",
+        "The pictures on pp. 238-241 are cut from the photographs of the pages.",
         "The map on p. 240 is one picture. Under it come the names printed "
         "on the map and then its call-out boxes as a table, one row to a "
         "sight or festival, ordered 서울, 인천, 경기도. The book prints the "

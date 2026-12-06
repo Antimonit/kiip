@@ -30,7 +30,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "길가에 놓인 분리배출 자루 넷 — 일반쓰레기류, 플라스틱류·PET병류, 유리병류, 일반쓰레기류",
+   "text": "",
    "image": "figures/30-foreigners-and-law/recycling.jpg",
    "alt": "Four clear plastic sacks on green wire stands on a paved pavement before a hedge, each with a blue label: general rubbish, plastics and PET bottles, glass bottles, and general rubbish again",
    "wide": true
@@ -1201,7 +1201,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘대한민국의 학교는 모두에게 열려 있습니다!’ 안내 포스터",
+   "text": "",
    "image": "figures/30-foreigners-and-law/school-poster.jpg",
    "alt": "A blue poster headed ‘Korea’s schools are open to everyone!’, asking whether the household has a child aged 6 to 17 and urging parents to seek admission advice at a nearby school, with two cartoon children running hand in hand",
    "wide": true
@@ -1411,7 +1411,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘외국인 근로자도 국민연금 가입이 의무입니다!’ 안내 그림",
+   "text": "",
    "image": "figures/30-foreigners-and-law/pension.jpg",
    "alt": "An illustration of seven people of different backgrounds embracing in a ring of flowers, above a ribbon reading ‘Foreign workers too are required to join the national pension!’"
   },
@@ -2772,9 +2772,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The 외국인 소득세 납부액 table on p. 164 is set as a table, with the note under it as a source line."
-  },
-  {
-   "why": "The book prints no caption under the 생각해 봅시다 photograph on p. 162, the school poster in the p. 164 알아두면 좋아요 or the pension picture on p. 165. Their captions are written here, from the labels on the sacks and the words on the poster and the picture."
   },
   {
    "why": "The review gaps on p. 165 are blank in the book; the answers are filled in from the answer key on p. 265."

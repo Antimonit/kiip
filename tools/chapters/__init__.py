@@ -167,8 +167,11 @@ def FIGURE(caption, image=None, alt=None, wide=False):
     figures/<slug>/, cut from the photograph of the page, and `alt` says
     what it shows for a reader who cannot see it. `wide` lets a picture
     that runs across the page, three maps in a row, take the whole column.
+    A picture the book prints without a caption passes None and gets none.
     """
-    block = {"type": "figure", "text": caption}
+    if caption is None and not image:
+        raise ValueError("a figure with no caption needs its picture")
+    block = {"type": "figure", "text": caption or ""}
     if image:
         block["image"] = image
         if alt:

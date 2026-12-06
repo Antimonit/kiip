@@ -446,7 +446,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "사전 투표 홍보물",
+   "text": "",
    "image": "figures/24-elections-and-local-government/early-voting.jpg",
    "alt": "A notice headed ‘사전투표’ saying that without any prior registration you can vote early anywhere in the country, with the dates, hours and places in small print below"
   },
@@ -887,7 +887,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "서울시외국인주민대표자회의 모습",
+   "text": "",
    "image": "figures/24-elections-and-local-government/seoul-council.jpg",
    "alt": "A meeting hall with delegates seated at tables and five people standing at the front before a screen"
   },
@@ -954,7 +954,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "부산외국인주민대표자회의 모습",
+   "text": "",
    "image": "figures/24-elections-and-local-government/busan-council.jpg",
    "alt": "A conference room with members seated round a long U-shaped table"
   },
@@ -1928,9 +1928,6 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 129 are blank in the book; the answers are filled in from the answer key on p. 264."
-  },
-  {
-   "why": "The early-voting notice on p. 127 and the two council photos on p. 128 have no printed caption; their captions here (사전 투표 홍보물, …모습) are our own."
   }
  ],
  "slug": "24-elections-and-local-government"

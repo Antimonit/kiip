@@ -17,7 +17,7 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{통과의례}"),
         PARAGRAPH("다음은 한국의 대표적인 {의례}와 관련된 사진입니다."),
-        FIGURE("한국의 대표적인 의례", image="rites.jpg", wide=True,
+        FIGURE(None, image="rites.jpg", wide=True,
                alt="Four photographs: a bride and groom smiling under falling "
                    "petals at a wedding, a small child in traditional dress "
                    "seated behind a table laid for a first birthday, mourners "
@@ -97,7 +97,7 @@ CHAPTER = dict(
           "모여 아이의 백일을 축하해 주며, 이웃이나 친한 사람들에게 백일을 기념하는 떡을 "
           "{돌리기도|돌리다} 한다. 또한 아이의 성장과 아름다운 {추억}을 남기기 위해 백일 "
           "사진을 찍는다."),
-        FIGURE("백일 사진", image="baegil.jpg",
+        FIGURE(None, image="baegil.jpg",
                alt="A baby in a white dress sitting on a small chair before a "
                    "window, among vases of white and purple flowers set out "
                    "for a hundredth-day photograph"),
@@ -171,7 +171,7 @@ CHAPTER = dict(
           "방문한다. 최근에는 환경과 {생태}를 강조하는 {자연장}도 {주목}을 받고 있다. 자연장은 "
           "화장한 유골을 나무, {화초}, {잔디} 주변에 묻는 방식이다. 이를 통해 생활 공간 "
           "가까이에 고인을 모시면서 자연환경 {보존}에도 {기여}할 수 있다."),
-        FIGURE("자연장 모습", image="natural-burial.jpg",
+        FIGURE(None, image="natural-burial.jpg",
                alt="Rows of small pine trees on a sunny hillside beside a "
                    "low stone wall"),
 
@@ -794,10 +794,5 @@ CHAPTER = dict(
         "일컫는 말] and with no header row. It is set here as a single "
         "two-column table of twelve rows, which reads better on a narrow "
         "screen, with a header 나이 / 일컫는 말 that the book does not print.",
-        "The book prints no caption under the four 생각해 봅시다 photos on "
-        "p. 84, only a label under each; the caption 한국의 대표적인 의례 is "
-        "written here from the line above them. The photos in the two "
-        "알아두면 좋아요 boxes have no caption either: 백일 사진 and 자연장 "
-        "모습 are mine.",
     ],
 )

@@ -511,37 +511,6 @@ KIIP.chapter({
    "wide": true
   },
   {
-   "type": "chart",
-   "caption": "남녀의 경제 활동 참가율(통계청, 2022)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 줄어들고 있다. 막대는 각 해의 남녀 격차를 나타낸다.",
-   "unit": "%p",
-   "rows": [
-    [
-     "1985년",
-     45.8
-    ],
-    [
-     "1995년",
-     41.2
-    ],
-    [
-     "2005년",
-     34.8
-    ],
-    [
-     "2011년",
-     33.5
-    ],
-    [
-     "2012년",
-     33.3
-    ],
-    [
-     "2022년",
-     17.2
-    ]
-   ]
-  },
-  {
    "type": "margin",
    "items": [
     [
@@ -1864,10 +1833,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The 남녀 경제 활동 참가율 figure needs better formatting: the page has a line chart of two series over time, and drawing it as one bar per year does not reflect the original well."
-  }
- ],
+ "notes": [],
  "slug": "03-workplace"
 });

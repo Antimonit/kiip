@@ -18,7 +18,7 @@ CHAPTER = dict(
         PARAGRAPH("다음은 서울 광화문에 세워져 있는 한 왕의 {동상}입니다.",
                   "Below is the statue of a king that stands at 광화문 in "
                   "Seoul."),
-        FIGURE("세종대왕 동상", image="sejong-statue.jpg",
+        FIGURE(None, image="sejong-statue.jpg",
                alt="받침돌에 ‘세종대왕’이라고 새겨져 있다"),
         HEADING(4, "01 이 왕은 한국의 어느 {화폐}에 들어 있습니까? 이 왕을 ‘{대왕}’이라고 부르는 "
                    "이유는 무엇일까요?",
@@ -179,7 +179,7 @@ CHAPTER = dict(
                   "한다고 주장하는 학자들과 함께 {학문} 발전에도 {기여하였다|기여하다}. 유네스코 "
                   "{세계유산}의 하나로 뛰어난 {건축물}로 평가 받는 {수원 화성}이 건축된 것도 정조 "
                   "때이다."),
-        FIGURE("남한산성", image="namhansanseong.jpg",
+        FIGURE(None, image="namhansanseong.jpg",
                alt="남한산성의 성문과 성벽 사진"),
 
         HEADING(2, "조선 후기의 사회와 문화", translation=
@@ -295,7 +295,7 @@ CHAPTER = dict(
               "taken out and put back in? Am I, a healthy rabbit, to die so "
               "that a sick Dragon King under the sea may live?”"),
         SOURCE("- ‘수궁가’ 중에서 -"),
-        FIGURE("판소리", image="pansori.jpg",
+        FIGURE(None, image="pansori.jpg",
                alt="병풍 앞에서 부채를 든 소리꾼이 서서 소리를 하고 고수가 돗자리에 앉아 북을 치는 그림"),
         PARAGRAPH("판소리는 {소리꾼}이 {고수}(북 치는 사람)의 {장단}에 맞추어 {창}(노래)과 "
                   "{아니리}(말)과 {너름새}(몸짓)를 섞어 이야기를 {엮어|엮다} 가는 음악이다. 또한 "
@@ -993,9 +993,7 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 212-215 are cut from the photographs of the "
-        "pages. The statue, the 남한산성 photograph and the 판소리 painting "
-        "have no caption in the book; theirs name what is shown.",
+        "The pictures on pp. 212-215 are cut from the photographs of the pages.",
         "The map of the eight provinces on p. 213 is followed by the names "
         "printed on it.",
         "The three provisions of the 『경국대전』 on p. 213 are printed with a "

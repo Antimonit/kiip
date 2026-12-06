@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "다양한 교육 프로그램",
+   "text": "",
    "image": "figures/12-lifelong-learning/programmes.jpg",
    "alt": "Four photographs: older people working at computers in a library, young people in aprons cooking together in a teaching kitchen, two women at a table working on a craft with a small glass dish, and a barista pulling an espresso at a coffee machine",
    "wide": true
@@ -1630,7 +1630,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 66, and in the latest printing no labels either. The caption 다양한 교육 프로그램 is written here from the line above the photos, and the four labels are kept as the chapter had them."
+   "why": "In the latest printing the four 생각해 봅시다 photos on p. 66 have no labels; the four labels are kept as the chapter had them."
   },
   {
    "why": "The 평생 교육 6대 영역 table on p. 67 is set as a table, so its caption stands without a picture."

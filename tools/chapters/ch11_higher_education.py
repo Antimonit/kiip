@@ -17,7 +17,7 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("한국에서는 수능이나 중요한 시험을 보는 사람들에게 시험을 잘 보라는 의미로 보통 아래와 같은 선물을 " "건넵니다."),
-        FIGURE("시험을 잘 보라는 의미로 건네는 선물", image="gifts.jpg", wide=True,
+        FIGURE(None, image="gifts.jpg", wide=True,
                alt="Four photographs: two hands pulling apart a stick of white "
                    "yeot toffee, round white rice cakes in a dish, a dinner "
                    "fork, and a box of tissues"),
@@ -561,9 +561,8 @@ CHAPTER = dict(
         ),
     },
     extraNotes=[
-        "The four 생각해 봅시다 photos on p. 62 have no caption in the book; the "
-        "one given here names what they are. The labels 엿, 찹쌀떡, 포크, 휴지 are "
-        "not printed on the page either.",
+        "The labels 엿, 찹쌀떡, 포크, 휴지 under the 생각해 봅시다 photos on p. 62 are not "
+        "printed on the page.",
         "The 상급학교진학률 graph on p. 63 draws three lines. The picture is given "
         "for all three; the bars beside it give only the one from high school "
         "to higher education, the other two being all but flat.",

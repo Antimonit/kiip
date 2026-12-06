@@ -31,7 +31,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "법정에서 재판이 열리는 모습",
+   "text": "",
    "image": "figures/23-judiciary/courtroom.jpg",
    "alt": "A drawing of a courtroom: three judges in robes at the raised bench under the court emblem, the Korean flag beside them, a man in glasses at a desk on the left, a woman standing with a paper at a desk on the right, and a man seated with his back to us in front"
   },
@@ -792,7 +792,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "소송구조제도 안내 책자 표지",
+   "text": "",
    "image": "figures/23-judiciary/legal-aid.jpg",
    "alt": "The cover of the court's legal aid guide: the title 소송구조제도 안내 repeated in many languages above a drawing of a large book marked LAW with a keyhole, a golden key and small figures on a green hill, and the 법원행정처 name at the foot"
   },
@@ -3554,9 +3554,6 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 125 are blank in the book; the answers are filled in from the answer key on p. 264."
-  },
-  {
-   "why": "The warm-up drawing on p. 122 and the legal aid guide cover in the 알아두면 좋아요 box on p. 123 carry no caption in the book; their captions here are mine."
   }
  ],
  "slug": "23-judiciary"

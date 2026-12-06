@@ -41,7 +41,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "사무실 소파에 마주 앉아 면접을 보는 사람들",
+   "text": "",
    "image": "figures/29-finding-work/interview.jpg",
    "alt": "Two men in dark jackets on a yellow sofa, smiling, facing two interviewers across a low table with papers on it, in an office with a notice board and a whiteboard"
   },
@@ -880,7 +880,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "워크넷 누리집",
+   "text": "",
    "image": "figures/29-finding-work/worknet.jpg",
    "alt": "The Worknet home page: a search bar, a blue menu bar, lists of job notices and a column of service icons"
   },
@@ -1373,7 +1373,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "외국인 취업 박람회 (사진 출처: 〈연합뉴스〉)",
+   "text": "(사진 출처: 〈연합뉴스〉)",
    "image": "figures/29-finding-work/jobfair.jpg",
    "alt": "Job-seekers in white shirts waiting in line at a booth of the 2018 foreigners' job fair, under tall banners, while two men in suits sit talking"
   },
@@ -2860,9 +2860,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The warm-up photograph on p. 152, the Worknet screenshot on p. 153 and the job-fair photograph on p. 154 carry no caption in the book (the last only its photo credit); the captions given them here are mine."
-  },
   {
    "why": "The OECD youth unemployment figures on p. 153 are set as a table, as the book prints them, with the caption kept as a figure beneath."
   },

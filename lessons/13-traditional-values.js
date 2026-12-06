@@ -852,7 +852,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "노인 일자리 관련 포스터",
+   "text": "",
    "image": "figures/13-traditional-values/poster.jpg",
    "alt": "A poster: two smiling older people in yellow aprons on a blue sky, the large word 나이 “age” between them, and below a dark panel of small print with a QR code"
   },
@@ -1459,7 +1459,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "농산물을 나르는 생산자",
+   "text": "",
    "image": "figures/13-traditional-values/coop.jpg",
    "alt": "Two farmers in checked shirts and jeans, seen from the shoulders down, carrying a wooden crate of corn cobs between them across a green field"
   },
@@ -2857,9 +2857,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The 관련 단원 table on p. 76 merges 기본 and 문화 down its two rows."
-  },
-  {
-   "why": "The book prints no caption under the poster in the 알아두면 좋아요 box on p. 77 or the photo in the 알아두면 좋아요 box on p. 78. Those captions are written here, from what the pictures show."
   }
  ],
  "slug": "13-traditional-values"

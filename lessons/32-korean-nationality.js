@@ -40,7 +40,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "MBC 뉴스 화면 — 팜티프엉 중앙경찰학교 교육생: “국적 포기하는 것도 마음이 좀 아프긴 하지만, 조금 더 내가 큰 보람이 되는 일을 하고 싶었습니다.”",
+   "text": "",
    "image": "figures/32-korean-nationality/news.jpg",
    "alt": "A still from an MBC news report: Pham Thi Phuong, a woman with a dark bob, speaks outdoors in front of a stone wall and trees, her name and a subtitled line of her words across the bottom of the screen"
   },
@@ -743,7 +743,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "아기 손과 어른 손",
+   "text": "",
    "image": "figures/32-korean-nationality/hands.jpg",
    "alt": "A baby's small hand resting on the open palm of an adult's hand"
   },
@@ -3021,10 +3021,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The MBC news still on p. 170 prints no caption of its own; the one here describes it and gives the words on screen. The 팜티프엉 text under the still is set as a source line."
-  },
-  {
-   "why": "The photograph of a baby's hand in an adult's beside the 보편적 출생등록 제도 box on p. 171 prints no caption; 아기 손과 어른 손 is ours."
+   "why": "The 팜티프엉 text under the MBC news still on p. 170 is set as a source line."
   },
   {
    "why": "In the 귀화 절차 box the book runs 통보하면가족관계등록부 together with no space; it is kept as printed."

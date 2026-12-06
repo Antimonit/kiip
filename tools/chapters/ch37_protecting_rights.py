@@ -22,7 +22,7 @@ CHAPTER = dict(
         LABELS("1. 평등과 존중", "2. 권리구제 접근", "3. 난민 인권", "4. 노동할 권리",
                "5. 취약노동자 보호", "6. 의료 서비스", "7. 사회보장보호", "8. 아동 최우선",
                "9. 이주여성 인권", "10. 구금 최소화"),
-        FIGURE("10대 인권가이드라인 그림 열 칸", image="guidelines.jpg", wide=True,
+        FIGURE(None, image="guidelines.jpg", wide=True,
                alt="A grid of twelve pale teal tiles: a title tile, ten "
                    "line drawings each labelled with a guideline — open "
                    "hands under an equals sign, scales of justice, a family "
@@ -247,8 +247,7 @@ CHAPTER = dict(
                   "2017년부터는 국내에 체류하고 있는 모든 외국인을 대상으로 {확대} 운영되고 있다. 1345 "
                   "콜센터로 전화하면 외국인이 무료로 법률 상담을 받을 수 있다. 20여 개 언어로 {통역} 서비스를 "
                   "제공하고 있기 때문에 외국인도 쉽게 도움을 받을 수 있다."),
-        FIGURE("‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물",
-               image="village-lawyer.jpg",
+        FIGURE(None, image="village-lawyer.jpg",
                alt="A brown poster reading 외국인을 위한 마을변호사를 "
                    "만나보세요: three cartoon people joined in a dotted "
                    "triangle round the number 1345 — a counsellor at the top, "
@@ -291,7 +290,7 @@ CHAPTER = dict(
                   "{영상통화}를 하거나 문자 메시지를 보내서 신고할 수 있게 된 것이다. 또한 스마트폰으로 119 "
                   "{신고앱}을 {다운받을|다운받다} 수도 있으며, 119.go.kr에 {접속한|접속하다} 후 신고 내용을 "
                   "{입력하는|입력하다} 것도 가능하다."),
-        FIGURE("‘119 신고 이렇게도 가능합니다!’ 홍보물", image="report-119.jpg",
+        FIGURE(None, image="report-119.jpg",
                alt="A cartoon poster headed 119 신고 이렇게도 가능합니다!: two "
                    "firefighters in helmets and headsets between smartphone "
                    "screens showing a text message, a chat and a video call"),
@@ -730,11 +729,6 @@ CHAPTER = dict(
         "The ten guideline pictures on p. 190 are shown as the picture from "
         "the page, and their labels are set as well, with their numbers, as "
         "the book prints them.",
-        "The book prints no caption under the guideline pictures on p. 190, "
-        "the 마을변호사 poster on p. 192 or the 119 poster on p. 193. The "
-        "captions 10대 인권가이드라인 그림 열 칸, ‘외국인을 위한 마을변호사를 "
-        "만나보세요 1345’ 홍보물 and ‘119 신고 이렇게도 가능합니다!’ 홍보물 are "
-        "written here.",
         "The interpreters' recruitment notice on p. 191 is too small on the "
         "page for its text to be read; it is shown as printed.",
         "The review gaps on p. 193 are blank in the book; the answers are filled in from the answer key on p. 265.",

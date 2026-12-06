@@ -17,7 +17,7 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("우리 주변에는 다양한 교육 프로그램을 제공하는 기관이 있습니다."),
-        FIGURE("다양한 교육 프로그램", image="programmes.jpg", wide=True,
+        FIGURE(None, image="programmes.jpg", wide=True,
                alt="Four photographs: older people working at computers in a "
                    "library, young people in aprons cooking together in a "
                    "teaching kitchen, two women at a table working on a craft "
@@ -501,10 +501,8 @@ CHAPTER = dict(
         ),
     },
     extraNotes=[
-        "The book prints no caption under the four 생각해 봅시다 photos on p. 66, "
-        "and in the latest printing no labels either. The caption 다양한 교육 "
-        "프로그램 is written here from the line above the photos, and the four "
-        "labels are kept as the chapter had them.",
+        "In the latest printing the four 생각해 봅시다 photos on p. 66 have no labels; "
+        "the four labels are kept as the chapter had them.",
         "The 평생 교육 6대 영역 table on p. 67 is set as a table, so its caption "
         "stands without a picture.",
         "The p. 67 paragraph gives the participation rate as 28.5% (2022) and "

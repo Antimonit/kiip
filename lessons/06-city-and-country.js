@@ -401,39 +401,10 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "도시화율(단위: %)",
-   "unit": "%",
-   "rows": [
-    [
-     "1960년",
-     39.1
-    ],
-    [
-     "1970년",
-     50.1
-    ],
-    [
-     "1980년",
-     68.7
-    ],
-    [
-     "1990년",
-     79.6
-    ],
-    [
-     "2000년",
-     88.3
-    ],
-    [
-     "2010년",
-     90.9
-    ],
-    [
-     "2022년",
-     91.9
-    ]
-   ]
+   "type": "figure",
+   "text": "도시화율(단위: %)",
+   "image": "figures/06-city-and-country/urbanization-chart.jpg",
+   "alt": "A line chart of the share of people living in cities: 39.1% in 1960, 50.1% in 1970, 68.7% in 1980, 79.6% in 1990, 88.3% in 2000, 90.9% in 2010 and 91.9% in 2022"
   },
   {
    "type": "heading",
@@ -988,42 +959,10 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "농촌 노인인구 변화 — 농가인구(통계청, 2022)(단위: 천 명)",
-   "unit": "천 명",
-   "rows": [
-    [
-     "2020년",
-     2314
-    ],
-    [
-     "2021년",
-     2215
-    ],
-    [
-     "2022년",
-     2166
-    ]
-   ]
-  },
-  {
-   "type": "chart",
-   "caption": "농촌 노인인구 변화 — 고령인구 비율, 65세 이상(통계청, 2022)(단위: %)",
-   "unit": "%",
-   "rows": [
-    [
-     "2017년",
-     42.5
-    ],
-    [
-     "2018년",
-     44.7
-    ],
-    [
-     "2022년",
-     46.8
-    ]
-   ]
+   "type": "figure",
+   "text": "농촌 노인인구 변화(통계청, 2022)",
+   "image": "figures/06-city-and-country/rural-population-chart.jpg",
+   "alt": "Two small charts. 농가인구, the farm population in thousands: 2,314 in 2020, 2,215 in 2021 and 2,166 in 2022, down 4.4%. 고령인구 비율, the share aged 65 and over: 42.5% in 2017, 44.7% in 2018 and 46.8% in 2022, up 2.2 points"
   },
   {
    "type": "heading",
@@ -1229,7 +1168,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "수확한 토마토를 든 농부",
+   "text": "",
    "image": "figures/06-city-and-country/farmer.jpg",
    "alt": "A smiling grey-haired farmer in a field beside a greenhouse, holding a crate of tomatoes"
   },
@@ -1295,7 +1234,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "농촌 체험을 하는 아이들",
+   "text": "",
    "image": "figures/06-city-and-country/farm-experience.jpg",
    "alt": "Children in sun hats by a wooden fence among trees in the countryside"
   },
@@ -1572,27 +1511,10 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "외국인 계절 근로자 배정현황(단위: 명)",
-   "unit": "명",
-   "rows": [
-    [
-     "2020년",
-     4917
-    ],
-    [
-     "2021년",
-     5342
-    ],
-    [
-     "2022년",
-     19718
-    ],
-    [
-     "2023년",
-     40647
-    ]
-   ]
+   "type": "figure",
+   "text": "",
+   "image": "figures/06-city-and-country/seasonal-workers-chart.jpg",
+   "alt": "A bar chart headed 외국인 계절 근로자 배정현황, unit 명: 4,917 in 2020, 5,342 in 2021, 19,718 in 2022 and 40,647 in 2023"
   },
   {
    "type": "paragraph",
@@ -3065,10 +2987,7 @@ KIIP.chapter({
    "why": "The 알아두면 좋아요 on p. 38 prints 농촌 생활을 체험을 할 수 있는, with 을 twice. It is set here as printed rather than corrected, since it is the book's slip and not a transcription error."
   },
   {
-   "why": "The three figures are given as bars from the values printed on them. The 농가인구 and 고령인구 figures are one graphic on the page, 농촌 노인인구 변화, and are split into two here, because they are counted in different units. The graphic also prints the latest change beside each figure, small and hard to read in the photograph: about −4.4% for 농가인구 and +2.2%p for 고령인구 비율. The years are as printed: 2020-2022 for the one, 2017, 2018 and 2022 for the other."
-  },
-  {
-   "why": "The pictures are cut from the photographs of the pages. The farmer on p. 38 and the children in the 알아두면 좋아요 on the same page have no caption in the book; the ones given here describe what they show."
+   "why": "The pictures are cut from the photographs of the pages."
   }
  ],
  "slug": "06-city-and-country"

@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "일상생활에서 갑자기 겪을 수 있는 상황",
+   "text": "",
    "image": "figures/08-health-and-safety/situations.jpg",
    "alt": "Four photographs: a worker in a hi-vis vest spraying a fire extinguisher at flames, a woman ill in bed holding her head with a phone in her hand, a worker in a white protective suit spraying disinfectant outside a building, and a woman crouching under a table with her hands over her head",
    "wide": true
@@ -168,13 +168,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "침",
+   "text": "",
    "image": "figures/08-health-and-safety/acupuncture.jpg",
    "alt": "A hand inserting a fine acupuncture needle into a patient's wrist"
   },
   {
    "type": "figure",
-   "text": "뜸",
+   "text": "",
    "image": "figures/08-health-and-safety/moxibustion.jpg",
    "alt": "Small cones of moxa burning on a surface"
   },
@@ -1439,7 +1439,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "지켜드릴게요!",
+   "text": "",
    "image": "figures/08-health-and-safety/cctv-poster.jpg",
    "alt": "A government poster headed 지켜드릴게요! (We'll keep you safe!), with a CCTV camera, a speech bubble about CCTV, and cartoon hero characters in masks standing on grass before a city skyline"
   },
@@ -1614,7 +1614,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "건설 현장에서 용접하는 노동자",
+   "text": "",
    "image": "figures/08-health-and-safety/welder.jpg",
    "alt": "A worker in a welding mask crouching on a construction site, welding a steel beam, with a steel frame and a yellow crane behind"
   },
@@ -3229,9 +3229,6 @@ KIIP.chapter({
   },
   {
    "why": "The 생각해 봅시다 photos on p. 44 carry three labels in your hand — 화재, 소독, 지진 — for four pictures. The second picture, of someone ill in bed with a telephone, has none, and is left out of the labels."
-  },
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 photos, the 침 and 뜸 photos in the margin of p. 45, the CCTV poster on p. 46 or the photo beside the 이야기 나누기 article. Those captions are written here: the situations from the line above the photos, the glossary terms, the poster's own headline and a description of the photo."
   }
  ],
  "slug": "08-health-and-safety"

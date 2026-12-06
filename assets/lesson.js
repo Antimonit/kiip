@@ -489,7 +489,7 @@
         } else {
             fig.appendChild(el("div", "figure-slot"));
         }
-        fig.appendChild(el("figcaption", null, b.text));
+        if (b.text) fig.appendChild(el("figcaption", null, b.text));
         host.appendChild(fig);
         return;
       }

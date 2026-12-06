@@ -17,7 +17,7 @@ CHAPTER = dict(
         PARAGRAPH("다음은 일상생활에서 경제 활동과 관련된 선택 상황입니다."),
         LABELS("버스 — 비용: 1,200원, 소요시간: 30분",
                "택시 — 비용: 5,000원, 소요시간: 10분"),
-        FIGURE("책상에 앉아 버스와 택시를 나란히 떠올리는 사람", image="warmup.jpg",
+        FIGURE(None, image="warmup.jpg",
                alt="A drawing of a schoolgirl at a desk, chin in hand, "
                    "thinking of a blue bus (1,200 won, 30 minutes) and an "
                    "orange taxi (5,000 won, 10 minutes)"),
@@ -102,7 +102,7 @@ CHAPTER = dict(
                   "{전국적}으로 활성화되어 있으며, 자동차나 주택 {공유} 서비스도 많은 사람들이 "
                   "{유용}하게 활용하고 있다. 그 밖에 지방 자치단체를 중심으로 장난감, 우산, "
                   "가정용 {공구}, {도서} 등을 {저렴}한 가격에 빌려주기도 한다."),
-        FIGURE("공공 자전거를 스마트폰으로 빌리는 모습", image="bikes.jpg",
+        FIGURE(None, image="bikes.jpg",
                alt="Hands holding a smartphone over a dense rack of black "
                    "and yellow public bicycles"),
 
@@ -171,7 +171,7 @@ CHAPTER = dict(
         PARAGRAPH("간편 결제는 이런 {복잡}한 {단계}를 {없앴기|없애다} 때문에 카드 정보를 한 번만 "
                   "입력해 놓으면 이후에는 아이디와 비밀번호, 휴대 전화 번호, SMS 등을 이용한 "
                   "간단한 {인증}만으로 빠르고 {간편}하게 결제할 수 있다."),
-        FIGURE("가게에서 스마트폰으로 결제하는 모습", image="cashier.jpg",
+        FIGURE(None, image="cashier.jpg",
                alt="A smiling woman behind a café counter taking a "
                    "customer's phone to pay"),
 
@@ -679,11 +679,6 @@ CHAPTER = dict(
         "In the 간편결제 chart on p. 138 the counts over the second half of "
         "2022 and the first half of 2023 both read 2506만 7000 on the "
         "photograph; the second is printed small and may be another figure.",
-        "The book prints no caption under the 생각해 봅시다 drawing on p. 136 "
-        "or under the photos in the two 알아두면 좋아요 boxes on pp. 137-138. "
-        "The captions 책상에 앉아 버스와 택시를 나란히 떠올리는 사람, 공공 자전거를 "
-        "스마트폰으로 빌리는 모습 and 가게에서 스마트폰으로 결제하는 모습 are "
-        "written here.",
         "The five steps of 이야기 나누기 are printed as boxes joined by arrows; "
         "they are set here as a numbered list.",
         "The review gaps on p. 139 carry your own pencilled answers — 경제 "

@@ -30,7 +30,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "올림픽공원의 분리배출 수거함 — 종이류, 유리병, 프라스틱류, 고철·캔류",
+   "text": "",
    "image": "figures/35-everyday-law/bins.jpg",
    "alt": "A white four-bay recycling bin marked OLYMPIC PARK, each door labelled with a pictogram: paper, glass bottles, plastics, and scrap metal and cans",
    "wide": true
@@ -3561,9 +3561,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The book prints no caption under the recycling-bin photograph in 생각해 봅시다 on p. 182. The caption 올림픽공원의 분리배출 수거함 is written here, from the sign on the bins, with the four kinds as their door labels print them (프라스틱류 among them)."
-  },
   {
    "why": "The review answers on p. 185 are the ones you wrote in the margin — 경범죄, 무단투기, 음주운전, 학교폭력 — with 무단횡단 taken from the article for the gap you left. The page keeps them covered until asked for."
   }

@@ -30,7 +30,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 봄, 여름, 가을, 겨울",
+   "text": "",
    "image": "figures/45-climate-and-terrain/four-seasons.jpg",
    "alt": "Four photographs: cherry trees in blossom beside a path, people on a summer beach, trees in autumn colours in a park, and skiers on a snowy slope",
    "wide": true
@@ -895,7 +895,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "겨울 −22일 · 여름 +20일",
+   "text": "",
    "image": "figures/45-climate-and-terrain/season-lengths.jpg",
    "alt": "A ring chart of the length of the four seasons: an inner ring for 1912–1940 and an outer ring for 1991–2020, with arrows marking winter 22 days shorter and summer 20 days longer"
   },
@@ -4071,10 +4071,10 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 234-237 are cut from the photographs of the pages. The four photographs of the seasons on p. 234 have no caption in the book; the one given here is taken from the sentence above them."
+   "why": "The pictures on pp. 234-237 are cut from the photographs of the pages."
   },
   {
-   "why": "The ring chart on p. 235 has no caption either: the two figures printed large beside it stand as its caption here, and the table under it gives the days printed on its two rings."
+   "why": "The table under the ring chart on p. 235 gives the days printed on its two rings."
   },
   {
    "why": "Each map is followed by the labels printed on it. The lettering on the map of mountains on p. 236 is very small in the photograph: 남포태산, 북수백산 and their heights are a best reading, and the height printed for 낭림산 could not be read and is left out."

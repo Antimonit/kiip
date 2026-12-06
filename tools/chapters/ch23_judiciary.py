@@ -14,7 +14,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음 그림은 {법원}에서 {재판}하는 모습입니다."),
-        FIGURE("법정에서 재판이 열리는 모습", image="courtroom.jpg",
+        FIGURE(None, image="courtroom.jpg",
                alt="A drawing of a courtroom: three judges in robes at the "
                    "raised bench under the court emblem, the Korean flag "
                    "beside them, a man in glasses at a desk on the left, a "
@@ -90,7 +90,7 @@ CHAPTER = dict(
           "소송 구조 제도가 {활성화}되고 권리 {구제} 기회가 늘어날 것으로 {기대}된다.”라고 "
           "{밝혔다|밝히다}."),
         SOURCE("[출처] 법률신문뉴스(2019.08.28)"),
-        FIGURE("소송구조제도 안내 책자 표지", image="legal-aid.jpg",
+        FIGURE(None, image="legal-aid.jpg",
                alt="The cover of the court's legal aid guide: the title "
                    "소송구조제도 안내 repeated in many languages above a "
                    "drawing of a large book marked LAW with a keyhole, a "
@@ -757,8 +757,5 @@ CHAPTER = dict(
         "table with no header; they are set here as a list, each principle "
         "naming itself.",
         "The review gaps on p. 125 are blank in the book; the answers are filled in from the answer key on p. 264.",
-        "The warm-up drawing on p. 122 and the legal aid guide cover in the "
-        "알아두면 좋아요 box on p. 123 carry no caption in the book; their "
-        "captions here are mine.",
     ],
 )

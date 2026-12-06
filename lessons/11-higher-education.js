@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "시험을 잘 보라는 의미로 건네는 선물",
+   "text": "",
    "image": "figures/11-higher-education/gifts.jpg",
    "alt": "Four photographs: two hands pulling apart a stick of white yeot toffee, round white rice cakes in a dish, a dinner fork, and a box of tissues",
    "wide": true
@@ -1861,7 +1861,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The four 생각해 봅시다 photos on p. 62 have no caption in the book; the one given here names what they are. The labels 엿, 찹쌀떡, 포크, 휴지 are not printed on the page either."
+   "why": "The labels 엿, 찹쌀떡, 포크, 휴지 under the 생각해 봅시다 photos on p. 62 are not printed on the page."
   },
   {
    "why": "The 상급학교진학률 graph on p. 63 draws three lines. The picture is given for all three; the bars beside it give only the one from high school to higher education, the other two being all but flat."

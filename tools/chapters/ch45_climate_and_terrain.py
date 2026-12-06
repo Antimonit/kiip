@@ -17,7 +17,7 @@ CHAPTER = dict(
         PARAGRAPH("다음은 한국의 봄, 여름, 가을, 겨울의 모습을 보여주는 사진입니다.",
                   "Below are photographs showing what spring, summer, autumn "
                   "and winter look like in Korea."),
-        FIGURE("한국의 봄, 여름, 가을, 겨울", image="four-seasons.jpg", wide=True,
+        FIGURE(None, image="four-seasons.jpg", wide=True,
                alt="Four photographs: cherry trees in blossom beside a path, "
                    "people on a summer beach, trees in autumn colours in a "
                    "park, and skiers on a snowy slope"),
@@ -143,7 +143,7 @@ CHAPTER = dict(
                   "과거 30년(1912~1940년)에 비해 최근 30년(1991~2020년)의 여름은 20일 길어지고, "
                   "겨울은 22일 짧아졌다. 특히 여름은 118일로 약 4개월간 {지속되는|지속되다} 가장 긴 "
                   "계절이 되었다. ({출처}: {기상청} 홈페이지)"),
-        FIGURE("겨울 −22일 · 여름 +20일", image="season-lengths.jpg",
+        FIGURE(None, image="season-lengths.jpg",
                alt="A ring chart of the length of the four seasons: an inner "
                    "ring for 1912–1940 and an outer ring for 1991–2020, with "
                    "arrows marking winter 22 days shorter and summer 20 days "
@@ -930,13 +930,9 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 234-237 are cut from the photographs of the "
-        "pages. The four photographs of the seasons on p. 234 have no "
-        "caption in the book; the one given here is taken from the sentence "
-        "above them.",
-        "The ring chart on p. 235 has no caption either: the two figures "
-        "printed large beside it stand as its caption here, and the table "
-        "under it gives the days printed on its two rings.",
+        "The pictures on pp. 234-237 are cut from the photographs of the pages.",
+        "The table under the ring chart on p. 235 gives the days printed on its "
+        "two rings.",
         "Each map is followed by the labels printed on it. The lettering on "
         "the map of mountains on p. 236 is very small in the photograph: "
         "남포태산, 북수백산 and their heights are a best reading, and the "

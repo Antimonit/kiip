@@ -95,7 +95,7 @@ CHAPTER = dict(
                   "{자리 잡고|자리 잡다} 있다. 바다에서도 멀리 떨어져 있어 다른 지역에 {비해|비하다} "
                   "더운 편이다. 과거에 대구의 대표적인 산업은 {섬유} 공업이었으나 최근에는 자동차 {부품}, "
                   "로봇 산업, {물 산업} 등에 {집중하고|집중하다} 있다."),
-        FIGURE("분지", image="basin.jpg",
+        FIGURE(None, image="basin.jpg",
                alt="A cartoon of a sweating man lying in a hollow ringed by "
                    "mountains, with heat rising around him"),
 
@@ -982,10 +982,7 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 250-253 are cut from the photographs of the "
-        "pages. The drawing of a basin in the margin of p. 251 has no "
-        "caption in the book; it stands under the margin’s 분지 and takes "
-        "that word here.",
+        "The pictures on pp. 250-253 are cut from the photographs of the pages.",
         "The map on p. 252 is followed by a table of its boxes, one row for "
         "each sight or festival, in the order of the places they point at: "
         "경상북도, 대구, 경상남도 and 울산, then 부산. The book puts 안동’s "

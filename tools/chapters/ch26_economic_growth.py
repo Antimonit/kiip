@@ -14,7 +14,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 세계 여러 나라로 {수출}하는 한국의 주요 {품목}입니다."),
-        FIGURE("세계 여러 나라로 수출하는 한국의 주요 품목", image="warmup.jpg", wide=True,
+        FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four photographs, each labelled: a flat-screen television "
                    "showing two footballers, two smartphones lying on a table, "
                    "rows of new cars parked on a quay by the sea seen from "
@@ -97,11 +97,11 @@ CHAPTER = dict(
                   "{도맡았다|도맡다}. 이들의 월급은 한국으로 보내져 가족의 {생계비}와 {학비}로 "
                   "쓰였고 국가의 경제 성장에도 큰 도움이 되었다."),
         SOURCE("[출처: 김육훈(2011). 살아있는 한국 근현대사 교과서.]"),
-        FIGURE("독일 광산의 한국인 광부들", image="miners.jpg",
+        FIGURE(None, image="miners.jpg",
                alt="An old black-and-white group photograph of Korean miners "
                    "in work clothes and caps, standing and sitting in front of "
                    "a pithead shed on a hillside"),
-        FIGURE("독일 병원의 한국인 간호사들", image="nurses.jpg",
+        FIGURE(None, image="nurses.jpg",
                alt="An old black-and-white photograph of five smiling Korean "
                    "nurses in caps and white aprons, arm in arm in front of a "
                    "building signed Krupp-Krankenanstalten"),
@@ -769,11 +769,6 @@ CHAPTER = dict(
         "of 경제협력개발기구, which is how the article itself writes it. Both "
         "stand as printed, and the entry is filed under the full name.",
         "The review gaps on p. 143 are blank in the book; the answers are filled in from the answer key on p. 264.",
-        "The book prints no caption under the four 생각해 봅시다 photos on "
-        "p. 140, only their labels, nor under the two photographs in the "
-        "p. 141 알아두면 좋아요. The captions 세계 여러 나라로 수출하는 한국의 "
-        "주요 품목, 독일 광산의 한국인 광부들 and 독일 병원의 한국인 간호사들 "
-        "are mine.",
         "The two charts of 이야기 나누기 are read off the page; the world rank "
         "printed inside each bar of the first is folded into its label.",
     ],

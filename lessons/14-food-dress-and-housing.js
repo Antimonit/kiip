@@ -927,7 +927,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "떡",
+   "text": "",
    "image": "figures/14-food-dress-and-housing/tteok.jpg",
    "alt": "A square white steamed rice cake with a pale pink heart on its top and a thin brown layer near its base, on a dark plate"
   },
@@ -1230,7 +1230,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "생활한복",
+   "text": "",
    "image": "figures/14-food-dress-and-housing/saenghwal.jpg",
    "alt": "A drawing of a young couple walking hand in hand in everyday 한복: both in grey wrap jackets tied with dark ribbons, she in a white pleated skirt with a handbag, he in dark shorts and trainers with a shoulder bag"
   },
@@ -1259,7 +1259,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "온돌",
+   "text": "",
    "image": "figures/14-food-dress-and-housing/ondol.jpg",
    "alt": "A cut-away drawing of an 온돌: a woman crouches feeding a fire in the firebox under a cooking pot, and the smoke runs through channels under the stone floor of the room beside it and out of a chimney at the far end. The parts are labelled in very small print",
    "wide": true
@@ -1270,7 +1270,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "대청마루",
+   "text": "",
    "image": "figures/14-food-dress-and-housing/daecheong.jpg",
    "alt": "The dim interior of a 대청마루: a wide wooden-floored hall between wooden pillars hung with inscribed boards, under an open beamed ceiling"
   },
@@ -1641,7 +1641,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "명당의 위치",
+   "text": "",
    "image": "figures/14-food-dress-and-housing/myeongdang.jpg",
    "alt": "A drawn map of a village of tiled houses in a bowl of green hills: a main hill behind it, ridges on either side, a smaller hill in front, and streams running past the houses into a river along the bottom. The hills, the village and the river carry small labels, among them 명당 at the houses",
    "wide": true
@@ -1877,7 +1877,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "식사예절",
+   "text": "",
    "image": "figures/14-food-dress-and-housing/manners.jpg",
    "alt": "The six table-manners rules as printed, in two columns of three, each beside a small drawing: a child waiting at a table while two adults talk; a child drinking from a bowl held up to the face, crossed out; a girl sneezing towards a boy, crossed out; a boy picturing himself holding spoon and chopsticks together, crossed out; a boy talking with his mouth full, crossed out; a boy picturing himself poking through a side dish, crossed out",
    "wide": true
@@ -3202,9 +3202,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The warm-up on p. 80 is a world map with a bubble over each region and a small bar chart of 2009, 2014 and 2017 beside it. The picture gives all three years; the bars beside it give only the 2017 totals, one per region, and the China and Japan figures are added to their caption from the map."
-  },
-  {
-   "why": "The book prints no caption under the 떡 photo beside the 알아두면 좋아요 on p. 81, the map beside the one on p. 82, or the drawings of the table-manners rules on p. 83; those captions are written here. The 생활한복, 온돌 and 대청마루 pictures in the p. 82 margin take the word printed above each as their caption."
   },
   {
    "why": "The six rules of table manners on p. 83 each sit beside a drawing. The rules are set as a list, and the six drawings follow it as one picture."

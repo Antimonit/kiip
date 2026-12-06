@@ -18,8 +18,7 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{영아} 0-2세", "{유아} 3-5세"),
         PARAGRAPH("다음은 한국의 출산 및 보육 제도 관련 사진입니다."),
-        FIGURE("임신한 여성의 모습 · 갓 태어난 아기의 모습 · 아빠와 아이가 노는 모습 · 유치원에서 함께 식사하는 "
-               "모습", image="warmup.jpg", wide=True,
+        FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four photographs: a pregnant woman in headphones resting on a "
                    "bed, a newborn baby lying on a blanket, a father playing with "
                    "building blocks with a small girl on a mat at home, and a "
@@ -59,7 +58,7 @@ CHAPTER = dict(
               ("임산부 교육프로그램", "모유 수유 교실, 임산부 체조 교실, 출산 준비 교실, 아기 마사지 교실 등",
               "임산부 교육프로그램",
                dict(en="breastfeeding classes, exercise classes for expectant mothers, childbirth preparation classes, baby massage classes and so on"))),
-        FIGURE("국민행복카드", image="card.jpg",
+        FIGURE(None, image="card.jpg",
                alt="A white National Happiness Card with a chip and a tree of "
                    "small coloured circles held up by two hands"),
         PARAGRAPH("한국은 출산을 {장려하}고 {양육}에 대한 {경제}적 부담을 줄여주기 위해 임신, 출산, 양육에 필요한 "
@@ -109,8 +108,7 @@ CHAPTER = dict(
         PARAGRAPH("정부에서는 보육료나 양육 수당 지원 외에도 2018년 9월부터 아동 양육에 따른 경제적 부담을 줄이고 "
           "아동의 권리와 복지 증진을 위해 아동 수당을 지급하고 있다. 아동 수당은 8세 미만 아동이 있는 "
           "가정에 지원하고 있다."),
-        FIGURE("국민행복카드 — 정부에서 지원하는 국가바우처를 한 장의 카드로 이용할 수 있는 카드입니다.",
-               image="happiness-card.jpg", wide=True,
+        FIGURE(None, image="happiness-card.jpg", wide=True,
                alt="A leaflet for the National Happiness Card: the card in the "
                    "middle, two panels on wider choice of card company and one "
                    "card for 17 vouchers, and a row of ten icons for the "
@@ -955,9 +953,5 @@ CHAPTER = dict(
         "and not the page furniture.",
         "Pages 52-53, the opener for 제2편 교육, are not transcribed: they carry "
         "the part's name and nothing else.",
-        "The book prints no caption under the four 생각해 봅시다 photos on p. 54, "
-        "the card in the margin of p. 55 or the 국민행복카드 leaflet beside the "
-        "second article. Those captions are written here: a description of the "
-        "four photos, the glossary term, and the leaflet's own headline.",
     ],
 )

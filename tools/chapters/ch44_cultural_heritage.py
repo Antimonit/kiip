@@ -16,12 +16,12 @@ CHAPTER = dict(
         PARAGRAPH("다음은 {절}에서 {참선하는|참선하다} 모습과 가정에서 {제사} 지내는 모습입니다.",
                   "Below are people sitting in meditation at a temple and a "
                   "family holding an ancestral rite at home."),
-        FIGURE("절에서 참선하는 모습", image="seon-meditation.jpg",
+        FIGURE(None, image="seon-meditation.jpg",
                alt="절에서 스님과 세 사람이 방석에 앉아 참선하는 그림"),
         HEADING(4, "01 각 그림은 무엇을 하는 모습입니까? 각각 어느 {종교}와 관련이 있을까요?",
                 translation="What is being done in each picture? Which "
                             "religion does each have to do with?"),
-        FIGURE("가정에서 제사 지내는 모습", image="jesa.jpg",
+        FIGURE(None, image="jesa.jpg",
                alt="가정에서 두 사람이 제사상을 차리는 그림"),
         HEADING(4, "02 그림 속의 모습과 같은 것을 해 보았거나 본 적이 있습니까? 어떤 느낌이 들었습니까?",
                 translation="Have you ever done, or seen, anything like what "
@@ -870,10 +870,9 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 224-227 are cut from the photographs of the "
-        "pages. Where a caption has a name in bold and a line of description "
-        "under it, the two are joined here with a dash. The two drawings on "
-        "p. 224 have no caption in the book.",
+        "The pictures on pp. 224-227 are cut from the photographs of the pages. "
+        "Where a caption has a name in bold and a line of description under it, "
+        "the two are joined here with a dash.",
         "The map of the nine 서원 on p. 227 is followed by the nine names "
         "printed on it.",
         "The review gaps on p. 227 are blank in the book; the answers are filled in from the answer key on p. 266.",

@@ -17,8 +17,7 @@ CHAPTER = dict(
         PARAGRAPH("다음은 한국에서 쓰레기 및 재활용품을 분리하여 배출한 모습입니다.",
                   "Below is what separating rubbish and recyclables for "
                   "collection looks like in Korea."),
-        FIGURE("길가에 놓인 분리배출 자루 넷 — 일반쓰레기류, 플라스틱류·PET병류, 유리병류, "
-               "일반쓰레기류", image="recycling.jpg", wide=True,
+        FIGURE(None, image="recycling.jpg", wide=True,
                alt="Four clear plastic sacks on green wire stands on a paved "
                    "pavement before a hedge, each with a blue label: general "
                    "rubbish, plastics and PET bottles, glass bottles, and "
@@ -233,8 +232,7 @@ CHAPTER = dict(
                   "있다. 아동이 기존 {학력}을 {증명하기|증명하다} 어려운 경우에는 교육청에 문의하여 학력 "
                   "{심의}를 거친 후에 입학이 가능하다. 아동이 한국어를 모르는 경우 {예비학교} 등을 통해 "
                   "한국어 교육을 지원하기도 한다."),
-        FIGURE("‘대한민국의 학교는 모두에게 열려 있습니다!’ 안내 포스터",
-               image="school-poster.jpg", wide=True,
+        FIGURE(None, image="school-poster.jpg", wide=True,
                alt="A blue poster headed ‘Korea’s schools are open to "
                    "everyone!’, asking whether the household has a child aged "
                    "6 to 17 and urging parents to seek admission advice at a "
@@ -279,8 +277,7 @@ CHAPTER = dict(
                   "근로자와 {동등한|동등하다} 권리와 의무를 누리게 하는 정책이라고 할 수 있다. 다만, "
                   "외국인의 {본국}에서 대한민국 국민에게 연금 가입을 보장하지 않을 경우 또는 한국과 "
                   "외국인의 본국 사이에 연금과 관련한 별도의 {협정}이 있는 경우에는 해당되지 않는다."),
-        FIGURE("‘외국인 근로자도 국민연금 가입이 의무입니다!’ 안내 그림",
-               image="pension.jpg",
+        FIGURE(None, image="pension.jpg",
                alt="An illustration of seven people of different backgrounds "
                    "embracing in a ring of flowers, above a ribbon reading "
                    "‘Foreign workers too are required to join the national "
@@ -675,10 +672,6 @@ CHAPTER = dict(
     extraNotes=[
         "The 외국인 소득세 납부액 table on p. 164 is set as a table, with the "
         "note under it as a source line.",
-        "The book prints no caption under the 생각해 봅시다 photograph on "
-        "p. 162, the school poster in the p. 164 알아두면 좋아요 or the "
-        "pension picture on p. 165. Their captions are written here, from the "
-        "labels on the sacks and the words on the poster and the picture.",
         "The review gaps on p. 165 are blank in the book; the answers are filled in from the answer key on p. 265.",
     ],
 )

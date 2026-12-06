@@ -14,7 +14,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 생활하면서 경험할 수 있는 여러 가지 상황입니다."),
-        FIGURE("한국에서 생활하면서 경험할 수 있는 여러 가지 상황", image="warmup.jpg",
+        FIGURE(None, image="warmup.jpg",
                wide=True,
                alt="Four drawings: a man kneeling with a hurt knee, thinking of "
                    "a hospital and a bill; a mother and children at the window "
@@ -831,8 +831,6 @@ CHAPTER = dict(
         "The thirteen portraits on p. 120 are set as a table of names and "
         "terms as well as shown as a picture.",
         "The review gaps on p. 121 are blank in the book; the answers are filled in from the answer key on p. 264.",
-        "The book prints no caption under the four drawings on p. 118; the "
-        "caption is written here from the line above them.",
         "The aside on p. 119 prints 집무를 보왔던 (for 보았던); it is left as "
         "printed.",
         "On p. 121 the first news story's text opens ★★지방경찰청은, the ★★ "

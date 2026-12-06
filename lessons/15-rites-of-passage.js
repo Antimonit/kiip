@@ -37,7 +37,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 대표적인 의례",
+   "text": "",
    "image": "figures/15-rites-of-passage/rites.jpg",
    "alt": "Four photographs: a bride and groom smiling under falling petals at a wedding, a small child in traditional dress seated behind a table laid for a first birthday, mourners in black bowing before a portrait and flowers in a funeral room, and hands in white gloves setting a wine cup among chestnuts and fruit at an ancestral rite",
    "wide": true
@@ -740,7 +740,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "백일 사진",
+   "text": "",
    "image": "figures/15-rites-of-passage/baegil.jpg",
    "alt": "A baby in a white dress sitting on a small chair before a window, among vases of white and purple flowers set out for a hundredth-day photograph"
   },
@@ -1513,7 +1513,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "자연장 모습",
+   "text": "",
    "image": "figures/15-rites-of-passage/natural-burial.jpg",
    "alt": "Rows of small pine trees on a sunny hillside beside a low stone wall"
   },
@@ -3376,9 +3376,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The table of age names on p. 87 is printed as four age-and-name pairs across, three rows deep, under the title [한국에서 나이를 일컫는 말] and with no header row. It is set here as a single two-column table of twelve rows, which reads better on a narrow screen, with a header 나이 / 일컫는 말 that the book does not print."
-  },
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 84, only a label under each; the caption 한국의 대표적인 의례 is written here from the line above them. The photos in the two 알아두면 좋아요 boxes have no caption either: 백일 사진 and 자연장 모습 are mine."
   }
  ],
  "slug": "15-rites-of-passage"

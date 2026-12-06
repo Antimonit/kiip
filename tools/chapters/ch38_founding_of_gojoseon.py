@@ -16,8 +16,8 @@ CHAPTER = dict(
         PARAGRAPH("다음은 {비파형 동검}과 {고인돌}의 모습입니다.",
                   "Below are a 비파형 동검 (lute-shaped bronze dagger) and a "
                   "고인돌 (dolmen)."),
-        FIGURE("비파형 동검", image="dagger.jpg", alt="비파형 동검 다섯 자루의 사진"),
-        FIGURE("고인돌", image="dolmen.jpg",
+        FIGURE(None, image="dagger.jpg", alt="비파형 동검 다섯 자루의 사진"),
+        FIGURE(None, image="dolmen.jpg",
                alt="받침돌 두 개 위에 덮개돌을 얹은 고인돌의 사진"),
         HEADING(4, "01 비파형 동검과 고인돌은 각각 어떤 {용도}로 사용되었을까요?",
                 translation="What were the 비파형 동검 and the 고인돌 each "
@@ -905,9 +905,8 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The daggers and the dolmen on p. 200, the map on p. 202 and 참성단 "
-        "are cut from the photographs of the pages. The daggers and the "
-        "dolmen carry no caption in the book; theirs name what is shown.",
+        "The daggers and the dolmen on p. 200, the map on p. 202 and 참성단 are cut "
+        "from the photographs of the pages.",
         "The chronology on p. 201 is three lists side by side, not a table "
         "of rows. It is set here as a table with each entry on the line it "
         "is printed on, so a row is the three columns read across at one "

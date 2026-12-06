@@ -6,7 +6,7 @@ pp. 96-99, so the Korean here is my reading of the page rather than yours,
 and any error in it is mine.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, LABELS, FIGURE, TABLE,
+from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE,
                CELL, GLOSSARY)
 
 CHAPTER = dict(
@@ -16,15 +16,13 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 일상생활에서 나누는 대화의 한 {장면}입니다."),
-        FIGURE("네 컷의 만화 — 친구들이 K-드라마 추천, 영화 개봉, 좋아하는 배우의 굿즈, "
-            "프로야구 경기에 대해 이야기하는 장면", image="warmup.jpg", wide=True,
+        FIGURE(None, image="warmup.jpg", wide=True,
             alt="A four-panel comic of school pupils in uniform chatting: "
                 "one asks a friend to recommend a K-drama to binge over the "
                 "weekend, two plan to see a newly released film after exams, "
                 "a boy shows off shoes that are merchandise of his favourite "
                 "actor, and two talk about their baseball team's win and the "
                 "highlights on YouTube"),
-        LABELS("{정주행}", "{개봉}", "{굿즈}", "{프로야구팀}"),
         HEADING(4, "01 자신이 좋아하는 한국의 대중문화는 무엇입니까?"),
         HEADING(4, "02 자신의 고향 나라에서 인기 있는 대중문화는 무엇입니까?"),
 
@@ -100,7 +98,7 @@ CHAPTER = dict(
         PARAGRAPH("최근에는 기술이 발전함에 따라 {실내} 스크린을 {활용}한 야구장이나 {골프연습장}을 "
           "방문하는 사람들도 늘어나고 있다. 그리고 다른 나라에도 이러한 독특한 ‘방’ 문화가 자주 "
           "소개되어 한국을 찾는 외국인에게도 중요한 여행 {코스}가 되고 있다."),
-        FIGURE("PC방의 모습", image="pc-bang.jpg",
+        FIGURE(None, image="pc-bang.jpg",
                alt="Young people in hoodies sitting in rows of padded black "
                    "gaming chairs in front of computer screens in a dim PC room"),
 
@@ -165,7 +163,7 @@ CHAPTER = dict(
           "“1인치 정도 되는 {자막}의 {장벽}을 넘으면 여러분이 훨씬 더 많은 영화를 볼 수 있으며, "
           "영화는 모두 {연결}돼 있다”라는 {수상 소감}은 세계 많은 사람들에게 큰 {감동}을 전해 "
           "주었다."),
-        FIGURE("시상식 무대에 선 영화 ‘기생충’ 팀 (사진 출처: 〈연합뉴스〉)", image="parasite.jpg",
+        FIGURE("(사진 출처: 〈연합뉴스〉)", image="parasite.jpg",
                alt="A dark stage crowded with men in dinner jackets and women "
                    "in evening dress, one in a long red gown, standing in a "
                    "curved row at an awards ceremony"),
@@ -340,35 +338,6 @@ CHAPTER = dict(
             characters=[("場", "장", "place — as in 시장 “market”, 예식장"),
                         ("面", "면", "face, surface — as in 면적 “area”, 측면")],
         ),
-        "정주행": dict(
-            hanja="正走行", meaning="binge-watching, watching in order",
-            characters=[("正", "정", "correct, straight — as in 정식, 정시"),
-                        ("走", "주", "to run"),
-                        ("行", "행", "to go — as in 여행 “travel”, 실행")],
-            notes=["Coined against 역주행, which first meant driving the wrong "
-                   "way and now also means an old song climbing the charts "
-                   "again. 정주행 is watching a series through from the start."],
-        ),
-        "개봉": dict(
-            hanja="開封", meaning="the release of a film",
-            characters=[("開", "개", "to open — as in 개설 “to open (a course)”"),
-                        ("封", "봉", "to seal — as in 봉투 “envelope”")],
-            notes=["Literally “breaking the seal”, and used of opening a "
-                   "letter as well as of a film opening."],
-        ),
-        "굿즈": dict(
-            meaning="merchandise, goods",
-            notes=["From the English “goods”, but narrowed: 굿즈 means "
-                   "merchandise of a band, a drama or a character, not goods "
-                   "in general."],
-        ),
-        "프로야구팀": dict(
-            hanja="프로野球팀", meaning="a professional baseball team",
-            characters=[("野", "야", "field, wild — as in 야외 “outdoors”"),
-                        ("球", "구", "ball — as in 축구, 농구, 배구")],
-            notes=["The 구(球) that ends the name of every ball game: 야구 "
-                   "baseball, 축구 football, 농구 basketball, 배구 volleyball."],
-        ),
         "누리다": dict(
             meaning="to enjoy, to have the benefit of",
             notes=["Of something one is entitled to — 자유를 누리다, 혜택을 "
@@ -387,7 +356,7 @@ CHAPTER = dict(
         "유행": dict(
             hanja="流行", meaning="a fashion, a trend",
             characters=[("流", "류", "to flow — as in 한류, 교류"),
-                        ("行", "행", "to go — as in 정주행, 행동")],
+                        ("行", "행", "to go — as in 여행 “travel”, 행동")],
             notes=["Literally “flowing along”. 유행하다 is also used of a "
                    "disease going round."],
         ),
@@ -895,16 +864,9 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The warm-up on p. 96 is a four-panel comic with no caption, shown as "
-        "one picture. The caption describing the panels is mine, and the four "
-        "words you wrote beside them — 정주행, 개봉, 굿즈, 프로야구팀 — are set "
-        "as labels.",
         "The latest printing reads, clearly, 뛰어난 춤 실력을 뽑을 수 있다, "
         "where 꼽을 is the usual word for counting something among reasons. "
         "It is set as printed.",
-        "The photographs of a PC방 on p. 97 and of the 기생충 team on p. 98 "
-        "carry no caption on the page (the second only its credit), so the "
-        "captions PC방의 모습 and 시상식 무대에 선 영화 ‘기생충’ 팀 are mine.",
         "The 기생충 box says 4개 부분, where 부문 is the word for a category of "
         "award. It is set as printed, since it is the book's own slip.",
     ],

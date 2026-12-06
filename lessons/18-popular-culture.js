@@ -26,39 +26,10 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "네 컷의 만화 — 친구들이 K-드라마 추천, 영화 개봉, 좋아하는 배우의 굿즈, 프로야구 경기에 대해 이야기하는 장면",
+   "text": "",
    "image": "figures/18-popular-culture/warmup.jpg",
    "alt": "A four-panel comic of school pupils in uniform chatting: one asks a friend to recommend a K-drama to binge over the weekend, two plan to see a newly released film after exams, a boy shows off shoes that are merchandise of his favourite actor, and two talk about their baseball team's win and the highlights on YouTube",
    "wide": true
-  },
-  {
-   "type": "labels",
-   "items": [
-    [
-     {
-      "word": "정주행",
-      "annotation": "정주행"
-     }
-    ],
-    [
-     {
-      "word": "개봉",
-      "annotation": "개봉"
-     }
-    ],
-    [
-     {
-      "word": "굿즈",
-      "annotation": "굿즈"
-     }
-    ],
-    [
-     {
-      "word": "프로야구팀",
-      "annotation": "프로야구팀"
-     }
-    ]
-   ]
   },
   {
    "type": "heading",
@@ -838,7 +809,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "PC방의 모습",
+   "text": "",
    "image": "figures/18-popular-culture/pc-bang.jpg",
    "alt": "Young people in hoodies sitting in rows of padded black gaming chairs in front of computer screens in a dim PC room"
   },
@@ -1618,7 +1589,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "시상식 무대에 선 영화 ‘기생충’ 팀 (사진 출처: 〈연합뉴스〉)",
+   "text": "(사진 출처: 〈연합뉴스〉)",
    "image": "figures/18-popular-culture/parasite.jpg",
    "alt": "A dark stage crowded with men in dinner jackets and women in evening dress, one in a long red gown, standing in a curved row at an awards ceremony"
   },
@@ -2015,84 +1986,6 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "정주행": {
-   "headword": "정주행",
-   "hanja": "正走行",
-   "meaning": "binge-watching, watching in order",
-   "characters": [
-    {
-     "char": "正",
-     "reading": "정",
-     "gloss": "correct, straight — as in 정식, 정시"
-    },
-    {
-     "char": "走",
-     "reading": "주",
-     "gloss": "to run"
-    },
-    {
-     "char": "行",
-     "reading": "행",
-     "gloss": "to go — as in 여행 “travel”, 실행"
-    }
-   ],
-   "notes": [
-    "Coined against 역주행, which first meant driving the wrong way and now also means an old song climbing the charts again. 정주행 is watching a series through from the start."
-   ],
-   "surfaces": []
-  },
-  "개봉": {
-   "headword": "개봉",
-   "hanja": "開封",
-   "meaning": "the release of a film",
-   "characters": [
-    {
-     "char": "開",
-     "reading": "개",
-     "gloss": "to open — as in 개설 “to open (a course)”"
-    },
-    {
-     "char": "封",
-     "reading": "봉",
-     "gloss": "to seal — as in 봉투 “envelope”"
-    }
-   ],
-   "notes": [
-    "Literally “breaking the seal”, and used of opening a letter as well as of a film opening."
-   ],
-   "surfaces": []
-  },
-  "굿즈": {
-   "headword": "굿즈",
-   "hanja": null,
-   "meaning": "merchandise, goods",
-   "characters": [],
-   "notes": [
-    "From the English “goods”, but narrowed: 굿즈 means merchandise of a band, a drama or a character, not goods in general."
-   ],
-   "surfaces": []
-  },
-  "프로야구팀": {
-   "headword": "프로야구팀",
-   "hanja": "프로野球팀",
-   "meaning": "a professional baseball team",
-   "characters": [
-    {
-     "char": "野",
-     "reading": "야",
-     "gloss": "field, wild — as in 야외 “outdoors”"
-    },
-    {
-     "char": "球",
-     "reading": "구",
-     "gloss": "ball — as in 축구, 농구, 배구"
-    }
-   ],
-   "notes": [
-    "The 구(球) that ends the name of every ball game: 야구 baseball, 축구 football, 농구 basketball, 배구 volleyball."
-   ],
-   "surfaces": []
-  },
   "누리다": {
    "headword": "누리다",
    "hanja": null,
@@ -2154,7 +2047,7 @@ KIIP.chapter({
     {
      "char": "行",
      "reading": "행",
-     "gloss": "to go — as in 정주행, 행동"
+     "gloss": "to go — as in 여행 “travel”, 행동"
     }
    ],
    "notes": [
@@ -3915,13 +3808,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The warm-up on p. 96 is a four-panel comic with no caption, shown as one picture. The caption describing the panels is mine, and the four words you wrote beside them — 정주행, 개봉, 굿즈, 프로야구팀 — are set as labels."
-  },
-  {
    "why": "The latest printing reads, clearly, 뛰어난 춤 실력을 뽑을 수 있다, where 꼽을 is the usual word for counting something among reasons. It is set as printed."
-  },
-  {
-   "why": "The photographs of a PC방 on p. 97 and of the 기생충 team on p. 98 carry no caption on the page (the second only its credit), so the captions PC방의 모습 and 시상식 무대에 선 영화 ‘기생충’ 팀 are mine."
   },
   {
    "why": "The 기생충 box says 4개 부분, where 부문 is the word for a category of award. It is set as printed, since it is the book's own slip."

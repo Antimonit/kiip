@@ -75,7 +75,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "10대 인권가이드라인 그림 열 칸",
+   "text": "",
    "image": "figures/37-protecting-rights/guidelines.jpg",
    "alt": "A grid of twelve pale teal tiles: a title tile, ten line drawings each labelled with a guideline — open hands under an equals sign, scales of justice, a family fleeing, a fist gripping a spanner, a worker on a fishing boat, a stethoscope ending in a heart, people with a cane and a wheelchair, children ringed round a globe, a woman standing alone, a man stepping out of a barred door — and a last tile with a blue hand",
    "wide": true
@@ -1381,7 +1381,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물",
+   "text": "",
    "image": "figures/37-protecting-rights/village-lawyer.jpg",
    "alt": "A brown poster reading 외국인을 위한 마을변호사를 만나보세요: three cartoon people joined in a dotted triangle round the number 1345 — a counsellor at the top, and a foreigner and a lawyer on telephones below"
   },
@@ -1655,7 +1655,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘119 신고 이렇게도 가능합니다!’ 홍보물",
+   "text": "",
    "image": "figures/37-protecting-rights/report-119.jpg",
    "alt": "A cartoon poster headed 119 신고 이렇게도 가능합니다!: two firefighters in helmets and headsets between smartphone screens showing a text message, a chat and a video call"
   },
@@ -3130,9 +3130,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The ten guideline pictures on p. 190 are shown as the picture from the page, and their labels are set as well, with their numbers, as the book prints them."
-  },
-  {
-   "why": "The book prints no caption under the guideline pictures on p. 190, the 마을변호사 poster on p. 192 or the 119 poster on p. 193. The captions 10대 인권가이드라인 그림 열 칸, ‘외국인을 위한 마을변호사를 만나보세요 1345’ 홍보물 and ‘119 신고 이렇게도 가능합니다!’ 홍보물 are written here."
   },
   {
    "why": "The interpreters' recruitment notice on p. 191 is too small on the page for its text to be read; it is shown as printed."

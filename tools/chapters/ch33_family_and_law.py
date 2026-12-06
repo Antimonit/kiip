@@ -17,7 +17,7 @@ CHAPTER = dict(
         PARAGRAPH("다음은 ‘결혼’과 관련된 물건입니다.",
                   "Below are things to do with getting married."),
         LABELS("반지", "{청첩장}", "웨딩드레스", "부케"),
-        FIGURE("결혼 관련 사진 넷 — 반지, 청첩장, 웨딩드레스, 부케", image="warmup.jpg",
+        FIGURE(None, image="warmup.jpg",
                wide=True,
                alt="Four photographs, each labelled: two diamond rings, one "
                    "standing upright; wedding invitations and envelopes on "
@@ -171,7 +171,7 @@ CHAPTER = dict(
                   "{괴롭히는|괴롭히다} 것, 필요한 생활비를 주지 않는 것 등을 모두 가정 폭력으로 "
                   "{규정하고|규정하다} 있다. 가정 폭력이 발생하면 경찰에 신고하거나 상담센터 등에 "
                   "{요청하여|요청하다} 도움을 받을 수 있다."),
-        FIGURE("‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 홍보물", image="poster.jpg",
+        FIGURE(None, image="poster.jpg",
                alt="A government poster: a police officer handcuffs a man "
                    "holding a bottle while a child cowers between them, "
                    "under the headline 가정폭력 현행범 즉시 체포, 접근금지 "
@@ -287,7 +287,7 @@ CHAPTER = dict(
                   "책임이 없는 경우로만 체류 자격 유지 조건을 {제한한다면|제한하다} 결혼 이민자의 권리가 "
                   "제대로 보장되지 않을 수 있다는 것이다. 이것은 이혼과 관련하여 결혼 이민자의 인권 수준을 "
                   "높이고 보다 나은 결혼생활에도 도움을 줄 수 있는 판결로 {평가된다|평가되다}."),
-        FIGURE("‘이주여성 인권 사각지대 해결방안 모색’ 홍보물", image="migrant-women.jpg",
+        FIGURE(None, image="migrant-women.jpg",
                alt="A drawing of three smiling women arm in arm on a yellow "
                    "ground, above a red band titled 이주여성 인권 사각지대 "
                    "해결방안 모색"),
@@ -689,11 +689,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The book prints no caption under the four 생각해 봅시다 photographs "
-        "on p. 174, only their labels, nor under the two posters on pp. 176 "
-        "and 177. The captions 결혼 관련 사진 넷, ‘가정폭력 현행범 즉시 체포, "
-        "접근금지 어기면 징역’ 홍보물 and ‘이주여성 인권 사각지대 해결방안 "
-        "모색’ 홍보물 are written here, the posters' from their own titles.",
         "The review gaps on p. 177 are blank in the book; the answers are filled in from the answer key on p. 265.",
     ],
 )

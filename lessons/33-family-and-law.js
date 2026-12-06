@@ -50,7 +50,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "결혼 관련 사진 넷 — 반지, 청첩장, 웨딩드레스, 부케",
+   "text": "",
    "image": "figures/33-family-and-law/warmup.jpg",
    "alt": "Four photographs, each labelled: two diamond rings, one standing upright; wedding invitations and envelopes on pink; a bride in a white gown seated before a curtained stage; and a bouquet of pale pink roses",
    "wide": true
@@ -912,7 +912,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 홍보물",
+   "text": "",
    "image": "figures/33-family-and-law/poster.jpg",
    "alt": "A government poster: a police officer handcuffs a man holding a bottle while a child cowers between them, under the headline 가정폭력 현행범 즉시 체포, 접근금지 어기면 징역, with four ticked points beneath"
   },
@@ -1522,7 +1522,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘이주여성 인권 사각지대 해결방안 모색’ 홍보물",
+   "text": "",
    "image": "figures/33-family-and-law/migrant-women.jpg",
    "alt": "A drawing of three smiling women arm in arm on a yellow ground, above a red band titled 이주여성 인권 사각지대 해결방안 모색"
   },
@@ -2882,9 +2882,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 photographs on p. 174, only their labels, nor under the two posters on pp. 176 and 177. The captions 결혼 관련 사진 넷, ‘가정폭력 현행범 즉시 체포, 접근금지 어기면 징역’ 홍보물 and ‘이주여성 인권 사각지대 해결방안 모색’ 홍보물 are written here, the posters' from their own titles."
-  },
   {
    "why": "The review gaps on p. 177 are blank in the book; the answers are filled in from the answer key on p. 265."
   }

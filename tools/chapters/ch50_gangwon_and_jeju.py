@@ -16,7 +16,7 @@ CHAPTER = dict(
         PARAGRAPH("다음은 한국의 {대표적인|대표적} {관광지}인 강원도와 제주도의 모습입니다.",
                   "Below are views of 강원도 and 제주도, Korea’s leading "
                   "tourist destinations."),
-        FIGURE("강원도의 모습", image="gangwon-snow.jpg",
+        FIGURE(None, image="gangwon-snow.jpg",
                alt="Cable-car gondolas going up a mountainside past trees "
                    "white with snow"),
         HEADING(4, "01 다음 사진 중 본인이 가보고 싶은 곳은 어디인지, 간다면 누구와 함께 가고 싶은지, "
@@ -25,7 +25,7 @@ CHAPTER = dict(
                             "you like to visit, whom would you like to go "
                             "with if you went, and why? Shall we talk about "
                             "it?"),
-        FIGURE("제주도의 모습", image="jeju-rape-field.jpg",
+        FIGURE(None, image="jeju-rape-field.jpg",
                alt="A wide field of yellow rape flowers with the sea and a "
                    "low hill behind it"),
         HEADING(4, "02 자신의 고향 나라에서 관광지로 유명한 곳의 이름과 특징을 소개해 볼까요?",
@@ -1062,9 +1062,7 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 254-256 are cut from the photographs of the "
-        "pages. The two photographs on p. 254 have no caption in the book; "
-        "the captions here take their words from the sentence above them.",
+        "The pictures on pp. 254-256 are cut from the photographs of the pages.",
         "Each of the two maps of sights and festivals, on pp. 255 and 256, "
         "is followed by a table of the boxes printed on it: the name in the "
         "first column, with its month where the book gives one, and the "

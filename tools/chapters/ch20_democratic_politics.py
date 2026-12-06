@@ -17,8 +17,7 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 사회통합프로그램 수업 교실 모습입니다. 학생들이 스마트폰 사용 규칙을 "
           "정하자는 {의견}이 나왔습니다."),
-        FIGURE("교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습",
-               image="warmup.jpg",
+        FIGURE(None, image="warmup.jpg",
                alt="A drawing of four students at two desks in a classroom, "
                    "talking; the whiteboard behind them reads 교실 내 "
                    "스마트폰 사용 찬반 토론, with a phone marked ○ and a "
@@ -175,7 +174,7 @@ CHAPTER = dict(
           "위한 과정에서 {불법}이나 {폭력}을 이용하기도 했다. 그로 인해 많은 사람이 "
           "{억압당하고|억압당하다} 희생되었다는 점에서 독재 정치는 {비판}을 받는다."),
         SOURCE("[출처] 천재학습백과 초등 사회 용어사전, 천재교육."),
-        FIGURE("독재를 비판하는 만화", image="cartoon.jpg",
+        FIGURE(None, image="cartoon.jpg",
                alt="A cartoon: a tiger with a club shouts that there is no "
                    "need for laws and everyone must do as he says; a rabbit "
                    "asks whether he means to be a dictator, and a bear says "
@@ -203,11 +202,11 @@ CHAPTER = dict(
               [["가정에서 중요한 결정이 필요할 때, 가족회의를 개최하고 다수결의 원칙에 따라서 "
                 "결정을 한다.",
                 "학교에서 학급의 반장을 뽑는 반장 선거를 한다."]]),
-        FIGURE("가족회의를 하는 모습", image="family.jpg",
+        FIGURE(None, image="family.jpg",
                alt="A drawing of a family of four round a low table "
                    "talking, with thought bubbles of different choices: "
                    "grilled meat, the mountains, the sea"),
-        FIGURE("반장 선거를 하는 모습", image="class.jpg",
+        FIGURE(None, image="class.jpg",
                alt="A drawing of a pupil speaking at the front of a "
                    "classroom before a blackboard headed 반장 선거, while "
                    "three classmates raise their hands"),
@@ -815,11 +814,5 @@ CHAPTER = dict(
         "branches around it and 견제 arrows between them. It is shown as the "
         "picture from the page, and the three branches and what each does "
         "are also set as a table.",
-        "The book prints no caption under the 생각해 봅시다 drawing on p. 110, "
-        "the cartoon in the p. 112 알아두면 좋아요, or the two drawings in the "
-        "p. 113 이야기 나누기 table. The captions 교실에서 ‘교실 내 스마트폰 "
-        "사용 찬반 토론’을 하는 모습, 독재를 비판하는 만화, 가족회의를 하는 "
-        "모습 and 반장 선거를 하는 모습 are written here, from the whiteboard "
-        "in the drawing and from the text beside each picture.",
     ],
 )

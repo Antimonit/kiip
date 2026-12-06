@@ -17,7 +17,7 @@ CHAPTER = dict(
         PARAGRAPH("다음은 공항을 통해 한국에 들어올 때 입국심사를 하는 모습입니다.",
                   "Below is what immigration control looks like on entering "
                   "Korea through an airport."),
-        FIGURE("인천국제공항의 창구", image="counters.jpg",
+        FIGURE(None, image="counters.jpg",
                alt="A long row of airport counters under a steel-trussed "
                    "roof, numbered D32 and D33, with travellers queuing at "
                    "them"),
@@ -31,7 +31,7 @@ CHAPTER = dict(
                 translation="Comparing immigration control in Korea with "
                             "other countries, what do you think they have in "
                             "common and how do they differ?"),
-        FIGURE("인천국제공항의 개찰구", image="station.jpg",
+        FIGURE(None, image="station.jpg",
                alt="A row of metal ticket gates under a blue sign reading "
                    "인천국제공항 Incheon Int’l Airport, with a man in a white "
                    "shirt passing through"),
@@ -145,7 +145,7 @@ CHAPTER = dict(
         BULLET("발급지: 비자를 발급한 재외공관에 대한 정보",
                translation="Issued at: which overseas mission issued the "
                            "visa."),
-        FIGURE("대한민국 비자 견본 — 번호가 붙은 일곱 항목", image="visa.jpg", wide=True,
+        FIGURE(None, image="visa.jpg", wide=True,
                alt="A specimen Korean visa sticker headed VISA, 대한민국, "
                    "Republic of Korea, stamped 견본 (specimen), with its "
                    "seven fields numbered 1 to 7"),
@@ -254,7 +254,7 @@ CHAPTER = dict(
                   "대림동과 신길동을 잇는 ‘영등포 차이나타운’에는 중국에서 온 사람들이 많이 살고 있다. "
                   "경기도 안산에는 원곡동 국경 없는 마을을 중심으로 {고려인}을 비롯한 많은 외국인이 "
                   "거주하고 있다."),
-        FIGURE("여러 나라 방향과 거리를 적은 이정표", image="signpost.jpg",
+        FIGURE(None, image="signpost.jpg",
                alt="A wooden post against a blue sky hung with painted arrow "
                    "signs, one reading 7250 Km Baghdad"),
 
@@ -744,12 +744,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The book prints no caption under the two 생각해 봅시다 photographs on "
-        "p. 166, under the visa specimen on p. 167 or under the signpost on "
-        "p. 168. The captions here are written for them. The two p. 166 "
-        "photographs show the counters of an airport hall (D32, D33) and the "
-        "ticket gates under an 인천국제공항 sign rather than immigration desks "
-        "themselves; they are captioned for what they show.",
         "The two figures on p. 169 are bar charts of the Yemeni arrivals on "
         "Jeju and of what those with humanitarian leave went on to do; both "
         "are set as charts, and the picture of them is shown as well, since "

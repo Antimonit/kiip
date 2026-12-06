@@ -60,7 +60,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "절에서 참선하는 모습",
+   "text": "",
    "image": "figures/44-cultural-heritage/seon-meditation.jpg",
    "alt": "절에서 스님과 세 사람이 방석에 앉아 참선하는 그림"
   },
@@ -80,7 +80,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "가정에서 제사 지내는 모습",
+   "text": "",
    "image": "figures/44-cultural-heritage/jesa.jpg",
    "alt": "가정에서 두 사람이 제사상을 차리는 그림"
   },
@@ -4067,7 +4067,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 224-227 are cut from the photographs of the pages. Where a caption has a name in bold and a line of description under it, the two are joined here with a dash. The two drawings on p. 224 have no caption in the book."
+   "why": "The pictures on pp. 224-227 are cut from the photographs of the pages. Where a caption has a name in bold and a line of description under it, the two are joined here with a dash."
   },
   {
    "why": "The map of the nine 서원 on p. 227 is followed by the nine names printed on it."

@@ -114,7 +114,7 @@ CHAPTER = dict(
           "떡의 종류는 매우 다양한데 {인절미}, {송편}, {가래떡} 등이 대표적이다. 아기가 태어난 "
           "지 {백일}이 되거나 1년이 된 것을 기념할 때는 {백설기}를, 새로운 곳으로 이사를 간 "
           "사람은 이웃에게 {시루떡}을 나누어 주기도 한다."),
-        FIGURE("떡", image="tteok.jpg",
+        FIGURE(None, image="tteok.jpg",
                alt="A square white steamed rice cake with a pale pink heart on "
                    "its top and a thin brown layer near its base, on a dark "
                    "plate"),
@@ -137,7 +137,7 @@ CHAPTER = dict(
                alt="A smiling young man and woman standing side by side in "
                    "한복: he in a white 저고리 with a purple tie and dark 바지, "
                    "she in a white 저고리 and a long pale blue 치마"),
-        FIGURE("생활한복", image="saenghwal.jpg",
+        FIGURE(None, image="saenghwal.jpg",
                alt="A drawing of a young couple walking hand in hand in "
                    "everyday 한복: both in grey wrap jackets tied with dark "
                    "ribbons, she in a white pleated skirt with a handbag, he "
@@ -145,14 +145,14 @@ CHAPTER = dict(
 
         HEADING(2, "한옥의 특징"),
         MARGIN("{온돌}", "{대청마루}"),
-        FIGURE("온돌", image="ondol.jpg", wide=True,
+        FIGURE(None, image="ondol.jpg", wide=True,
                alt="A cut-away drawing of an 온돌: a woman crouches feeding a "
                    "fire in the firebox under a cooking pot, and the smoke "
                    "runs through channels under the stone floor of the room "
                    "beside it and out of a chimney at the far end. The parts "
                    "are labelled in very small print"),
         SOURCE("* 출처: 두산백과"),
-        FIGURE("대청마루", image="daecheong.jpg",
+        FIGURE(None, image="daecheong.jpg",
                alt="The dim interior of a 대청마루: a wide wooden-floored hall "
                    "between wooden pillars hung with inscribed boards, under "
                    "an open beamed ceiling"),
@@ -187,7 +187,7 @@ CHAPTER = dict(
           "{선호하였다|선호하다}. {뒷산} 덕분에 겨울철 찬 바람을 막고 {땔감}을 쉽게 구할 수 "
           "있으며 생활이나 농사에 필요한 물을 쉽게 구할 수 있어서 편리했다. 이런 곳은 좋은 "
           "장소라는 의미에서 ‘{명당}’이라고 불렸다."),
-        FIGURE("명당의 위치", image="myeongdang.jpg", wide=True,
+        FIGURE(None, image="myeongdang.jpg", wide=True,
                alt="A drawn map of a village of tiled houses in a bowl of "
                    "green hills: a main hill behind it, ridges on either side, "
                    "a smaller hill in front, and streams running past the "
@@ -230,7 +230,7 @@ CHAPTER = dict(
           translation="Do not root around too much in the side dishes with "
                       "the spoon or chopsticks you have been eating from; "
                       "take a piece cleanly and eat it."),
-        FIGURE("식사예절", image="manners.jpg", wide=True,
+        FIGURE(None, image="manners.jpg", wide=True,
                alt="The six table-manners rules as printed, in two columns of "
                    "three, each beside a small drawing: a child waiting at a "
                    "table while two adults talk; a child drinking from a bowl "
@@ -782,11 +782,6 @@ CHAPTER = dict(
         "gives all three years; the bars beside it give only the 2017 totals, "
         "one per region, and the China and Japan figures are added to their "
         "caption from the map.",
-        "The book prints no caption under the 떡 photo beside the 알아두면 "
-        "좋아요 on p. 81, the map beside the one on p. 82, or the drawings of "
-        "the table-manners rules on p. 83; those captions are written here. "
-        "The 생활한복, 온돌 and 대청마루 pictures in the p. 82 margin take the "
-        "word printed above each as their caption.",
         "The six rules of table manners on p. 83 each sit beside a drawing. "
         "The rules are set as a list, and the six drawings follow it as one "
         "picture.",

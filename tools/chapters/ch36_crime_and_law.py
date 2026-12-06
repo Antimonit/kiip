@@ -2,8 +2,7 @@
 """Chapter 36 — Crime and the law.
 
 Transcribed from the photos of pp. 186-189. Your English glosses on pp. 186,
-187 and 188 are carried as the entries for the words they sit over; the 민법
-and 형법 you wrote beside the two warm-up pictures are set as their labels.
+187 and 188 are carried as the entries for the words they sit over.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, MARGIN,
@@ -17,8 +16,7 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 서로 다른 법이 {적용되는|적용되다} 장면입니다.",
                   "Below are scenes to which different laws apply."),
-        FIGURE("밤늦게 피아노를 쳐서 옆집 사람이 잠을 못 자는 그림 · 뉴스에서 범죄 사건을 보며 검찰의 처벌을 "
-               "떠올리는 그림", image="warmup.jpg",
+        FIGURE(None, image="warmup.jpg",
                alt="Two drawings: a girl playing the piano at midnight while "
                    "the boy next door covers his ears at his desk; and a boy "
                    "watching a television news report of a murder case, "
@@ -90,7 +88,7 @@ CHAPTER = dict(
                   "정해 두어야 한다는 {원칙}이다. 이를 통해 사람들은 우리 사회에서 하지 말아야 할 범죄 행위를 "
                   "미리 알고 {적절하게|적절하다} 행동할 수 있다. 또한 범죄를 저지른 사람이라도 필요 이상의 "
                   "{지나친|지나치다} 형벌을 받지 않고 법에 정해진 만큼의 형벌을 받게 된다."),
-        FIGURE("범죄와 형벌이 저울에 균형을 이루는 그림", image="scales.jpg",
+        FIGURE(None, image="scales.jpg",
                alt="A pair of scales in balance, one pan labelled 범죄 and "
                    "the other 형벌"),
 
@@ -115,7 +113,7 @@ CHAPTER = dict(
                   "문자메시지는 절대 클릭하지 않도록 하며, 스마트폰에 {미확인} 앱을 깔지 않는 것이 좋다. "
                   "또한 경찰청의 ‘{사이버앱}’을 확인하면 상대방의 전화번호나 계좌번호가 사기로 신고된 "
                   "{이력}을 {조회할|조회하다} 수 있다."),
-        FIGURE("‘4월 2일은 사이버범죄 예방의 날, 4.2데이’ 홍보물", image="poster.jpg",
+        FIGURE(None, image="poster.jpg",
                alt="A pink police agency poster reading 4월 2일은 "
                    "사이버범죄 예방의 날 4.2데이, over a computer screen "
                    "showing a padlock shield"),
@@ -632,12 +630,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The two 생각해 봅시다 illustrations on p. 186 are described in the "
-        "caption; the words you wrote beside them — 민법 for the first and 형법 "
-        "for the second — are the answer to the first question.",
-        "The book prints no caption under the two 생각해 봅시다 drawings on "
-        "p. 186, the scales on p. 187 or the cyber crime poster in the p. 187 "
-        "알아두면 좋아요; the captions for those three are written here.",
         "The 형사재판의 모습 drawing on p. 188 labels five seats: 배심원석, "
         "증인석, 검사석, 변호인석 and 피고인석.",
         "The 형법 조항 table on p. 187 is set as a table, with the words it "

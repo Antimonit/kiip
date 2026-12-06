@@ -11,7 +11,7 @@ Since checked word for word against the photos of the latest printing, and
 the pictures cut from them into figures/05-housing/.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, LABELS, GROUP,
+from . import (SECTION, HEADING, PARAGRAPH, BULLET, FIGURE,
                MARGIN, TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
@@ -25,8 +25,6 @@ CHAPTER = dict(
                alt="Four photographs: a two-storey Western-style detached "
                    "house, a tiled-roof hanok, a white low-rise block of "
                    "flats, and high-rise apartment towers"),
-        LABELS(GROUP("{단독 주택}", "{양옥}", "{한옥}"), GROUP("{공동 주택}", "{빌라}",
-               "{아파트}")),
         HEADING(4, "01 한국에서 많이 본 집의 모습은 어떤 것 입니까?"),
         HEADING(4, "02 지금 본인이 살고 있는 집은 어떤 점이 좋고, 어떤 점이 불편합니까?"),
         SECTION("goals", "학습목표"),
@@ -735,20 +733,6 @@ CHAPTER = dict(
                         ("物", "물", "thing — as in 물건 “article”, 소화물")],
             notes=["Glossed in line on the page as 팔려고 내놓은 물건."],
         ),
-        "양옥": dict(
-            hanja="洋屋", meaning="a Western-style house",
-            characters=[("洋", "양", "ocean, Western — as in 서양 “the West”, 양식"),
-                        ("屋", "옥", "house — the same 屋 as in 한옥")],
-            notes=["The counterpart of the 한옥: built to a Western plan, of "
-                   "brick or concrete, with rooms off a hallway rather than "
-                   "around a courtyard. Both are 단독 주택 — one household to "
-                   "a building."],
-        ),
-        "한옥": dict(
-            hanja="韓屋", meaning="a Korean traditional house",
-            characters=[("韓", "한", "Korea — the same 韓 as in 한국, 대한민국"),
-                        ("屋", "옥", "house")],
-        ),
         "빌라": dict(
             meaning="a low-rise block of flats",
             notes=["From “villa”, but in Korean it means a small block of a few "
@@ -814,10 +798,4 @@ CHAPTER = dict(
         ),
     },
 
-    extraNotes=[
-        "The four photos on p. 32 are two 단독 주택 (양옥, 한옥) over two "
-        "공동 주택 (빌라, 아파트), which is the division the first article then "
-        "explains. The handwriting on the page names the two kinds beside the "
-        "rows; here the labels are grouped under them.",
-    ],
 )

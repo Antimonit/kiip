@@ -750,7 +750,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "윷놀이를 하는 모습",
+   "text": "",
    "image": "figures/16-seasonal-festivals/yutnori.jpg",
    "alt": "Two children in hanbok sitting on the floor beside a yut board, looking up at the four yut sticks they have thrown into the air"
   },
@@ -1535,7 +1535,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "중국: 자오쯔 · 베트남: 바인쯩 · 미국: 호핑존 · 스페인: 포도",
+   "text": "",
    "image": "figures/16-seasonal-festivals/new-year-dishes.jpg",
    "alt": "Four photographs: a black plate of steamed jiaozi dumplings beside a dish of dipping sauce, square banh chung cakes wrapped in leaves and tied with string, a plate of beans and meat over rice, and a glass of green grapes in front of a clock face at midnight",
    "wide": true
@@ -2735,10 +2735,7 @@ KIIP.chapter({
    "why": "The four 생각해 봅시다 photos on p. 88 each carry their own printed caption, so each is a figure of its own. The labels under them repeat those captions, to carry the word notes."
   },
   {
-   "why": "The four new-year dishes on p. 91 each have a photograph in the row under the descriptions, with no caption of its own. They are given as one picture, captioned with the four column heads."
-  },
-  {
-   "why": "The 윷놀이 photo in the 알아두면 좋아요 box on p. 89 has no caption in the book; 윷놀이를 하는 모습 is written here."
+   "why": "The four new-year dishes on p. 91 each have a photograph in the row under the descriptions. They are given as one picture."
   },
   {
    "why": "The page prints ‘경칩,’ with the comma inside the closing quotation mark, which is the book's own slip. It is set as printed."

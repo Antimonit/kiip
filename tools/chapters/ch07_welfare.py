@@ -17,8 +17,7 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 생활하면서 겪을 수 있는 상황을 나타낸 것입니다"),
-        FIGURE("일하다가 다친 모습 · 회사에서 해고된 모습 · 장애가 있는 사람의 모습 · 나이가 들어 걷기 어려운 " "모습",
-               image="situations.jpg",
+        FIGURE(None, image="situations.jpg",
                alt="Four photographs: a worker hurt in a fall from a ladder, an "
                    "office worker leaving with a box of his things, an older man "
                    "in a wheelchair, and an elderly man walking with a stick, "
@@ -32,7 +31,6 @@ CHAPTER = dict(
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["심화", "국민",
               "4. 대한민국 국민을 위한 복지", "사회보험, 공공부조"]]),
         SECTION("part", "01 한국의 사회 복지 제도에는 어떤 것들이 있을까?"),
-        MARGIN("{4대 보험}"),
         HEADING(2, "사회보험", translation="Social Insurance" "\n\n"
           "In Korea, various social welfare systems are established "
           "so that citizens can enjoy at least a minimally human "
@@ -64,15 +62,6 @@ CHAPTER = dict(
               "회사에서 {해고되었을|해고} 때 일정 기간 {금전적} 지원을 받을 수 있다."],
               ["국민연금", "나이가 들어 더 이상 돈을 벌기 어려울 때 매달 일정 금액을 생활비로 {지급} 받을 수 있다."],
               ["산업재해보상보험", "회사에서 일하다가 사고로 다쳤을 때 병원비 등 피해에 대해 {보상}을 받을 수 있다."]]),
-        BULLET("개인보험"),
-        BULLET("생명보험", level=2),
-        BULLET("손해보험", level=2),
-        BULLET("교육보험", level=2),
-        BULLET("사회보험"),
-        BULLET("연금보험", level=2),
-        BULLET("국민건강보험", level=2),
-        BULLET("고용보험", level=2),
-        BULLET("산재", level=2),
         MARGIN("국민연금공단", "국민연금 업무를 담당하는 기관", "문의:1355, www.nps.or.kr"),
         HEADING(2, "공공부조"),
         GLOSSARY(("최저 생계비", "생활에 필요한 최소한의 비용",
@@ -478,16 +467,6 @@ CHAPTER = dict(
     },
 
     extraAnnotations={
-        "4대 보험": dict(
-            hanja="四大保險", meaning="the four major insurances",
-            characters=[("四", "사", "four"),
-                        ("大", "대", "great, major")],
-            notes=["The four the law requires: 국민연금, 건강보험, 고용보험 and 산재보험. "
-                   "Your note at the top of p. 41 names them, and every Korean "
-                   "employment contract turns on them.",
-                   "Set against 개인 보험, the private policies one takes out by "
-                   "choice — 생명 보험, 손해 보험, 교육 보험."],
-        ),
         "사회보험": dict(
             hanja="社會保險", meaning="social insurance",
             characters=[("社", "사", "society, company — the same 社 as in 회사, 퇴사"),
@@ -804,10 +783,6 @@ CHAPTER = dict(
 
     extraNotes=[
         "The 사회보험 table on p. 41 and the 생계급여 thresholds on p. 42 are set as "
-        "tables. The four photographs in 생각해 봅시다 are described in one caption "
-        "rather than four, since the page gives them no labels.",
-        "Your bracketed taxonomy at the top of p. 41 — 개인 보험 over 사회 보험, with "
-        "three and four under them — is set as a two-level list. 4대 보험 names the "
-        "four under 사회 보험.",
+        "tables.",
     ],
 )

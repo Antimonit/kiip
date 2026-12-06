@@ -983,7 +983,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "만민 공동회",
+   "text": "",
    "image": "figures/42-japanese-occupation-and-independence/manmin-gongdonghoe.jpg",
    "alt": "낱말 풀이에 딸린 흑백 사진, 깃대 아래 모인 군중"
   },
@@ -1757,7 +1757,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "김구(1876~1949)",
+   "text": "",
    "image": "figures/42-japanese-occupation-and-independence/kim-gu.jpg",
    "alt": "낱말 풀이에 딸린 인물 사진"
   },
@@ -4928,9 +4928,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The pictures on pp. 216-218 are cut from the photographs of the pages. The passage printed on a slip of paper over 독립신문 is also set as a quotation."
-  },
-  {
-   "why": "만민 공동회 and 김구 have no caption of their own beyond the glossary row they stand under."
   },
   {
    "why": "개항 is printed once in the margin of p. 217, beside the second article, though the first article marks the word too; it is set with the first."

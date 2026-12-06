@@ -16,7 +16,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국인이 {여가} 시간에 즐기는 {주요} 활동입니다."),
-        FIGURE("한국인이 여가 시간에 즐기는 주요 활동", image="warmup.jpg", wide=True,
+        FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four photographs: a family on a sofa watching television "
                    "from behind, cinema-goers in red seats seen from above, two "
                    "hikers with rucksacks and poles on a rocky woodland path, "
@@ -97,7 +97,7 @@ CHAPTER = dict(
           "누리집에서는 가족과 함께 가는 여행, 휴식과 {회복}이 필요한 여행, 아이들이 좋아하는 "
           "여행 등 주제에 따른 {관광} 코스도 자세히 안내하고 있다. ‘대한민국 구석구석’ 블로그, "
           "페이스북, 트위터, 인스타그램 등에서도 다양한 정보와 여행 사진을 {참고}할 수 있다."),
-        FIGURE("‘대한민국 구석구석’ 누리집", image="visitkorea.jpg",
+        FIGURE(None, image="visitkorea.jpg",
                alt="A screenshot of the 대한민국 구석구석 website: a search "
                    "bar, a list of regions, and two rows of travel photographs"),
 
@@ -817,11 +817,6 @@ CHAPTER = dict(
         "which one bar chart cannot show, so it is set as a table of 2020, "
         "2021 and 2022. The three 기타 values are barely legible on the "
         "photograph and are the likeliest reading.",
-        "The book prints no caption under the four 생각해 봅시다 photos on "
-        "p. 100, only their labels, nor under the website picture in the "
-        "p. 101 알아두면 좋아요. The captions 한국인이 여가 시간에 즐기는 주요 "
-        "활동 and ‘대한민국 구석구석’ 누리집 are written here, from the line "
-        "above the photos and from the box's own text.",
         "The p. 101 paragraph says leisure time on working days and holidays "
         "is rising steadily, while the 2022 graph beside it shows holiday "
         "leisure time lower in 2022 (5.5 hours) than in 2006 (6.5). It is set "

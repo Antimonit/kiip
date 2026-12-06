@@ -18,7 +18,7 @@ CHAPTER = dict(
                   "Below are the statue of a certain figure that stands at "
                   "the Gwanghwamun crossroads in Seoul, and a model of the "
                   "ship he commanded."),
-        FIGURE("동상과 배의 모형", image="statue-and-ship.jpg",
+        FIGURE(None, image="statue-and-ship.jpg",
                alt="갑옷을 입고 칼을 짚고 선 장군의 동상 사진 · 지붕을 덮은 배의 모형 사진"),
         HEADING(4, "01 이 인물의 직업은 무엇이었을까요? 그가 지휘했던 배는 어떤 동물의 모양을 "
                    "{본떠|본뜨다} 만든 것일까요?",
@@ -911,10 +911,9 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 220-223 are cut from the photographs of the "
-        "pages. The two photographs on p. 220 are one picture and carry no "
-        "caption in the book. The words printed on the map on p. 221 are "
-        "also set as labels.",
+        "The pictures on pp. 220-223 are cut from the photographs of the pages. "
+        "The two photographs on p. 220 are one picture. The words printed on the "
+        "map on p. 221 are also set as labels.",
         "The exchange between 서희 and the 거란 general, printed in small type "
         "beside the article on p. 221, is set line by line after it.",
         "On p. 222 허난설헌 초상 and 유관순 are printed in the margin with the "

@@ -50,13 +50,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "비파형 동검",
+   "text": "",
    "image": "figures/38-founding-of-gojoseon/dagger.jpg",
    "alt": "비파형 동검 다섯 자루의 사진"
   },
   {
    "type": "figure",
-   "text": "고인돌",
+   "text": "",
    "image": "figures/38-founding-of-gojoseon/dolmen.jpg",
    "alt": "받침돌 두 개 위에 덮개돌을 얹은 고인돌의 사진"
   },
@@ -3982,7 +3982,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The daggers and the dolmen on p. 200, the map on p. 202 and 참성단 are cut from the photographs of the pages. The daggers and the dolmen carry no caption in the book; theirs name what is shown."
+   "why": "The daggers and the dolmen on p. 200, the map on p. 202 and 참성단 are cut from the photographs of the pages."
   },
   {
    "why": "The chronology on p. 201 is three lists side by side, not a table of rows. It is set here as a table with each entry on the line it is printed on, so a row is the three columns read across at one height and an empty cell is a gap in that column. An entry the book breaks over two lines — 중국 문명, 인도 문명 시작 and 3·1 운동, 대한민국 임시 정부 수립 — is one cell."

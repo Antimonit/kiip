@@ -547,7 +547,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "분지",
+   "text": "",
    "image": "figures/49-gyeongsang/basin.jpg",
    "alt": "A cartoon of a sweating man lying in a hollow ringed by mountains, with heat rising around him"
   },
@@ -4143,7 +4143,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 250-253 are cut from the photographs of the pages. The drawing of a basin in the margin of p. 251 has no caption in the book; it stands under the margin’s 분지 and takes that word here."
+   "why": "The pictures on pp. 250-253 are cut from the photographs of the pages."
   },
   {
    "why": "The map on p. 252 is followed by a table of its boxes, one row for each sight or festival, in the order of the places they point at: 경상북도, 대구, 경상남도 and 울산, then 부산. The book puts 안동’s two sights in one box, 경주’s three in one and 부산’s three in one. On the map a star after a word (서원*, 늪*, 암각화*, 고분*, 유등*, 대첩*) sends the reader to the margin glossary; the stars are left out here and the words marked instead."

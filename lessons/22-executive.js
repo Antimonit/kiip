@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국에서 생활하면서 경험할 수 있는 여러 가지 상황",
+   "text": "",
    "image": "figures/22-executive/warmup.jpg",
    "alt": "Four drawings: a man kneeling with a hurt knee, thinking of a hospital and a bill; a mother and children at the window of a flooded house, thinking of government money; a young woman holding books, thinking of graduating and getting a certificate; a mother with her son, thinking of a school, school books and children playing",
    "wide": true
@@ -3762,9 +3762,6 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 121 are blank in the book; the answers are filled in from the answer key on p. 264."
-  },
-  {
-   "why": "The book prints no caption under the four drawings on p. 118; the caption is written here from the line above them."
   },
   {
    "why": "The aside on p. 119 prints 집무를 보왔던 (for 보았던); it is left as printed."

@@ -1062,7 +1062,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "카메라 앞에서 먹방을 하는 모습",
+   "text": "",
    "image": "figures/04-transport-and-communication/mukbang.jpg",
    "alt": "A woman at a table of small dishes eating and smiling towards a camera on a tripod"
   },
@@ -1840,7 +1840,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 28-31 are cut from the photographs of the pages. The photograph beside the story on p. 31 has no caption in the book; the one given here names what is shown."
+   "why": "The pictures on pp. 28-31 are cut from the photographs of the pages."
   }
  ],
  "slug": "04-transport-and-communication"

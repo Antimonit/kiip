@@ -26,7 +26,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습",
+   "text": "",
    "image": "figures/20-democratic-politics/warmup.jpg",
    "alt": "A drawing of four students at two desks in a classroom, talking; the whiteboard behind them reads 교실 내 스마트폰 사용 찬반 토론, with a phone marked ○ and a phone marked ✕"
   },
@@ -1669,7 +1669,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "독재를 비판하는 만화",
+   "text": "",
    "image": "figures/20-democratic-politics/cartoon.jpg",
    "alt": "A cartoon: a tiger with a club shouts that there is no need for laws and everyone must do as he says; a rabbit asks whether he means to be a dictator, and a bear says this is a democracy"
   },
@@ -1778,13 +1778,13 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "가족회의를 하는 모습",
+   "text": "",
    "image": "figures/20-democratic-politics/family.jpg",
    "alt": "A drawing of a family of four round a low table talking, with thought bubbles of different choices: grilled meat, the mountains, the sea"
   },
   {
    "type": "figure",
-   "text": "반장 선거를 하는 모습",
+   "text": "",
    "image": "figures/20-democratic-politics/class.jpg",
    "alt": "A drawing of a pupil speaking at the front of a classroom before a blackboard headed 반장 선거, while three classmates raise their hands"
   },
@@ -3558,9 +3558,6 @@ KIIP.chapter({
  "notes": [
   {
    "why": "The 권력 분립 diagram on p. 112 puts 국민 at the centre with the three branches around it and 견제 arrows between them. It is shown as the picture from the page, and the three branches and what each does are also set as a table."
-  },
-  {
-   "why": "The book prints no caption under the 생각해 봅시다 drawing on p. 110, the cartoon in the p. 112 알아두면 좋아요, or the two drawings in the p. 113 이야기 나누기 table. The captions 교실에서 ‘교실 내 스마트폰 사용 찬반 토론’을 하는 모습, 독재를 비판하는 만화, 가족회의를 하는 모습 and 반장 선거를 하는 모습 are written here, from the whiteboard in the drawing and from the text beside each picture."
   }
  ],
  "slug": "20-democratic-politics"

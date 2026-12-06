@@ -103,7 +103,7 @@ CHAPTER = dict(
           "{뒤집어진|뒤집어지다} 개수에 따라 하나부터 네 개까지 도, 개, 걸, 윷이라고 부르며 "
           "모두 뒤집어지지 않았을 때는 모라고 한다. 윷가락이 뒤집어진 개수대로 윷 말을 "
           "움직이며, 윷 말 네 개가 윷판의 정해진 길을 다 돌고 먼저 나오면 이긴다."),
-        FIGURE("윷놀이를 하는 모습", image="yutnori.jpg",
+        FIGURE(None, image="yutnori.jpg",
                alt="Two children in hanbok sitting on the floor beside a yut "
                    "board, looking up at the four yut sticks they have thrown "
                    "into the air"),
@@ -201,8 +201,7 @@ CHAPTER = dict(
                 "찹쌀떡 안에 돼지고기와 녹두를 넣고 쪄서 만든 음식이며, 한 해의 안녕과 복을 기원함",
                 "검은콩, 쌀, 돼지고기에 채소를 끓여 만든 음식이며, 부와 행운의 의미가 담겨있음",
                 "신년 종소리에 맞춰 포도 12알을 먹으며, 1년 12달을 무사히 보내기를 기원함"]]),
-        FIGURE("중국: 자오쯔 · 베트남: 바인쯩 · 미국: 호핑존 · 스페인: 포도",
-               image="new-year-dishes.jpg", wide=True,
+        FIGURE(None, image="new-year-dishes.jpg", wide=True,
                alt="Four photographs: a black plate of steamed jiaozi "
                    "dumplings beside a dish of dipping sauce, square banh "
                    "chung cakes wrapped in leaves and tied with string, a "
@@ -703,10 +702,7 @@ CHAPTER = dict(
         "caption, so each is a figure of its own. The labels under them repeat "
         "those captions, to carry the word notes.",
         "The four new-year dishes on p. 91 each have a photograph in the row "
-        "under the descriptions, with no caption of its own. They are given "
-        "as one picture, captioned with the four column heads.",
-        "The 윷놀이 photo in the 알아두면 좋아요 box on p. 89 has no caption in "
-        "the book; 윷놀이를 하는 모습 is written here.",
+        "under the descriptions. They are given as one picture.",
         "The page prints ‘경칩,’ with the comma inside the closing quotation "
         "mark, which is the book's own slip. It is set as printed.",
     ],

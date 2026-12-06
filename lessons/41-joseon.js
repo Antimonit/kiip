@@ -40,7 +40,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "세종대왕 동상",
+   "text": "",
    "image": "figures/41-joseon/sejong-statue.jpg",
    "alt": "받침돌에 ‘세종대왕’이라고 새겨져 있다"
   },
@@ -1217,7 +1217,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "남한산성",
+   "text": "",
    "image": "figures/41-joseon/namhansanseong.jpg",
    "alt": "남한산성의 성문과 성벽 사진"
   },
@@ -2035,7 +2035,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "판소리",
+   "text": "",
    "image": "figures/41-joseon/pansori.jpg",
    "alt": "병풍 앞에서 부채를 든 소리꾼이 서서 소리를 하고 고수가 돗자리에 앉아 북을 치는 그림"
   },
@@ -4561,7 +4561,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 212-215 are cut from the photographs of the pages. The statue, the 남한산성 photograph and the 판소리 painting have no caption in the book; theirs name what is shown."
+   "why": "The pictures on pp. 212-215 are cut from the photographs of the pages."
   },
   {
    "why": "The map of the eight provinces on p. 213 is followed by the names printed on it."

@@ -30,7 +30,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "인천국제공항의 창구",
+   "text": "",
    "image": "figures/31-staying-in-korea/counters.jpg",
    "alt": "A long row of airport counters under a steel-trussed roof, numbered D32 and D33, with travellers queuing at them"
   },
@@ -61,7 +61,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "인천국제공항의 개찰구",
+   "text": "",
    "image": "figures/31-staying-in-korea/station.jpg",
    "alt": "A row of metal ticket gates under a blue sign reading 인천국제공항 Incheon Int’l Airport, with a man in a white shirt passing through"
   },
@@ -806,7 +806,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "대한민국 비자 견본 — 번호가 붙은 일곱 항목",
+   "text": "",
    "image": "figures/31-staying-in-korea/visa.jpg",
    "alt": "A specimen Korean visa sticker headed VISA, 대한민국, Republic of Korea, stamped 견본 (specimen), with its seven fields numbered 1 to 7",
    "wide": true
@@ -1331,7 +1331,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "여러 나라 방향과 거리를 적은 이정표",
+   "text": "",
    "image": "figures/31-staying-in-korea/signpost.jpg",
    "alt": "A wooden post against a blue sky hung with painted arrow signs, one reading 7250 Km Baghdad"
   },
@@ -3093,9 +3093,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The book prints no caption under the two 생각해 봅시다 photographs on p. 166, under the visa specimen on p. 167 or under the signpost on p. 168. The captions here are written for them. The two p. 166 photographs show the counters of an airport hall (D32, D33) and the ticket gates under an 인천국제공항 sign rather than immigration desks themselves; they are captioned for what they show."
-  },
   {
    "why": "The two figures on p. 169 are bar charts of the Yemeni arrivals on Jeju and of what those with humanitarian leave went on to do; both are set as charts, and the picture of them is shown as well, since the first has a 기타 bar the book gives no number for (about 65 by its length, the remainder of the 561)."
   },

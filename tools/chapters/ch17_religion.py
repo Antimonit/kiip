@@ -17,7 +17,7 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{무신론자}"),
         PARAGRAPH("다음은 한국에 있는 다양한 {종교단체} 사진입니다."),
-        FIGURE("한국에 있는 다양한 종교단체", image="buildings.jpg", wide=True,
+        FIGURE(None, image="buildings.jpg", wide=True,
                alt="Four photographs: a Buddhist temple courtyard with a stone "
                    "pagoda before a tiled hall under mountains, a red-brick "
                    "Gothic church with a clock tower lit up at night, a "
@@ -877,10 +877,6 @@ CHAPTER = dict(
         "the caption says what is missing.",
         "Article 01 has four sub-headings rather than two, and article 02 has "
         "two. All six are translated.",
-        "The book prints no caption under the four 생각해 봅시다 photos on p. 92 "
-        "as a set, only a label under each. The caption 한국에 있는 다양한 "
-        "종교단체 is written here from the line above the photos, and the four "
-        "labels are kept as the chapter had them.",
         "The pie chart on p. 94 is drawn as a chart rather than reproduced: "
         "the picture shows nothing the chart does not, since its four small "
         "slices carry no values either.",

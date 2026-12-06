@@ -26,7 +26,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "은행에서 볼 수 있는 모습",
+   "text": "",
    "image": "figures/28-banking/warmup.jpg",
    "alt": "Four drawings of customers at a bank counter, each with a speech bubble: banknotes and coins with a bankbook (deposit), a bank building with money passing to a person and back (loan), money passing from one figure to another (remittance), and a dollar sign turning into a won sign (exchange)",
    "wide": true
@@ -867,7 +867,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람",
+   "text": "",
    "image": "figures/28-banking/savings.jpg",
    "alt": "A drawing of a woman and a man digging with spades either side of a flagpole flying two flags, 적금 and 예금, with gold coins and money bags around them"
   },
@@ -1358,7 +1358,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "ATM(현금자동입출금기)을 이용하는 모습",
+   "text": "",
    "image": "figures/28-banking/atm.jpg",
    "alt": "A young man in a dark suit using a cash machine set into a wall"
   },
@@ -3177,9 +3177,6 @@ KIIP.chapter({
   },
   {
    "why": "The review gaps on p. 151 are blank in the book; the answers are filled in from the answer key on p. 264."
-  },
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 drawings on p. 148, only their labels; under the drawing in the p. 149 알아두면 좋아요; or under the ATM photo on p. 150, which sits in the margin beneath the ATM(현금자동입출금기) gloss. The captions 은행에서 볼 수 있는 모습, ‘적금’과 ‘예금’ 깃발 옆에서 삽으로 돈을 캐는 두 사람 and ATM(현금자동입출금기)을 이용하는 모습 are my own."
   }
  ],
  "slug": "28-banking"

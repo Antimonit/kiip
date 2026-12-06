@@ -60,7 +60,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "동상과 배의 모형",
+   "text": "",
    "image": "figures/43-historical-figures/statue-and-ship.jpg",
    "alt": "갑옷을 입고 칼을 짚고 선 장군의 동상 사진 · 지붕을 덮은 배의 모형 사진"
   },
@@ -4047,7 +4047,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 220-223 are cut from the photographs of the pages. The two photographs on p. 220 are one picture and carry no caption in the book. The words printed on the map on p. 221 are also set as labels."
+   "why": "The pictures on pp. 220-223 are cut from the photographs of the pages. The two photographs on p. 220 are one picture. The words printed on the map on p. 221 are also set as labels."
   },
   {
    "why": "The exchange between 서희 and the 거란 general, printed in small type beside the article on p. 221, is set line by line after it."

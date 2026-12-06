@@ -32,7 +32,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "책상에 앉아 버스와 택시를 나란히 떠올리는 사람",
+   "text": "",
    "image": "figures/25-daily-economic-life/warmup.jpg",
    "alt": "A drawing of a schoolgirl at a desk, chin in hand, thinking of a blue bus (1,200 won, 30 minutes) and an orange taxi (5,000 won, 10 minutes)"
   },
@@ -885,7 +885,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "공공 자전거를 스마트폰으로 빌리는 모습",
+   "text": "",
    "image": "figures/25-daily-economic-life/bikes.jpg",
    "alt": "Hands holding a smartphone over a dense rack of black and yellow public bicycles"
   },
@@ -1530,7 +1530,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "가게에서 스마트폰으로 결제하는 모습",
+   "text": "",
    "image": "figures/25-daily-economic-life/cashier.jpg",
    "alt": "A smiling woman behind a café counter taking a customer's phone to pay"
   },
@@ -3178,9 +3178,6 @@ KIIP.chapter({
   },
   {
    "why": "In the 간편결제 chart on p. 138 the counts over the second half of 2022 and the first half of 2023 both read 2506만 7000 on the photograph; the second is printed small and may be another figure."
-  },
-  {
-   "why": "The book prints no caption under the 생각해 봅시다 drawing on p. 136 or under the photos in the two 알아두면 좋아요 boxes on pp. 137-138. The captions 책상에 앉아 버스와 택시를 나란히 떠올리는 사람, 공공 자전거를 스마트폰으로 빌리는 모습 and 가게에서 스마트폰으로 결제하는 모습 are written here."
   },
   {
    "why": "The five steps of 이야기 나누기 are printed as boxes joined by arrows; they are set here as a numbered list."

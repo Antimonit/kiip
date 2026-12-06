@@ -26,55 +26,6 @@ KIIP.chapter({
    "alt": "Four photographs: a two-storey Western-style detached house, a tiled-roof hanok, a white low-rise block of flats, and high-rise apartment towers"
   },
   {
-   "type": "labels",
-   "groups": [
-    {
-     "name": [
-      {
-       "word": "단독 주택",
-       "annotation": "단독 주택"
-      }
-     ],
-     "items": [
-      [
-       {
-        "word": "양옥",
-        "annotation": "양옥"
-       }
-      ],
-      [
-       {
-        "word": "한옥",
-        "annotation": "한옥"
-       }
-      ]
-     ]
-    },
-    {
-     "name": [
-      {
-       "word": "공동 주택",
-       "annotation": "공동 주택"
-      }
-     ],
-     "items": [
-      [
-       {
-        "word": "빌라",
-        "annotation": "빌라"
-       }
-      ],
-      [
-       {
-        "word": "아파트",
-        "annotation": "아파트"
-       }
-      ]
-     ]
-    }
-   ]
-  },
-  {
    "type": "heading",
    "level": 4,
    "text": "01 한국에서 많이 본 집의 모습은 어떤 것 입니까?"
@@ -2336,46 +2287,6 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "양옥": {
-   "headword": "양옥",
-   "hanja": "洋屋",
-   "meaning": "a Western-style house",
-   "characters": [
-    {
-     "char": "洋",
-     "reading": "양",
-     "gloss": "ocean, Western — as in 서양 “the West”, 양식"
-    },
-    {
-     "char": "屋",
-     "reading": "옥",
-     "gloss": "house — the same 屋 as in 한옥"
-    }
-   ],
-   "notes": [
-    "The counterpart of the 한옥: built to a Western plan, of brick or concrete, with rooms off a hallway rather than around a courtyard. Both are 단독 주택 — one household to a building."
-   ],
-   "surfaces": []
-  },
-  "한옥": {
-   "headword": "한옥",
-   "hanja": "韓屋",
-   "meaning": "a Korean traditional house",
-   "characters": [
-    {
-     "char": "韓",
-     "reading": "한",
-     "gloss": "Korea — the same 韓 as in 한국, 대한민국"
-    },
-    {
-     "char": "屋",
-     "reading": "옥",
-     "gloss": "house"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
   "빌라": {
    "headword": "빌라",
    "hanja": null,
@@ -2549,10 +2460,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The four photos on p. 32 are two 단독 주택 (양옥, 한옥) over two 공동 주택 (빌라, 아파트), which is the division the first article then explains. The handwriting on the page names the two kinds beside the rows; here the labels are grouped under them."
-  }
- ],
+ "notes": [],
  "slug": "05-housing"
 });

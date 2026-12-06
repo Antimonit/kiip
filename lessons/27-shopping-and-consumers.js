@@ -26,7 +26,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국에서 볼 수 있는 여러 가지 시장의 모습",
+   "text": "",
    "image": "figures/27-shopping-and-consumers/markets.jpg",
    "alt": "Four photographs: a covered traditional market lane lined with fruit and vegetable stalls, a shopper pushing a red trolley down a hypermarket aisle, a hand pointing a remote control at a wall of television shopping screens, and a hand holding a smartphone open on a shopping app",
    "wide": true
@@ -894,7 +894,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "지역사랑상품권 홍보물",
+   "text": "",
    "image": "figures/27-shopping-and-consumers/voucher-poster.jpg",
    "alt": "A poster for the local gift certificate that reads as a sum: 마음은 ÷ (share your heart), 부담은 − (lighten the burden), 지역경제는 + (add to the local economy), 상생의가치를 × (multiply the value of living together), = 지역사랑상품권"
   },
@@ -2823,9 +2823,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The book prints no caption under the four 생각해 봅시다 photos on p. 144 as a set, only a label under each, nor under the poster in the p. 145 알아두면 좋아요. The captions 한국에서 볼 수 있는 여러 가지 시장의 모습 and 지역사랑상품권 홍보물 are written here, from the line above the photos and from the poster itself."
-  },
   {
    "why": "The two graphs on p. 145, 모바일쇼핑 거래액 and 오프라인-온라인 쇼핑 현황, are shown as the pictures from the page rather than redrawn; their values are given in the description of each. The second caption is printed with a hyphen, 오프라인-온라인, and is set so."
   },

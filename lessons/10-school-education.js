@@ -48,7 +48,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "초등학교 교실의 모습",
+   "text": "",
    "image": "figures/10-school-education/primary-class.jpg",
    "alt": "Primary school pupils at their desks in a classroom lined with bookshelves, smiling towards the teacher, one with her hand up"
   },
@@ -59,7 +59,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "중학교 교실의 모습",
+   "text": "",
    "image": "figures/10-school-education/middle-class.jpg",
    "alt": "Pupils in school uniform blazers and ties writing at their desks in rows"
   },
@@ -1514,7 +1514,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "집에서 부모와 함께 공부하는 아이",
+   "text": "",
    "image": "figures/10-school-education/homeschool.jpg",
    "alt": "A young girl counting on her fingers at a table beside a wooden abacus, with a woman leaning over her and counting along"
   },
@@ -2951,9 +2951,6 @@ KIIP.chapter({
   },
   {
    "why": "The 알아두면 좋아요 on p. 59 is three questions and answers. Each Q and its answer is set as one paragraph, joined by a dash."
-  },
-  {
-   "why": "The book prints no caption under the two classroom photos on p. 58 or the photo beside the 이야기 나누기 article on p. 61. Those captions are written here: the classrooms from the line above the photos, and a description of the last photo."
   }
  ],
  "slug": "10-school-education"

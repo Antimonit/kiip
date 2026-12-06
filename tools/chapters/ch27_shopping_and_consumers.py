@@ -15,7 +15,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 볼 수 있는 여러 가지 {시장}의 모습입니다."),
-        FIGURE("한국에서 볼 수 있는 여러 가지 시장의 모습", image="markets.jpg", wide=True,
+        FIGURE(None, image="markets.jpg", wide=True,
                alt="Four photographs: a covered traditional market lane lined "
                    "with fruit and vegetable stalls, a shopper pushing a red "
                    "trolley down a hypermarket aisle, a hand pointing a remote "
@@ -99,7 +99,7 @@ CHAPTER = dict(
                   "기본적으로 0.5~10% 정도 {할인}을 받을 수 있고 명절에는 {추가} 할인도 받을 수 "
                   "있다. 전통 시장뿐만 아니라 {주유소}, 식당, {서점}, {학원} 등 가맹점 {스티커}가 "
                   "붙어 있는 곳이라면 어디에서든 {현금}처럼 사용이 가능하다."),
-        FIGURE("지역사랑상품권 홍보물", image="voucher-poster.jpg",
+        FIGURE(None, image="voucher-poster.jpg",
                alt="A poster for the local gift certificate that reads as a "
                    "sum: 마음은 ÷ (share your heart), 부담은 − (lighten the "
                    "burden), 지역경제는 + (add to the local economy), "
@@ -618,11 +618,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The book prints no caption under the four 생각해 봅시다 photos on "
-        "p. 144 as a set, only a label under each, nor under the poster in "
-        "the p. 145 알아두면 좋아요. The captions 한국에서 볼 수 있는 여러 가지 "
-        "시장의 모습 and 지역사랑상품권 홍보물 are written here, from the line "
-        "above the photos and from the poster itself.",
         "The two graphs on p. 145, 모바일쇼핑 거래액 and 오프라인-온라인 쇼핑 "
         "현황, are shown as the pictures from the page rather than redrawn; "
         "their values are given in the description of each. The second "

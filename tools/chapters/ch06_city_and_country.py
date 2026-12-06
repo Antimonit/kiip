@@ -12,7 +12,7 @@ allocations to 2023) and the stay of a seasonal worker from 5 to 8 months.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, MARGIN,
-               TABLE, CELL, CHART, GLOSSARY)
+               TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=6, slug="06-city-and-country",
@@ -85,13 +85,10 @@ CHAPTER = dict(
           "기능을 담당하는 분당이나 일산, 행정 기능을 담당하는 과천, 공업 지역이 많은 안산이나 부천, {군사} "
           "시설이 있는 동두천, 오산 등이 그 예이다. 최근에는 보다 깨끗하고 {쾌적한|쾌적하다} 환경을 찾아 "
           "대도시 주변 지역으로 이동하는 {역도시화} 현상도 나타나고 있다."),
-        CHART("도시화율(단위: %)", "%", [["1960년", 39.1],
-              ["1970년", 50.1],
-              ["1980년", 68.7],
-              ["1990년", 79.6],
-              ["2000년", 88.3],
-              ["2010년", 90.9],
-              ["2022년", 91.9]]),
+        FIGURE("도시화율(단위: %)", image="urbanization-chart.jpg",
+               alt="A line chart of the share of people living in cities: "
+                   "39.1% in 1960, 50.1% in 1970, 68.7% in 1980, 79.6% in "
+                   "1990, 88.3% in 2000, 90.9% in 2010 and 91.9% in 2022"),
         HEADING(2, "도시 문제와 대책", translation="Urban Problems and Countermeasures"
           "\n\n" "\"Urban problems arise in many cities. Traffic, "
           "environmental, and housing problems are representative "
@@ -181,14 +178,11 @@ CHAPTER = dict(
           "변화를 맞이하고 있다. 농산물 직거래 장터나 사이트를 통해 농산물을 도시에 직접 판매하면서 농촌의 생산자와 "
           "도시의 소비자 모두에게 {이익}을 주고 있다. 또한, 주말 {농장}이나 농촌 체험 프로그램을 운영하거나 "
           "자연환경, {특산물} 등을 이용하여 지역의 전통과 문화를 알리는 축제를 열고 이를 {관광업}으로 " "발전시키기도 한다."),
-        CHART("농촌 노인인구 변화 — 농가인구(통계청, 2022)(단위: 천 명)", "천 명",
-              [["2020년", 2314],
-               ["2021년", 2215],
-               ["2022년", 2166]]),
-        CHART("농촌 노인인구 변화 — 고령인구 비율, 65세 이상(통계청, 2022)(단위: %)", "%",
-              [["2017년", 42.5],
-               ["2018년", 44.7],
-               ["2022년", 46.8]]),
+        FIGURE("농촌 노인인구 변화(통계청, 2022)", image="rural-population-chart.jpg",
+               alt="Two small charts. 농가인구, the farm population in thousands: "
+                   "2,314 in 2020, 2,215 in 2021 and 2,166 in 2022, down "
+                   "4.4%. 고령인구 비율, the share aged 65 and over: 42.5% in "
+                   "2017, 44.7% in 2018 and 46.8% in 2022, up 2.2 points"),
         HEADING(2, "농촌 문제와 대책", translation="Rural Problems and Countermeasures"
           "\n\n" "Rural areas also have problems that need solving. First is "
           "the labor shortage caused by the aging of the rural "
@@ -220,7 +214,7 @@ CHAPTER = dict(
           "노력도 계속하고 있다. 한편, 농촌은 문화 시설, 의료 시설, {정보화} 등의 {측면}에서 도시에 비해 "
           "부족한 측면이 있다. 이를 해결하기 위해 {폐교}, 마을 회관 등을 문화 시설로 개조하기도 하고 "
           "병·의원 등과 같은 편의 시설을 늘리고 있다. 또한 인터넷 등과 같은 정보화 교육을 실시하기도 한다."),
-        FIGURE("수확한 토마토를 든 농부", image="farmer.jpg",
+        FIGURE(None, image="farmer.jpg",
                alt="A smiling grey-haired farmer in a field beside a "
                    "greenhouse, holding a crate of tomatoes"),
         FIGURE("딸기 수확 로봇 — 일손 부족 문제를 해결하기 위해 여러 기술이 개발되고 있다.",
@@ -243,7 +237,7 @@ CHAPTER = dict(
           "체험, 원두막 만들기, 도자기 만들기 등 다양한 농촌 문화를 체험할 수 있다. 농어촌 정보 포털 "
           "서비스(농어촌 알리미, https://www.alimi.or.kr)를 통해 전국에서 운영 중인 농촌 체험 "
           "마을 정보를 얻을 수 있다."),
-        FIGURE("농촌 체험을 하는 아이들", image="farm-experience.jpg",
+        FIGURE(None, image="farm-experience.jpg",
                alt="Children in sun hats by a wooden fence among trees in "
                    "the countryside"),
         SECTION("review", "주요 내용정리"),
@@ -290,10 +284,10 @@ CHAPTER = dict(
           "따라 최대 8개월로 확대되었다. 또한 기존에는 결혼이민자 가족의 "
           "경우 해당 농가와 {고용}관계가 아닌 가족이라는 이유로 {산재}보험 가입을 허용하지 않았으나 근로계약서를 "
           "통해 고용관계가 인정되면 결혼이민자의 가족도 산재보험에 가입할 수 있게 되었다."),
-        CHART("외국인 계절 근로자 배정현황(단위: 명)", "명", [["2020년", 4917],
-              ["2021년", 5342],
-              ["2022년", 19718],
-              ["2023년", 40647]]),
+        FIGURE(None, image="seasonal-workers-chart.jpg",
+               alt="A bar chart headed 외국인 계절 근로자 배정현황, unit 명: "
+                   "4,917 in 2020, 5,342 in 2021, 19,718 in 2022 and 40,647 "
+                   "in 2023"),
         PARAGRAPH("★ 계절 근로자 제도의 좋은 점과 보완되어야 할 점에 대해 이야기해 봅시다.",
           "Talk about what is good about the seasonal worker system and what "
           "still needs to be put right."),
@@ -1054,15 +1048,6 @@ CHAPTER = dict(
         "The 알아두면 좋아요 on p. 38 prints 농촌 생활을 체험을 할 수 있는, with 을 twice. "
         "It is set here as printed rather than corrected, since it is the book's slip "
         "and not a transcription error.",
-        "The three figures are given as bars from the values printed on them. The "
-        "농가인구 and 고령인구 figures are one graphic on the page, 농촌 노인인구 변화, and "
-        "are split into two here, because they are counted in different units. The "
-        "graphic also prints the latest change beside each figure, small and hard to "
-        "read in the photograph: about −4.4% for 농가인구 and +2.2%p for 고령인구 "
-        "비율. The years are as printed: 2020-2022 for the one, 2017, 2018 and 2022 "
-        "for the other.",
-        "The pictures are cut from the photographs of the pages. The farmer on "
-        "p. 38 and the children in the 알아두면 좋아요 on the same page have no "
-        "caption in the book; the ones given here describe what they show.",
+        "The pictures are cut from the photographs of the pages.",
     ],
 )

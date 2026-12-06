@@ -16,12 +16,12 @@ CHAPTER = dict(
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{초등학교} 6년", "{중학교} + {고등학교} 3+3년", "고등 — 대학교 + 대학원"),
         PARAGRAPH("다음은 한국에서 볼 수 있는 초등학교와 중학교의 모습입니다."),
-        FIGURE("초등학교 교실의 모습", image="primary-class.jpg",
+        FIGURE(None, image="primary-class.jpg",
                alt="Primary school pupils at their desks in a classroom lined "
                    "with bookshelves, smiling towards the teacher, one with "
                    "her hand up"),
         HEADING(4, "01 각 교실의 모습에서 다른 점은 무엇입니까?"),
-        FIGURE("중학교 교실의 모습", image="middle-class.jpg",
+        FIGURE(None, image="middle-class.jpg",
                alt="Pupils in school uniform blazers and ties writing at "
                    "their desks in rows"),
         HEADING(4, "02 한국 학교의 모습과 본인 출신국의 학교 모습은 어떤 점이 다릅니까?"),
@@ -229,7 +229,7 @@ CHAPTER = dict(
           "홈스쿨링이 각 아이에게 맞는 수업을 할 수 있는 좋은 방법이 될 수 있기는 하지만, 다른 "
           "{한편}으로 사회적 관계 {형성}에 다소 어려움을 겪거나 아동이 {방치}될 수도 있다는 "
           "점에서 {보완}이 필요하다고 말한다."),
-        FIGURE("집에서 부모와 함께 공부하는 아이", image="homeschool.jpg",
+        FIGURE(None, image="homeschool.jpg",
                alt="A young girl counting on her fingers at a table beside a "
                    "wooden abacus, with a woman leaning over her and counting "
                    "along"),
@@ -806,9 +806,5 @@ CHAPTER = dict(
         "each a merged cell down the side.",
         "The 알아두면 좋아요 on p. 59 is three questions and answers. Each Q and its "
         "answer is set as one paragraph, joined by a dash.",
-        "The book prints no caption under the two classroom photos on p. 58 or the "
-        "photo beside the 이야기 나누기 article on p. 61. Those captions are written "
-        "here: the classrooms from the line above the photos, and a description of the "
-        "last photo.",
     ],
 )

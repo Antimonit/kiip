@@ -6,7 +6,7 @@ Page photos: pages 24-27.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
-               MARGIN, TABLE, CELL, CHART, GLOSSARY)
+               MARGIN, TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=3, slug="03-workplace",
@@ -119,13 +119,6 @@ CHAPTER = dict(
                    "level at the top, the women's line rises below it, and the "
                    "gap between them is marked 45.8%, 41.2%, 34.8%, 33.5%, "
                    "33.3% and 17.2%"),
-        CHART("남녀의 경제 활동 참가율(통계청, 2022)(단위: %) — 남자와 여자의 경제 활동 비율 격차가 "
-              "줄어들고 있다. 막대는 각 해의 남녀 격차를 나타낸다.", "%p", [["1985년", 45.8],
-              ["1995년", 41.2],
-              ["2005년", 34.8],
-              ["2011년", 33.5],
-              ["2012년", 33.3],
-              ["2022년", 17.2]]),
         MARGIN("실시하다/시행하다"),
         SECTION("aside", "알아두면 좋아요"),
         HEADING(4, "한국에서 특별히 많이 볼 수 있는 직업은?", translation=
@@ -578,9 +571,4 @@ CHAPTER = dict(
     # Checked and accepted, so not reported: 주요 내용정리 and 이야기 나누기 are
     # missing from the Google Doc, which stops after the 휴가 box on p. 26, and
     # both were transcribed from the photos of p. 27.
-    extraNotes=[
-        "The 남녀 경제 활동 참가율 figure needs better formatting: the page has a line chart "
-        "of two series over time, and drawing it as one bar per year does not reflect the "
-        "original well.",
-    ],
 )

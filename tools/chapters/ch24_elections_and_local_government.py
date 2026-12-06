@@ -89,7 +89,7 @@ CHAPTER = dict(
           "실시되기 {전주} 금요일과 토요일 아침 6시부터 저녁 6시까지 이루어진다. 사전 투표 "
           "기간에는 본인의 {주소지}와 상관없이 전국 어디든 본인이 가기 편한 곳에서 투표할 수 "
           "있다. 사전 투표는 국민의 정치 참여를 높이기 위한 제도이다."),
-        FIGURE("사전 투표 홍보물", image="early-voting.jpg",
+        FIGURE(None, image="early-voting.jpg",
                alt="A notice headed ‘사전투표’ saying that without any prior "
                    "registration you can vote early anywhere in the country, "
                    "with the dates, hours and places in small print below"),
@@ -143,7 +143,7 @@ CHAPTER = dict(
           "of the city and propose policy."),
         PARAGRAPH("서울에 사는 외국인이 {자국}의 대표가 되어 {시정}에 참여하는 {협의체}로 정책을 "
           "{제안}함."),
-        FIGURE("서울시외국인주민대표자회의 모습", image="seoul-council.jpg",
+        FIGURE(None, image="seoul-council.jpg",
                alt="A meeting hall with delegates seated at tables and five "
                    "people standing at the front before a screen"),
         HEADING(4, "부산외국인주민대표자회의", translation=
@@ -153,7 +153,7 @@ CHAPTER = dict(
           "people of the city as members of it."),
         PARAGRAPH("부산에 거주하는 외국인 주민들이 부산시민과 함께 {구성원}으로서 {조화}를 이루며 잘 "
           "정착할 수 있도록 {실효성}있는 정책을 마련하고자 {힘씀|힘쓰다}."),
-        FIGURE("부산외국인주민대표자회의 모습", image="busan-council.jpg",
+        FIGURE(None, image="busan-council.jpg",
                alt="A conference room with members seated round a long "
                    "U-shaped table"),
 
@@ -469,8 +469,5 @@ CHAPTER = dict(
         "The 지방자치 table on p. 128 prints 예 in a column of its own; here "
         "the examples are folded into the row below each kind, prefixed 예).",
         "The review gaps on p. 129 are blank in the book; the answers are filled in from the answer key on p. 264.",
-        "The early-voting notice on p. 127 and the two council photos on "
-        "p. 128 have no printed caption; their captions here (사전 투표 "
-        "홍보물, …모습) are our own.",
     ],
 )

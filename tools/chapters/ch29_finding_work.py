@@ -14,7 +14,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 외국인 {근로자} {지원 사업}에 신청한 {지원자}의 {면접} 모습입니다."),
-        FIGURE("사무실 소파에 마주 앉아 면접을 보는 사람들", image="interview.jpg",
+        FIGURE(None, image="interview.jpg",
                alt="Two men in dark jackets on a yellow sofa, smiling, facing "
                    "two interviewers across a low table with papers on it, in "
                    "an office with a notice board and a whiteboard"),
@@ -106,7 +106,7 @@ CHAPTER = dict(
                   "지방자치단체나 기업이 제공하는 일자리 정보를 쉽고 빠르게 검색할 수 있다. "
                   "여기서는 온라인 구직 신청, 이메일 {입사}(회사에 들어가는 것) 지원, {맞춤} "
                   "정보 서비스, 구직 활동 사항 {조회}/{출력} 등의 서비스를 이용할 수 있다."),
-        FIGURE("워크넷 누리집", image="worknet.jpg",
+        FIGURE(None, image="worknet.jpg",
                alt="The Worknet home page: a search bar, a blue menu bar, "
                    "lists of job notices and a column of service icons"),
 
@@ -170,7 +170,7 @@ CHAPTER = dict(
                   "어디인지 {추천}해 주고 이력서 잘 쓰는 방법, 면접 잘 보는 방법, 한국에서 유학 "
                   "생활 잘하는 방법 등을 알려준다. 또한, 외국인의 취업을 지원하는 기관 정보, "
                   "한국어 교육 정보, 한국 {행정 기관} 이용 정보 등도 제공한다."),
-        FIGURE("외국인 취업 박람회 (사진 출처: 〈연합뉴스〉)", image="jobfair.jpg",
+        FIGURE("(사진 출처: 〈연합뉴스〉)", image="jobfair.jpg",
                alt="Job-seekers in white shirts waiting in line at a booth of "
                    "the 2018 foreigners' job fair, under tall banners, while "
                    "two men in suits sit talking"),
@@ -674,10 +674,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The warm-up photograph on p. 152, the Worknet screenshot on p. 153 "
-        "and the job-fair photograph on p. 154 carry no caption in the book "
-        "(the last only its photo credit); the captions given them here are "
-        "mine.",
         "The OECD youth unemployment figures on p. 153 are set as a table, as "
         "the book prints them, with the caption kept as a figure beneath.",
         "The closing story is set as a quoted passage, paragraph by "

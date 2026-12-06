@@ -264,7 +264,7 @@ CHAPTER = dict(
           "they introduce the outfit one wore that day. Following "
           "that, 'mukbang' (eating broadcast) and 'beauty' videos "
           "ranked in popularity.\""),
-        FIGURE("카메라 앞에서 먹방을 하는 모습", image="mukbang.jpg",
+        FIGURE(None, image="mukbang.jpg",
                alt="A woman at a table of small dishes eating and smiling "
                    "towards a camera on a tripod"),
         PARAGRAPH("수많은 {장르}의 1인 방송 중 어떤 콘텐츠가 시청자들의 클릭을 {유도했|유도하다}을까? 동영상 플랫폼인 "
@@ -562,7 +562,6 @@ CHAPTER = dict(
 
     extraNotes=[
         "The pictures on pp. 28-31 are cut from the photographs of the "
-        "pages. The photograph beside the story on p. 31 has no caption in "
-        "the book; the one given here names what is shown.",
+        "pages.",
     ],
 )
