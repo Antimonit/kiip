@@ -687,5 +687,4 @@ CHAPTER = dict(
             surfaces=["평가된다"],
         ),
     },
-
 )

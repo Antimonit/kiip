@@ -878,16 +878,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 242-245 are cut from the photographs of the "
-        "pages.",
-        "Article 02 on p. 244 is a map with eight call-out boxes and no "
-        "running text. The map is shown whole, followed by the names of the "
-        "cities and counties printed on it and then by the boxes as a table, "
-        "one row to a box: 충청남도 first, then 대전, then 충청북도. The book "
-        "prints no such table.",
-        "In the boxes the words explained in the margin (왕릉, 진흙, 명승지) "
-        "carry an asterisk, as 도읍지 carries a red dot on p. 243; the marks "
-        "are left out here.",
         "For the second part of the review the answer key lists four answers, 단양 "
         "팔경, 보령, 대전 and 백제, but the page has only three gaps; 단양 팔경 matches none "
         "of them and is left out. The key gives the last answer as 백제; the "

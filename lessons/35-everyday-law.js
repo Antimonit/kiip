@@ -3560,10 +3560,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The review answers on p. 185 are the ones you wrote in the margin — 경범죄, 무단투기, 음주운전, 학교폭력 — with 무단횡단 taken from the article for the gap you left. The page keeps them covered until asked for."
-  }
- ],
+ "notes": [],
  "slug": "35-everyday-law"
 });

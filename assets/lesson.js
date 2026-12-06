@@ -546,10 +546,7 @@
   if (lesson.notes && lesson.notes.length) {
     var sec = el("section", "sect sect-notes");
     var header = el("header", "sect-head");
-    header.appendChild(el("h3", "sect-title", "Transcription notes"));
-    header.appendChild(el("p", "sect-topic",
-      lesson.notes.length === 1 ? "1 still to check against the page"
-                                : lesson.notes.length + " still to check against the page"));
+    header.appendChild(el("h3", "sect-title", "Notes on the text"));
     sec.appendChild(header);
     var ul = el("ul", "notes");
     lesson.notes.forEach(function (n) {

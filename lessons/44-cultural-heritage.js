@@ -4065,13 +4065,6 @@ KIIP.chapter({
    ]
   }
  },
- "notes": [
-  {
-   "why": "The pictures on pp. 224-227 are cut from the photographs of the pages. Where a caption has a name in bold and a line of description under it, the two are joined here with a dash."
-  },
-  {
-   "why": "The map of the nine 서원 on p. 227 is followed by the nine names printed on it."
-  }
- ],
+ "notes": [],
  "slug": "44-cultural-heritage"
 });

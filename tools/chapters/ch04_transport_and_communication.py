@@ -559,9 +559,4 @@ CHAPTER = dict(
                    "시내버스, the bus that stays within the city."],
         ),
     },
-
-    extraNotes=[
-        "The pictures on pp. 28-31 are cut from the photographs of the "
-        "pages.",
-    ],
 )

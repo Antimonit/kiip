@@ -7,7 +7,7 @@ and any error in it is mine.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, MARGIN, LABELS, FIGURE,
-               TABLE, CELL, GLOSSARY, CHART)
+               TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=17, slug="17-religion",
@@ -103,9 +103,11 @@ CHAPTER = dict(
         HEADING(2, "현재 한국의 종교 현황"),
         GLOSSARY(("교리", "종교의 원리나 가르침", "교리",
                   dict(en="the principles or teachings of a religion"))),
-        CHART("종교 유형 인구 비율 — 종교 유형별 인구 비율(%)(2015)(통계청, 2015). 원불교, "
-              "유교, 천도교와 기타는 합쳐도 1%에 미치지 못해 여기서는 생략했다.", "%",
-              [("무교", 56.1), ("개신교", 19.7), ("불교", 15.5), ("천주교", 7.9)]),
+        FIGURE("종교 유형 인구 비율(통계청, 2015)", image="religion-chart.jpg",
+               alt="A pie chart of the population by religion in 2015: no "
+                   "religion 56.1%, Protestant 19.7%, Buddhist 15.5%, Catholic "
+                   "7.9%, and thin slices with no figure for 원불교, 유교, 천도교 "
+                   "and other"),
         PARAGRAPH("한국은 자신이 원하는 종교를 자유롭게 믿을 수 있는 국가이다. 10년 주기로 "
           "발표되는 {인구통계}조사에 따르면 한국 국민들 가운데 종교가 있다고 응답한 경우는 43.9%, "
           "종교가 없다고 응답한 ‘{무교}’의 경우는 56.1%이다(2015 기준). 나라에서 정한 종교인 {국교}나 "
@@ -869,16 +871,4 @@ CHAPTER = dict(
                         ("例", "례", "example — as in 예를 들어")],
         ),
     },
-
-    extraNotes=[
-        "The figure on p. 94 is a pie chart of eight slices. Four of them — "
-        "원불교, 유교, 천도교 and 기타 — are too small to read off the page and "
-        "together come to under 1%, so only the four large ones are drawn and "
-        "the caption says what is missing.",
-        "Article 01 has four sub-headings rather than two, and article 02 has "
-        "two. All six are translated.",
-        "The pie chart on p. 94 is drawn as a chart rather than reproduced: "
-        "the picture shows nothing the chart does not, since its four small "
-        "slices carry no values either.",
-    ],
 )

@@ -800,11 +800,4 @@ CHAPTER = dict(
                    "lacks."],
         ),
     },
-
-    extraNotes=[
-        "The 학사 일정 table on p. 59 groups its rows under its 학기 column, 1 and 2, "
-        "each a merged cell down the side.",
-        "The 알아두면 좋아요 on p. 59 is three questions and answers. Each Q and its "
-        "answer is set as one paragraph, joined by a dash.",
-    ],
 )

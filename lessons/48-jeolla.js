@@ -3886,16 +3886,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The pictures on pp. 246-248 are cut from the photographs of the pages."
-  },
-  {
-   "why": "The map on p. 248 is shown whole, and its twelve call-out boxes are set out under it as a table, the name in the first column and the line under it in the second, ordered 전북, 광주, 전남. The names of the cities and counties printed on the map follow the table. On the map an asterisk after 유적지, 춘향, 비엔날레 and 잔치 points to the margin glossary; the asterisks are left out here."
-  },
-  {
-   "why": "The song on p. 249 is printed in two columns, read here down the left column and then the right, with the closing line last."
-  }
- ],
+ "notes": [],
  "slug": "48-jeolla"
 });

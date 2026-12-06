@@ -2383,13 +2383,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The crossword grid is not reproduced; its clues are, with the answers covered."
-  },
-  {
-   "why": "The 〈보기〉 boxes of questions 04 to 06 are set as quoted lines, which is how the book boxes them. Question 04's stem names ㉠ and ㉡ while its box is labelled ㄱ and ㄴ; that is the book's own slip and stands as printed."
-  },
-  {
-   "why": "The three summit notes on p. 133 are left untranslated, as the 알아두면 좋아요 boxes are."
+   "why": "Question 04's stem names ㉠ and ㉡ while its box is labelled ㄱ and ㄴ; that is the book's own slip and stands as printed."
   }
  ],
  "slug": "part-4",

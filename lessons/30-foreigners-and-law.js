@@ -2769,10 +2769,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The 외국인 소득세 납부액 table on p. 164 is set as a table, with the note under it as a source line."
-  }
- ],
+ "notes": [],
  "slug": "30-foreigners-and-law"
 });

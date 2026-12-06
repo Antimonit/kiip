@@ -2859,13 +2859,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The OECD youth unemployment figures on p. 153 are set as a table, as the book prints them, with the caption kept as a figure beneath."
-  },
-  {
-   "why": "The closing story is set as a quoted passage, paragraph by paragraph, which is how the book boxes it."
-  }
- ],
+ "notes": [],
  "slug": "29-finding-work"
 });

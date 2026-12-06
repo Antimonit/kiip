@@ -1919,13 +1919,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The 4대 원칙 table on p. 127 is printed with no header, so it is set as a list, each principle naming itself, and the 반의어 box beside it likewise."
-  },
-  {
-   "why": "The 지방자치 table on p. 128 prints 예 in a column of its own; here the examples are folded into the row below each kind, prefixed 예)."
-  }
- ],
+ "notes": [],
  "slug": "24-elections-and-local-government"
 });

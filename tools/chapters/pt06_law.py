@@ -178,13 +178,7 @@ PART = dict(
     ],
 
     extraNotes=[
-        "제6편's closing spread runs pp. 194-197.",
-        "The crossword grid is not reproduced; its clues are, with the answers "
-        "covered.",
         "대단원 정리 prints 가족와 법 for chapter 33, where the chapter itself is "
         "가족과 법. It is set as printed.",
-        "The eight buildings on pp. 196-197 are photographs; they are not "
-        "reproduced, and the descriptions beside them are set as the "
-        "feature’s text.",
     ],
 )

@@ -6,7 +6,7 @@ Transcribed from the photos of pp. 166-169. Your English glosses on pp. 167,
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, MARGIN,
-               TABLE, CELL, CHART, GLOSSARY)
+               TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=31, slug="31-staying-in-korea",
@@ -301,19 +301,6 @@ CHAPTER = dict(
                   "사회에 {정착하기|정착하다} 위해 노력하였다. 한편, 관광을 위해 만들어 놓은 제주도의 "
                   "{무비자} 입국 제도가 잘못 사용되지 않도록 해야 한다는 {주장}도 있어서 한국 정부가 이와 "
                   "관련한 {대책}을 계속 마련하고 있다."),
-        CHART("2018년 제주에 입국한 예멘인 현황", "명",
-              [["인도적 체류 허가", 412],
-               ["난민 불인정 후 이의신청", 52],
-               ["자진 출국", 30],
-               ["난민 인정", 2]]),
-        CHART("인도적 체류 중인 예멘인 취업 현황 — ※ 미신고자는 미취업자, 육아, 환자, 미신고 "
-              "근로자 등", "명",
-              [["미신고자", 162],
-               ["조선소", 145],
-               ["농장", 62],
-               ["양식장", 25],
-               ["요식업", 17],
-               ["어선", 1]]),
         FIGURE("2018년 제주에 입국한 예멘인 현황 · 인도적 체류 중인 예멘인 취업 현황",
                image="yemen-charts.jpg", wide=True,
                alt="Two bar charts. Yemenis entering Jeju in 2018: "
@@ -744,11 +731,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The two figures on p. 169 are bar charts of the Yemeni arrivals on "
-        "Jeju and of what those with humanitarian leave went on to do; both "
-        "are set as charts, and the picture of them is shown as well, since "
-        "the first has a 기타 bar the book gives no number for (about 65 by "
-        "its length, the remainder of the 561).",
         "The last review gap on p. 169 says 2019년 기준 where the article on "
         "p. 168 says 2023년 기준; both are set as printed.",
     ],

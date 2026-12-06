@@ -1600,60 +1600,6 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "2018년 제주에 입국한 예멘인 현황",
-   "unit": "명",
-   "rows": [
-    [
-     "인도적 체류 허가",
-     412
-    ],
-    [
-     "난민 불인정 후 이의신청",
-     52
-    ],
-    [
-     "자진 출국",
-     30
-    ],
-    [
-     "난민 인정",
-     2
-    ]
-   ]
-  },
-  {
-   "type": "chart",
-   "caption": "인도적 체류 중인 예멘인 취업 현황 — ※ 미신고자는 미취업자, 육아, 환자, 미신고 근로자 등",
-   "unit": "명",
-   "rows": [
-    [
-     "미신고자",
-     162
-    ],
-    [
-     "조선소",
-     145
-    ],
-    [
-     "농장",
-     62
-    ],
-    [
-     "양식장",
-     25
-    ],
-    [
-     "요식업",
-     17
-    ],
-    [
-     "어선",
-     1
-    ]
-   ]
-  },
-  {
    "type": "figure",
    "text": "2018년 제주에 입국한 예멘인 현황 · 인도적 체류 중인 예멘인 취업 현황",
    "image": "figures/31-staying-in-korea/yemen-charts.jpg",
@@ -3093,9 +3039,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The two figures on p. 169 are bar charts of the Yemeni arrivals on Jeju and of what those with humanitarian leave went on to do; both are set as charts, and the picture of them is shown as well, since the first has a 기타 bar the book gives no number for (about 65 by its length, the remainder of the 561)."
-  },
   {
    "why": "The last review gap on p. 169 says 2019년 기준 where the article on p. 168 says 2023년 기준; both are set as printed."
   }

@@ -4559,19 +4559,6 @@ KIIP.chapter({
    ]
   }
  },
- "notes": [
-  {
-   "why": "The pictures on pp. 212-215 are cut from the photographs of the pages."
-  },
-  {
-   "why": "The map of the eight provinces on p. 213 is followed by the names printed on it."
-  },
-  {
-   "why": "The three provisions of the 『경국대전』 on p. 213 are printed with a middle dot before each; they are set as a list."
-  },
-  {
-   "why": "The 수궁가 passage on p. 215 is set by speaker, three lines, where the book runs it over five."
-  }
- ],
+ "notes": [],
  "slug": "41-joseon"
 });

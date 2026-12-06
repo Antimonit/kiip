@@ -27,29 +27,6 @@ KIIP.chapter({
    "wide": true
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     {
-      "word": "엿",
-      "annotation": "엿"
-     }
-    ],
-    [
-     {
-      "word": "찹쌀떡",
-      "annotation": "찹쌀떡"
-     }
-    ],
-    [
-     "포크"
-    ],
-    [
-     "휴지"
-    ]
-   ]
-  },
-  {
    "type": "heading",
    "level": 4,
    "text": "01 각 선물의 의미는 무엇이라고 생각합니까?"
@@ -181,45 +158,6 @@ KIIP.chapter({
    "image": "figures/11-higher-education/entry-rate.jpg",
    "alt": "A line chart of the rate of going on to the next school, 2000 to 2023, with three lines: primary to middle school at 100.0% every year, middle to high school at 99.6-99.7%, and high school to higher education rising from 62.0% in 2000 to 75.4% in 2010 and standing at 72.8% in 2023",
    "wide": true
-  },
-  {
-   "type": "chart",
-   "caption": "상급학교진학률 현황(한국교육개발원, 교육통계 분석자료집)(단위: %) — 고등학교에서 대학교 진학률이 70%. 막대는 고등학교에서 고등교육 기관으로의 진학률이다. 초등학교에서 중학교로는 어느 해나 100.0%, 중학교에서 고등학교로는 99.6~99.7%로 거의 변하지 않는다.",
-   "unit": "%",
-   "rows": [
-    [
-     "2000년",
-     62.0
-    ],
-    [
-     "2005년",
-     73.4
-    ],
-    [
-     "2010년",
-     75.4
-    ],
-    [
-     "2015년",
-     70.8
-    ],
-    [
-     "2018년",
-     69.7
-    ],
-    [
-     "2020년",
-     72.5
-    ],
-    [
-     "2022년",
-     73.3
-    ],
-    [
-     "2023년",
-     72.8
-    ]
-   ]
   },
   {
    "type": "paragraph",
@@ -1256,26 +1194,6 @@ KIIP.chapter({
    ],
    "surfaces": []
   },
-  "엿": {
-   "headword": "엿",
-   "hanja": null,
-   "meaning": "yeot, a hard grain toffee",
-   "characters": [],
-   "notes": [
-    "Given before an exam because it sticks: 붙다 means both “to stick” and “to pass an exam”. 찹쌀떡 is given for the same reason."
-   ],
-   "surfaces": []
-  },
-  "찹쌀떡": {
-   "headword": "찹쌀떡",
-   "hanja": null,
-   "meaning": "a glutinous rice cake",
-   "characters": [],
-   "notes": [
-    "Sticky, so it carries the same wish as 엿 — that the result should stick."
-   ],
-   "surfaces": []
-  },
   "찍다": {
    "headword": "찍다",
    "hanja": null,
@@ -1859,13 +1777,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The labels 엿, 찹쌀떡, 포크, 휴지 under the 생각해 봅시다 photos on p. 62 are not printed on the page."
-  },
-  {
-   "why": "The 상급학교진학률 graph on p. 63 draws three lines. The picture is given for all three; the bars beside it give only the one from high school to higher education, the other two being all but flat."
-  }
- ],
+ "notes": [],
  "slug": "11-higher-education"
 });

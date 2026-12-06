@@ -810,9 +810,5 @@ CHAPTER = dict(
     extraNotes=[
         # read and approved: the provenance is in this module's docstring,
         # so the page no longer carries it
-        "The 권력 분립 diagram on p. 112 puts 국민 at the centre with the three "
-        "branches around it and 견제 arrows between them. It is shown as the "
-        "picture from the page, and the three branches and what each does "
-        "are also set as a table.",
     ],
 )

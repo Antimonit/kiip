@@ -7,7 +7,7 @@ and any error in it is mine.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, MARGIN, FIGURE,
-               TABLE, CELL, GLOSSARY, CHART)
+               TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=14, slug="14-food-dress-and-housing",
@@ -29,12 +29,6 @@ CHAPTER = dict(
                    "371, 514 and 864 (2.6%); Oceania 186, 413 and 392 (1.2%); "
                    "South America 80, 132 and 157 (0.5%); the Middle East 18, "
                    "33 and 57 (0.2%); Africa 48, 47 and 28 (0.1%)"),
-        CHART("전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017)(단위: 개) — 90개 "
-              "국가에서 33,499개의 한식당이 운영되고 있음. 전 세계 한식당 중 아시아 대륙에 "
-              "약 84%인 28,151개가 있으며, 북중미 3,850개(11.5%), 유럽 864개(2.6%) 순임. "
-              "아시아 안에서는 중국이 15,985개(47.7%), 일본이 9,238개(27.6%)를 차지한다.", "개",
-              [("아시아", 28151), ("북중미", 3850), ("유럽", 864),
-               ("오세아니아", 392), ("남미", 157), ("중동", 57), ("아프리카", 28)]),
         HEADING(4, "01 자신의 고향 나라에 있는 한식당에서 먹어 본 한국 음식은 무엇입니까? "
              "한국에 와서 한국 음식을 처음 먹어 보았다면 가장 맛있게 먹은 음식은 무엇입니까?"),
         HEADING(4, "02 자신의 고향 나라 음식과 한국 음식의 공통점과 차이점은 무엇입니까?"),
@@ -775,15 +769,4 @@ CHAPTER = dict(
                         ("及", "급", "to reach — the same 及 as in 보급")],
         ),
     },
-
-    extraNotes=[
-        "The warm-up on p. 80 is a world map with a bubble over each region "
-        "and a small bar chart of 2009, 2014 and 2017 beside it. The picture "
-        "gives all three years; the bars beside it give only the 2017 totals, "
-        "one per region, and the China and Japan figures are added to their "
-        "caption from the map.",
-        "The six rules of table manners on p. 83 each sit beside a drawing. "
-        "The rules are set as a list, and the six drawings follow it as one "
-        "picture.",
-    ],
 )

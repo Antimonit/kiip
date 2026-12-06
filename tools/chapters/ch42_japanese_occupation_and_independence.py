@@ -1137,13 +1137,4 @@ CHAPTER = dict(
             notes=["희생을 하다 “to make a sacrifice”."],
         ),
     },
-
-    extraNotes=[
-        "The pictures on pp. 216-218 are cut from the photographs of the "
-        "pages. The passage printed on a slip of paper over 독립신문 is also "
-        "set as a quotation.",
-        "개항 is printed once in the margin of p. 217, beside the second "
-        "article, though the first article marks the word too; it is set "
-        "with the first.",
-    ],
 )

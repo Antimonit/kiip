@@ -751,10 +751,4 @@ CHAPTER = dict(
                         ("測", "측", "to measure — as in 측정")],
         ),
     },
-
-    extraNotes=[
-        "The three principles of 이야기 나누기 are printed as a two-column "
-        "table with no header; they are set here as a list, each principle "
-        "naming itself.",
-    ],
 )

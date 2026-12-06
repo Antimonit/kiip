@@ -780,9 +780,4 @@ CHAPTER = dict(
                    "well enough to say what one means. 서툴다 is the shortened form."],
         ),
     },
-
-    extraNotes=[
-        "The 사회보험 table on p. 41 and the 생계급여 thresholds on p. 42 are set as "
-        "tables.",
-    ],
 )

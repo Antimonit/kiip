@@ -1048,6 +1048,5 @@ CHAPTER = dict(
         "The 알아두면 좋아요 on p. 38 prints 농촌 생활을 체험을 할 수 있는, with 을 twice. "
         "It is set here as printed rather than corrected, since it is the book's slip "
         "and not a transcription error.",
-        "The pictures are cut from the photographs of the pages.",
     ],
 )

@@ -27,29 +27,6 @@ KIIP.chapter({
    "wide": true
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     {
-      "word": "화재",
-      "annotation": "화재"
-     }
-    ],
-    [
-     {
-      "word": "소독",
-      "annotation": "소독"
-     }
-    ],
-    [
-     {
-      "word": "지진",
-      "annotation": "지진"
-     }
-    ]
-   ]
-  },
-  {
    "type": "heading",
    "level": 4,
    "text": "01 각 상황이 발생하면 자신의 고향 나라에서는 어떻게 대처합니까?"
@@ -2598,27 +2575,6 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "소독": {
-   "headword": "소독",
-   "hanja": "消毒",
-   "meaning": "disinfection",
-   "characters": [
-    {
-     "char": "消",
-     "reading": "소",
-     "gloss": "to extinguish, dispel — the same 消 as in 소극적"
-    },
-    {
-     "char": "毒",
-     "reading": "독",
-     "gloss": "poison — as in 독약, 중독 “addiction”"
-    }
-   ],
-   "notes": [
-    "Literally putting out the poison. 소독약 is disinfectant; 소독하다 is what the figure on p. 44 shows being done."
-   ],
-   "surfaces": []
-  },
   "지진": {
    "headword": "지진",
    "hanja": "地震",
@@ -3223,13 +3179,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The 긴급 신고 전화 box on p. 45 is one titled box holding eight number pairs, laid out two pairs to a row to fit the margin. It is set here as a headerless table of eight rows, the book's left-hand column first, then its right. The book gives the two columns no names, so neither does this."
-  },
-  {
-   "why": "The 생각해 봅시다 photos on p. 44 carry three labels in your hand — 화재, 소독, 지진 — for four pictures. The second picture, of someone ill in bed with a telephone, has none, and is left out of the labels."
-  }
- ],
+ "notes": [],
  "slug": "08-health-and-safety"
 });

@@ -4320,15 +4320,6 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 254-256 are cut from the photographs of the pages."
-  },
-  {
-   "why": "Each of the two maps of sights and festivals, on pp. 255 and 256, is followed by a table of the boxes printed on it: the name in the first column, with its month where the book gives one, and the line printed under the name in the second. The maps print no caption of their own, so each stands under its sub-heading. The small * after 화천 산천어 축제 and 성산일출봉 on the maps, which sends the reader to the margin, is left out, as the red dots after the margin words in the prose are."
-  },
-  {
-   "why": "화천 산천어 축제 in the margin of p. 255 has both a definition and a photograph, so it is a glossary row and a picture; 성산일출봉 in the margin of p. 256 is only a name over a photograph, so it is a caption."
-  },
-  {
    "why": "The matching exercise on p. 257 keeps both columns in the order printed, so a row of the table is not a matching pair. The English of the dialect column only names the region, so as not to give the answers away."
   }
  ],

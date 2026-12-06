@@ -768,7 +768,5 @@ CHAPTER = dict(
         "The margin on p. 142 heads its OECD entry 경제협력기구, one word short "
         "of 경제협력개발기구, which is how the article itself writes it. Both "
         "stand as printed, and the entry is filed under the full name.",
-        "The two charts of 이야기 나누기 are read off the page; the world rank "
-        "printed inside each bar of the first is folded into its label.",
     ],
 )

@@ -797,5 +797,4 @@ CHAPTER = dict(
                         ("習", "습", "to practise — the same 習 as in 학습, 습관")],
         ),
     },
-
 )

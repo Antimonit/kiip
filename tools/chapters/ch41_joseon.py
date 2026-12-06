@@ -991,14 +991,4 @@ CHAPTER = dict(
             surfaces=["전해 내려오는"],
         ),
     },
-
-    extraNotes=[
-        "The pictures on pp. 212-215 are cut from the photographs of the pages.",
-        "The map of the eight provinces on p. 213 is followed by the names "
-        "printed on it.",
-        "The three provisions of the 『경국대전』 on p. 213 are printed with a "
-        "middle dot before each; they are set as a list.",
-        "The 수궁가 passage on p. 215 is set by speaker, three lines, where "
-        "the book runs it over five.",
-    ],
 )

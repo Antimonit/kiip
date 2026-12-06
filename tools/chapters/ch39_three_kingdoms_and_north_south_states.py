@@ -965,15 +965,7 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The pictures on pp. 205-206 are cut from the photographs of the "
-        "pages. The three maps on p. 205 are one picture, with their three "
-        "printed captions run together under it. The small print on the "
-        "한강 map is too fine to read in the photographs.",
-        "The 충주 고구려비 note on p. 205 sits in the margin with the glossary "
-        "and is set as a glossary row, with a figure line for its "
-        "photograph. The roof-tile note on p. 206 is a caption, and is set "
-        "as one.",
-        "The title of 이야기 나누기 on p. 207 is printed in square brackets, "
-        "which are left off here.",
+        "The small print on the 한강 map on p. 205 is too fine to read in the "
+        "photographs.",
     ],
 )

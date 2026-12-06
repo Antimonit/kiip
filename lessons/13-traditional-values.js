@@ -2854,10 +2854,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The 관련 단원 table on p. 76 merges 기본 and 문화 down its two rows."
-  }
- ],
+ "notes": [],
  "slug": "13-traditional-values"
 });

@@ -701,8 +701,5 @@ CHAPTER = dict(
     extraNotes=[
         "The margin gloss for ATM is my own wording: the book heads the entry "
         "ATM(현금자동입출금기) and leaves the definition to the article.",
-        "The five rules against messenger phishing are printed numbered in "
-        "their own box, and set here as a numbered list; the case study is "
-        "set as a quoted passage.",
     ],
 )

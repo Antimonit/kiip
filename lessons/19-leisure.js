@@ -1677,75 +1677,11 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "table",
-   "header": [
-    "여가활동 목적",
-    "2020년",
-    "2021년",
-    "2022년"
-   ],
-   "rows": [
-    [
-     "개인의 즐거움을 위해",
-     "38.9",
-     "40.6",
-     "37.8"
-    ],
-    [
-     "마음의 안정과 휴식을 위해",
-     "20.1",
-     "20.4",
-     "20.9"
-    ],
-    [
-     "스트레스 해소를 위해",
-     "13.9",
-     "12.8",
-     "10.4"
-    ],
-    [
-     "건강을 위해",
-     "7.5",
-     "7.5",
-     "9.0"
-    ],
-    [
-     "자기만족을 위해",
-     "6.3",
-     "5.2",
-     "8.1"
-    ],
-    [
-     "시간을 보내기 위해",
-     "4.9",
-     "7.2",
-     "6.1"
-    ],
-    [
-     "가족과 시간을 함께하기 위해",
-     "4.1",
-     "2.4",
-     "3.5"
-    ],
-    [
-     "대인 관계 교제를 위해",
-     "2.8",
-     "1.8",
-     "2.3"
-    ],
-    [
-     "자기 개발을 위해",
-     "1.6",
-     "1.9",
-     "1.7"
-    ],
-    [
-     "기타",
-     "0.1",
-     "0.3",
-     "0.0"
-    ]
-   ]
+   "type": "figure",
+   "text": "여가활동의 목적(문화체육관광부, 국민여가활동조사(2022))",
+   "image": "figures/19-leisure/purpose-chart.jpg",
+   "alt": "A bar chart of what people do leisure activities for, 2020, 2021 and 2022 in %: personal enjoyment 38.9, 40.6, 37.8; peace of mind and rest 20.1, 20.4, 20.9; relieving stress 13.9, 12.8, 10.4; health 7.5, 7.5, 9.0; self-satisfaction 6.3, 5.2, 8.1; passing the time 4.9, 7.2, 6.1; time with the family 4.1, 2.4, 3.5; getting on with others 2.8, 1.8, 2.3; self-development 1.6, 1.9, 1.7; other, barely legible",
+   "wide": true
   },
   {
    "type": "paragraph",
@@ -3508,12 +3444,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "The 여가시간 및 여가비용 추이 figure on p. 101 is shown as the picture from the page rather than redrawn. It layers three series over ten survey years, 2006 to 2022 — leisure hours on working days and on holidays, and monthly cost — and the small cost figures cannot be read reliably off the photograph."
-  },
-  {
-   "why": "The 여가활동의 목적 figure on p. 103 gives three years side by side, which one bar chart cannot show, so it is set as a table of 2020, 2021 and 2022. The three 기타 values are barely legible on the photograph and are the likeliest reading."
-  },
   {
    "why": "The p. 101 paragraph says leisure time on working days and holidays is rising steadily, while the 2022 graph beside it shows holiday leisure time lower in 2022 (5.5 hours) than in 2006 (6.5). It is set as printed."
   },

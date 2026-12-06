@@ -27,29 +27,6 @@ KIIP.chapter({
    "wide": true
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     {
-      "word": "도서관",
-      "annotation": "도서관"
-     }
-    ],
-    [
-     "요리 교실"
-    ],
-    [
-     "공예 교실"
-    ],
-    [
-     {
-      "word": "바리스타",
-      "annotation": "바리스타"
-     }
-    ]
-   ]
-  },
-  {
    "type": "heading",
    "level": 4,
    "text": "01 사진에 제시된 프로그램과 관련된 경험이 있습니까? 혹은 주변에서 배우는 사람을 본 적이 있습니까?"
@@ -1629,12 +1606,6 @@ KIIP.chapter({
   }
  },
  "notes": [
-  {
-   "why": "In the latest printing the four 생각해 봅시다 photos on p. 66 have no labels; the four labels are kept as the chapter had them."
-  },
-  {
-   "why": "The 평생 교육 6대 영역 table on p. 67 is set as a table, so its caption stands without a picture."
-  },
   {
    "why": "The p. 67 paragraph gives the participation rate as 28.5% (2022) and 32.3% (2023) but still says 4.3 adults in ten, the figure that went with the earlier printing's 43.4%. It is set as printed."
   }

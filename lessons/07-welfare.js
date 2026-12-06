@@ -2426,10 +2426,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The 사회보험 table on p. 41 and the 생계급여 thresholds on p. 42 are set as tables."
-  }
- ],
+ "notes": [],
  "slug": "07-welfare"
 });

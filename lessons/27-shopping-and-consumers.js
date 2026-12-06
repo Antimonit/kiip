@@ -2822,13 +2822,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The two graphs on p. 145, 모바일쇼핑 거래액 and 오프라인-온라인 쇼핑 현황, are shown as the pictures from the page rather than redrawn; their values are given in the description of each. The second caption is printed with a hyphen, 오프라인-온라인, and is set so."
-  },
-  {
-   "why": "The three consumer-protection arrangements of 이야기 나누기 are printed as a table with the names as its header, which is how they are set here."
-  }
- ],
+ "notes": [],
  "slug": "27-shopping-and-consumers"
 });

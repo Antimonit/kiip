@@ -2729,15 +2729,6 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The 24절기 box on p. 90 is a table of four seasons against six terms each, with no header row; the terms are set as one cell a season rather than one cell a term, which is how the page prints them. The latest printing gives each term its approximate date rather than its hanja."
-  },
-  {
-   "why": "The four 생각해 봅시다 photos on p. 88 each carry their own printed caption, so each is a figure of its own. The labels under them repeat those captions, to carry the word notes."
-  },
-  {
-   "why": "The four new-year dishes on p. 91 each have a photograph in the row under the descriptions. They are given as one picture."
-  },
-  {
    "why": "The page prints ‘경칩,’ with the comma inside the closing quotation mark, which is the book's own slip. It is set as printed."
   }
  ],

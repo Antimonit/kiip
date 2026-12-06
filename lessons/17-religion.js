@@ -1024,27 +1024,10 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "종교 유형 인구 비율 — 종교 유형별 인구 비율(%)(2015)(통계청, 2015). 원불교, 유교, 천도교와 기타는 합쳐도 1%에 미치지 못해 여기서는 생략했다.",
-   "unit": "%",
-   "rows": [
-    [
-     "무교",
-     56.1
-    ],
-    [
-     "개신교",
-     19.7
-    ],
-    [
-     "불교",
-     15.5
-    ],
-    [
-     "천주교",
-     7.9
-    ]
-   ]
+   "type": "figure",
+   "text": "종교 유형 인구 비율(통계청, 2015)",
+   "image": "figures/17-religion/religion-chart.jpg",
+   "alt": "A pie chart of the population by religion in 2015: no religion 56.1%, Protestant 19.7%, Buddhist 15.5%, Catholic 7.9%, and thin slices with no figure for 원불교, 유교, 천도교 and other"
   },
   {
    "type": "paragraph",
@@ -3861,16 +3844,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The figure on p. 94 is a pie chart of eight slices. Four of them — 원불교, 유교, 천도교 and 기타 — are too small to read off the page and together come to under 1%, so only the four large ones are drawn and the caption says what is missing."
-  },
-  {
-   "why": "Article 01 has four sub-headings rather than two, and article 02 has two. All six are translated."
-  },
-  {
-   "why": "The pie chart on p. 94 is drawn as a chart rather than reproduced: the picture shows nothing the chart does not, since its four small slices carry no values either."
-  }
- ],
+ "notes": [],
  "slug": "17-religion"
 });

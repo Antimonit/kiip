@@ -3758,9 +3758,6 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The thirteen portraits on p. 120 are set as a table of names and terms as well as shown as a picture."
-  },
-  {
    "why": "The aside on p. 119 prints 집무를 보왔던 (for 보았던); it is left as printed."
   },
   {

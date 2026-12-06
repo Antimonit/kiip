@@ -3,11 +3,11 @@
 
 Transcribed in your Google Doc (12.html), whose text is carried in `blocks`
 below as the Doc had it, checked against the photos of pp. 66-69. The Doc
-covers the whole chapter; the four photo labels, the three captions and the
-table's own caption come from the pages.
+covers the whole chapter; the captions and the table's own caption come from
+the pages.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
+from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE,
                TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
@@ -23,7 +23,6 @@ CHAPTER = dict(
                    "teaching kitchen, two women at a table working on a craft "
                    "with a small glass dish, and a barista pulling an espresso "
                    "at a coffee machine"),
-        LABELS("{도서관}", "요리 교실", "공예 교실", "{바리스타}"),
         HEADING(4, "01 사진에 제시된 프로그램과 관련된 경험이 있습니까? 혹은 주변에서 배우는 사람을 본 적이 있습니까?"),
         HEADING(4, "02 앞으로 한국에서 배워 보고 싶은 분야와 그 이유는 무엇입니까?"),
         SECTION("goals", "학습목표"),
@@ -501,10 +500,6 @@ CHAPTER = dict(
         ),
     },
     extraNotes=[
-        "In the latest printing the four 생각해 봅시다 photos on p. 66 have no labels; "
-        "the four labels are kept as the chapter had them.",
-        "The 평생 교육 6대 영역 table on p. 67 is set as a table, so its caption "
-        "stands without a picture.",
         "The p. 67 paragraph gives the participation rate as 28.5% (2022) and "
         "32.3% (2023) but still says 4.3 adults in ten, the figure that went "
         "with the earlier printing's 43.4%. It is set as printed.",

@@ -497,14 +497,7 @@ PART = dict(
     },
 
     extraNotes=[
-        "The 대단원 정리 on pp. 48-49 is a mind map of eight boxes rather than "
-        "a table; the boxes are set here in chapter order, which the map "
-        "itself does not have.",
         "The 대단원 정리 box for chapter 4 reads 교통와 통신, where the chapter "
         "is 교통과 통신. That is the book's own slip and stands as printed.",
-        "The quiz wants the three words that are symbols of Korea — 무궁화, 애국가, 태극기 "
-        "— and their partners spell 인천 사일로 벽화.",
-        "Pages 52-53, the opener for 제2편 교육, carry the part's name and "
-        "nothing else, so there is nothing to transcribe.",
     ],
 )

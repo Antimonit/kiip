@@ -24,7 +24,6 @@ CHAPTER = dict(
                    "with a phone in her hand, a worker in a white protective suit "
                    "spraying disinfectant outside a building, and a woman "
                    "crouching under a table with her hands over her head"),
-        LABELS("{화재}", "{소독}", "{지진}"),
         HEADING(4, "01 각 상황이 발생하면 자신의 고향 나라에서는 어떻게 대처합니까?"),
         MARGIN("구급차/응급차"),
         HEADING(4, "02 각 상황에 적절히 대처하기 위해 알고 싶은 점이나 궁금한 점은 무엇입니까?"),
@@ -775,13 +774,6 @@ CHAPTER = dict(
             characters=[("火", "화", "fire — as in 화요일, 소화기"),
                         ("災", "재", "disaster — the same 災 as in 재난, 산재")],
         ),
-        "소독": dict(
-            hanja="消毒", meaning="disinfection",
-            characters=[("消", "소", "to extinguish, dispel — the same 消 as in 소극적"),
-                        ("毒", "독", "poison — as in 독약, 중독 “addiction”")],
-            notes=["Literally putting out the poison. 소독약 is disinfectant; "
-                   "소독하다 is what the figure on p. 44 shows being done."],
-        ),
         "지진": dict(
             hanja="地震", meaning="an earthquake",
             characters=[("地", "지", "ground, earth — the same 地 as in 지위, 지역"),
@@ -1210,14 +1202,4 @@ CHAPTER = dict(
                    "without 고려 of language difference."],
         ),
     },
-
-    extraNotes=[
-        "The 긴급 신고 전화 box on p. 45 is one titled box holding eight number "
-        "pairs, laid out two pairs to a row to fit the margin. It is set here as a "
-        "headerless table of eight rows, the book's left-hand column first, then its "
-        "right. The book gives the two columns no names, so neither does this.",
-        "The 생각해 봅시다 photos on p. 44 carry three labels in your hand — 화재, 소독, "
-        "지진 — for four pictures. The second picture, of someone ill in bed with a "
-        "telephone, has none, and is left out of the labels.",
-    ],
 )

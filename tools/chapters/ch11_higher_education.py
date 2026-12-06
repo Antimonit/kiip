@@ -7,8 +7,8 @@ stops after the 유학생 table, so 주요 내용정리 and 이야기 나누기 
 and appended.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
-               MARGIN, TABLE, CELL, CHART, GLOSSARY)
+from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE,
+               MARGIN, TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=11, slug="11-higher-education",
@@ -21,7 +21,6 @@ CHAPTER = dict(
                alt="Four photographs: two hands pulling apart a stick of white "
                    "yeot toffee, round white rice cakes in a dish, a dinner "
                    "fork, and a box of tissues"),
-        LABELS("{엿}", "{찹쌀떡}", "포크", "휴지"),
         HEADING(4, "01 각 선물의 의미는 무엇이라고 생각합니까?"),
         HEADING(4, "02 자신의 고향 나라에서는 시험을 잘 보라는 의미로 어떤 선물을 건넵니까?"),
         MARGIN("찍다", "풀다"),
@@ -50,17 +49,6 @@ CHAPTER = dict(
                    "at 100.0% every year, middle to high school at 99.6-99.7%, "
                    "and high school to higher education rising from 62.0% in "
                    "2000 to 75.4% in 2010 and standing at 72.8% in 2023"),
-        CHART("상급학교진학률 현황(한국교육개발원, 교육통계 분석자료집)(단위: %) — 고등학교에서 대학교 "
-              "진학률이 70%. 막대는 고등학교에서 고등교육 기관으로의 진학률이다. 초등학교에서 중학교로는 "
-              "어느 해나 100.0%, 중학교에서 고등학교로는 99.6~99.7%로 거의 변하지 않는다.", "%",
-              [["2000년", 62.0],
-               ["2005년", 73.4],
-               ["2010년", 75.4],
-               ["2015년", 70.8],
-               ["2018년", 69.7],
-               ["2020년", 72.5],
-               ["2022년", 73.3],
-               ["2023년", 72.8]]),
         PARAGRAPH("한국은 교육열이 매우 높은 나라로 꼽히고 있다. 한국의 높은 교육열은 우수한 인재를 많이 길러내 한국 "
           "경제가 짧은 기간에 빠르게 성장하도록 하는 데에 이바지했다는 평가를 받고 있다."),
         PARAGRAPH("중학교 진학률과 고등학교 진학률은 거의 100%이며, 대학 진학률도 70%를 넘었다. 한국의 대학 "
@@ -364,17 +352,6 @@ CHAPTER = dict(
     },
 
     extraAnnotations={
-        "엿": dict(
-            meaning="yeot, a hard grain toffee",
-            notes=["Given before an exam because it sticks: 붙다 means both "
-                   "“to stick” and “to pass an exam”. 찹쌀떡 is given for the "
-                   "same reason."],
-        ),
-        "찹쌀떡": dict(
-            meaning="a glutinous rice cake",
-            notes=["Sticky, so it carries the same wish as 엿 — that the "
-                   "result should stick."],
-        ),
         "찍다": dict(
             meaning="to spear, to stab — and so, to guess an answer",
             notes=["The joke behind the fork: 찍다 is what you do with a fork, "
@@ -560,11 +537,4 @@ CHAPTER = dict(
                    "Korean Buddhism. 사(寺) is the ending on temple names."],
         ),
     },
-    extraNotes=[
-        "The labels 엿, 찹쌀떡, 포크, 휴지 under the 생각해 봅시다 photos on p. 62 are not "
-        "printed on the page.",
-        "The 상급학교진학률 graph on p. 63 draws three lines. The picture is given "
-        "for all three; the bars beside it give only the one from high school "
-        "to higher education, the other two being all but flat.",
-    ],
 )

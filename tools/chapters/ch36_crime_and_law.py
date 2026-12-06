@@ -628,11 +628,4 @@ CHAPTER = dict(
             surfaces=["교육하는"],
         ),
     },
-
-    extraNotes=[
-        "The 형사재판의 모습 drawing on p. 188 labels five seats: 배심원석, "
-        "증인석, 검사석, 변호인석 and 피고인석.",
-        "The 형법 조항 table on p. 187 is set as a table, with the words it "
-        "marks clickable in the cells.",
-    ],
 )

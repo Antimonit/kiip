@@ -671,67 +671,10 @@ KIIP.chapter({
    "wide": true
   },
   {
-   "type": "chart",
-   "caption": "OECD 주요국 물가상승률 (4월 소비자물가 상승률 발표 35개국 기준(전년 동월 대비)) (출처: 국제협력개발기구, 연합뉴스, 2023)",
-   "unit": "%",
-   "rows": [
-    [
-     "스위스",
-     2.6
-    ],
-    [
-     "그리스",
-     3.0
-    ],
-    [
-     "일본",
-     3.5
-    ],
-    [
-     "한국",
-     3.7
-    ],
-    [
-     "룩셈부르크",
-     3.7
-    ],
-    [
-     "캐나다",
-     4.4
-    ],
-    [
-     "미국",
-     4.9
-    ],
-    [
-     "벨기에",
-     5.6
-    ],
-    [
-     "프랑스",
-     5.9
-    ],
-    [
-     "G20 평균",
-     6.5
-    ],
-    [
-     "독일",
-     7.2
-    ],
-    [
-     "OECD 평균",
-     7.4
-    ],
-    [
-     "영국",
-     7.8
-    ],
-    [
-     "이탈리아",
-     8.2
-    ]
-   ]
+   "type": "figure",
+   "text": "(출처: 국제협력개발기구, 연합뉴스, 2023)",
+   "image": "figures/25-daily-economic-life/oecd-inflation.jpg",
+   "alt": "A bar chart titled OECD 주요국 물가상승률, consumer price inflation in April against a year before, for the 35 countries reporting: Switzerland 2.6%, Greece 3.0, Japan 3.5, Korea 3.7, Luxembourg 3.7, Canada 4.4, the United States 4.9, Belgium 5.6, France 5.9, the G20 average 6.5, Germany 7.2, the OECD average 7.4, the United Kingdom 7.8, Italy 8.2"
   },
   {
    "type": "section",
@@ -3171,16 +3114,10 @@ KIIP.chapter({
    "why": "The 공공 요금 gloss on p. 137 prints 목적하는 하는, with 하는 twice. That is the book's own slip and stands as printed."
   },
   {
-   "why": "The 소비자물가 추이 line chart on p. 137 and the 모바일 간편 결제 chart on p. 138 are shown as the pictures from the page rather than redrawn. The OECD 주요국 물가상승률 bars on p. 137 are redrawn."
-  },
-  {
    "why": "The source line under the OECD chart prints 국제협력개발기구; the OECD's Korean name is 경제협력개발기구. It is set as printed."
   },
   {
    "why": "In the 간편결제 chart on p. 138 the counts over the second half of 2022 and the first half of 2023 both read 2506만 7000 on the photograph; the second is printed small and may be another figure."
-  },
-  {
-   "why": "The five steps of 이야기 나누기 are printed as boxes joined by arrows; they are set here as a numbered list."
   }
  ],
  "slug": "25-daily-economic-life"

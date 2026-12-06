@@ -903,18 +903,4 @@ CHAPTER = dict(
                         ("點", "점", "a point — as in 차이점")],
         ),
     },
-
-    extraNotes=[
-        "The daggers and the dolmen on p. 200, the map on p. 202 and 참성단 are cut "
-        "from the photographs of the pages.",
-        "The chronology on p. 201 is three lists side by side, not a table "
-        "of rows. It is set here as a table with each entry on the line it "
-        "is printed on, so a row is the three columns read across at one "
-        "height and an empty cell is a gap in that column. An entry the "
-        "book breaks over two lines — 중국 문명, 인도 문명 시작 and 3·1 "
-        "운동, 대한민국 임시 정부 수립 — is one cell.",
-        "The two shaded passages on p. 202 — the 삼국유사 story and the "
-        "three surviving provisions of the 8조법 — are set as a quotation "
-        "and a numbered list.",
-    ],
 )

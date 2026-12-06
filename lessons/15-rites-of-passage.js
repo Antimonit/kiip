@@ -3375,7 +3375,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The table of age names on p. 87 is printed as four age-and-name pairs across, three rows deep, under the title [한국에서 나이를 일컫는 말] and with no header row. It is set here as a single two-column table of twelve rows, which reads better on a narrow screen, with a header 나이 / 일컫는 말 that the book does not print."
+   "why": "The age-names table on p. 87 has no header row in the book; the header 나이 / 일컫는 말 is added here."
   }
  ],
  "slug": "15-rites-of-passage"

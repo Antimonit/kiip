@@ -1034,14 +1034,4 @@ CHAPTER = dict(
             surfaces=["전래된"],
         ),
     },
-
-    extraNotes=[
-        "The margin terms on p. 209 are set beside the article each belongs "
-        "to: 신하 and 계승 with the first, 태조, 권장, 문신 and 무신 with the "
-        "second. 후삼국 시대 in that margin is a map with no definition, and "
-        "is set as a figure.",
-        "The maps and photographs on pp. 208-211 are cut from the "
-        "photographs of the pages. The three photographs on p. 211 are one "
-        "picture, with their captions run together under it.",
-    ],
 )

@@ -715,8 +715,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The 팜티프엉 text under the MBC news still on p. 170 is set as a source "
-        "line.",
         "In the 귀화 절차 box the book runs 통보하면가족관계등록부 together "
         "with no space; it is kept as printed.",
         "The eight steps of the 귀화 절차 on p. 172 are printed as one box with "

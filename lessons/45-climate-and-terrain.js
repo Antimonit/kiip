@@ -4071,13 +4071,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 234-237 are cut from the photographs of the pages."
-  },
-  {
-   "why": "The table under the ring chart on p. 235 gives the days printed on its two rings."
-  },
-  {
-   "why": "Each map is followed by the labels printed on it. The lettering on the map of mountains on p. 236 is very small in the photograph: 남포태산, 북수백산 and their heights are a best reading, and the height printed for 낭림산 could not be read and is left out."
+   "why": "The lettering on the map of mountains on p. 236 is very small in the photograph: 남포태산, 북수백산 and their heights are a best reading, and the height printed for 낭림산 could not be read and is left out."
   }
  ],
  "slug": "45-climate-and-terrain"

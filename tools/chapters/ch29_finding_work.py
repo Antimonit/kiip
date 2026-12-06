@@ -672,11 +672,4 @@ CHAPTER = dict(
         ),
         "다가가다": dict(meaning="to go up to someone, to approach"),
     },
-
-    extraNotes=[
-        "The OECD youth unemployment figures on p. 153 are set as a table, as "
-        "the book prints them, with the caption kept as a figure beneath.",
-        "The closing story is set as a quoted passage, paragraph by "
-        "paragraph, which is how the book boxes it.",
-    ],
 )

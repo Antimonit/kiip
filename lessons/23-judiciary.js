@@ -3548,10 +3548,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The three principles of 이야기 나누기 are printed as a two-column table with no header; they are set here as a list, each principle naming itself."
-  }
- ],
+ "notes": [],
  "slug": "23-judiciary"
 });

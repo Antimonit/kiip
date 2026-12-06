@@ -1838,10 +1838,6 @@ KIIP.chapter({
    "handwritten": "intercity"
   }
  },
- "notes": [
-  {
-   "why": "The pictures on pp. 28-31 are cut from the photographs of the pages."
-  }
- ],
+ "notes": [],
  "slug": "04-transport-and-communication"
 });

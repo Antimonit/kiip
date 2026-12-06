@@ -32,41 +32,6 @@ KIIP.chapter({
    "wide": true
   },
   {
-   "type": "chart",
-   "caption": "전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017)(단위: 개) — 90개 국가에서 33,499개의 한식당이 운영되고 있음. 전 세계 한식당 중 아시아 대륙에 약 84%인 28,151개가 있으며, 북중미 3,850개(11.5%), 유럽 864개(2.6%) 순임. 아시아 안에서는 중국이 15,985개(47.7%), 일본이 9,238개(27.6%)를 차지한다.",
-   "unit": "개",
-   "rows": [
-    [
-     "아시아",
-     28151
-    ],
-    [
-     "북중미",
-     3850
-    ],
-    [
-     "유럽",
-     864
-    ],
-    [
-     "오세아니아",
-     392
-    ],
-    [
-     "남미",
-     157
-    ],
-    [
-     "중동",
-     57
-    ],
-    [
-     "아프리카",
-     28
-    ]
-   ]
-  },
-  {
    "type": "heading",
    "level": 4,
    "text": "01 자신의 고향 나라에 있는 한식당에서 먹어 본 한국 음식은 무엇입니까? 한국에 와서 한국 음식을 처음 먹어 보았다면 가장 맛있게 먹은 음식은 무엇입니까?",
@@ -3199,13 +3164,6 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [
-  {
-   "why": "The warm-up on p. 80 is a world map with a bubble over each region and a small bar chart of 2009, 2014 and 2017 beside it. The picture gives all three years; the bars beside it give only the 2017 totals, one per region, and the China and Japan figures are added to their caption from the map."
-  },
-  {
-   "why": "The six rules of table manners on p. 83 each sit beside a drawing. The rules are set as a list, and the six drawings follow it as one picture."
-  }
- ],
+ "notes": [],
  "slug": "14-food-dress-and-housing"
 });

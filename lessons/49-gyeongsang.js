@@ -4143,16 +4143,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 250-253 are cut from the photographs of the pages."
-  },
-  {
-   "why": "The map on p. 252 is followed by a table of its boxes, one row for each sight or festival, in the order of the places they point at: 경상북도, 대구, 경상남도 and 울산, then 부산. The book puts 안동’s two sights in one box, 경주’s three in one and 부산’s three in one. On the map a star after a word (서원*, 늪*, 암각화*, 고분*, 유등*, 대첩*) sends the reader to the margin glossary; the stars are left out here and the words marked instead."
-  },
-  {
    "why": "In the third 부산 box the book prints no description for 해운대, 광안리 but the word 해수욕장 after them on the same line, and likewise 수산물 시장 and 전통 시장."
-  },
-  {
-   "why": "진주 남강 유등 in the margin of p. 252 is the caption of the photograph under it, not a glossary row."
   }
  ],
  "slug": "49-gyeongsang"

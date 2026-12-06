@@ -726,9 +726,6 @@ CHAPTER = dict(
     },
 
     extraNotes=[
-        "The ten guideline pictures on p. 190 are shown as the picture from "
-        "the page, and their labels are set as well, with their numbers, as "
-        "the book prints them.",
         "The interpreters' recruitment notice on p. 191 is too small on the "
         "page for its text to be read; it is shown as printed.",
     ],

@@ -690,20 +690,7 @@ KIIP.chapter({
   }
  ],
  "annotations": {},
- "notes": [
-  {
-   "why": "제2편's closing spread runs pp. 70-73."
-  },
-  {
-   "why": "The 대단원 정리 is a mind map of nine boxes rather than a table; the 한국의 교육 box at its centre carries no text of its own, and the boxes are set here in the order the map reads."
-  },
-  {
-   "why": "The quiz is not a crossword. Nine statements are listed with a syllable beside each; the four true of primary school — 6년, 40분, 취학 통지서, 알림장 — give 정동진역."
-  },
-  {
-   "why": "The screenshots and posters on pp. 72-73 are not reproduced; their captions and the text beside them are."
-  }
- ],
+ "notes": [],
  "slug": "part-2",
  "part": true
 });

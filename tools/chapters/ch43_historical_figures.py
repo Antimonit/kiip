@@ -909,15 +909,4 @@ CHAPTER = dict(
                         ("績", "적", "to spin; results — as in 성적, 실적")],
         ),
     },
-
-    extraNotes=[
-        "The pictures on pp. 220-223 are cut from the photographs of the pages. "
-        "The two photographs on p. 220 are one picture. The words printed on the "
-        "map on p. 221 are also set as labels.",
-        "The exchange between 서희 and the 거란 general, printed in small type "
-        "beside the article on p. 221, is set line by line after it.",
-        "On p. 222 허난설헌 초상 and 유관순 are printed in the margin with the "
-        "red dot of a glossary term, but they caption the two portraits and "
-        "are set as captions. 흉년 is the page’s one glossary term.",
-    ],
 )

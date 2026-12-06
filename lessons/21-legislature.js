@@ -3369,9 +3369,6 @@ KIIP.chapter({
    "why": "The new printing drops “2020년 기준으로” from the number-of-members sentence in the review; the answer, 300, still stands."
   },
   {
-   "why": "The 알아두면 좋아요 box on p. 115 no longer prints the table of seats by party (2020년 11월); the new printing shows sample ballot papers in its place, so the table is gone here too."
-  },
-  {
    "why": "The 국정 감사 article prints 궁금한, which is how the book spells it in chapter 8 as well. Set as printed."
   }
  ],

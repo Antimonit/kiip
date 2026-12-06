@@ -3807,12 +3807,6 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "The pictures on pp. 238-241 are cut from the photographs of the pages."
-  },
-  {
-   "why": "The map on p. 240 is one picture. Under it come the names printed on the map and then its call-out boxes as a table, one row to a sight or festival, ordered 서울, 인천, 경기도. The book prints the sights in red boxes and the festivals in blue ones, and sets no header over them. The asterisks it puts after 휴양림 and 고려인삼 point to the margin glossary and are left off."
-  },
-  {
    "why": "The small lettering on the 서울 둘레길 map on p. 241 is too fine to read in the photographs."
   }
  ],

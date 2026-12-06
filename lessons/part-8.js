@@ -835,22 +835,7 @@ KIIP.chapter({
  },
  "notes": [
   {
-   "why": "제8편's closing spread runs pp. 258-261. It has no crossword."
-  },
-  {
-   "why": "The map of 대단원 정리 is shown as it is printed, with its six boxes. The boxes are also set as a table under it, the region in one cell and its lines in the next, joined with a slash, as a cell holds one run of text. The two web addresses printed beside the map are set as two lines, each joining its name, its address and its description with a dash."
-  },
-  {
-   "why": "The stepping-stones game is shown as it is printed. Its eight stones are also set as two rows of four, in the order the page has them from left to right; on the page they are scattered across the water rather than set in a grid."
-  },
-  {
-   "why": "The answers to the 종합 평가 are the book's own, from 정답보기 on p. 271."
-  },
-  {
-   "why": "The 〈보기〉 boxes of questions 01, 02 and 06 are set as quoted lines, which is how the book boxes them. Question 06's stem names ㉠ and ㉡ while its box is labelled ㄱ and ㄴ; that is the book's own slip and stands as printed. Its four choices are printed as a small table under ㉠ and ㉡; each is set on one line with a slash between the two."
-  },
-  {
-   "why": "The photographs on pp. 260-261 are cut from the photographs of the pages. Each has its printed title for a caption, and the line printed under the title follows it."
+   "why": "Question 06's stem names ㉠ and ㉡ while its box is labelled ㄱ and ㄴ; that is the book's own slip and stands as printed."
   }
  ],
  "slug": "part-8",

@@ -229,16 +229,7 @@ PART = dict(
     },
 
     extraNotes=[
-        "The crossword grid is not reproduced; its clues are, with the answers "
-        "covered.",
         "Clue ㉲ prints 반듯이 where 반드시 is the word. That is the book's own "
         "slip and stands as printed.",
-        "대단원 정리 prints each chapter's points as two bullets in a table "
-        "cell; they are set here as a heading with its bullets beneath, since "
-        "a cell holds one run of text.",
-        "화폐 이야기 keeps its two tables. The pictures on each coin and note "
-        "are the book's own words; the front and back of a note are joined in "
-        "one cell with a slash, as a cell holds one run of text.",
-        "The coins and notes themselves are not reproduced.",
     ],
 )
