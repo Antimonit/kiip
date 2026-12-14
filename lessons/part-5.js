@@ -16,7 +16,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "25. 일상생활과 경제 활동"
+   "text": "일상생활과 경제 활동"
   },
   {
    "type": "bullet",
@@ -38,7 +38,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "26. 경제 성장"
+   "text": "경제 성장"
   },
   {
    "type": "bullet",
@@ -55,7 +55,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "27. 장보기와 소비자 보호"
+   "text": "장보기와 소비자 보호"
   },
   {
    "type": "bullet",
@@ -77,7 +77,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "28. 금융기관 이용하기"
+   "text": "금융기관 이용하기"
   },
   {
    "type": "bullet",
@@ -94,7 +94,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "29. 취업하기"
+   "text": "취업하기"
   },
   {
    "type": "bullet",
@@ -975,10 +975,10 @@ KIIP.chapter({
     },
     "이 ",
     {
-     "word": "담겨",
+     "word": "담겨있다",
      "annotation": "담기다"
     },
-    " 있다. 한국의 화폐에도 인물, 자연, 동물 등이 ",
+    ". 한국의 화폐에도 인물, 자연, 동물 등이 ",
     {
      "word": "소재",
      "annotation": "소재"
@@ -1042,10 +1042,10 @@ KIIP.chapter({
       },
       "이 ",
       {
-       "word": "담겨",
+       "word": "담겨있다",
        "annotation": "담기다"
       },
-      " 있다. "
+      ". "
      ],
      "translation": "A banknote holds a distinguished figure, or a symbol, that stands for the country or the region."
     },

@@ -29,7 +29,7 @@ KIIP.chapter({
      "대한민국의 국적, 속인주의, 일반귀화, 간이귀화, 특별귀화"
     ],
     [
-     "가족와 법",
+     "가족봐 법",
      "부부의 권리와 의무, 가정폭력과 이혼"
     ],
     [
@@ -1377,7 +1377,7 @@ KIIP.chapter({
  "annotations": {},
  "notes": [
   {
-   "why": "대단원 정리 prints 가족와 법 for chapter 33, where the chapter itself is 가족과 법. It is set as printed."
+   "why": "대단원 정리 prints 가족봐 법 for chapter 33, where the chapter itself is 가족과 법. It is set as printed."
   }
  ],
  "slug": "part-6",

@@ -21,15 +21,15 @@ PART = dict(
         SECTION("summary", "대단원 정리"),
         TABLE([["한국의 교육", ""],
                ["초·중·고 운영",
-                "교과와 창의적 체험 활동을 구성, 방과 후 학교 운영, 1학기는 3월 초 2학기는 8-9월 시작"],
+                "교과와 창의적 체험 활동을 구성, 방과 후 학교 운영. 1학기는 3월 초 2학기는 8-9월 시작"],
                ["초등학교",
-                "6년, 만 6세부터 입학, 취학 통지서, 기초 능력 기본 생활 습관과 바른 인성 함양에 중점"],
+                "6년, 6세부터 입학, 취학 통지서, 기초 능력 기본 생활 습관과 바른 인성 함양에 중점"],
                ["출산 지원", "산모의 건강 관리와 출산에 필요한 비용 지원"],
-               ["유치원", "만 3세부터 만5세까지 유아들이 다니는 교육부 관할 교육기관"],
+               ["유치원", "3세부터 5세까지 유아들이 다니는 교육부 관할 교육기관"],
                ["중학교", "3년, 자유 학년제, 기본 능력 및 민주 시민으로서 갖추어야 할 내용 다룸"],
                ["보육 지원",
-                "어린이집이나 유치원 다니는 영유아(만 0-5세): 보육비, 집에서 양육하는 경우: 양육수당"],
-               ["어린이집", "만 0세부터 만 5세 아이들의 보육과 교육 담당. 보건복지부 관할 보육기관"],
+                "어린이집이나 유치원 다니는 영유아 (0-5세): 보육비 집에서 양육하는 경우: 양육수당"],
+               ["어린이집", "0세부터 5세 아이들의 보육과 교육 담당. 보건복지부 관할 보육기관"],
                ["고등학교", "3년, 진로 개척 능력과 세계 시민으로서의 자질 함양"]]),
 
         SECTION("quiz", "퀴즈"),
@@ -182,15 +182,15 @@ PART = dict(
                alt="The poster for 의정부 과학도서관, with photos of a planetarium show and the library"),
         HEADING(4, "농부네 텃밭 도서관 — 시골마을 속 책놀이터"),
         PARAGRAPH("광양시 진상면 청도길 19-7 / 010-7172-5025. 독서는 기본! 마당 위를 짚라인으로 "
-                  "날아다니고, 작은 연못에서 물 배도 타는 신나는 도서관입니다!",
+                  "날아다니고, 작은 연못에서 줄 배도 타는 신나는 도서관입니다!",
                   "19-7 Cheongdo-gil, Jinsang-myeon, Gwangyang / "
                   "010-7172-5025. Reading is only the start! A library where "
-                  "you fly over the yard on a zip line and ride a boat on a "
+                  "you fly over the yard on a zip line and ride a rope-pulled boat on a "
                   "little pond."),
         FIGURE(None, image="nongbune.jpg",
                alt="The poster for 농부네 텃밭 도서관, with photos of the garden and the pond"),
         HEADING(4, "문정헌 — 글이 샘솟는 집"),
-        PARAGRAPH("경북 경주시 태종로 755 / 054-742-6070. 고분들 사이 고즈넉한 한옥도서관, "
+        PARAGRAPH("경북 경주시 태종로 755 / 054-742-6070. 고분들 사이 고즈넉한 한옥 도서관, "
                   "신라시대의 정취를 느끼며 낭만적인 독서여행을 떠나보세요!",
                   "755 Taejong-ro, Gyeongju, Gyeongsangbuk-do / "
                   "054-742-6070. A quiet 한옥 library among the old burial "

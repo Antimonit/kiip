@@ -22,11 +22,11 @@ KIIP.chapter({
     ],
     [
      "초·중·고 운영",
-     "교과와 창의적 체험 활동을 구성, 방과 후 학교 운영, 1학기는 3월 초 2학기는 8-9월 시작"
+     "교과와 창의적 체험 활동을 구성, 방과 후 학교 운영. 1학기는 3월 초 2학기는 8-9월 시작"
     ],
     [
      "초등학교",
-     "6년, 만 6세부터 입학, 취학 통지서, 기초 능력 기본 생활 습관과 바른 인성 함양에 중점"
+     "6년, 6세부터 입학, 취학 통지서, 기초 능력 기본 생활 습관과 바른 인성 함양에 중점"
     ],
     [
      "출산 지원",
@@ -34,7 +34,7 @@ KIIP.chapter({
     ],
     [
      "유치원",
-     "만 3세부터 만5세까지 유아들이 다니는 교육부 관할 교육기관"
+     "3세부터 5세까지 유아들이 다니는 교육부 관할 교육기관"
     ],
     [
      "중학교",
@@ -42,11 +42,11 @@ KIIP.chapter({
     ],
     [
      "보육 지원",
-     "어린이집이나 유치원 다니는 영유아(만 0-5세): 보육비, 집에서 양육하는 경우: 양육수당"
+     "어린이집이나 유치원 다니는 영유아 (0-5세): 보육비 집에서 양육하는 경우: 양육수당"
     ],
     [
      "어린이집",
-     "만 0세부터 만 5세 아이들의 보육과 교육 담당. 보건복지부 관할 보육기관"
+     "0세부터 5세 아이들의 보육과 교육 담당. 보건복지부 관할 보육기관"
     ],
     [
      "고등학교",
@@ -666,9 +666,9 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "광양시 진상면 청도길 19-7 / 010-7172-5025. 독서는 기본! 마당 위를 짚라인으로 날아다니고, 작은 연못에서 물 배도 타는 신나는 도서관입니다!"
+    "광양시 진상면 청도길 19-7 / 010-7172-5025. 독서는 기본! 마당 위를 짚라인으로 날아다니고, 작은 연못에서 줄 배도 타는 신나는 도서관입니다!"
    ],
-   "translation": "19-7 Cheongdo-gil, Jinsang-myeon, Gwangyang / 010-7172-5025. Reading is only the start! A library where you fly over the yard on a zip line and ride a boat on a little pond.",
+   "translation": "19-7 Cheongdo-gil, Jinsang-myeon, Gwangyang / 010-7172-5025. Reading is only the start! A library where you fly over the yard on a zip line and ride a rope-pulled boat on a little pond.",
    "sentences": [
     {
      "spans": [
@@ -684,9 +684,9 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "마당 위를 짚라인으로 날아다니고, 작은 연못에서 물 배도 타는 신나는 도서관입니다!"
+      "마당 위를 짚라인으로 날아다니고, 작은 연못에서 줄 배도 타는 신나는 도서관입니다!"
      ],
-     "translation": "A library where you fly over the yard on a zip line and ride a boat on a little pond."
+     "translation": "A library where you fly over the yard on a zip line and ride a rope-pulled boat on a little pond."
     }
    ]
   },
@@ -704,7 +704,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "경북 경주시 태종로 755 / 054-742-6070. 고분들 사이 고즈넉한 한옥도서관, 신라시대의 정취를 느끼며 낭만적인 독서여행을 떠나보세요!"
+    "경북 경주시 태종로 755 / 054-742-6070. 고분들 사이 고즈넉한 한옥 도서관, 신라시대의 정취를 느끼며 낭만적인 독서여행을 떠나보세요!"
    ],
    "translation": "755 Taejong-ro, Gyeongju, Gyeongsangbuk-do / 054-742-6070. A quiet 한옥 library among the old burial mounds; set off on a romantic reading journey with the air of the Silla period about you.",
    "sentences": [
@@ -716,7 +716,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "고분들 사이 고즈넉한 한옥도서관, 신라시대의 정취를 느끼며 낭만적인 독서여행을 떠나보세요!"
+      "고분들 사이 고즈넉한 한옥 도서관, 신라시대의 정취를 느끼며 낭만적인 독서여행을 떠나보세요!"
      ],
      "translation": "A quiet 한옥 library among the old burial mounds; set off on a romantic reading journey with the air of the Silla period about you."
     }
