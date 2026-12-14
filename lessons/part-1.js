@@ -5,7 +5,7 @@ KIIP.chapter({
  "number": 1,
  "unit": "사회",
  "title": "대단원 마무리",
- "titleEnglish": "Closing the part",
+ "titleEnglish": "Part 1 review: summary, quiz and practice test",
  "chapterGlossary": [],
  "blocks": [
   {

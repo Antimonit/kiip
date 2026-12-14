@@ -69,7 +69,8 @@
       if (part.titleEn) head.appendChild(el("span", "part-en", part.titleEn));
       /* the four pages that close the part, where they are built */
       if (part.closing) {
-        var link = el("a", "part-link", "대단원 마무리");
+        var link = el("a", "part-link", "대단원 마무리 ");
+        link.appendChild(el("span", "part-link-en", "Part review"));
         link.href = "lesson.html?ch=" + encodeURIComponent(part.closing);
         head.appendChild(link);
       }

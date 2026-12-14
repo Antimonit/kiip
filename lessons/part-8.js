@@ -5,7 +5,7 @@ KIIP.chapter({
  "number": 8,
  "unit": "지리",
  "title": "대단원 마무리",
- "titleEnglish": "Closing the part",
+ "titleEnglish": "Part 8 review: summary and practice test",
  "chapterGlossary": [],
  "blocks": [
   {

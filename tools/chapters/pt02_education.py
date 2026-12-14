@@ -15,7 +15,7 @@ from . import SECTION, HEADING, PARAGRAPH, BULLET, FIGURE, TABLE
 
 PART = dict(
     number=2, slug="part-2", part=True,
-    unit="교육", title="대단원 마무리", titleEn="Closing the part",
+    unit="교육", title="대단원 마무리", titleEn="Part 2 review: summary, quiz and practice test",
 
     append=[
         SECTION("summary", "대단원 정리"),

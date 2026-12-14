@@ -5,7 +5,7 @@ KIIP.chapter({
  "number": 7,
  "unit": "역사",
  "title": "대단원 마무리",
- "titleEnglish": "Closing the part",
+ "titleEnglish": "Part 7 review: summary and practice test",
  "chapterGlossary": [],
  "blocks": [
   {

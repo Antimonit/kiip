@@ -88,6 +88,46 @@ body {
 
 a { color: var(--accent); }
 
+/* --- what the site is, and what its colours mean ------------------ */
+
+.intro {
+  max-width: 44rem;
+  margin: 0 0 2.75rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.intro p { margin: 0 0 0.8rem; }
+.howto { margin: 0; padding-left: 1.2rem; }
+.howto li { margin-bottom: 0.35rem; }
+
+.colour-key {
+  display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem;
+  margin: 0.9rem 0 0;
+  font-size: 0.82rem; color: var(--ink-soft);
+}
+
+/* samples of the marks the text uses, drawn the same way */
+.key-word {
+  font-family: var(--ko);
+  padding: 0.1em 0.2em; border-radius: 3px;
+  background: var(--anno);
+  color: var(--ink);
+}
+.key-word.is-glossed { background: var(--anno-gloss); }
+.key-blank {
+  display: inline-block; width: 2.2em; height: 1em;
+  vertical-align: -0.12em; border-radius: 2px;
+  background: var(--ink-soft);
+}
+
+.part-link-en { font-family: var(--ui); }
+
+.site-foot {
+  margin-top: 3rem; padding-top: 1.2rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8rem; color: var(--ink-soft);
+}
+
 /* an address the book prints, made a link: long ones may break anywhere
    rather than push a phone's column wide */
 a.ext { overflow-wrap: anywhere; }

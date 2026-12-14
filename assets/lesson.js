@@ -704,6 +704,44 @@
 
   wireCrosswords();
 
+  /* --- what the colours mean -----------------------------------------
+     One line under the title, naming only what this page has: the words
+     the book glosses in its margin, the other annotated words, and the
+     covered answers. */
+
+  (function colourKey() {
+    var items = [];
+    function word(cls, label) {
+      var s = el("span", "key-item");
+      var w = el("span", "key-word" + cls, "단어");
+      w.lang = "ko";
+      s.appendChild(w);
+      s.appendChild(document.createTextNode(" " + label));
+      items.push(s);
+    }
+    if (docEl.querySelector("button.anno.is-glossed")) {
+      word(" is-glossed", "the book's margin words");
+    }
+    if (docEl.querySelector("button.anno:not(.is-glossed)")) {
+      word("", "words with notes");
+    }
+    if (items.length) items[0].insertBefore(
+      document.createTextNode("Tap a word: "), items[0].firstChild);
+    if (docEl.querySelector("button.blank")) {
+      var s = el("span", "key-item");
+      var box = el("span", "key-blank");
+      box.setAttribute("aria-hidden", "true");
+      s.appendChild(document.createTextNode("Tap "));
+      s.appendChild(box);
+      s.appendChild(document.createTextNode(" to show an answer"));
+      items.push(s);
+    }
+    if (!items.length) return;
+    var key = el("p", "colour-key");
+    items.forEach(function (s) { key.appendChild(s); });
+    head.appendChild(key);
+  })();
+
   runs().forEach(function (group) {
     var b = el("button", "split-toggle", "Side by side");
     b.type = "button";

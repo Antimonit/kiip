@@ -5,7 +5,7 @@ KIIP.chapter({
  "number": 5,
  "unit": "경제",
  "title": "대단원 마무리",
- "titleEnglish": "Closing the part",
+ "titleEnglish": "Part 5 review: summary, quiz and practice test",
  "chapterGlossary": [],
  "blocks": [
   {
