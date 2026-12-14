@@ -19,7 +19,7 @@ PART = dict(
 
     append=[
         SECTION("summary", "대단원 정리"),
-        FIGURE("한국의 지역", image="regions-map.jpg",
+        FIGURE(None, image="regions-map.jpg",
                alt="A map of South Korea coloured by region, with a boxed "
                    "note joined by a line to each of the six regions",
                wide=True),
@@ -34,7 +34,7 @@ PART = dict(
         BULLET("한국관광공사 — http://www.visitkorea.or.kr — 한국의 관광 정보에 대하여 자세하고 "
                "다양하게 안내받을 수 있는 사이트"),
         HEADING(4, "수도권과 관련 있는 돌을 밟아서 물을 건너가세요."),
-        FIGURE("징검다리", image="stepping-stones.jpg",
+        FIGURE(None, image="stepping-stones.jpg",
                alt="A girl on the left bank and a red flag on the right, "
                    "with eight labelled stepping stones in the water "
                    "between them",

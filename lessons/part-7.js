@@ -38,7 +38,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "사다리",
+   "text": "",
    "image": "figures/part-7/ladder.jpg",
    "alt": "위의 다섯 칸에서 내려오는 세로줄 다섯 개와 그 사이를 잇는 가로줄들. 줄을 따라 내려가면 아래의 다섯 칸 가운데 하나에 닿는다.",
    "wide": true
@@ -139,7 +139,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "우표 두 장 (대한민국 KOREA 2008, 250)",
+   "text": "",
    "image": "figures/part-7/stamps.jpg",
    "alt": "왼쪽은 곰과 호랑이 앞에 선 사람, 오른쪽은 꽃 사이에 아이를 가운데 두고 선 남녀"
   },

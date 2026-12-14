@@ -15,7 +15,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 지역",
+   "text": "",
    "image": "figures/part-8/regions-map.jpg",
    "alt": "A map of South Korea coloured by region, with a boxed note joined by a line to each of the six regions",
    "wide": true
@@ -68,7 +68,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "징검다리",
+   "text": "",
    "image": "figures/part-8/stepping-stones.jpg",
    "alt": "A girl on the left bank and a red flag on the right, with eight labelled stepping stones in the water between them",
    "wide": true
