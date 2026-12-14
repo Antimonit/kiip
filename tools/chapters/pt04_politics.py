@@ -111,25 +111,29 @@ PART = dict(
         PARAGRAPH("다양한 의견을 하나로 모으기 위해 많은 사람들의 의견에 따라 결정하는 것."),
         PARAGRAPH("{다수결} 결정 방식으로는 선거와 같은 대표자 선출, 학급 회장 선출, 학급에서 소풍 장소 "
           "결정 등이 있다."),
-        FIGURE("교실에서 손을 들어 소풍 장소를 정하는 아이들 — 칠판에 ‘제12회 봄소풍 장소 투표’"),
+        FIGURE(None, image="majority.jpg",
+               alt="A drawing of children in a classroom raising their hands in front of a blackboard reading 제12회 봄소풍 장소 투표"),
         HEADING(3, "관용"),
         PARAGRAPH("자신의 신념만을 절대시하지 않고 다른 사람의 이익과 신념, 가치도 인정하고 {포용}하는 "
           "생각과 태도."),
         PARAGRAPH("{관용}은 민주주의의 {다양성}의 {전제}이며 {소수자}들이 어떠한 {탄압}이나 {소외} 없이 "
           "{더불어} 살아가는 것을 {보장}하는 데 있어 중요한 {요소}이다."),
-        FIGURE("길에서 서로 다른 주장을 든 사람들이 마주 선 모습"),
+        FIGURE(None, image="tolerance.jpg",
+               alt="A drawing of people of different ages and backgrounds holding up signs in the street, one reading NO!"),
         HEADING(3, "토론"),
         PARAGRAPH("어떤 문제에 대해 찬성과 반대의 의견을 말하며 {논의}하는 것."),
         PARAGRAPH("{토론}은 찬성하는 쪽과 반대하는 쪽이 있어서 서로 자기의 주장이 {옳음}을 "
           "{내세우며|내세우다} 각각 자기 쪽의 주장을 {받아들이도록|받아들이다} {상대방} 또는 "
           "{제3자}를 {설득}하는 것이다."),
-        FIGURE("‘제2회 □△ 토론 대회’ — 찬성과 반대 표지를 놓고 마주 앉은 학생들"),
+        FIGURE(None, image="debate.jpg",
+               alt="A drawing of pupils facing each other across a table under a banner reading 제2회 □△ 토론 대회"),
         HEADING(3, "타협"),
         PARAGRAPH("어떤 일을 서로 {양보}해서 {협의}하는 것."),
         PARAGRAPH("{타협}은 민주주의 {의사 결정} 과정에서 {합의}를 이끌어 내는 하나의 방식이다. 서로 "
           "다른 주장이 있을 때 서로의 {입장}에서 조금씩 {물러나|물러나다} 양보와 타협을 하게 "
           "되면 더 많은 사람이 {만족}할 만한 결과를 얻을 수도 있다."),
-        FIGURE("돈주머니와 임금 인상을 놓고 악수하는 두 사람 — “올라간 게 조금이겠”, “네!”"),
+        FIGURE(None, image="compromise.jpg",
+               alt="A drawing of two men shaking hands between two sacks, one marked ₩ and one marked 일"),
 
         SECTION("feature", "한국 대통령과 만난 정상들"),
         PARAGRAPH("2020년 3월 G20 특별 {정상회의}는 주요 20개국 {협의체} 정상들이 {화상}으로 한자리에 "

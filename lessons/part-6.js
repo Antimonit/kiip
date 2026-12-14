@@ -1147,6 +1147,12 @@ KIIP.chapter({
    "text": "출입국·외국인청"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/immigration.jpg",
+   "alt": "Officials unveiling the sign of 인천출입국·외국인청 above a glass entrance"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "법무부 소속으로 내외국인의 출입국 심사, 국적 취득, 비자 발급 등과 관련된 업무를 담당한다."
@@ -1167,6 +1173,12 @@ KIIP.chapter({
    "text": "대법원"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/supreme-court.jpg",
+   "alt": "The tall white Supreme Court building"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "대법원은 한국 최고의 법원으로 심급제도에서 마지막 재판을 담당한다."
@@ -1185,6 +1197,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "행정복지센터"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/community-centre.jpg",
+   "alt": "A low modern community centre with a square in front"
   },
   {
    "type": "paragraph",
@@ -1213,6 +1231,12 @@ KIIP.chapter({
    "text": "대한법률구조공단"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/legal-aid.jpg",
+   "alt": "The white office block of 대한법률구조공단"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "대한법률구조공단은 경제적으로 어렵거나 법을 모르기 때문에 법의 보호를 충분히 받지 못하는 사람들을 위해 법률에 관한 각종 지원을 담당한다."
@@ -1231,6 +1255,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "경찰서"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/police.jpg",
+   "alt": "A police station building with cars parked in front"
   },
   {
    "type": "paragraph",
@@ -1259,6 +1289,12 @@ KIIP.chapter({
    "text": "검찰청"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/prosecution.jpg",
+   "alt": "The large office block of the prosecution service"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "검찰청은 범죄수사, 공소 제기 등 검사의 사무를 총괄하는 행정기관이다. 대검찰청과 고등검찰청, 지방검찰청이 있다."
@@ -1283,6 +1319,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "국가인권위원회"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/human-rights.jpg",
+   "alt": "A glass building with the sign 국가인권위원회"
   },
   {
    "type": "paragraph",
@@ -1311,6 +1353,12 @@ KIIP.chapter({
    "text": "국민권익위원회"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-6/anti-corruption.jpg",
+   "alt": "The entrance of a building with the sign 국민권익위원회"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "국민권익위원회는 국민들의 고충 처리와 관련된 업무를 담당하면서 불합리한 행정제도를 개선하고 부정부패를 규제하는 업무를 담당한다."
@@ -1324,10 +1372,6 @@ KIIP.chapter({
      "translation": "The Anti-Corruption and Civil Rights Commission handles the work to do with dealing with people’s grievances, putting unreasonable administrative arrangements right and curbing corruption."
     }
    ]
-  },
-  {
-   "type": "figure",
-   "text": "여덟 기관의 건물 사진 — 인천출입국·외국인청, 대법원, 행정복지센터, 대한법률구조공단, 경찰서, 검찰청, 국가인권위원회, 국민권익위원회"
   }
  ],
  "annotations": {},

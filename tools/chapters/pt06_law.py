@@ -121,16 +121,22 @@ PART = dict(
 
         SECTION("feature", "법 관련 기관 이야기"),
         HEADING(4, "출입국·외국인청"),
+        FIGURE(None, image="immigration.jpg",
+               alt="Officials unveiling the sign of 인천출입국·외국인청 above a glass entrance"),
         PARAGRAPH("법무부 소속으로 내외국인의 출입국 심사, 국적 취득, 비자 발급 등과 관련된 업무를 "
                   "담당한다.",
                   "Part of the Ministry of Justice, it handles the work to do "
                   "with immigration control for Koreans and foreigners alike, "
                   "the acquisition of nationality and the issue of visas."),
         HEADING(4, "대법원"),
+        FIGURE(None, image="supreme-court.jpg",
+               alt="The tall white Supreme Court building"),
         PARAGRAPH("대법원은 한국 최고의 법원으로 심급제도에서 마지막 재판을 담당한다.",
                   "The Supreme Court is Korea’s highest court and hears the "
                   "final trial in the system of instances."),
         HEADING(4, "행정복지센터"),
+        FIGURE(None, image="community-centre.jpg",
+               alt="A low modern community centre with a square in front"),
         PARAGRAPH("행정복지센터는 과거 동사무소, 동주민센터로 불리던 것이 2016년부터 이름이 바뀌었다. "
                   "주민 자치와 주민 복리를 위한 행정을 담당하고 있다.",
                   "The community service centre is what used to be called the "
@@ -138,6 +144,8 @@ PART = dict(
                   "the administration of local self-government and residents’ "
                   "welfare."),
         HEADING(4, "대한법률구조공단"),
+        FIGURE(None, image="legal-aid.jpg",
+               alt="The white office block of 대한법률구조공단"),
         PARAGRAPH("대한법률구조공단은 경제적으로 어렵거나 법을 모르기 때문에 법의 보호를 충분히 받지 "
                   "못하는 사람들을 위해 법률에 관한 각종 지원을 담당한다.",
                   "The Korea Legal Aid Corporation handles every kind of "
@@ -145,6 +153,8 @@ PART = dict(
                   "protection of the law because they are in financial "
                   "difficulty or do not know the law."),
         HEADING(4, "경찰서"),
+        FIGURE(None, image="police.jpg",
+               alt="A police station building with cars parked in front"),
         PARAGRAPH("경찰서는 각 지역에서 경찰 행정을 맡아 하는 관청이다. 경찰서 밑에는 지구대 및 파출소가 "
                   "있어서 공공질서를 지키는 역할을 수행한다.",
                   "A police station is the office that carries out police "
@@ -152,6 +162,8 @@ PART = dict(
                   "units and the local posts, which do the work of keeping "
                   "public order."),
         HEADING(4, "검찰청"),
+        FIGURE(None, image="prosecution.jpg",
+               alt="The large office block of the prosecution service"),
         PARAGRAPH("검찰청은 범죄수사, 공소 제기 등 검사의 사무를 총괄하는 행정기관이다. 대검찰청과 "
                   "고등검찰청, 지방검찰청이 있다.",
                   "The prosecution service is the administrative body that "
@@ -160,6 +172,8 @@ PART = dict(
                   "Office, the high prosecutors’ offices and the district "
                   "prosecutors’ offices."),
         HEADING(4, "국가인권위원회"),
+        FIGURE(None, image="human-rights.jpg",
+               alt="A glass building with the sign 국가인권위원회"),
         PARAGRAPH("국가인권위원회는 모든 사람의 인권 보호와 향상을 위한 업무를 수행한다. 입법, 행정, "
                   "사법 3부 어디에도 속하지 않는 독립적 지위를 가지고 있다.",
                   "The National Human Rights Commission carries out the work "
@@ -167,14 +181,14 @@ PART = dict(
                   "holds an independent standing, belonging to none of the "
                   "three branches — legislature, executive, judiciary."),
         HEADING(4, "국민권익위원회"),
+        FIGURE(None, image="anti-corruption.jpg",
+               alt="The entrance of a building with the sign 국민권익위원회"),
         PARAGRAPH("국민권익위원회는 국민들의 고충 처리와 관련된 업무를 담당하면서 불합리한 행정제도를 "
                   "개선하고 부정부패를 규제하는 업무를 담당한다.",
                   "The Anti-Corruption and Civil Rights Commission handles "
                   "the work to do with dealing with people’s grievances, "
                   "putting unreasonable administrative arrangements right and "
                   "curbing corruption."),
-        FIGURE("여덟 기관의 건물 사진 — 인천출입국·외국인청, 대법원, 행정복지센터, 대한법률구조공단, "
-               "경찰서, 검찰청, 국가인권위원회, 국민권익위원회"),
     ],
 
     extraNotes=[

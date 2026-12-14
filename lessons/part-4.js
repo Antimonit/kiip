@@ -823,7 +823,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "교실에서 손을 들어 소풍 장소를 정하는 아이들 — 칠판에 ‘제12회 봄소풍 장소 투표’"
+   "text": "",
+   "image": "figures/part-4/majority.jpg",
+   "alt": "A drawing of children in a classroom raising their hands in front of a blackboard reading 제12회 봄소풍 장소 투표"
   },
   {
    "type": "heading",
@@ -961,7 +963,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "길에서 서로 다른 주장을 든 사람들이 마주 선 모습"
+   "text": "",
+   "image": "figures/part-4/tolerance.jpg",
+   "alt": "A drawing of people of different ages and backgrounds holding up signs in the street, one reading NO!"
   },
   {
    "type": "heading",
@@ -1079,7 +1083,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "‘제2회 □△ 토론 대회’ — 찬성과 반대 표지를 놓고 마주 앉은 학생들"
+   "text": "",
+   "image": "figures/part-4/debate.jpg",
+   "alt": "A drawing of pupils facing each other across a table under a banner reading 제2회 □△ 토론 대회"
   },
   {
    "type": "heading",
@@ -1203,7 +1209,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "돈주머니와 임금 인상을 놓고 악수하는 두 사람 — “올라간 게 조금이겠”, “네!”"
+   "text": "",
+   "image": "figures/part-4/compromise.jpg",
+   "alt": "A drawing of two men shaking hands between two sacks, one marked ₩ and one marked 일"
   },
   {
    "type": "section",

@@ -111,6 +111,8 @@ PART = dict(
                   "one can find what multicultural kindergartens, "
                   "preparatory schools and focus schools there are in the "
                   "area where one lives."),
+        FIGURE("경상남도 다문화유치원 현황", image="gyeongnam.jpg",
+               alt="The multicultural kindergarten page of the 경상남도 office of education, with a map of the province"),
         HEADING(4, "다문화 유치원"),
         PARAGRAPH("다문화 유아를 위한 언어 및 기초 학습 등 맞춤형 교육을 지원하고, 모든 유아와 학부모를 "
                   "대상으로 다문화 이해 교육 프로그램을 운영한다.",
@@ -118,6 +120,8 @@ PART = dict(
                   "language, basic learning and so on — and runs programmes "
                   "on understanding a multicultural society for all the "
                   "children and their parents."),
+        FIGURE("경기도 양평중 다문화 예비학교 안내문(베트남어)", image="yangpyeong.jpg",
+               alt="A notice in Vietnamese from 양평 middle school about its multicultural preparatory class"),
         HEADING(4, "다문화 예비학교"),
         PARAGRAPH("중도 입국한 국제 결혼 가정 자녀 학생이나 외국인 학생의 경우, 부족한 한국어 실력 등의 "
                   "이유로 바로 일반 학교로 진학하는 데 어려움을 겪을 수 있다. 이러한 다문화 학생들의 학교 "
@@ -128,6 +132,8 @@ PART = dict(
                   "Korean is not yet good enough. To help such students "
                   "settle into school, multicultural preparatory schools are "
                   "run that teach Korean and Korean culture intensively."),
+        FIGURE("청도 교육지원청 제공", image="cheongdo.jpg",
+               alt="A hall full of pupils under a banner reading 다 함께 행복한 세상 만들기"),
         HEADING(4, "다문화 중점 학교"),
         PARAGRAPH("일반 학교 중 다문화 학생들이 다수 재학하고 있는 학교를 다문화 중점 학교로 지정하여, 모든 "
                   "학생을 대상으로 다문화 인식 제고 등 다문화 친화적 교육프로그램을 기획·운영하고 있다.",
@@ -136,6 +142,8 @@ PART = dict(
                   "plan and run multicultural-friendly programmes for every "
                   "student, such as raising awareness of a multicultural "
                   "society."),
+        FIGURE("다문화 대안학교인 지구촌 학교 신입생 모집 안내", image="jiguchon.jpg",
+               alt="A school newsletter from 지구촌학교 announcing admissions for 2019"),
         HEADING(4, "다문화 학생을 위한 대안 학교"),
         PARAGRAPH("학업을 중단하거나 개인적 특성에 맞는 교육을 원하는 다문화 학생을 위한 학력 인정 "
                   "대안학교가 운영되고 있다. 한국어, 영어, 제2외국어를 동시에 배우는 다중 언어 특화 교육 "
@@ -152,9 +160,6 @@ PART = dict(
                   "improve employability; and 인천한누리학교, which runs a range "
                   "of specialised programmes — raising attainment, career "
                   "courses, hands-on activities."),
-        FIGURE("네 자료 사진 — 경상남도 다문화유치원 현황, 경기도 양평중 다문화 예비학교 안내문(베트남어), "
-               "청도 교육지원청 제공 다문화 중점학교 현수막, 다문화 대안학교인 지구촌 학교 신입생 모집 "
-               "안내"),
 
         SECTION("feature", "책도 읽고 체험도 하는 별별 도서관"),
         HEADING(4, "삼청공원 숲속도서관 — 숲 속의 열린 도서관"),
@@ -164,6 +169,8 @@ PART = dict(
                   "outside the city centre, the place is full of the scent of "
                   "the woods. Run about in the ‘infant forest playground’ "
                   "opposite the library, and read with nature around you."),
+        FIGURE(None, image="samcheong.jpg",
+               alt="The poster for 삼청공원 숲속도서관, with photos of the building and children at a reading"),
         HEADING(4, "의정부 과학도서관 — 별도 보고 책도 보고!"),
         PARAGRAPH("의정부시 추동로 124번길 52 / 031-828-8670. 과학꿈나무들은 모두 여기로! 과학 "
                   "도서는 물론 야간관측, 4D 체험까지 할 수 있는 과학도서관에서 꿈을 키워봐요.",
@@ -171,6 +178,8 @@ PART = dict(
                   "budding scientists this way! Grow your dream at a science "
                   "library where there is night observation and 4D as well as "
                   "science books."),
+        FIGURE(None, image="uijeongbu.jpg",
+               alt="The poster for 의정부 과학도서관, with photos of a planetarium show and the library"),
         HEADING(4, "농부네 텃밭 도서관 — 시골마을 속 책놀이터"),
         PARAGRAPH("광양시 진상면 청도길 19-7 / 010-7172-5025. 독서는 기본! 마당 위를 짚라인으로 "
                   "날아다니고, 작은 연못에서 물 배도 타는 신나는 도서관입니다!",
@@ -178,6 +187,8 @@ PART = dict(
                   "010-7172-5025. Reading is only the start! A library where "
                   "you fly over the yard on a zip line and ride a boat on a "
                   "little pond."),
+        FIGURE(None, image="nongbune.jpg",
+               alt="The poster for 농부네 텃밭 도서관, with photos of the garden and the pond"),
         HEADING(4, "문정헌 — 글이 샘솟는 집"),
         PARAGRAPH("경북 경주시 태종로 755 / 054-742-6070. 고분들 사이 고즈넉한 한옥도서관, "
                   "신라시대의 정취를 느끼며 낭만적인 독서여행을 떠나보세요!",
@@ -185,6 +196,7 @@ PART = dict(
                   "054-742-6070. A quiet 한옥 library among the old burial "
                   "mounds; set off on a romantic reading journey with the air "
                   "of the Silla period about you."),
-        FIGURE("네 도서관 홍보물 — 삼청공원 숲속도서관, 의정부 과학도서관, 농부네 텃밭 도서관, 문정헌"),
+        FIGURE(None, image="munjeongheon.jpg",
+               alt="The poster for 문정헌, with photos of the burial mounds and the 한옥 library"),
     ],
 )

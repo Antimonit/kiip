@@ -130,6 +130,8 @@ PART = dict(
                   "what 세시풍속 means. Here are the best-known of the terms "
                   "and the festivals."),
         HEADING(4, "[입춘] 양력 2월 4일"),
+        FIGURE(None, image="ipchun.jpg",
+               alt="Paper strips with 입춘대길 written on them, pasted on an old wooden gate"),
         PARAGRAPH("1년의 시작을 알리는 봄을 대표하는 절기인 입춘. 이날은 콩을 문이나 마루에 뿌려 악귀를 "
                   "쫓고 좋은 글귀를 써서 천장에 붙이곤 하였다. 봄이면 흔히 보이는 ‘입춘대길 立春大吉’이 "
                   "대표적인 예이다.",
@@ -140,6 +142,8 @@ PART = dict(
                   "‘입춘대길 立春大吉’ commonly seen in spring is the best-known "
                   "example."),
         HEADING(4, "[소서] 양력 7월 7일"),
+        FIGURE(None, image="soseo.jpg",
+               alt="A bowl of 수제비, dough flakes in soup"),
         PARAGRAPH("소서. 즉 작은 여름이라 하는데, 이때부터 본격적인 무더위가 시작되며 각종 채소나 과일이 "
                   "풍성해진다. 특히 단오때부터 즐기기 시작하는 ‘국수’와 ‘수제비’ 등이 이 시기에 가장 맛이 "
                   "좋다고 한다.",
@@ -148,6 +152,8 @@ PART = dict(
                   "plentiful. ‘국수’ and ‘수제비’, which people begin to enjoy "
                   "from 단오, are said to taste best at this time."),
         HEADING(4, "[처서] 양력 8월 23일"),
+        FIGURE(None, image="cheoseo.jpg",
+               alt="Silver grass against an orange sunset"),
         PARAGRAPH("여름이 지나 더위도 가시고 선선한 가을을 맞이하게 된다고 하여 처서라 불렀다. 처서가 "
                   "지나면 따가운 햇볕이 누그러져 풀이 더 자라지 않기 때문에 산소의 풀을 깎아 벌초를 한다.",
                   "It was called 처서 because summer passes, the heat goes and "
@@ -155,16 +161,19 @@ PART = dict(
                   "softens and the grass grows no further, so the grass on "
                   "the graves is cut in 벌초."),
         HEADING(4, "[동지] 양력 12월 22일"),
+        FIGURE(None, image="dongji.jpg",
+               alt="A bowl of red-bean porridge, 팥죽, with rice balls in it"),
         PARAGRAPH("1년 중 밤이 가장 길고, 낮이 가장 짧은 날이다. 붉은 색의 팥죽을 먹어 귀신을 쫓는 풍습이 "
                   "지금까지 이어져 오고 있다. 팥죽에는 나이만큼 새알이라 불리는 떡을 넣었다.",
                   "The day with the longest night and the shortest day of the "
                   "year. The custom of eating red 팥죽 to drive off spirits has "
                   "carried on to this day. Into the 팥죽 went rice cakes called "
                   "새알, as many as one’s years."),
-        FIGURE("네 절기 사진 — 입춘의 문에 붙인 입춘대길, 소서의 수제비, 처서의 들녘, 동지의 팥죽"),
 
         SECTION("feature", "한국의 세시풍속 이야기: 명절"),
         HEADING(4, "[설날] 음력 1월 1일"),
+        FIGURE(None, image="seollal.jpg",
+               alt="A family in hanbok sitting together at New Year"),
         PARAGRAPH("음력으로 한 해가 시작되는 새해 첫 달의 첫날, 서로에게 ‘새해 복 많이 받으세요.’라고 "
                   "인사하며 덕담을 나누는 풍습이 있는 명절",
                   "The first day of the first month of the new year on the "
@@ -172,6 +181,8 @@ PART = dict(
                   "one another with ‘새해 복 많이 받으세요’ and exchanging good "
                   "wishes."),
         HEADING(4, "[정월대보름] 음력 1월 15일"),
+        FIGURE(None, image="daeboreum.jpg",
+               alt="Bowls of walnuts and peanuts, the 부럼 cracked on 정월대보름"),
         PARAGRAPH("음력 정월보름날을 말하며 나쁜 일을 물리치고 좋은 일이 오기를 바라는 마음에서 부럼 "
                   "깨물기, 더위팔기, 귀밝이술 마시기, 줄다리기, 다리밟기, 고싸움, 돌싸움, 쥐불놀이 등을 "
                   "하는 명절",
@@ -181,6 +192,8 @@ PART = dict(
                   "귀밝이술, hold tug-of-war, walk the bridges, and hold 고싸움, "
                   "돌싸움 and 쥐불놀이."),
         HEADING(4, "[삼짇날] 음력 3월 3일"),
+        FIGURE(None, image="samjitnal.jpg",
+               alt="Rice cakes topped with purple flower petals, 화전"),
         PARAGRAPH("다시 새로운 농사일을 시작할 시점에 겨울 동안 움츠렸던 몸과 마음을 펴고 한 해의 건강과 "
                   "평화를 비는 명절",
                   "The festival at which, as the new farming year is about to "
@@ -188,6 +201,8 @@ PART = dict(
                   "in over the winter and pray for health and peace for the "
                   "year."),
         HEADING(4, "[단오] 음력 5월 5일"),
+        FIGURE(None, image="dano.jpg",
+               alt="A drawing of a woman in hanbok on a swing"),
         PARAGRAPH("모내기를 끝내고 풍년을 기원하는 제사이기도 한 단오는 단오떡을 해먹고 여자는 창포물에 "
                   "머리를 감고 그네를 뛰며 남자는 씨름을 하면서 하루를 보내는 명절",
                   "단오, which is also the rite praying for a good harvest "
@@ -196,19 +211,21 @@ PART = dict(
                   "and ride the swings, and the men wrestle 씨름, spending the "
                   "day so."),
         HEADING(4, "[유두] 음력 6월 15일"),
+        FIGURE(None, image="yudu.jpg",
+               alt="A drawing of a woman washing her hair in a stream, under purple flowers"),
         PARAGRAPH("신라 때부터 유래한 것으로, 나쁜 일을 떨어 버리기 위하여 동쪽으로 흐르는 물에 머리를 "
                   "감는 풍습이 있는 명절",
                   "Dating from the Silla period, the festival with the custom "
                   "of washing one’s hair in east-flowing water to shake off "
                   "ill fortune."),
         HEADING(4, "[추석] 음력 8월 15일"),
+        FIGURE(None, image="chuseok.jpg",
+               alt="A drawing of a rabbit pounding rice cakes"),
         PARAGRAPH("음력 팔월 보름을 일컫는 말로 가을의 한가운데 달이며 또한 팔월의 한가운데 날이라는 뜻을 "
                   "지니고 있는 연중 으뜸인 명절",
                   "The name for the fifteenth of the eighth lunar month: the "
                   "middle month of autumn and the middle day of the eighth "
                   "month, and the foremost festival of the year."),
-        FIGURE("여섯 명절 사진 — 설날의 세배, 정월대보름의 부럼, 삼짇날의 화전, 단오의 그네, 유두, "
-               "추석의 달과 토끼"),
     ],
 
     extraAnnotations={

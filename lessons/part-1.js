@@ -536,7 +536,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "태극기를 든 사람들이 만세를 부르는 그림"
+   "text": "",
+   "image": "figures/part-1/samiljeol.jpg",
+   "alt": "A drawing of three people in hanbok and school uniform waving 태극기"
   },
   {
    "type": "heading",
@@ -586,7 +588,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "대한민국헌법 제1장 제1조 — ① 대한민국은 민주공화국이다. ② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다."
+   "text": "",
+   "image": "figures/part-1/constitution.jpg",
+   "alt": "Article 1 of the Constitution over a gavel and an open book: ① 대한민국은 민주공화국이다. ② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다."
   },
   {
    "type": "heading",
@@ -636,7 +640,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "광복으로 서울 서대문형무소를 나서는 독립지사들의 환호하는 모습. 한국학중앙연구원"
+   "text": "광복으로 서울 서대문형무소를 나서는 독립지사들의 환호하는 모습. 한국학중앙연구원",
+   "image": "figures/part-1/seodaemun.jpg",
+   "alt": "A black-and-white photo of a cheering crowd outside the prison"
   },
   {
    "type": "heading",
@@ -721,7 +727,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "단군릉, 개천절 기념행사. 한국학중앙연구원"
+   "text": "단군릉, 개천절 기념행사. 한국학중앙연구원",
+   "image": "figures/part-1/dangun.jpg",
+   "alt": "People in costume at a ceremony in front of the stepped stone tomb"
   },
   {
    "type": "heading",
@@ -761,7 +769,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "훈민정음을 반포하는 세종대왕 그림"
+   "text": "",
+   "image": "figures/part-1/hunminjeongeum.jpg",
+   "alt": "A drawing of King Sejong on his throne with Hangul letters floating around him and 훈민정음 written down the side"
   },
   {
    "type": "section",
@@ -892,7 +902,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "현충원 모습"
+   "text": "현충원 모습",
+   "image": "figures/part-1/hyeonchungwon.jpg",
+   "alt": "Rows of gravestones with flowers at the national cemetery"
   },
   {
    "type": "heading",
@@ -953,7 +965,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국군의 날 행진 모습"
+   "text": "국군의 날 행진 모습",
+   "image": "figures/part-1/armed-forces-day.jpg",
+   "alt": "Cadets marching in ranks with flags"
   }
  ],
  "annotations": {

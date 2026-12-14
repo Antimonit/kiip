@@ -937,8 +937,8 @@ KIIP.chapter({
   {
    "type": "section",
    "kind": "feature",
-   "text": "화폐 이야기",
-   "titleTranslation": "The story on the money"
+   "text": "화폐 이야기: 동전",
+   "titleTranslation": "The story on the money: coins"
   },
   {
    "type": "paragraph",
@@ -1088,44 +1088,123 @@ KIIP.chapter({
    "text": "동전"
   },
   {
+   "type": "figure",
+   "text": "1원 (일 원)",
+   "image": "figures/part-5/coin-1.jpg",
+   "alt": "A 1-won coin: a 무궁화 flower on one side, 1 on the other"
+  },
+  {
    "type": "table",
-   "header": [
-    "동전",
-    "최초 발행",
-    "그림"
-   ],
    "rows": [
     [
-     "1원 (일 원)",
-     "1966년 8월 16일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)",
+     "최초 발행",
+     "1966년 8월 16일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)"
+    ],
+    [
+     "그림",
      "무궁화"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "5원 (오 원)",
+   "image": "figures/part-5/coin-5.jpg",
+   "alt": "A 5-won coin: the turtle ship on one side, 5 on the other"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "1966년 8월 16일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)"
     ],
     [
-     "5원 (오 원)",
-     "1966년 8월 16일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)",
+     "그림",
      "거북선"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "10원 (십 원)",
+   "image": "figures/part-5/coin-10.jpg",
+   "alt": "A 10-won coin: the 다보탑 pagoda on one side, 10 on the other"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "1966년 8월 16일 (현재 사용되는 모습과 같은 동전은 2006년 12월 18일)"
     ],
     [
-     "10원 (십 원)",
-     "1966년 8월 16일 (현재 사용되는 모습과 같은 동전은 2006년 12월 18일)",
+     "그림",
      "다보탑"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "50원 (오십 원)",
+   "image": "figures/part-5/coin-50.jpg",
+   "alt": "A 50-won coin: an ear of rice on one side, 50 on the other"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "1972년 12월 1일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)"
     ],
     [
-     "50원 (오십 원)",
-     "1972년 12월 1일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)",
+     "그림",
      "벼이삭"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "100원 (백 원)",
+   "image": "figures/part-5/coin-100.jpg",
+   "alt": "A 100-won coin: Admiral Yi Sun-sin on one side, 100 on the other"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "1970년 11월 30일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)"
     ],
     [
-     "100원 (백 원)",
-     "1970년 11월 30일 (현재 사용되는 모습과 같은 동전은 1983년 1월 15일)",
+     "그림",
      "충무공 이순신"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "500원 (오백 원)",
+   "image": "figures/part-5/coin-500.jpg",
+   "alt": "A 500-won coin: a crane on one side, 500 on the other"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "1982년 6월 12일"
     ],
     [
-     "500원 (오백 원)",
-     "1982년 6월 12일",
+     "그림",
      "두루미"
     ]
    ]
+  },
+  {
+   "type": "section",
+   "kind": "feature",
+   "text": "화폐 이야기: 지폐"
   },
   {
    "type": "heading",
@@ -1133,31 +1212,77 @@ KIIP.chapter({
    "text": "지폐"
   },
   {
+   "type": "figure",
+   "text": "1,000원 (천 원)",
+   "image": "figures/part-5/note-1000.jpg",
+   "alt": "The front and back of the 1,000-won note: Yi Hwang, and a landscape painting"
+  },
+  {
    "type": "table",
-   "header": [
-    "지폐",
-    "최초 발행",
-    "그림"
-   ],
    "rows": [
     [
-     "1,000원 (천 원)",
-     "1975년 8월 14일 (현재 사용되는 모습과 같은 지폐는 2007년 1월 22일)",
+     "최초 발행",
+     "1975년 8월 14일 (현재 사용되는 모습과 같은 지폐는 2007년 1월 22일)"
+    ],
+    [
+     "그림",
      "앞: 이황, 성균관 명륜당, 매화 / 뒤: 정선의 계상정거도"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "5,000원 (오천 원)",
+   "image": "figures/part-5/note-5000.jpg",
+   "alt": "The front and back of the 5,000-won note: Yi I, and a painting of plants and insects"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "1972년 7월 1일 (현재 사용되는 모습과 같은 지폐는 2006년 1월 2일)"
     ],
     [
-     "5,000원 (오천 원)",
-     "1972년 7월 1일 (현재 사용되는 모습과 같은 지폐는 2006년 1월 2일)",
+     "그림",
      "앞: 이이, 오죽헌과 오죽 / 뒤: 신사임당의 초충도"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "10,000원 (만 원)",
+   "image": "figures/part-5/note-10000.jpg",
+   "alt": "The front and back of the 10,000-won note: King Sejong, and an armillary sphere"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "1973년 6월 12일 (현재 사용되는 모습과 같은 지폐는 2007년 1월 22일)"
     ],
     [
-     "10,000원 (만 원)",
-     "1973년 6월 12일 (현재 사용되는 모습과 같은 지폐는 2007년 1월 22일)",
+     "그림",
      "앞: 세종대왕, 일월오봉도, 용비어천가 / 뒤: 혼천의, 천상열차분야지도, 보현산 천문대 망원경"
+    ]
+   ]
+  },
+  {
+   "type": "figure",
+   "text": "50,000원 (오만 원)",
+   "image": "figures/part-5/note-50000.jpg",
+   "alt": "The front and back of the 50,000-won note: Sin Saimdang, and paintings of plum blossom and bamboo"
+  },
+  {
+   "type": "table",
+   "rows": [
+    [
+     "최초 발행",
+     "2009년 6월 23일"
     ],
     [
-     "50,000원 (오만 원)",
-     "2009년 6월 23일",
+     "그림",
      "앞: 신사임당, 묵포도도, 초충도수병의 가지 / 뒤: 어몽룡의 월매도, 이정의 풍죽도"
     ]
    ]

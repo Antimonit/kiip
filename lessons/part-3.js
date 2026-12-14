@@ -883,6 +883,12 @@ KIIP.chapter({
    "text": "[입춘] 양력 2월 4일"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/ipchun.jpg",
+   "alt": "Paper strips with 입춘대길 written on them, pasted on an old wooden gate"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "1년의 시작을 알리는 봄을 대표하는 절기인 입춘. 이날은 콩을 문이나 마루에 뿌려 악귀를 쫓고 좋은 글귀를 써서 천장에 붙이곤 하였다. 봄이면 흔히 보이는 ‘입춘대길 立春大吉’이 대표적인 예이다."
@@ -913,6 +919,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "[소서] 양력 7월 7일"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/soseo.jpg",
+   "alt": "A bowl of 수제비, dough flakes in soup"
   },
   {
    "type": "paragraph",
@@ -947,6 +959,12 @@ KIIP.chapter({
    "text": "[처서] 양력 8월 23일"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/cheoseo.jpg",
+   "alt": "Silver grass against an orange sunset"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "여름이 지나 더위도 가시고 선선한 가을을 맞이하게 된다고 하여 처서라 불렀다. 처서가 지나면 따가운 햇볕이 누그러져 풀이 더 자라지 않기 때문에 산소의 풀을 깎아 벌초를 한다."
@@ -971,6 +989,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "[동지] 양력 12월 22일"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/dongji.jpg",
+   "alt": "A bowl of red-bean porridge, 팥죽, with rice balls in it"
   },
   {
    "type": "paragraph",
@@ -1000,10 +1024,6 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "figure",
-   "text": "네 절기 사진 — 입춘의 문에 붙인 입춘대길, 소서의 수제비, 처서의 들녘, 동지의 팥죽"
-  },
-  {
    "type": "section",
    "kind": "feature",
    "text": "한국의 세시풍속 이야기: 명절"
@@ -1012,6 +1032,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "[설날] 음력 1월 1일"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/seollal.jpg",
+   "alt": "A family in hanbok sitting together at New Year"
   },
   {
    "type": "paragraph",
@@ -1034,6 +1060,12 @@ KIIP.chapter({
    "text": "[정월대보름] 음력 1월 15일"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/daeboreum.jpg",
+   "alt": "Bowls of walnuts and peanuts, the 부럼 cracked on 정월대보름"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "음력 정월보름날을 말하며 나쁜 일을 물리치고 좋은 일이 오기를 바라는 마음에서 부럼 깨물기, 더위팔기, 귀밝이술 마시기, 줄다리기, 다리밟기, 고싸움, 돌싸움, 쥐불놀이 등을 하는 명절"
@@ -1052,6 +1084,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "[삼짇날] 음력 3월 3일"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/samjitnal.jpg",
+   "alt": "Rice cakes topped with purple flower petals, 화전"
   },
   {
    "type": "paragraph",
@@ -1074,6 +1112,12 @@ KIIP.chapter({
    "text": "[단오] 음력 5월 5일"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/dano.jpg",
+   "alt": "A drawing of a woman in hanbok on a swing"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "모내기를 끝내고 풍년을 기원하는 제사이기도 한 단오는 단오떡을 해먹고 여자는 창포물에 머리를 감고 그네를 뛰며 남자는 씨름을 하면서 하루를 보내는 명절"
@@ -1092,6 +1136,12 @@ KIIP.chapter({
    "type": "heading",
    "level": 4,
    "text": "[유두] 음력 6월 15일"
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/yudu.jpg",
+   "alt": "A drawing of a woman washing her hair in a stream, under purple flowers"
   },
   {
    "type": "paragraph",
@@ -1114,6 +1164,12 @@ KIIP.chapter({
    "text": "[추석] 음력 8월 15일"
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-3/chuseok.jpg",
+   "alt": "A drawing of a rabbit pounding rice cakes"
+  },
+  {
    "type": "paragraph",
    "spans": [
     "음력 팔월 보름을 일컫는 말로 가을의 한가운데 달이며 또한 팔월의 한가운데 날이라는 뜻을 지니고 있는 연중 으뜸인 명절"
@@ -1127,10 +1183,6 @@ KIIP.chapter({
      "translation": "The name for the fifteenth of the eighth lunar month: the middle month of autumn and the middle day of the eighth month, and the foremost festival of the year."
     }
    ]
-  },
-  {
-   "type": "figure",
-   "text": "여섯 명절 사진 — 설날의 세배, 정월대보름의 부럼, 삼짇날의 화전, 단오의 그네, 유두, 추석의 달과 토끼"
   }
  ],
  "annotations": {

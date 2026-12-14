@@ -119,7 +119,8 @@ PART = dict(
                   "세계에 민족의 {자주 독립}을 {선언}하고 독립 만세를 외친 민족 운동이었다. "
                   "이러한 한국의 자주 독립 {정신}을 기념하기 위하여 정부는 1949년에 3월 1일을 "
                   "국경일로 정하였다."),
-        FIGURE("태극기를 든 사람들이 만세를 부르는 그림"),
+        FIGURE(None, image="samiljeol.jpg",
+               alt="A drawing of three people in hanbok and school uniform waving 태극기"),
 
         HEADING(4, "7월 17일(제헌절): 대한민국 최초의 헌법이 제정된 날을 기념하는 날"),
         PARAGRAPH("자유 민주주의를 기본으로 한 대한민국 헌법의 {제정}(1948년 7월 12일)과 "
@@ -127,8 +128,8 @@ PART = dict(
                   "목적으로 제정된 국경일이다. 국경일들은 모두 {공휴일}(공적으로 쉬기로 정해진 "
                   "날)로 되어 왔으나, 2008년부터는 국경일의 {지위}는 유지하지만 공휴일에서는 "
                   "{제외}되었다."),
-        FIGURE("대한민국헌법 제1장 제1조 — ① 대한민국은 민주공화국이다. ② 대한민국의 주권은 "
-               "국민에게 있고, 모든 권력은 국민으로부터 나온다."),
+        FIGURE(None, image="constitution.jpg",
+               alt="Article 1 of the Constitution over a gavel and an open book: ① 대한민국은 민주공화국이다. ② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다."),
 
         HEADING(4, "8월 15일(광복절): 일본의 지배에서 벗어나 독립한 것을 기념하는 날"),
         PARAGRAPH("1945년 8월 15일 일본의 {항복}으로 제2차 세계 대전이 {종식}되어 한국이 "
@@ -136,8 +137,9 @@ PART = dict(
                   "일본의 지배로부터 벗어난 날과 {독립국}으로서 정부가 수립된 날을 기념하기 위해 "
                   "매년 8월 15일을 광복절이라 하고 국경일로 지정하였다. ‘{광복}’이란 ‘빛을 "
                   "되찾다’는 뜻으로서 잃었던 {국권}의 {회복}을 의미한다."),
-        FIGURE("광복으로 서울 서대문형무소를 나서는 독립지사들의 환호하는 모습. "
-               "한국학중앙연구원"),
+        FIGURE("광복으로 서울 서대문형무소를 나서는 독립지사들의 환호하는 모습. 한국학중앙연구원",
+               image="seodaemun.jpg",
+               alt="A black-and-white photo of a cheering crowd outside the prison"),
 
         HEADING(4, "10월 3일(개천절): 한국 최초의 국가인 고조선이 만들어진 것을 기념하는 날"),
         PARAGRAPH("기원전 2333년(戊辰年), {음력} 10월 3일에 {국조} {단군}이 최초의 민족 국가인 "
@@ -146,14 +148,16 @@ PART = dict(
                   "{상징적}으로 표현한 것으로 민족의 {탄생}이나 {민족사}의 시작을 의미한다. 음력 "
                   "10월 3일로 {지켜오다가|지키다} 그 뒤 음력보다 {양력}을 주로 쓰게 되면서, "
                   "개천절도 1949년에 양력 10월 3일로 바뀌었다."),
-        FIGURE("단군릉, 개천절 기념행사. 한국학중앙연구원"),
+        FIGURE("단군릉, 개천절 기념행사. 한국학중앙연구원", image="dangun.jpg",
+               alt="People in costume at a ceremony in front of the stepped stone tomb"),
 
         HEADING(4, "10월 9일(한글날): 세종대왕이 한글 만든 것을 기념하는 날"),
         PARAGRAPH("〈훈민정음〉 해례본(해설한 책)에 적힌 ‘정통(正統) 11년 9월 {상한}(上澣)-세종 "
                   "28년 9월’을 양력으로 {환산}하면 10월 9일이 되어, 이날을 훈민정음을 "
                   "{반포}(세상에 널리 퍼뜨려 모두 알게 함)한 날로 {확정}하였다. 그리하여 한글 "
                   "{창제} 500주년인 1946년부터 10월 9일을 한글날로 지켜 오고 있다."),
-        FIGURE("훈민정음을 반포하는 세종대왕 그림"),
+        FIGURE(None, image="hunminjeongeum.jpg",
+               alt="A drawing of King Sejong on his throne with Hangul letters floating around him and 훈민정음 written down the side"),
 
         SECTION("feature", "국가 기념일"),
         HEADING(3, "국가 기념일: 국가가 제정·주관하는 기념일"),
@@ -178,7 +182,8 @@ PART = dict(
                   "{묵념}을 하고 나라를 위해 싸우다 숨진 국군 {장병} 및 {순국선열}(나라를 위해 "
                   "목숨을 바친 분)들을 추모하는 시간을 갖는다. 현충일에는 각 {관공서}를 비롯하여 "
                   "각 기업, 단체, 가정 등에서 태극기를 게양한다."),
-        FIGURE("현충원 모습"),
+        FIGURE("현충원 모습", image="hyeonchungwon.jpg",
+               alt="Rows of gravestones with flowers at the national cemetery"),
 
         HEADING(4, "10월 1일(국군의 날): 한국 군대의 창설과 발전을 기념하여 정한 날"),
         PARAGRAPH("1950년 10월 1일은 한국군이 {남침}한 북한 {공산군}을 {반격}한 끝에 "
@@ -187,7 +192,8 @@ PART = dict(
         PARAGRAPH("이 날에는 육군·해군·공군·해병대 및 육군사관학교, 해군사관학교, 공군사관학교, "
                   "육군3사관학교, 국군간호사관학교 {생도}들의 {행진} 등 각종 기념 행사가 열리기도 "
                   "한다."),
-        FIGURE("국군의 날 행진 모습"),
+        FIGURE("국군의 날 행진 모습", image="armed-forces-day.jpg",
+               alt="Cadets marching in ranks with flags"),
     ],
 
     extraAnnotations={

@@ -462,6 +462,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "경상남도 다문화유치원 현황",
+   "image": "figures/part-2/gyeongnam.jpg",
+   "alt": "The multicultural kindergarten page of the 경상남도 office of education, with a map of the province"
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "다문화 유치원"
@@ -480,6 +486,12 @@ KIIP.chapter({
      "translation": "It supports tailored teaching for multicultural infants — language, basic learning and so on — and runs programmes on understanding a multicultural society for all the children and their parents."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "경기도 양평중 다문화 예비학교 안내문(베트남어)",
+   "image": "figures/part-2/yangpyeong.jpg",
+   "alt": "A notice in Vietnamese from 양평 middle school about its multicultural preparatory class"
   },
   {
    "type": "heading",
@@ -508,6 +520,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "청도 교육지원청 제공",
+   "image": "figures/part-2/cheongdo.jpg",
+   "alt": "A hall full of pupils under a banner reading 다 함께 행복한 세상 만들기"
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "다문화 중점 학교"
@@ -526,6 +544,12 @@ KIIP.chapter({
      "translation": "Ordinary schools with a large number of multicultural students are designated multicultural focus schools, and plan and run multicultural-friendly programmes for every student, such as raising awareness of a multicultural society."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "다문화 대안학교인 지구촌 학교 신입생 모집 안내",
+   "image": "figures/part-2/jiguchon.jpg",
+   "alt": "A school newsletter from 지구촌학교 announcing admissions for 2019"
   },
   {
    "type": "heading",
@@ -552,10 +576,6 @@ KIIP.chapter({
      "translation": "Among them are 지구촌학교, which specialises in multilingual teaching where Korean, English and a second foreign language are learnt at once; 서울다솜관광고등학교 and 한국폴리텍다솜고등학교, which give vocational education to improve employability; and 인천한누리학교, which runs a range of specialised programmes — raising attainment, career courses, hands-on activities."
     }
    ]
-  },
-  {
-   "type": "figure",
-   "text": "네 자료 사진 — 경상남도 다문화유치원 현황, 경기도 양평중 다문화 예비학교 안내문(베트남어), 청도 교육지원청 제공 다문화 중점학교 현수막, 다문화 대안학교인 지구촌 학교 신입생 모집 안내"
   },
   {
    "type": "section",
@@ -595,6 +615,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-2/samcheong.jpg",
+   "alt": "The poster for 삼청공원 숲속도서관, with photos of the building and children at a reading"
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "의정부 과학도서관 — 별도 보고 책도 보고!"
@@ -625,6 +651,12 @@ KIIP.chapter({
      "translation": "Grow your dream at a science library where there is night observation and 4D as well as science books."
     }
    ]
+  },
+  {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-2/uijeongbu.jpg",
+   "alt": "The poster for 의정부 과학도서관, with photos of a planetarium show and the library"
   },
   {
    "type": "heading",
@@ -659,6 +691,12 @@ KIIP.chapter({
    ]
   },
   {
+   "type": "figure",
+   "text": "",
+   "image": "figures/part-2/nongbune.jpg",
+   "alt": "The poster for 농부네 텃밭 도서관, with photos of the garden and the pond"
+  },
+  {
    "type": "heading",
    "level": 4,
    "text": "문정헌 — 글이 샘솟는 집"
@@ -686,7 +724,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "네 도서관 홍보물 — 삼청공원 숲속도서관, 의정부 과학도서관, 농부네 텃밭 도서관, 문정헌"
+   "text": "",
+   "image": "figures/part-2/munjeongheon.jpg",
+   "alt": "The poster for 문정헌, with photos of the burial mounds and the 한옥 library"
   }
  ],
  "annotations": {},
