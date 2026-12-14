@@ -14,7 +14,6 @@
 
   var listEl = document.querySelector("[data-list]");
   var emptyEl = document.querySelector("[data-empty]");
-  var progressEl = document.querySelector("[data-progress]");
 
   var byNumber = {};
   built.forEach(function (l) { byNumber[l.number] = l; });
@@ -26,8 +25,6 @@
       return { number: l.number, title: l.title, articles: [] };
     })
   }];
-
-  var total = parts.reduce(function (n, p) { return n + p.chapters.length; }, 0);
 
   var el = KIIP.el;
 
@@ -84,11 +81,6 @@
     sec.appendChild(rows);
     listEl.appendChild(sec);
   });
-
-  if (progressEl) {
-    progressEl.textContent =
-      built.length + " of " + total + " chapters written up";
-  }
 
   emptyEl.textContent = "No chapters yet. Run the build to generate them.";
   emptyEl.hidden = sections > 0;
