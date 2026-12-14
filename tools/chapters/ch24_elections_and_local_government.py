@@ -15,7 +15,7 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 A도시의 지역 사회 문제와 관련된 사진입니다."),
-        FIGURE("길가에 쌓인 쓰레기 봉투와 버려진 물건들", image="rubbish.jpg",
+        FIGURE(None, image="rubbish.jpg",
                alt="Overflowing street rubbish skips, with bin bags, boxes and "
                    "litter piled on the pavement around them"),
         HEADING(4, "01 사진 속에 나타난 A도시의 문제는 무엇이고, 누가 해결해야 합니까?"),
@@ -110,7 +110,7 @@ CHAPTER = dict(
           "라고도 불린다."),
         FIGURE("지방 선거 홍보 포스터", image="local-poster.jpg",
                alt="A poster for the 13 June local elections, ‘6.13. 아름다운 "
-                   "선거 행복한 우리 동네’ (a beautiful election, a happy"
+                   "선거 행복한 우리 동네’ (a beautiful election, a happy "
                    "neighbourhood), over a sky above a town"),
 
         HEADING(2, "지방자치의 모습"),

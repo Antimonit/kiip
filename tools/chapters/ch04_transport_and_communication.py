@@ -118,12 +118,12 @@ CHAPTER = dict(
           "air pollution, local authorities run unstaffed hire schemes that "
           "let anyone use a bicycle easily, at any time and anywhere. The "
           "public bicycles go by many names — 따릉이 (Seoul), 타슈 (Daejeon), "
-          "누비자 (Changwon), 온누리 (Suncheon), 타랑께 (Gwangju), 어울림 (Sejong), "
+          "누비자 (Changwon), 온누리 (Suncheon), 타랑께 (Gwangju), 어울링 (Sejong), "
           "여수랑 (Yeosu). One can book through the website or the app, or go "
           "to a stand, buy a pass on the spot and ride straight away."),
         PARAGRAPH("주민들의 편의를 도모하고, 교통체증, 대기오염 문제를 해결하기 위해 각 지방자치단체에서는 자전거를 "
           "누구나, 언제나, 어디서나 쉽고 편리하게 이용할 수 있는 무인 대여 시스템을 운영하고 있다. 공공 "
-          "자전거의 이름은 ‘따릉이’(서울), ‘타슈’(대전), ‘누비자’(창원), ‘온누리’(순천), ‘타랑께’(광주), ‘어울림’(세종), ‘여수랑’(여수) 등으로 다양하다. 누리집이나 앱으로 예약해서 이용하거나 "
+          "자전거의 이름은 ‘따릉이’(서울), ‘타슈’(대전), ‘누비자’(창원), ‘온누리’(순천), ‘타랑께’(광주), ‘어울링’(세종), ‘여수랑’(여수) 등으로 다양하다. 누리집이나 앱으로 예약해서 이용하거나 "
           "대여소에 가서 직접 이용권을 구매한 뒤 바로 이용할 수 있다."),
         SECTION("part", "02 한국에서 많이 사용하는 통신수단은 무엇일까?"),
         HEADING(2, "통신수단의 종류와 이용", translation=
@@ -269,7 +269,7 @@ CHAPTER = dict(
                    "towards a camera on a tripod"),
         PARAGRAPH("수많은 {장르}의 1인 방송 중 어떤 콘텐츠가 시청자들의 클릭을 {유도했|유도하다}을까? 동영상 플랫폼인 "
           "유튜브에서 가장 많이 조회된 방송 콘텐츠 유형은 8,198만 회를 기록한 ‘커버’ 영상이었다(2018년 5월 기준). 커버 영상이란 유명 가수의 노래나 춤을 {모방하|모방하다}거나 {재해석한|재해석하다} "
-          "콘텐츠이다. 2위는 바람이 부는 소리, 연필로 글씨를 쓰는 소리, 바스락거리{는} 소리 등으로 뇌를 "
+          "콘텐츠이다. 2위는 바람이 부는 소리, 연필로 글씨를 쓰는 소리, {바스락거리는|바스락거리다} 소리 등으로 뇌를 "
           "자극해 심리적인 안정을 유도하는 ‘ASMR’ 영상이 기록했다. 3위는 ‘HOW TO’ 영상이다. "
           "대인관계, 업무, 게임, 연애, DIY 등 여러 분야와 관련된 ‘방법’을 알려준다. 4위는 ‘OOTD’ "
           "영상이다. ‘Outfit Of The Day(오늘의 {의상})’의 준말로 그날 그날 자신이 입은 패션을 "
@@ -519,8 +519,8 @@ CHAPTER = dict(
                 "— 釋 = to explain/release)")],
             surfaces=["재해석한"],
         ),
-        "는": dict(
-            meaning="바스락거리다 — \"to rustle\" (an onomatopoeic native Korean "
+        "바스락거리다": dict(
+            meaning="\"to rustle\" (an onomatopoeic native Korean "
                 "verb, mimicking the sound of dry leaves, paper, plastic "
                 "wrap rustling)",
             notes=["~거리다 is a common suffix attached to sound-mimicking or "

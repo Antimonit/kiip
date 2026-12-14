@@ -14,7 +14,7 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국의 다양한 가족의 모습입니다."),
-        FIGURE("한국의 다양한 가족의 모습", image="families.jpg",
+        FIGURE(None, image="families.jpg",
                alt="Four photographs: three generations sitting together on "
                    "a sofa, parents walking with two children across a "
                    "field, a young couple cheering among moving boxes, and a "
@@ -84,7 +84,7 @@ CHAPTER = dict(
           "크기의 집을 찾는 사람이 늘고 있고 대형마트나 편의점에서는 혼자서 간단히 먹을 수 있는 간편식 매출이 "
           "급증하였다. 작은 크기의 가전제품도 많아졌을 뿐 아니라, 가전제품 사는 것 자체를 번거로워 하는 1인 "
           "가구를 위해 가전제품을 빌려주는 서비스도 늘어나고 있다."),
-        FIGURE("간편식 비빔밥", image="bibimbap.jpg",
+        FIGURE(None, image="bibimbap.jpg",
                alt="The red box of a ready-made bibimbap meal, with a bowl "
                    "of rice and vegetables, a spoon and chopsticks on the "
                    "front"),
@@ -169,7 +169,7 @@ CHAPTER = dict(
         PARAGRAPH("또한 가족 대신에 {식구}라는 표현을 사용하기도 하는데 식구는 한 상에서 같이 밥을 먹는 사이라는 "
           "뜻이다. 그래서 한국 사람들은 종종 “언제 밥 한번 같이 먹자.”라는 말을 하는데, 이는 가족처럼 "
           "{친밀하게|친밀하다} 지내고 싶다는 표현이기도 하다."),
-        FIGURE("가족이 함께 식사하는 모습", image="family-meal.jpg",
+        FIGURE(None, image="family-meal.jpg",
                alt="A smiling father, mother, son and daughter at a "
                    "restaurant table covered with plates of food"),
         MARGIN("{집단주의} / {개인주의}"),

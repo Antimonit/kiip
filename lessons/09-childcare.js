@@ -1267,7 +1267,7 @@ KIIP.chapter({
     },
     " 속 찌꺼기를 빼는 데 도움을 준다고 한다."
    ],
-   "translation": "After giving birth, women undergo postpartum care (산후 조리). At this time, seaweed soup (미역국) is typically eaten. Seaweed, rich in nutrients, purifies the new mother's blood and helps breast milk flow well. What's eaten after childbirth differs by country. For example, in Vietnam, dishes of stir-fried chicken, shrimp, and beef, along with a vegetable called '사오옷' (probably referring to a specific Vietnamese herb — the romanization here is a bit unclear), are commonly eaten, which is said to help remove residue from inside the womb.",
+   "translation": "After giving birth, women undergo postpartum care (산후 조리). At this time, seaweed soup (미역국) is typically eaten. Seaweed, rich in nutrients, purifies the new mother's blood and helps breast milk flow well. What's eaten after childbirth differs by country. For example, in Vietnam, dishes of stir-fried chicken, shrimp, and beef, along with a vegetable called '샤오옷' (probably referring to a specific Vietnamese herb — the romanization here is a bit unclear), are commonly eaten, which is said to help remove residue from inside the womb.",
    "sentences": [
     {
      "spans": [
@@ -1322,7 +1322,7 @@ KIIP.chapter({
       },
       " 속 찌꺼기를 빼는 데 도움을 준다고 한다."
      ],
-     "translation": "For example, in Vietnam, dishes of stir-fried chicken, shrimp, and beef, along with a vegetable called '사오옷' (probably referring to a specific Vietnamese herb — the romanization here is a bit unclear), are commonly eaten, which is said to help remove residue from inside the womb."
+     "translation": "For example, in Vietnam, dishes of stir-fried chicken, shrimp, and beef, along with a vegetable called '샤오옷' (probably referring to a specific Vietnamese herb — the romanization here is a bit unclear), are commonly eaten, which is said to help remove residue from inside the womb."
     }
    ]
   },

@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 다양한 가족의 모습",
+   "text": "",
    "image": "figures/02-family/families.jpg",
    "alt": "Four photographs: three generations sitting together on a sofa, parents walking with two children across a field, a young couple cheering among moving boxes, and a woman alone on a sofa in a quiet living room"
   },
@@ -435,7 +435,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "간편식 비빔밥",
+   "text": "",
    "image": "figures/02-family/bibimbap.jpg",
    "alt": "The red box of a ready-made bibimbap meal, with a bowl of rice and vegetables, a spoon and chopsticks on the front"
   },
@@ -920,7 +920,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "가족이 함께 식사하는 모습",
+   "text": "",
    "image": "figures/02-family/family-meal.jpg",
    "alt": "A smiling father, mother, son and daughter at a restaurant table covered with plates of food"
   },

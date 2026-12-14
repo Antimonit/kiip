@@ -21,7 +21,7 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국에서 볼 수 있는 집의 모습입니다."),
-        FIGURE("한국에서 볼 수 있는 집의 모습", image="houses.jpg",
+        FIGURE(None, image="houses.jpg",
                alt="Four photographs: a two-storey Western-style detached "
                    "house, a tiled-roof hanok, a white low-rise block of "
                    "flats, and high-rise apartment towers"),

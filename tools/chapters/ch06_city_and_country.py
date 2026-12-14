@@ -21,11 +21,11 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국의 도시와 농촌의 모습입니다."),
-        FIGURE("도시의 모습", image="city.jpg",
+        FIGURE(None, image="city.jpg",
                alt="Rows of high-rise flats along a wide river crossed by a "
                    "cable-stayed bridge"),
         HEADING(4, "01 두 사진을 통해 알 수 있는 도시와 농촌의 차이점은 무엇입니까?"),
-        FIGURE("농촌의 모습", image="countryside.jpg",
+        FIGURE(None, image="countryside.jpg",
                alt="Terraced rice fields with a winding lane and a few farm "
                    "buildings, below wooded mountains"),
         HEADING(4, "02 본인은 도시와 농촌 중 어느 쪽 풍경에 더 익숙합니까? 그 이유는 무엇입니까?"),

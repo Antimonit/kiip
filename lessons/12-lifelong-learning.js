@@ -813,7 +813,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 3,
-   "text": "평생 교육이란 무엇일까?"
+   "text": "01 평생 교육이란 무엇일까?"
   },
   {
    "type": "bullet",
@@ -856,7 +856,7 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 3,
-   "text": "이주민을 위한 교육에는 무엇이 있을까?"
+   "text": "02 이주민을 위한 교육에는 무엇이 있을까?"
   },
   {
    "type": "bullet",

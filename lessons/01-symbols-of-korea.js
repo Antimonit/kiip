@@ -1060,6 +1060,7 @@ KIIP.chapter({
         "word": "차렷",
         "annotation": "차렷"
        },
+       " ",
        {
         "word": "자세",
         "annotation": "자세"
@@ -1106,7 +1107,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "국기에 대한 경례",
+   "text": "",
    "image": "figures/01-symbols-of-korea/salute.jpg",
    "alt": "Three people standing to attention, each with the right hand laid flat on the left side of the chest"
   },
@@ -1265,7 +1266,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "여섯 나라의 국기 — 중국, 베트남, 필리핀, 몽골, 캄보디아, 태국",
+   "text": "",
    "image": "figures/01-symbols-of-korea/flags.jpg",
    "alt": "The flags of China, Vietnam and the Philippines above those of Mongolia, Cambodia and Thailand, each named beneath",
    "wide": true

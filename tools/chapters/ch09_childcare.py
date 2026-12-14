@@ -254,7 +254,7 @@ CHAPTER = dict(
           "blood and helps breast milk flow well. What's eaten after "
           "childbirth differs by country. For example, in Vietnam, "
           "dishes of stir-fried chicken, shrimp, and beef, along with "
-          "a vegetable called '사오옷' (probably referring to a specific "
+          "a vegetable called '샤오옷' (probably referring to a specific "
           "Vietnamese herb — the romanization here is a bit unclear), "
           "are commonly eaten, which is said to help remove residue "
           "from inside the womb."),

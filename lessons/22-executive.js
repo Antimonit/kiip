@@ -27,27 +27,6 @@ KIIP.chapter({
    "wide": true
   },
   {
-   "type": "labels",
-   "items": [
-    [
-     "병원비를 걱정하는 사람"
-    ],
-    [
-     {
-      "word": "수해",
-      "annotation": "수해"
-     },
-     "를 입은 집"
-    ],
-    [
-     "아이의 교육을 걱정하는 사람"
-    ],
-    [
-     "여러 나라의 돈을 들고 있는 사람"
-    ]
-   ]
-  },
-  {
    "type": "heading",
    "level": 4,
    "text": "01 각각의 상황에 놓여 있는 사람이라면 한국의 어떤 정부 기관으로부터 도움을 받을 수 있습니까?"
@@ -2068,25 +2047,6 @@ KIIP.chapter({
    "hanja": "行政機關",
    "meaning": "an administrative body",
    "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "수해": {
-   "headword": "수해",
-   "hanja": "水害",
-   "meaning": "flood damage",
-   "characters": [
-    {
-     "char": "水",
-     "reading": "수",
-     "gloss": "water — as in 수돗물, 홍수"
-    },
-    {
-     "char": "害",
-     "reading": "해",
-     "gloss": "harm — as in 피해, 해충"
-    }
-   ],
    "notes": [],
    "surfaces": []
   },

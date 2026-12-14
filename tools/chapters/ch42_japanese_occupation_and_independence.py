@@ -20,7 +20,7 @@ CHAPTER = dict(
                   "The material below is a newspaper made in 1896 by 서재필 "
                   "and other intellectuals (people who had studied a great "
                   "deal) of the day."),
-        FIGURE("독립신문 1면", image="dongnip-sinmun.jpg",
+        FIGURE(None, image="dongnip-sinmun.jpg",
                alt="독립신문 1면 사진 — 제호는 오른쪽에서 왼쪽으로 ‘독닙신문’, 본문은 한글 세로쓰기"),
         VERSE("정부에서 하는 일을 {백성}에게 전할 것이요, 백성의 일을 정부에 전할 것이니, 만일 백성이 "
               "정부 일을 자세히 알고, 정부에서 백성의 일을 자세히 알면, 서로에게 "
@@ -81,7 +81,7 @@ CHAPTER = dict(
         PARAGRAPH("흥선 대원군이 {물러난|물러나다} 뒤 조선에 변화의 바람이 불었다. 마침 일본이 조선에 "
                   "나라의 문을 열 것을 요구하였고, 조선은 {강화도 조약}(1876년)을 통해 {개항}을 "
                   "하였다."),
-        FIGURE("척화비(서울 마포)", image="cheokhwabi.jpg",
+        FIGURE(None, image="cheokhwabi.jpg",
                alt="낱말 풀이에 딸린 비석 사진"),
 
         HEADING(2, "근대 국가 수립을 위한 노력과 일본의 침략", translation=
@@ -173,7 +173,7 @@ CHAPTER = dict(
                 "were also cases of some Korean women being deceived or taken "
                 "by force and made into ‘comfort women’ for the Japanese "
                 "army."),
-        GLOSSARY(("강압", "강한 힘으로 내리 누름", "강압",
+        GLOSSARY(("강압", "강함 힘으로 내리 누름", "강압",
                   dict(en="pressing down with strong force")),
                  ("고문", "몸에 고통을 주면서 질문하는 것", "고문",
                   dict(en="questioning while inflicting pain on the body")),

@@ -155,7 +155,7 @@ CHAPTER = dict(
                 "of infection."),
         GLOSSARY(("인권", "사람으로서 당연히 누려야 할 인간답게 살 권리", "인권", "human rights",
                   dict(en="the right to live as a human being, which everyone is entitled to as a person")),
-                 ("국제법", "국가들 간의 관계를 정해놓은 법", "국제법", "international law",
+                 ("국제법", "국가들 간의 관계를 정해 놓은 법", "국제법", "international law",
                   dict(en="the law that sets out relations between states")),
                  ("출입국관리법",
                   "한국에 입국하거나 한국에서 출국하는 사람들의 출입국 관리 및 한국에 체류하는 외국인 "

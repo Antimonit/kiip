@@ -672,7 +672,7 @@ KIIP.chapter({
     {
      "term": "국제법",
      "definition": [
-      "국가들 간의 관계를 정해놓은 법"
+      "국가들 간의 관계를 정해 놓은 법"
      ],
      "annotation": "국제법",
      "translation": "the law that sets out relations between states"

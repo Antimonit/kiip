@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국에서 볼 수 있는 집의 모습",
+   "text": "",
    "image": "figures/05-housing/houses.jpg",
    "alt": "Four photographs: a two-storey Western-style detached house, a tiled-roof hanok, a white low-rise block of flats, and high-rise apartment towers"
   },

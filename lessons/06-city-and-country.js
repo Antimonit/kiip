@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "도시의 모습",
+   "text": "",
    "image": "figures/06-city-and-country/city.jpg",
    "alt": "Rows of high-rise flats along a wide river crossed by a cable-stayed bridge"
   },
@@ -32,7 +32,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "농촌의 모습",
+   "text": "",
    "image": "figures/06-city-and-country/countryside.jpg",
    "alt": "Terraced rice fields with a winding lane and a few farm buildings, below wooded mountains"
   },

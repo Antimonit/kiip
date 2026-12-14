@@ -21,7 +21,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "길가에 쌓인 쓰레기 봉투와 버려진 물건들",
+   "text": "",
    "image": "figures/24-elections-and-local-government/rubbish.jpg",
    "alt": "Overflowing street rubbish skips, with bin bags, boxes and litter piled on the pavement around them"
   },
@@ -646,7 +646,7 @@ KIIP.chapter({
    "type": "figure",
    "text": "지방 선거 홍보 포스터",
    "image": "figures/24-elections-and-local-government/local-poster.jpg",
-   "alt": "A poster for the 13 June local elections, ‘6.13. 아름다운 선거 행복한 우리 동네’ (a beautiful election, a happyneighbourhood), over a sky above a town"
+   "alt": "A poster for the 13 June local elections, ‘6.13. 아름다운 선거 행복한 우리 동네’ (a beautiful election, a happy neighbourhood), over a sky above a town"
   },
   {
    "type": "heading",

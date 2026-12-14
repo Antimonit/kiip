@@ -40,23 +40,23 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "장 당빌의 동아시아 지도",
+   "text": "",
    "image": "figures/40-goryeo/danville-map.jpg",
    "alt": "한반도 동쪽 바다에 적힌 ‘COREE’에 빨간색 동그라미가 그려져 있음"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "01 왼쪽 지도의 빨간색 동그라미 부분이 한국을 가리키는 이름입니다. COREE를 어떻게 읽을 수 있습니까?",
+   "text": "01 왼쪽 지도의 빨간색 동그라미 부분이 한국을 가리키는 이름입니다. COR E를 어떻게 읽을 수 있습니까?",
    "spans": [
     "01 왼쪽 지도의 빨간색 동그라미 부분이 한국을 ",
     {
      "word": "가리키는",
      "annotation": "가리키다"
     },
-    " 이름입니다. COREE를 어떻게 읽을 수 있습니까?"
+    " 이름입니다. COR E를 어떻게 읽을 수 있습니까?"
    ],
-   "titleTranslation": "The part ringed in red on the map on the left is the name that refers to Korea. How can COREE be read?"
+   "titleTranslation": "The part ringed in red on the map on the left is the name that refers to Korea. How can COR E be read?"
   },
   {
    "type": "heading",
@@ -4851,6 +4851,10 @@ KIIP.chapter({
    ]
   }
  },
- "notes": [],
+ "notes": [
+  {
+   "why": "The first question on p. 208 prints the map’s name as COR E, with a letter missing (the map has COREE); it is kept as printed."
+  }
+ ],
  "slug": "40-goryeo"
 });

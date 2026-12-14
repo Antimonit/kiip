@@ -40,7 +40,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "독립신문 1면",
+   "text": "",
    "image": "figures/42-japanese-occupation-and-independence/dongnip-sinmun.jpg",
    "alt": "독립신문 1면 사진 — 제호는 오른쪽에서 왼쪽으로 ‘독닙신문’, 본문은 한글 세로쓰기"
   },
@@ -471,7 +471,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "척화비(서울 마포)",
+   "text": "",
    "image": "figures/42-japanese-occupation-and-independence/cheokhwabi.jpg",
    "alt": "낱말 풀이에 딸린 비석 사진"
   },
@@ -1122,7 +1122,7 @@ KIIP.chapter({
     {
      "term": "강압",
      "definition": [
-      "강한 힘으로 내리 누름"
+      "강함 힘으로 내리 누름"
      ],
      "annotation": "강압",
      "translation": "pressing down with strong force"

@@ -26,7 +26,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "한국의 일터와 관련된 다양한 모습",
+   "text": "",
    "image": "figures/03-workplace/workplace-scenes.jpg",
    "alt": "Four photographs: three factory workers in work jackets talking, a courier carrying boxes up a stairwell, an office tower with its windows lit at night, and colleagues clinking beer glasses over a meal"
   },
@@ -580,7 +580,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "대리운전",
+   "text": "",
    "image": "figures/03-workplace/designated-driver.jpg",
    "alt": "At night, one person hands something small, probably a car key, to another"
   },

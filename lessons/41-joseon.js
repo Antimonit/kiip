@@ -763,7 +763,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "호패 (출처: 국립중앙박물관)",
+   "text": "(출처: 국립중앙박물관)",
    "image": "figures/41-joseon/hopae.jpg",
    "alt": "호패 여덟 점 (출처: 국립중앙박물관)"
   },

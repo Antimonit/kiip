@@ -442,7 +442,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "신라의 경주 분황사 모전석탑 (경상북도 경주)",
+   "text": "신라의 경주 분황사 노전석탑 (경상북도 경주)",
    "image": "figures/44-cultural-heritage/bunhwangsa-pagoda.jpg"
   },
   {
@@ -4065,6 +4065,10 @@ KIIP.chapter({
    ]
   }
  },
- "notes": [],
+ "notes": [
+  {
+   "why": "The caption on p. 225 prints 분황사 노전석탑, where the pagoda's name is 모전석탑 (模塼石塔, a stone pagoda built like brick); it is set as printed."
+  }
+ ],
  "slug": "44-cultural-heritage"
 });

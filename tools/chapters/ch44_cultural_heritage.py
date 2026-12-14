@@ -59,7 +59,7 @@ CHAPTER = dict(
         FIGURE("통일 신라의 불국사 (경상북도 경주)", image="bulguksa.jpg"),
         FIGURE("고구려의 금동 연가 7년명 여래 입상 (국립 중앙 박물관)", image="gilt-bronze-buddha.jpg"),
         FIGURE("백제의 부여 정림사지 5층 석탑 (충청남도 부여)", image="jeongnimsaji-pagoda.jpg"),
-        FIGURE("신라의 경주 분황사 모전석탑 (경상북도 경주)", image="bunhwangsa-pagoda.jpg"),
+        FIGURE("신라의 경주 분황사 노전석탑 (경상북도 경주)", image="bunhwangsa-pagoda.jpg"),
         FIGURE("발해의 영광탑 (중국 지린성)", image="yeonggwangtap.jpg"),
         FIGURE("고려의 부석사 무량수전 (경상북도 영주)", image="muryangsujeon.jpg"),
 
@@ -207,6 +207,12 @@ CHAPTER = dict(
                   "time to introduce it. If there is nothing, or you are not "
                   "sure, introduce a piece of cultural heritage you would "
                   "like to recommend."),
+    ],
+
+    extraNotes=[
+        "The caption on p. 225 prints 분황사 노전석탑, where the pagoda's "
+        "name is 모전석탑 (模塼石塔, a stone pagoda built like brick); it is "
+        "set as printed.",
     ],
 
     extraAnnotations={

@@ -193,6 +193,7 @@ KIIP.chapter({
      "word": "각종",
      "annotation": "각종"
     },
+    " ",
     {
      "word": "질병",
      "annotation": "질병"
@@ -261,6 +262,7 @@ KIIP.chapter({
        "word": "각종",
        "annotation": "각종"
       },
+      " ",
       {
        "word": "질병",
        "annotation": "질병"
@@ -1146,7 +1148,7 @@ KIIP.chapter({
      "계단 이용 — 엘리베이터 사용 금지"
     ],
     [
-     "탁자 아래로 — 몸은 웅크리고!"
+     "탁자 아래 — 몸은 웅크리고!"
     ],
     [
      "신속한 대피 — 더 높은 곳으로 이동"

@@ -475,9 +475,9 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "주민들의 편의를 도모하고, 교통체증, 대기오염 문제를 해결하기 위해 각 지방자치단체에서는 자전거를 누구나, 언제나, 어디서나 쉽고 편리하게 이용할 수 있는 무인 대여 시스템을 운영하고 있다. 공공 자전거의 이름은 ‘따릉이’(서울), ‘타슈’(대전), ‘누비자’(창원), ‘온누리’(순천), ‘타랑께’(광주), ‘어울림’(세종), ‘여수랑’(여수) 등으로 다양하다. 누리집이나 앱으로 예약해서 이용하거나 대여소에 가서 직접 이용권을 구매한 뒤 바로 이용할 수 있다."
+    "주민들의 편의를 도모하고, 교통체증, 대기오염 문제를 해결하기 위해 각 지방자치단체에서는 자전거를 누구나, 언제나, 어디서나 쉽고 편리하게 이용할 수 있는 무인 대여 시스템을 운영하고 있다. 공공 자전거의 이름은 ‘따릉이’(서울), ‘타슈’(대전), ‘누비자’(창원), ‘온누리’(순천), ‘타랑께’(광주), ‘어울링’(세종), ‘여수랑’(여수) 등으로 다양하다. 누리집이나 앱으로 예약해서 이용하거나 대여소에 가서 직접 이용권을 구매한 뒤 바로 이용할 수 있다."
    ],
-   "translation": "To make life easier for residents and to tackle congestion and air pollution, local authorities run unstaffed hire schemes that let anyone use a bicycle easily, at any time and anywhere. The public bicycles go by many names — 따릉이 (Seoul), 타슈 (Daejeon), 누비자 (Changwon), 온누리 (Suncheon), 타랑께 (Gwangju), 어울림 (Sejong), 여수랑 (Yeosu). One can book through the website or the app, or go to a stand, buy a pass on the spot and ride straight away.",
+   "translation": "To make life easier for residents and to tackle congestion and air pollution, local authorities run unstaffed hire schemes that let anyone use a bicycle easily, at any time and anywhere. The public bicycles go by many names — 따릉이 (Seoul), 타슈 (Daejeon), 누비자 (Changwon), 온누리 (Suncheon), 타랑께 (Gwangju), 어울링 (Sejong), 여수랑 (Yeosu). One can book through the website or the app, or go to a stand, buy a pass on the spot and ride straight away.",
    "sentences": [
     {
      "spans": [
@@ -487,9 +487,9 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "공공 자전거의 이름은 ‘따릉이’(서울), ‘타슈’(대전), ‘누비자’(창원), ‘온누리’(순천), ‘타랑께’(광주), ‘어울림’(세종), ‘여수랑’(여수) 등으로 다양하다. "
+      "공공 자전거의 이름은 ‘따릉이’(서울), ‘타슈’(대전), ‘누비자’(창원), ‘온누리’(순천), ‘타랑께’(광주), ‘어울링’(세종), ‘여수랑’(여수) 등으로 다양하다. "
      ],
-     "translation": "The public bicycles go by many names — 따릉이 (Seoul), 타슈 (Daejeon), 누비자 (Changwon), 온누리 (Suncheon), 타랑께 (Gwangju), 어울림 (Sejong), 여수랑 (Yeosu)."
+     "translation": "The public bicycles go by many names — 따릉이 (Seoul), 타슈 (Daejeon), 누비자 (Changwon), 온누리 (Suncheon), 타랑께 (Gwangju), 어울링 (Sejong), 여수랑 (Yeosu)."
     },
     {
      "spans": [
@@ -1089,10 +1089,10 @@ KIIP.chapter({
      "word": "재해석한",
      "annotation": "재해석하다"
     },
-    " 콘텐츠이다. 2위는 바람이 부는 소리, 연필로 글씨를 쓰는 소리, 바스락거리",
+    " 콘텐츠이다. 2위는 바람이 부는 소리, 연필로 글씨를 쓰는 소리, ",
     {
-     "word": "는",
-     "annotation": "는"
+     "word": "바스락거리는",
+     "annotation": "바스락거리다"
     },
     " 소리 등으로 뇌를 자극해 심리적인 안정을 유도하는 ‘ASMR’ 영상이 기록했다. 3위는 ‘HOW TO’ 영상이다. 대인관계, 업무, 게임, 연애, DIY 등 여러 분야와 관련된 ‘방법’을 알려준다. 4위는 ‘OOTD’ 영상이다. ‘Outfit Of The Day(오늘의 ",
     {
@@ -1143,10 +1143,10 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "2위는 바람이 부는 소리, 연필로 글씨를 쓰는 소리, 바스락거리",
+      "2위는 바람이 부는 소리, 연필로 글씨를 쓰는 소리, ",
       {
-       "word": "는",
-       "annotation": "는"
+       "word": "바스락거리는",
+       "annotation": "바스락거리다"
       },
       " 소리 등으로 뇌를 자극해 심리적인 안정을 유도하는 ‘ASMR’ 영상이 기록했다. "
      ],
@@ -1767,10 +1767,10 @@ KIIP.chapter({
     "재해석한"
    ]
   },
-  "는": {
-   "headword": "는",
+  "바스락거리다": {
+   "headword": "바스락거리다",
    "hanja": null,
-   "meaning": "바스락거리다 — \"to rustle\" (an onomatopoeic native Korean verb, mimicking the sound of dry leaves, paper, plastic wrap rustling)",
+   "meaning": "\"to rustle\" (an onomatopoeic native Korean verb, mimicking the sound of dry leaves, paper, plastic wrap rustling)",
    "characters": [],
    "notes": [
     "~거리다 is a common suffix attached to sound-mimicking or repetitive-action roots to form a verb: \"to make [that sound/motion] repeatedly\" — e.g., 반짝거리다 (to sparkle/glitter repeatedly), 흔들거리다 (to sway/wobble repeatedly)"

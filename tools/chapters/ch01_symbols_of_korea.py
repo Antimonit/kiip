@@ -137,12 +137,12 @@ CHAPTER = dict(
           "함께 하기도 한다."),
         COLUMNS(
             COLUMN("국기에 대한 {경례}",
-                   "{차렷}{자세}에서 시선은 국기를 {향하|향하다}고, 오른손을 펴서 왼쪽 가슴에 "
+                   "{차렷} {자세}에서 시선은 국기를 {향하|향하다}고, 오른손을 펴서 왼쪽 가슴에 "
                    "댄다."),
             COLUMN("국기에 대한 {맹세}",
                    "나는 자랑스러운 태극기 앞에 자유롭고 정의로운 대한민국의 무궁한 {영광}을 "
                    "위하여 {충성}을 다할 것을 굳게 {다짐}합니다.")),
-        FIGURE("국기에 대한 경례", image="salute.jpg",
+        FIGURE(None, image="salute.jpg",
                alt="Three people standing to attention, each with the right "
                    "hand laid flat on the left side of the chest"),
     ],
@@ -166,7 +166,7 @@ CHAPTER = dict(
         SECTION("discuss", "이야기 나누기"),
         HEADING(3, "[여러 나라의 국기]", translation="The flags of several countries"),
         LABELS("중국", "베트남", "필리핀", "몽골", "캄보디아", "태국"),
-        FIGURE("여섯 나라의 국기 — 중국, 베트남, 필리핀, 몽골, 캄보디아, 태국",
+        FIGURE(None,
                image="flags.jpg", wide=True,
                alt="The flags of China, Vietnam and the Philippines above "
                    "those of Mongolia, Cambodia and Thailand, each named "

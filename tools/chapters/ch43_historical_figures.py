@@ -79,7 +79,7 @@ CHAPTER = dict(
                   "{앞두고|앞두다} 있어서 고려 {침략}에 온 힘을 {쏟을|쏟다} 수 없다는 것을 알고 "
                   "있었다. 서희는 싸우지 않고도 {외교}를 통해 전쟁을 {막아냈고|막아내다} {오히려} "
                   "{압록강} 동쪽 땅까지 {차지할|차지하다} 수 있었다."),
-        FIGURE("거란의 침입과 서희의 외교 담판으로 얻은 지역 (지도)", image="seo-hui-map.jpg"),
+        FIGURE("거란의 침입과 서희외 외교 담판으로 얻은 지역", image="seo-hui-map.jpg"),
         LABELS("거란(요)", "여진", "고려", "서희의 외교 담판으로 얻은 지역", "흥화진", "용주",
                "철주", "통주", "귀주", "곽주", "서희의 외교 담판 (993)",
                "강감찬의 귀주 대첩 (1019)"),
@@ -232,7 +232,8 @@ CHAPTER = dict(
                 "steadily educated, was a woman of great learning. After her "
                 "marriage she brought her children up admirably, and 이이 is "
                 "one of them."),
-        FIGURE("천원 · 오천원 · 만원 · 오만원 지폐", image="banknotes.jpg", wide=True),
+        FIGURE(None, image="banknotes.jpg", alt="천원 · 오천원 · 만원 · 오만원 지폐",
+               wide=True),
         PARAGRAPH("한국의 {지폐}에 {등장하는|등장하다} 인물은 각각 {이황}(1,000원권), "
                   "{이이}(5,000원권), {세종}(10,000원권), {신사임당}(50,000원권)이다. 이황과 "
                   "이이는 조선의 뛰어난 {학자}로 {유학}의 {발달}에 {기여하였다|기여하다}. 세종은 "
@@ -244,6 +245,11 @@ CHAPTER = dict(
                   "{업적}과 활동을 소개해 봅시다.",
                   "Talk about the figures on the money used in your home "
                   "country. Introduce what they achieved and what they did."),
+    ],
+
+    extraNotes=[
+        "The map caption on p. 221 prints 서희외 외교 담판 (for 서희의); it is "
+        "set as printed.",
     ],
 
     extraAnnotations={

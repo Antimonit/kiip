@@ -15,7 +15,7 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 한국의 {일터}와 관련된 다양한 모습입니다."),
-        FIGURE("한국의 일터와 관련된 다양한 모습", image="workplace-scenes.jpg",
+        FIGURE(None, image="workplace-scenes.jpg",
                alt="Four photographs: three factory workers in work jackets "
                    "talking, a courier carrying boxes up a stairwell, an office "
                    "tower with its windows lit at night, and colleagues "
@@ -138,7 +138,7 @@ CHAPTER = dict(
           "있으면 일할 수 있어 본인의 직업 외에 {겸업|겸업하다}하는 사람들도 많다. 한편, 1인 가구와 맞벌이 "
           "가구가 증가하면서 인터넷으로 물건을 주문하면 새벽에 배송해주는 산업도 크게 성장하고 있다. 이에 따라 "
           "새벽배송 일에 종사하는 사람들의 수도 많아졌다."),
-        FIGURE("대리운전", image="designated-driver.jpg",
+        FIGURE(None, image="designated-driver.jpg",
                alt="At night, one person hands something small, probably a car "
                    "key, to another"),
         SECTION("part", "02 한국인의 직장 생활은 어떤 모습일까?"),

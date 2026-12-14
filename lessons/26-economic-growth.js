@@ -347,7 +347,7 @@ KIIP.chapter({
     },
     " 서비스 등의 분야에서도 수출을 많이 하고 있다."
    ],
-   "translation": "Exports above all were where Korea put its effort for the sake of growth. In the 1950s and 60s it exported chiefly clothes, shoes, bags and wigs; machinery, ships and steel followed in the 1970s; and from the 1980s exports of cars and of electrical and electronic goods rose sharply. Through the 1990s and 2000s it added semiconductors, mobile telephones and new materials to the list, and further still it now exports a great deal in fields such as cultural content — drama and music — and medical services.",
+   "translation": "Exports above all were where Korea put its effort for the sake of growth. In the 1950s and 60s it exported chiefly clothes, shoes, bags and wigs; machinery, ships and steel followed in the 1970s; and from the 1980s exports of cars and of electrical and electronic goods rose sharply. Through the 1990s to the 2010s it added semiconductors, mobile telephones and new materials to the list, and further still it now exports a great deal in fields such as cultural content — drama and music — and medical services.",
    "sentences": [
     {
      "spans": [
@@ -420,7 +420,7 @@ KIIP.chapter({
       },
       " 서비스 등의 분야에서도 수출을 많이 하고 있다."
      ],
-     "translation": "Through the 1990s and 2000s it added semiconductors, mobile telephones and new materials to the list, and further still it now exports a great deal in fields such as cultural content — drama and music — and medical services."
+     "translation": "Through the 1990s to the 2010s it added semiconductors, mobile telephones and new materials to the list, and further still it now exports a great deal in fields such as cultural content — drama and music — and medical services."
     }
    ]
   },

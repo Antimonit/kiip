@@ -4,7 +4,7 @@
 Transcribed from the photos of pp. 118-121; there is no Google Doc for it.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
+from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE,
                TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
@@ -22,8 +22,6 @@ CHAPTER = dict(
                    "woman holding books, thinking of graduating and getting a "
                    "certificate; a mother with her son, thinking of a school, "
                    "school books and children playing"),
-        LABELS("병원비를 걱정하는 사람", "{수해}를 입은 집",
-               "아이의 교육을 걱정하는 사람", "여러 나라의 돈을 들고 있는 사람"),
         HEADING(4, "01 각각의 상황에 놓여 있는 사람이라면 한국의 어떤 정부 기관으로부터 도움을 받을 수 "
              "있습니까?"),
         HEADING(4, "02 자신의 고향 나라와 한국에서 각각 {행정 기관}을 이용해 본 경험을 이야기해 "
@@ -355,11 +353,6 @@ CHAPTER = dict(
             characters=[("府", "부", "office, seat of government")],
         ),
         "행정 기관": dict(hanja="行政機關", meaning="an administrative body"),
-        "수해": dict(
-            hanja="水害", meaning="flood damage",
-            characters=[("水", "수", "water — as in 수돗물, 홍수"),
-                        ("害", "해", "harm — as in 피해, 해충")],
-        ),
         "기반": dict(
             hanja="基盤", meaning="a foundation, a base",
             characters=[("基", "기", "base — as in 기본, 기준"),

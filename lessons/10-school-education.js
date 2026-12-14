@@ -174,7 +174,7 @@ KIIP.chapter({
      "word": "무상",
      "annotation": "무상"
     },
-    "으로 제공된다. 이 중, 초등학교 6년과 중학교 3년은 ",
+    "으로 제공된다. 이 중 초등학교 6년과 중학교 3년은 ",
     {
      "word": "의무 교육",
      "annotation": "의무 교육"
@@ -226,7 +226,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "이 중, 초등학교 6년과 중학교 3년은 ",
+      "이 중 초등학교 6년과 중학교 3년은 ",
       {
        "word": "의무 교육",
        "annotation": "의무 교육"
@@ -702,7 +702,7 @@ KIIP.chapter({
   {
    "type": "paragraph",
    "spans": [
-    "Q. 어떤 학교에 배정되나요? — 초·중학교(의무교육)에 해당하는 경우 거주지가 속하는 학군의 관할 학교로 우선 배정됩니다. 거주지 학군 내의 학교를 방문하여 편입학을 신청하면 학교에서는 서류심사 또는 교과목별 이수인정평가를 실시하여 학년별 결원범위 내에서 편입학을 허용하게 됩니다."
+    "Q. 어떤 학교에 배정되나요? — 초·중학교(의무교육)에 해당하는 경우 거주지가 속하는 학군의 관할 학교로 우선 배정됩니다. 거주지 학교군 내의 학교를 방문하여 편입학을 신청하면 학교에서는 서류심사 또는 교과목별 이수인정평가를 실시하여 학년별 결원범위 내에서 편입학을 허용하게 됩니다."
    ],
    "translation": "Q. Which school will the child be assigned to? For primary and middle school (compulsory education), the child is assigned first to a school with jurisdiction in the school district the home belongs to. If you visit a school in your home's school district and apply for admission or transfer, the school assesses the documents or holds a subject-by-subject placement assessment, and admits the child within the vacancies in each year group.",
    "sentences": [
@@ -726,7 +726,7 @@ KIIP.chapter({
     },
     {
      "spans": [
-      "거주지 학군 내의 학교를 방문하여 편입학을 신청하면 학교에서는 서류심사 또는 교과목별 이수인정평가를 실시하여 학년별 결원범위 내에서 편입학을 허용하게 됩니다."
+      "거주지 학교군 내의 학교를 방문하여 편입학을 신청하면 학교에서는 서류심사 또는 교과목별 이수인정평가를 실시하여 학년별 결원범위 내에서 편입학을 허용하게 됩니다."
      ],
      "translation": "If you visit a school in your home's school district and apply for admission or transfer, the school assesses the documents or holds a subject-by-subject placement assessment, and admits the child within the vacancies in each year group."
     }

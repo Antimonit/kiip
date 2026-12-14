@@ -581,7 +581,7 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "거란의 침입과 서희의 외교 담판으로 얻은 지역 (지도)",
+   "text": "거란의 침입과 서희외 외교 담판으로 얻은 지역",
    "image": "figures/43-historical-figures/seo-hui-map.jpg"
   },
   {
@@ -1736,8 +1736,9 @@ KIIP.chapter({
   },
   {
    "type": "figure",
-   "text": "천원 · 오천원 · 만원 · 오만원 지폐",
+   "text": "",
    "image": "figures/43-historical-figures/banknotes.jpg",
+   "alt": "천원 · 오천원 · 만원 · 오만원 지폐",
    "wide": true
   },
   {
@@ -4045,6 +4046,10 @@ KIIP.chapter({
    "surfaces": []
   }
  },
- "notes": [],
+ "notes": [
+  {
+   "why": "The map caption on p. 221 prints 서희외 외교 담판 (for 서희의); it is set as printed."
+  }
+ ],
  "slug": "43-historical-figures"
 });

@@ -239,7 +239,7 @@ CHAPTER = dict(
                 "clothes, shoes, bags and wigs; machinery, ships and steel "
                 "followed in the 1970s; and from the 1980s exports of cars "
                 "and of electrical and electronic goods rose sharply. Through the "
-                "1990s and 2000s it added semiconductors, mobile telephones "
+                "1990s to the 2010s it added semiconductors, mobile telephones "
                 "and new materials to the list, and further still it now "
                 "exports a great deal in fields such as cultural content — "
                 "drama and music — and medical services.",
