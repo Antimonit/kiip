@@ -181,12 +181,16 @@
     card.setAttribute("aria-label", ((a && a.headword) || key) + " — explanation");
     card.tabIndex = -1;
     if (!a) {
-      card.appendChild(el("p", null, key));
+      var bare = el("p", null, key);
+      bare.lang = "ko";
+      card.appendChild(bare);
       return card;
     }
 
     var hw = el("p");
-    hw.appendChild(el("span", "headword", a.headword + (a.hanja ? "(" + a.hanja + ")" : "")));
+    var headword = el("span", "headword", a.headword + (a.hanja ? "(" + a.hanja + ")" : ""));
+    headword.lang = "ko";
+    hw.appendChild(headword);
     // the note written beside the word stands in only where the word has no
     // definition of its own; otherwise it just repeats it
     var gloss = a.meaning || a.handwritten;
@@ -195,7 +199,9 @@
 
     (a.characters || []).forEach(function (h) {
       var line = el("p", "hanja");
-      line.appendChild(el("b", null, h.reading ? h.reading + "(" + h.char + ")" : h.char));
+      var ch = el("b", null, h.reading ? h.reading + "(" + h.char + ")" : h.char);
+      ch.lang = "ko";
+      line.appendChild(ch);
       line.appendChild(document.createTextNode(" (" + h.gloss + ")"));
       card.appendChild(line);
     });
@@ -329,7 +335,6 @@
           var def = fillSpans(el("div", "gloss-def"), it.definition);
           if (it.translation) {
             var tr = el("div", "gloss-tr", it.translation);
-            tr.lang = "en";
             def.appendChild(tr);
           }
           row.appendChild(def);
@@ -350,7 +355,6 @@
           if (typeof c !== "string" && c.spans) fillSpans(n, c.spans);
           if (c.translation) {
             var tr0 = el("div", "cell-tr", c.translation);
-            tr0.lang = "en";
             n.appendChild(tr0);
           }
           if (c.span) n.colSpan = c.span;
@@ -482,6 +486,7 @@
         var img = el("img", "figure-img" + (b.wide ? " is-wide" : ""));
         img.src = b.image;
         img.alt = b.alt || b.text;
+        if (b.alt) img.lang = "en";     // the description is English
         img.loading = "lazy";
         fig.appendChild(img);
         if (b.text) fig.appendChild(el("figcaption", null, b.text));
@@ -530,7 +535,9 @@
       var term = el("div", "gloss-term");
       term.appendChild(annoButton({ word: key, annotation: key }));
       row.appendChild(term);
-      row.appendChild(el("div", "gloss-def", a.meaning || ""));
+      var meaning = el("div", "gloss-def", a.meaning || "");
+      meaning.lang = "en";
+      row.appendChild(meaning);
       box2.appendChild(row);
     });
     if (first) docEl.insertBefore(box2, first);
@@ -547,7 +554,9 @@
     lesson.notes.forEach(function (n) {
       var li = el("li");
       if (n.was) {
-        li.appendChild(el("span", "ko", n.was + " → " + n.now));
+        var was = el("span", "ko", n.was + " → " + n.now);
+        was.lang = "ko";
+        li.appendChild(was);
         li.appendChild(document.createTextNode(" — "));
       }
       li.appendChild(document.createTextNode(n.why));
@@ -889,7 +898,9 @@
 
   function fail(message) {
     var head = document.querySelector(".lesson-head");
-    head.appendChild(el("h2", null, "Chapter not found"));
+    var h2 = el("h2", null, "Chapter not found");
+    h2.lang = "en";
+    head.appendChild(h2);
     head.appendChild(el("p", "en", message));
   }
 

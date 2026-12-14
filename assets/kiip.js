@@ -18,17 +18,33 @@ window.KIIP = (function () {
   var book = { parts: [], back: [] };
   var pending = {};
 
+  /* the classes whose text is English; KIIP.el marks them lang="en" */
+  var EN_CLASSES = {
+    "en": 1, "en-title": 1, "part-en": 1, "pager-way": 1, "usage": 1,
+    "surfaces": 1, "gloss-tr": 1, "cell-tr": 1, "split-toggle": 1,
+    "sect-notes": 1, "anno-card": 1
+  };
+
   return {
     /* --- shared by the pages ------------------------------------ */
 
     /* Both pages build their markup the same way, from the same three
-       arguments; there is no reason for two copies of it. */
+       arguments; there is no reason for two copies of it. Both pages are
+       Korean; an element whose class says it holds English is marked so,
+       so a screen reader reads it with an English voice. */
     el: function (tag, cls, text) {
       var n = document.createElement(tag);
-      if (cls) n.className = cls;
+      if (cls) {
+        n.className = cls;
+        if (cls.split(" ").some(function (c) { return EN_CLASSES[c]; })) {
+          n.lang = "en";
+        }
+      }
       if (text != null) n.textContent = text;
       return n;
     },
+
+    EN_CLASSES: EN_CLASSES,
 
     /* The reader's light/dark choice, remembered in this browser. With
        nothing chosen the page follows the system, which is what the palette
@@ -65,6 +81,7 @@ window.KIIP = (function () {
         var self = this;
         var b = document.createElement("button");
         b.className = "theme";
+        b.lang = "en";
         b.type = "button";
 
         function label() {

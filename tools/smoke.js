@@ -187,6 +187,20 @@ function page(file, url) {
   return dom;
 }
 
+/* Both pages are Korean, and every element whose class says it holds English
+ * is marked lang="en", so a screen reader switches voice for it. */
+function langProblems(w) {
+  const d = w.document, problems = [];
+  if (d.documentElement.lang !== "ko") {
+    problems.push("the page is lang=\"" + d.documentElement.lang + "\", not ko");
+  }
+  const sel = Object.keys(w.KIIP.EN_CLASSES).map(function (c) { return "." + c; });
+  d.querySelectorAll(sel.join(", ")).forEach(function (n) {
+    if (n.lang !== "en") problems.push("English not marked lang=en: ." + n.className);
+  });
+  return problems;
+}
+
 async function checkChapter(file) {
   const slug = file.replace(/\.js$/, "");
   const dom = page("lesson.html", "lesson.html?ch=" + slug);
@@ -222,6 +236,7 @@ async function checkChapter(file) {
   buttons.forEach(function (b) {
     b.click();
     const card = d.querySelector(".anno-card");
+    if (card && card.lang !== "en") problems.push("card not marked lang=en: " + b.dataset.key);
     if (!card) problems.push("no card for " + b.dataset.key);
     else if (card.textContent.trim() === b.dataset.key) {
       problems.push("empty card for " + b.dataset.key);
@@ -352,6 +367,8 @@ async function checkChapter(file) {
   d.querySelectorAll("ul.ko-list > li").forEach(function (li) {
     if (/^\d/.test(li.textContent.trim())) return;
   });
+
+  problems.push(...new Set(langProblems(w)));
 
   // a figure has its picture, and a caption it has is not empty
   d.querySelectorAll("figure.figure").forEach(function (f) {
@@ -511,6 +528,8 @@ function checkIndex(chapters, parts) {
       problems.push("bad part link: " + a.getAttribute("href"));
     }
   });
+
+  problems.push(...new Set(langProblems(w)));
 
   if (!chapters.length && d.querySelector("[data-empty]").hidden) {
     problems.push("no chapters, but the empty state is hidden");
