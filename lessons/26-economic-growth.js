@@ -1250,7 +1250,7 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "figure",
+   "type": "source",
    "text": "한국 주요 수출입품 (2023)"
   },
   {

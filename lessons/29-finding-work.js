@@ -412,7 +412,7 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "figure",
+   "type": "source",
    "text": "주요국 청년 실업률 비교 — OECD 국가별 15~24세 실업률 추이 (단위: %) (통계청, KOSIS 국가통계 포털(2020))"
   },
   {

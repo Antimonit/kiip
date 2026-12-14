@@ -901,29 +901,8 @@ table.has-en { table-layout: fixed; width: 100%; }
 
 .label-group-items { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 
-/* A figure from the page: the photo itself is not reproduced, so the caption
-   is given an empty frame to sit under rather than floating on its own. */
-
+/* A picture from the page */
 .figure { margin: 0 0 var(--flow); }
-
-.figure-slot {
-  aspect-ratio: 16 / 6;
-  border: 1px dashed var(--rule);
-  border-radius: 4px;
-  background: var(--rule-soft);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.figure-slot::after {
-  content: "photo";
-  font-size: calc(0.7rem * var(--aux-scale));
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-faint);
-  opacity: 0.7;
-}
 
 /* a picture cut from the page: no larger than it was photographed, and
    never wider than the column */

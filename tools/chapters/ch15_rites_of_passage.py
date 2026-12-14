@@ -6,7 +6,7 @@ pp. 84-87, so the Korean here is my reading of the page rather than yours,
 and any error in it is mine.
 """
 
-from . import (SECTION, HEADING, PARAGRAPH, BULLET, LABELS, MARGIN, FIGURE,
+from . import (SOURCE, SECTION, HEADING, PARAGRAPH, BULLET, LABELS, MARGIN, FIGURE,
                TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
@@ -209,7 +209,7 @@ CHAPTER = dict(
                alt="An elderly couple in hanbok smiling behind a table piled "
                    "with tangerines, rice cakes and fruit, under a banner "
                    "reading 부모님, 사랑합니다"),
-        FIGURE("[한국에서 나이를 일컫는 말]"),
+        SOURCE("[한국에서 나이를 일컫는 말]"),
         TABLE(["나이", "일컫는 말"],
               [["15세", "지학"], ["20세", "약관/방년"], ["30세", "입지"],
                ["40세", "불혹"], ["50세", "지천명"], ["60세", "육순/이순"],

@@ -46,7 +46,7 @@ function lintSectionLayering() {
                   "table-wrap", "chart", "bar-row", "verse", "labels", "figure",
                   "source", "margin-note", "anno-card", "notes", "trans",
                   "sub-title", "sect-topic", "blank", "en-para", "para-pair",
-                  "en-title", "split-toggle", "figure-slot", "row",
+                  "en-title", "split-toggle", "row",
                   "label-group", "label-group-name", "label-group-items",
                   "ko-sublist", "columns", "column", "column-title"];
   const problems = [];
@@ -353,14 +353,11 @@ async function checkChapter(file) {
     if (/^\d/.test(li.textContent.trim())) return;
   });
 
-  // a caption has something to caption
+  // a figure has its picture, and a caption it has is not empty
   d.querySelectorAll("figure.figure").forEach(function (f) {
-    if (!f.querySelector(".figure-slot, .figure-img")) problems.push("a caption has no figure above it");
+    if (!f.querySelector(".figure-img")) problems.push("a figure with no picture");
     var cap = f.querySelector("figcaption");
     if (cap && !cap.textContent.trim()) problems.push("an empty caption");
-    if (!cap && !f.querySelector(".figure-img")) {
-      problems.push("a figure with neither picture nor caption");
-    }
   });
 
   // no handwritten English is printed beside a term; it belongs in the entry

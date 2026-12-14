@@ -1729,7 +1729,7 @@ KIIP.chapter({
    "alt": "An elderly couple in hanbok smiling behind a table piled with tangerines, rice cakes and fruit, under a banner reading 부모님, 사랑합니다"
   },
   {
-   "type": "figure",
+   "type": "source",
    "text": "[한국에서 나이를 일컫는 말]"
   },
   {

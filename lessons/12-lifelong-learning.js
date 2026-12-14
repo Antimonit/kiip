@@ -161,7 +161,7 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "figure",
+   "type": "source",
    "text": "평생 교육 6대 영역"
   },
   {

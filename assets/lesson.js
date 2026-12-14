@@ -476,19 +476,14 @@
         return;
       }
 
-      /* The page has a photo here. It is not reproduced, but the caption
-         needs something to caption or it reads as a stray sentence. */
+      /* A picture cut from the photo of the page. */
       case "figure": {
         var fig = el("figure", "figure");
-        if (b.image) {
-            var img = el("img", "figure-img" + (b.wide ? " is-wide" : ""));
-            img.src = b.image;
-            img.alt = b.alt || b.text;
-            img.loading = "lazy";
-            fig.appendChild(img);
-        } else {
-            fig.appendChild(el("div", "figure-slot"));
-        }
+        var img = el("img", "figure-img" + (b.wide ? " is-wide" : ""));
+        img.src = b.image;
+        img.alt = b.alt || b.text;
+        img.loading = "lazy";
+        fig.appendChild(img);
         if (b.text) fig.appendChild(el("figcaption", null, b.text));
         host.appendChild(fig);
         return;

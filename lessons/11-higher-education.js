@@ -892,7 +892,7 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "figure",
+   "type": "source",
    "text": "외국인 유학생 증가현황 연도별 외국인 유학생 수(교육통계서비스, 2023)"
   },
   {
