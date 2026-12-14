@@ -88,6 +88,10 @@ body {
 
 a { color: var(--accent); }
 
+/* an address the book prints, made a link: long ones may break anywhere
+   rather than push a phone's column wide */
+a.ext { overflow-wrap: anywhere; }
+
 .wrap { max-width: 66rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
 
 .masthead {

@@ -560,6 +560,41 @@
     docEl.appendChild(sec);
   }
 
+  /* --- web addresses ----------------------------------------------
+     The book prints addresses as text, often without the scheme
+     (www.mcst.go.kr, gil.seoul.go.kr). Each one becomes a link that opens in a new tab;
+     one in a word button or a covered answer is left as it is. */
+
+  (function linkify() {
+    var URL_RE = new RegExp(
+      "(?:https?://|www\\.)[^\\s()<>\"]*[^\\s()<>\".,;:]" +
+      "|\\b[a-z][a-z0-9-]*(?:\\.[a-z0-9-]+)*\\.(?:kr|net|org|com)\\b" +
+      "(?:/[^\\s()<>\"]*[^\\s()<>\".,;:])?", "g");
+    var walker = document.createTreeWalker(docEl, NodeFilter.SHOW_TEXT);
+    var found = [];
+    for (var n = walker.nextNode(); n; n = walker.nextNode()) {
+      if (n.parentNode.closest("a, button")) continue;
+      URL_RE.lastIndex = 0;
+      if (URL_RE.test(n.nodeValue)) found.push(n);
+    }
+    found.forEach(function (node) {
+      var text = node.nodeValue, frag = document.createDocumentFragment();
+      var last = 0, m;
+      URL_RE.lastIndex = 0;
+      while ((m = URL_RE.exec(text))) {
+        frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        var a = el("a", "ext", m[0]);
+        a.href = /^https?:/.test(m[0]) ? m[0] : "https://" + m[0];
+        a.target = "_blank";
+        a.rel = "noopener";
+        frag.appendChild(a);
+        last = m.index + m[0].length;
+      }
+      frag.appendChild(document.createTextNode(text.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  })();
+
   /* --- English: side by side, one control per article ---------------
      An article is everything under one heading: its prose, the lists and
      the quoted boxes in it, and the question it closes with. They are
