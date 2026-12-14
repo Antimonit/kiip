@@ -136,24 +136,22 @@ PART = dict(
                alt="A drawing of two men shaking hands between two sacks, one marked ₩ and one marked 일"),
 
         SECTION("feature", "한국 대통령과 만난 정상들"),
-        PARAGRAPH("2020년 3월 G20 특별 {정상회의}는 주요 20개국 {협의체} 정상들이 {화상}으로 한자리에 "
-          "모였다. 코로나19 {대응}을 위한 G20 특별 정상회의에서 한국은 {선제적}이고 {투명}한 "
-          "{방역조치} 활동을 국제사회와 {공유}했다."),
-        FIGURE("화상으로 열린 G20 특별 정상회의 (사진 출처: 청와대)"),
-        PARAGRAPH("2019 한-{아세안} 특별 정상회의에 {참석}한 정상들과 {기념촬영} 모습이다. 2019 한-아세안 "
-          "특별 정상회의 {공동 의장} {성명}에서 정상들은 1988년 한-아세안 {대화 관계} {수립} "
-          "이후의 다양한 분야에서의 협력 {성과}를 높이 평가하면서 {안보}·{교역}·{첨단 산업}·"
-          "{인적 교류} 등의 분야에서 협력을 {확대}하기로 했다. 기념촬영은 왼쪽부터 말레이시아 "
-          "총리, 미얀마 {국가고문}, 필리핀 대통령, 싱가포르 총리, 태국 총리, 한국의 문재인 "
-          "대통령, 베트남 총리, 브루나이 국왕, 캄보디아 {외교장관}, 인도네시아 대통령, 라오스 "
-          "총리이다."),
-        FIGURE("2019 한-아세안 특별 정상회의 기념촬영 (사진 출처: 청와대)"),
-        PARAGRAPH("2017년 11월 제25차 APEC 정상회의는 베트남 다낭에서 {개최}되었다. 이번 정상회의에는 "
-          "한국의 문재인 대통령과 미국 트럼프 대통령, 중국 시진핑 {국가주석}, 일본 아베 신조 "
-          "총리, 러시아 블라디미르 푸틴 대통령 등 21개 {회원국} 정상이 모두 참석했다. 이들 정상은 "
-          "‘새로운 {역동성} {창조}, 함께하는 미래만들기’를 {주제}로 {지속가능}하고 {혁신적}이며 "
-          "{포용적} {성장} {증진}과 {역내} {경제통합} 등을 {집중적}으로 논의했다."),
-        FIGURE("제25차 APEC 정상회의 (사진 출처: 청와대)"),
+        FIGURE("사진 출처: 대통령실", image="apec.jpg", wide=True,
+               alt="The leaders standing in a row on a stage under the sign APEC 2023 San Francisco"),
+        PARAGRAPH("2023년 11월 아시아·태평양경제협력체(APEC) 정상들이 미국 샌프란시스코에 모였다. "
+          "한국은 국가 간 디지털 {격차}가 {해소}되어야 함을 강조하고, 적극적으로 지원할 {의지}를 "
+          "{표명}하였다."),
+        FIGURE("사진 출처: 대통령실", image="g20.jpg", wide=True,
+               alt="Leaders seated at a long curved table in front of a row of national flags"),
+        PARAGRAPH("인도 뉴델리에서 {개최}된 2023 G20 {정상회의}에서 각국 정상들과 중요한 {의제}에 대해 "
+          "논의를 하고 있는 모습이다. {공동선언}에는 기후변화에 {능동적}으로 {대처}하고, 지구촌 "
+          "{현안}을 해결하며 {지속 가능한|지속 가능} 성장을 위해서 필요한 {방안}들이 담겼다."),
+        FIGURE("사진 출처: 대통령실", image="asean.jpg", wide=True,
+               alt="Leaders standing in a row on a stage under the sign ASEAN Indonesia 2023, 26th ASEAN Plus Three Summit"),
+        PARAGRAPH("2023 한-{아세안} 정상회의에 {참석}한 정상들과 함께 촬영한 모습이다. 이 회의에서는 "
+          "필리핀, 싱가포르, 태국, 베트남, 인도네시아, 라오스, 브루나이, 캄보디아, 말레이시아, "
+          "동티모르 등 아세안 국가와의 경제 및 문화 협력 방안, 국제적으로 함께 {공조}할 {사안}에 "
+          "대해 의견을 나눴다."),
     ],
 
     english={
@@ -309,6 +307,31 @@ PART = dict(
             characters=[("滿", "만", "full — as in 만원, 만점"),
                         ("足", "족", "foot, enough — as in 부족, 충족")],
         ),
+        "격차": dict(
+            hanja="隔差", meaning="a gap, a disparity",
+            characters=[("隔", "격", "to separate — as in 간격"),
+                        ("差", "차", "difference — as in 차이, 차별")],
+            notes=["디지털 격차 is the digital divide."],
+        ),
+        "해소": dict(
+            hanja="解消", meaning="resolving, clearing away",
+            characters=[("解", "해", "to untie — as in 해결, 이해"),
+                        ("消", "소", "to extinguish — as in 소방, 취소")],
+        ),
+        "의지": dict(
+            hanja="意志", meaning="will, resolve",
+            notes=["Not 의지 (依支) “reliance”, as in 의지하다 “to lean on”."],
+        ),
+        "표명": dict(
+            hanja="表明", meaning="declaring, stating (a position)",
+            characters=[("表", "표", "outside, to show — as in 발표, 대표"),
+                        ("明", "명", "clear — as in 설명, 분명")],
+        ),
+        "개최": dict(
+            hanja="開催", meaning="holding (an event)",
+            characters=[("開", "개", "to open — as in 공개, 개방"),
+                        ("催", "최", "to urge, to hold")],
+        ),
         "정상회의": dict(
             hanja="頂上會議", meaning="a summit",
             characters=[("頂", "정", "summit, top"),
@@ -316,139 +339,53 @@ PART = dict(
             notes=["정상 here is the peak, hence the heads of state — not the "
                    "정상 “normal” (正常) of 정상적."],
         ),
-        "협의체": dict(hanja="協議體", meaning="a consultative body"),
-        "화상": dict(
-            hanja="畫像", meaning="video, a screen image",
-            notes=["화상 회의 is a video conference. A different 화상 (火傷) is a "
-                   "burn."],
+        "의제": dict(
+            hanja="議題", meaning="an agenda item",
+            characters=[("議", "의", "to discuss — as in 회의, 논의"),
+                        ("題", "제", "topic — as in 주제, 문제")],
         ),
-        "대응": dict(
-            hanja="對應", meaning="a response, countermeasures",
-            characters=[("應", "응", "to respond — as in 응답, 적응")],
+        "공동선언": dict(
+            hanja="共同宣言", meaning="a joint declaration",
+            characters=[("宣", "선", "to proclaim — as in 선포, 선거"),
+                        ("言", "언", "words — as in 언어, 발언")],
         ),
-        "선제적": dict(
-            hanja="先制的", meaning="pre-emptive",
-            characters=[("先", "선", "first — as in 선생, 우선"),
-                        ("制", "제", "to control — as in 제도, 통제")],
+        "능동적": dict(
+            hanja="能動的", meaning="active, proactive",
+            notes=["The opposite is 수동적 “passive”."],
         ),
-        "투명": dict(
-            hanja="透明", meaning="transparency",
-            characters=[("透", "투", "to penetrate — as in 투과"),
-                        ("明", "명", "bright, clear — as in 설명, 분명")],
+        "대처": dict(
+            hanja="對處", meaning="dealing with, coping",
+            characters=[("對", "대", "to face — as in 대응, 반대"),
+                        ("處", "처", "to handle — as in 처리, 처벌")],
         ),
-        "방역조치": dict(
-            hanja="防疫措置", meaning="disease-control measures",
-            characters=[("防", "방", "to defend — as in 예방, 방지"),
-                        ("疫", "역", "epidemic — as in 검역, 면역"),
-                        ("措", "조", "to arrange, to take (a step)"),
-                        ("置", "치", "to place — as in 설치, 위치")],
+        "현안": dict(
+            hanja="懸案", meaning="a pending issue, a matter at hand",
+            characters=[("懸", "현", "to hang"),
+                        ("案", "안", "a proposal — as in 방안, 법안")],
         ),
-        "공유": dict(
-            hanja="共有", meaning="sharing",
-            characters=[("共", "공", "together — as in 공동, 공공"),
-                        ("有", "유", "to have — as in 유권자, 소유")],
-        ),
-        "아세안": dict(
-            meaning="ASEAN",
-            notes=["동남아시아국가연합 — the ten states of Southeast Asia. Korea "
-                   "opened dialogue relations with them in 1988."],
-        ),
-        "참석": dict(hanja="參席", meaning="attendance, taking part"),
-        "기념촬영": dict(
-            hanja="紀念撮影", meaning="a commemorative photograph",
-            characters=[("紀", "기", "record, era — as in 세기"),
-                        ("念", "념", "thought — as in 개념, 이념")],
-        ),
-        "공동 의장": dict(hanja="共同議長", meaning="a co-chair"),
-        "성명": dict(
-            hanja="聲明", meaning="a statement, a declaration",
-            characters=[("聲", "성", "voice, sound — as in 음성"),
-                        ("明", "명", "to make clear — as in 투명, 설명")],
-        ),
-        "대화 관계": dict(hanja="對話關係", meaning="dialogue relations"),
-        "수립": dict(
-            hanja="樹立", meaning="establishment (of relations, a plan)",
-            characters=[("樹", "수", "tree, to plant"),
-                        ("立", "립", "to set up — as in 입장, 설립")],
-        ),
-        "성과": dict(
-            hanja="成果", meaning="an achievement, results",
-            characters=[("成", "성", "to accomplish — as in 성장, 구성"),
-                        ("果", "과", "fruit, result — as in 결과, 효과")],
-        ),
-        "안보": dict(
-            hanja="安保", meaning="security",
-            notes=["Short for 안전 보장. 국가 안보 is national security."],
-        ),
-        "교역": dict(
-            hanja="交易", meaning="trade",
-            characters=[("交", "교", "to exchange — as in 외교, 교통"),
-                        ("易", "역", "to trade, easy — as in 무역")],
-        ),
-        "첨단 산업": dict(
-            hanja="尖端産業", meaning="high-technology industry",
-            characters=[("尖", "첨", "pointed, sharp"),
-                        ("端", "단", "end, tip — as in 단서")],
-            notes=["첨단 is literally the sharp tip — the leading edge."],
-        ),
-        "인적 교류": dict(
-            hanja="人的交流", meaning="people-to-people exchange",
-        ),
-        "확대": dict(hanja="擴大", meaning="expansion"),
-        "국가고문": dict(
-            hanja="國家顧問", meaning="State Counsellor",
-            notes=["Myanmar's office held by Aung San Suu Kyi at the time; "
-                   "abolished after the 2021 coup."],
-        ),
-        "외교장관": dict(hanja="外交長官", meaning="a foreign minister"),
-        "개최": dict(
-            hanja="開催", meaning="holding (an event)",
-            characters=[("開", "개", "to open — as in 공개, 개방"),
-                        ("催", "최", "to urge, to hold")],
-        ),
-        "국가주석": dict(
-            hanja="國家主席", meaning="the President of China",
-            characters=[("主", "주", "main — as in 주권, 주인"),
-                        ("席", "석", "seat — as in 출석, 좌석")],
-        ),
-        "회원국": dict(hanja="會員國", meaning="a member state"),
-        "역동성": dict(
-            hanja="力動性", meaning="dynamism",
-            characters=[("力", "력", "force — as in 능력, 권력"),
-                        ("動", "동", "to move — as in 운동, 활동")],
-        ),
-        "창조": dict(
-            hanja="創造", meaning="creation",
-            characters=[("創", "창", "to originate — as in 창의, 창업"),
-                        ("造", "조", "to make — as in 제조, 구조")],
-        ),
-        "주제": dict(hanja="主題", meaning="a theme, a subject"),
-        "지속가능": dict(
+        "지속 가능": dict(
             hanja="持續可能", meaning="sustainable",
             characters=[("持", "지", "to hold — as in 유지, 지지"),
                         ("續", "속", "to continue — as in 계속, 상속")],
         ),
-        "혁신적": dict(
-            hanja="革新的", meaning="innovative",
-            characters=[("革", "혁", "leather, to reform — as in 개혁"),
-                        ("新", "신", "new — as in 신문, 최신")],
+        "방안": dict(
+            hanja="方案", meaning="a plan, a measure",
+            characters=[("方", "방", "way — as in 방법, 방식")],
         ),
-        "포용적": dict(hanja="包容的", meaning="inclusive"),
-        "성장": dict(hanja="成長", meaning="growth"),
-        "증진": dict(
-            hanja="增進", meaning="promotion, furthering",
-            characters=[("增", "증", "to increase — as in 증가"),
-                        ("進", "진", "to advance — as in 진행, 진출")],
+        "아세안": dict(
+            meaning="ASEAN",
+            notes=["동남아시아국가연합, the Association of Southeast Asian "
+                   "Nations. Korea opened dialogue relations with it in 1988."],
         ),
-        "역내": dict(
-            hanja="域內", meaning="within the region",
-            characters=[("域", "역", "region — as in 지역, 광역")],
+        "참석": dict(hanja="參席", meaning="attendance, taking part"),
+        "공조": dict(
+            hanja="共助", meaning="cooperation, working together",
+            characters=[("共", "공", "together — as in 공동, 공유"),
+                        ("助", "조", "to help — as in 보조, 원조")],
         ),
-        "경제통합": dict(hanja="經濟統合", meaning="economic integration"),
-        "집중적": dict(
-            hanja="集中的", meaning="intensive, concentrated",
-            characters=[("集", "집", "to gather — as in 집회 “a rally”"),
-                        ("中", "중", "middle — as in 중심, 집중")],
+        "사안": dict(
+            hanja="事案", meaning="a matter, an issue",
+            characters=[("事", "사", "affair — as in 사건, 사고")],
         ),
     },
 

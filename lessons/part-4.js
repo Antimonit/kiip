@@ -1219,219 +1219,128 @@ KIIP.chapter({
    "text": "한국 대통령과 만난 정상들"
   },
   {
+   "type": "figure",
+   "text": "사진 출처: 대통령실",
+   "image": "figures/part-4/apec.jpg",
+   "alt": "The leaders standing in a row on a stage under the sign APEC 2023 San Francisco",
+   "wide": true
+  },
+  {
    "type": "paragraph",
    "spans": [
-    "2020년 3월 G20 특별 ",
+    "2023년 11월 아시아·태평양경제협력체(APEC) 정상들이 미국 샌프란시스코에 모였다. 한국은 국가 간 디지털 ",
     {
-     "word": "정상회의",
-     "annotation": "정상회의"
+     "word": "격차",
+     "annotation": "격차"
     },
-    "는 주요 20개국 ",
+    "가 ",
     {
-     "word": "협의체",
-     "annotation": "협의체"
+     "word": "해소",
+     "annotation": "해소"
     },
-    " 정상들이 ",
+    "되어야 함을 강조하고, 적극적으로 지원할 ",
     {
-     "word": "화상",
-     "annotation": "화상"
+     "word": "의지",
+     "annotation": "의지"
     },
-    "으로 한자리에 모였다. 코로나19 ",
+    "를 ",
     {
-     "word": "대응",
-     "annotation": "대응"
+     "word": "표명",
+     "annotation": "표명"
     },
-    "을 위한 G20 특별 정상회의에서 한국은 ",
-    {
-     "word": "선제적",
-     "annotation": "선제적"
-    },
-    "이고 ",
-    {
-     "word": "투명",
-     "annotation": "투명"
-    },
-    "한 ",
-    {
-     "word": "방역조치",
-     "annotation": "방역조치"
-    },
-    " 활동을 국제사회와 ",
-    {
-     "word": "공유",
-     "annotation": "공유"
-    },
-    "했다."
+    "하였다."
    ]
   },
   {
    "type": "figure",
-   "text": "화상으로 열린 G20 특별 정상회의 (사진 출처: 청와대)"
+   "text": "사진 출처: 대통령실",
+   "image": "figures/part-4/g20.jpg",
+   "alt": "Leaders seated at a long curved table in front of a row of national flags",
+   "wide": true
   },
   {
    "type": "paragraph",
    "spans": [
-    "2019 한-",
-    {
-     "word": "아세안",
-     "annotation": "아세안"
-    },
-    " 특별 정상회의에 ",
-    {
-     "word": "참석",
-     "annotation": "참석"
-    },
-    "한 정상들과 ",
-    {
-     "word": "기념촬영",
-     "annotation": "기념촬영"
-    },
-    " 모습이다. 2019 한-아세안 특별 정상회의 ",
-    {
-     "word": "공동 의장",
-     "annotation": "공동 의장"
-    },
-    " ",
-    {
-     "word": "성명",
-     "annotation": "성명"
-    },
-    "에서 정상들은 1988년 한-아세안 ",
-    {
-     "word": "대화 관계",
-     "annotation": "대화 관계"
-    },
-    " ",
-    {
-     "word": "수립",
-     "annotation": "수립"
-    },
-    " 이후의 다양한 분야에서의 협력 ",
-    {
-     "word": "성과",
-     "annotation": "성과"
-    },
-    "를 높이 평가하면서 ",
-    {
-     "word": "안보",
-     "annotation": "안보"
-    },
-    "·",
-    {
-     "word": "교역",
-     "annotation": "교역"
-    },
-    "·",
-    {
-     "word": "첨단 산업",
-     "annotation": "첨단 산업"
-    },
-    "·",
-    {
-     "word": "인적 교류",
-     "annotation": "인적 교류"
-    },
-    " 등의 분야에서 협력을 ",
-    {
-     "word": "확대",
-     "annotation": "확대"
-    },
-    "하기로 했다. 기념촬영은 왼쪽부터 말레이시아 총리, 미얀마 ",
-    {
-     "word": "국가고문",
-     "annotation": "국가고문"
-    },
-    ", 필리핀 대통령, 싱가포르 총리, 태국 총리, 한국의 문재인 대통령, 베트남 총리, 브루나이 국왕, 캄보디아 ",
-    {
-     "word": "외교장관",
-     "annotation": "외교장관"
-    },
-    ", 인도네시아 대통령, 라오스 총리이다."
-   ]
-  },
-  {
-   "type": "figure",
-   "text": "2019 한-아세안 특별 정상회의 기념촬영 (사진 출처: 청와대)"
-  },
-  {
-   "type": "paragraph",
-   "spans": [
-    "2017년 11월 제25차 APEC 정상회의는 베트남 다낭에서 ",
+    "인도 뉴델리에서 ",
     {
      "word": "개최",
      "annotation": "개최"
     },
-    "되었다. 이번 정상회의에는 한국의 문재인 대통령과 미국 트럼프 대통령, 중국 시진핑 ",
+    "된 2023 G20 ",
     {
-     "word": "국가주석",
-     "annotation": "국가주석"
+     "word": "정상회의",
+     "annotation": "정상회의"
     },
-    ", 일본 아베 신조 총리, 러시아 블라디미르 푸틴 대통령 등 21개 ",
+    "에서 각국 정상들과 중요한 ",
     {
-     "word": "회원국",
-     "annotation": "회원국"
+     "word": "의제",
+     "annotation": "의제"
     },
-    " 정상이 모두 참석했다. 이들 정상은 ‘새로운 ",
+    "에 대해 논의를 하고 있는 모습이다. ",
     {
-     "word": "역동성",
-     "annotation": "역동성"
+     "word": "공동선언",
+     "annotation": "공동선언"
     },
-    " ",
+    "에는 기후변화에 ",
     {
-     "word": "창조",
-     "annotation": "창조"
+     "word": "능동적",
+     "annotation": "능동적"
     },
-    ", 함께하는 미래만들기’를 ",
+    "으로 ",
     {
-     "word": "주제",
-     "annotation": "주제"
+     "word": "대처",
+     "annotation": "대처"
     },
-    "로 ",
+    "하고, 지구촌 ",
     {
-     "word": "지속가능",
-     "annotation": "지속가능"
+     "word": "현안",
+     "annotation": "현안"
     },
-    "하고 ",
+    "을 해결하며 ",
     {
-     "word": "혁신적",
-     "annotation": "혁신적"
+     "word": "지속 가능한",
+     "annotation": "지속 가능"
     },
-    "이며 ",
+    " 성장을 위해서 필요한 ",
     {
-     "word": "포용적",
-     "annotation": "포용적"
+     "word": "방안",
+     "annotation": "방안"
     },
-    " ",
-    {
-     "word": "성장",
-     "annotation": "성장"
-    },
-    " ",
-    {
-     "word": "증진",
-     "annotation": "증진"
-    },
-    "과 ",
-    {
-     "word": "역내",
-     "annotation": "역내"
-    },
-    " ",
-    {
-     "word": "경제통합",
-     "annotation": "경제통합"
-    },
-    " 등을 ",
-    {
-     "word": "집중적",
-     "annotation": "집중적"
-    },
-    "으로 논의했다."
+    "들이 담겼다."
    ]
   },
   {
    "type": "figure",
-   "text": "제25차 APEC 정상회의 (사진 출처: 청와대)"
+   "text": "사진 출처: 대통령실",
+   "image": "figures/part-4/asean.jpg",
+   "alt": "Leaders standing in a row on a stage under the sign ASEAN Indonesia 2023, 26th ASEAN Plus Three Summit",
+   "wide": true
+  },
+  {
+   "type": "paragraph",
+   "spans": [
+    "2023 한-",
+    {
+     "word": "아세안",
+     "annotation": "아세안"
+    },
+    " 정상회의에 ",
+    {
+     "word": "참석",
+     "annotation": "참석"
+    },
+    "한 정상들과 함께 촬영한 모습이다. 이 회의에서는 필리핀, 싱가포르, 태국, 베트남, 인도네시아, 라오스, 브루나이, 캄보디아, 말레이시아, 동티모르 등 아세안 국가와의 경제 및 문화 협력 방안, 국제적으로 함께 ",
+    {
+     "word": "공조",
+     "annotation": "공조"
+    },
+    "할 ",
+    {
+     "word": "사안",
+     "annotation": "사안"
+    },
+    "에 대해 의견을 나눴다."
+   ]
   }
  ],
  "annotations": {
@@ -1849,336 +1758,72 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "정상회의": {
-   "headword": "정상회의",
-   "hanja": "頂上會議",
-   "meaning": "a summit",
+  "격차": {
+   "headword": "격차",
+   "hanja": "隔差",
+   "meaning": "a gap, a disparity",
    "characters": [
     {
-     "char": "頂",
-     "reading": "정",
-     "gloss": "summit, top"
+     "char": "隔",
+     "reading": "격",
+     "gloss": "to separate — as in 간격"
     },
     {
-     "char": "上",
-     "reading": "상",
-     "gloss": "above — as in 상원, 이상"
+     "char": "差",
+     "reading": "차",
+     "gloss": "difference — as in 차이, 차별"
     }
    ],
    "notes": [
-    "정상 here is the peak, hence the heads of state — not the 정상 “normal” (正常) of 정상적."
+    "디지털 격차 is the digital divide."
    ],
    "surfaces": []
   },
-  "협의체": {
-   "headword": "협의체",
-   "hanja": "協議體",
-   "meaning": "a consultative body",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "화상": {
-   "headword": "화상",
-   "hanja": "畫像",
-   "meaning": "video, a screen image",
-   "characters": [],
-   "notes": [
-    "화상 회의 is a video conference. A different 화상 (火傷) is a burn."
-   ],
-   "surfaces": []
-  },
-  "대응": {
-   "headword": "대응",
-   "hanja": "對應",
-   "meaning": "a response, countermeasures",
+  "해소": {
+   "headword": "해소",
+   "hanja": "解消",
+   "meaning": "resolving, clearing away",
    "characters": [
     {
-     "char": "應",
-     "reading": "응",
-     "gloss": "to respond — as in 응답, 적응"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "선제적": {
-   "headword": "선제적",
-   "hanja": "先制的",
-   "meaning": "pre-emptive",
-   "characters": [
-    {
-     "char": "先",
-     "reading": "선",
-     "gloss": "first — as in 선생, 우선"
+     "char": "解",
+     "reading": "해",
+     "gloss": "to untie — as in 해결, 이해"
     },
     {
-     "char": "制",
-     "reading": "제",
-     "gloss": "to control — as in 제도, 통제"
+     "char": "消",
+     "reading": "소",
+     "gloss": "to extinguish — as in 소방, 취소"
     }
    ],
    "notes": [],
    "surfaces": []
   },
-  "투명": {
-   "headword": "투명",
-   "hanja": "透明",
-   "meaning": "transparency",
+  "의지": {
+   "headword": "의지",
+   "hanja": "意志",
+   "meaning": "will, resolve",
+   "characters": [],
+   "notes": [
+    "Not 의지 (依支) “reliance”, as in 의지하다 “to lean on”."
+   ],
+   "surfaces": []
+  },
+  "표명": {
+   "headword": "표명",
+   "hanja": "表明",
+   "meaning": "declaring, stating (a position)",
    "characters": [
     {
-     "char": "透",
-     "reading": "투",
-     "gloss": "to penetrate — as in 투과"
+     "char": "表",
+     "reading": "표",
+     "gloss": "outside, to show — as in 발표, 대표"
     },
     {
      "char": "明",
      "reading": "명",
-     "gloss": "bright, clear — as in 설명, 분명"
+     "gloss": "clear — as in 설명, 분명"
     }
    ],
-   "notes": [],
-   "surfaces": []
-  },
-  "방역조치": {
-   "headword": "방역조치",
-   "hanja": "防疫措置",
-   "meaning": "disease-control measures",
-   "characters": [
-    {
-     "char": "防",
-     "reading": "방",
-     "gloss": "to defend — as in 예방, 방지"
-    },
-    {
-     "char": "疫",
-     "reading": "역",
-     "gloss": "epidemic — as in 검역, 면역"
-    },
-    {
-     "char": "措",
-     "reading": "조",
-     "gloss": "to arrange, to take (a step)"
-    },
-    {
-     "char": "置",
-     "reading": "치",
-     "gloss": "to place — as in 설치, 위치"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "공유": {
-   "headword": "공유",
-   "hanja": "共有",
-   "meaning": "sharing",
-   "characters": [
-    {
-     "char": "共",
-     "reading": "공",
-     "gloss": "together — as in 공동, 공공"
-    },
-    {
-     "char": "有",
-     "reading": "유",
-     "gloss": "to have — as in 유권자, 소유"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "아세안": {
-   "headword": "아세안",
-   "hanja": null,
-   "meaning": "ASEAN",
-   "characters": [],
-   "notes": [
-    "동남아시아국가연합 — the ten states of Southeast Asia. Korea opened dialogue relations with them in 1988."
-   ],
-   "surfaces": []
-  },
-  "참석": {
-   "headword": "참석",
-   "hanja": "參席",
-   "meaning": "attendance, taking part",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "기념촬영": {
-   "headword": "기념촬영",
-   "hanja": "紀念撮影",
-   "meaning": "a commemorative photograph",
-   "characters": [
-    {
-     "char": "紀",
-     "reading": "기",
-     "gloss": "record, era — as in 세기"
-    },
-    {
-     "char": "念",
-     "reading": "념",
-     "gloss": "thought — as in 개념, 이념"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "공동 의장": {
-   "headword": "공동 의장",
-   "hanja": "共同議長",
-   "meaning": "a co-chair",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "성명": {
-   "headword": "성명",
-   "hanja": "聲明",
-   "meaning": "a statement, a declaration",
-   "characters": [
-    {
-     "char": "聲",
-     "reading": "성",
-     "gloss": "voice, sound — as in 음성"
-    },
-    {
-     "char": "明",
-     "reading": "명",
-     "gloss": "to make clear — as in 투명, 설명"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "대화 관계": {
-   "headword": "대화 관계",
-   "hanja": "對話關係",
-   "meaning": "dialogue relations",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "수립": {
-   "headword": "수립",
-   "hanja": "樹立",
-   "meaning": "establishment (of relations, a plan)",
-   "characters": [
-    {
-     "char": "樹",
-     "reading": "수",
-     "gloss": "tree, to plant"
-    },
-    {
-     "char": "立",
-     "reading": "립",
-     "gloss": "to set up — as in 입장, 설립"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "성과": {
-   "headword": "성과",
-   "hanja": "成果",
-   "meaning": "an achievement, results",
-   "characters": [
-    {
-     "char": "成",
-     "reading": "성",
-     "gloss": "to accomplish — as in 성장, 구성"
-    },
-    {
-     "char": "果",
-     "reading": "과",
-     "gloss": "fruit, result — as in 결과, 효과"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "안보": {
-   "headword": "안보",
-   "hanja": "安保",
-   "meaning": "security",
-   "characters": [],
-   "notes": [
-    "Short for 안전 보장. 국가 안보 is national security."
-   ],
-   "surfaces": []
-  },
-  "교역": {
-   "headword": "교역",
-   "hanja": "交易",
-   "meaning": "trade",
-   "characters": [
-    {
-     "char": "交",
-     "reading": "교",
-     "gloss": "to exchange — as in 외교, 교통"
-    },
-    {
-     "char": "易",
-     "reading": "역",
-     "gloss": "to trade, easy — as in 무역"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "첨단 산업": {
-   "headword": "첨단 산업",
-   "hanja": "尖端産業",
-   "meaning": "high-technology industry",
-   "characters": [
-    {
-     "char": "尖",
-     "reading": "첨",
-     "gloss": "pointed, sharp"
-    },
-    {
-     "char": "端",
-     "reading": "단",
-     "gloss": "end, tip — as in 단서"
-    }
-   ],
-   "notes": [
-    "첨단 is literally the sharp tip — the leading edge."
-   ],
-   "surfaces": []
-  },
-  "인적 교류": {
-   "headword": "인적 교류",
-   "hanja": "人的交流",
-   "meaning": "people-to-people exchange",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "확대": {
-   "headword": "확대",
-   "hanja": "擴大",
-   "meaning": "expansion",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "국가고문": {
-   "headword": "국가고문",
-   "hanja": "國家顧問",
-   "meaning": "State Counsellor",
-   "characters": [],
-   "notes": [
-    "Myanmar's office held by Aung San Suu Kyi at the time; abolished after the 2021 coup."
-   ],
-   "surfaces": []
-  },
-  "외교장관": {
-   "headword": "외교장관",
-   "hanja": "外交長官",
-   "meaning": "a foreign minister",
-   "characters": [],
    "notes": [],
    "surfaces": []
   },
@@ -2201,81 +1846,115 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "국가주석": {
-   "headword": "국가주석",
-   "hanja": "國家主席",
-   "meaning": "the President of China",
+  "정상회의": {
+   "headword": "정상회의",
+   "hanja": "頂上會議",
+   "meaning": "a summit",
    "characters": [
     {
-     "char": "主",
-     "reading": "주",
-     "gloss": "main — as in 주권, 주인"
+     "char": "頂",
+     "reading": "정",
+     "gloss": "summit, top"
     },
     {
-     "char": "席",
-     "reading": "석",
-     "gloss": "seat — as in 출석, 좌석"
+     "char": "上",
+     "reading": "상",
+     "gloss": "above — as in 상원, 이상"
+    }
+   ],
+   "notes": [
+    "정상 here is the peak, hence the heads of state — not the 정상 “normal” (正常) of 정상적."
+   ],
+   "surfaces": []
+  },
+  "의제": {
+   "headword": "의제",
+   "hanja": "議題",
+   "meaning": "an agenda item",
+   "characters": [
+    {
+     "char": "議",
+     "reading": "의",
+     "gloss": "to discuss — as in 회의, 논의"
+    },
+    {
+     "char": "題",
+     "reading": "제",
+     "gloss": "topic — as in 주제, 문제"
     }
    ],
    "notes": [],
    "surfaces": []
   },
-  "회원국": {
-   "headword": "회원국",
-   "hanja": "會員國",
-   "meaning": "a member state",
+  "공동선언": {
+   "headword": "공동선언",
+   "hanja": "共同宣言",
+   "meaning": "a joint declaration",
+   "characters": [
+    {
+     "char": "宣",
+     "reading": "선",
+     "gloss": "to proclaim — as in 선포, 선거"
+    },
+    {
+     "char": "言",
+     "reading": "언",
+     "gloss": "words — as in 언어, 발언"
+    }
+   ],
+   "notes": [],
+   "surfaces": []
+  },
+  "능동적": {
+   "headword": "능동적",
+   "hanja": "能動的",
+   "meaning": "active, proactive",
    "characters": [],
-   "notes": [],
+   "notes": [
+    "The opposite is 수동적 “passive”."
+   ],
    "surfaces": []
   },
-  "역동성": {
-   "headword": "역동성",
-   "hanja": "力動性",
-   "meaning": "dynamism",
+  "대처": {
+   "headword": "대처",
+   "hanja": "對處",
+   "meaning": "dealing with, coping",
    "characters": [
     {
-     "char": "力",
-     "reading": "력",
-     "gloss": "force — as in 능력, 권력"
+     "char": "對",
+     "reading": "대",
+     "gloss": "to face — as in 대응, 반대"
     },
     {
-     "char": "動",
-     "reading": "동",
-     "gloss": "to move — as in 운동, 활동"
+     "char": "處",
+     "reading": "처",
+     "gloss": "to handle — as in 처리, 처벌"
     }
    ],
    "notes": [],
    "surfaces": []
   },
-  "창조": {
-   "headword": "창조",
-   "hanja": "創造",
-   "meaning": "creation",
+  "현안": {
+   "headword": "현안",
+   "hanja": "懸案",
+   "meaning": "a pending issue, a matter at hand",
    "characters": [
     {
-     "char": "創",
-     "reading": "창",
-     "gloss": "to originate — as in 창의, 창업"
+     "char": "懸",
+     "reading": "현",
+     "gloss": "to hang"
     },
     {
-     "char": "造",
-     "reading": "조",
-     "gloss": "to make — as in 제조, 구조"
+     "char": "案",
+     "reading": "안",
+     "gloss": "a proposal — as in 방안, 법안"
     }
    ],
    "notes": [],
    "surfaces": []
   },
-  "주제": {
-   "headword": "주제",
-   "hanja": "主題",
-   "meaning": "a theme, a subject",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "지속가능": {
-   "headword": "지속가능",
+  "지속 가능": {
+   "headword": "지속 가능",
    "hanja": "持續可能",
    "meaning": "sustainable",
    "characters": [
@@ -2293,96 +1972,66 @@ KIIP.chapter({
    "notes": [],
    "surfaces": []
   },
-  "혁신적": {
-   "headword": "혁신적",
-   "hanja": "革新的",
-   "meaning": "innovative",
+  "방안": {
+   "headword": "방안",
+   "hanja": "方案",
+   "meaning": "a plan, a measure",
    "characters": [
     {
-     "char": "革",
-     "reading": "혁",
-     "gloss": "leather, to reform — as in 개혁"
-    },
-    {
-     "char": "新",
-     "reading": "신",
-     "gloss": "new — as in 신문, 최신"
+     "char": "方",
+     "reading": "방",
+     "gloss": "way — as in 방법, 방식"
     }
    ],
    "notes": [],
    "surfaces": []
   },
-  "포용적": {
-   "headword": "포용적",
-   "hanja": "包容的",
-   "meaning": "inclusive",
+  "아세안": {
+   "headword": "아세안",
+   "hanja": null,
+   "meaning": "ASEAN",
+   "characters": [],
+   "notes": [
+    "동남아시아국가연합, the Association of Southeast Asian Nations. Korea opened dialogue relations with it in 1988."
+   ],
+   "surfaces": []
+  },
+  "참석": {
+   "headword": "참석",
+   "hanja": "參席",
+   "meaning": "attendance, taking part",
    "characters": [],
    "notes": [],
    "surfaces": []
   },
-  "성장": {
-   "headword": "성장",
-   "hanja": "成長",
-   "meaning": "growth",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "증진": {
-   "headword": "증진",
-   "hanja": "增進",
-   "meaning": "promotion, furthering",
+  "공조": {
+   "headword": "공조",
+   "hanja": "共助",
+   "meaning": "cooperation, working together",
    "characters": [
     {
-     "char": "增",
-     "reading": "증",
-     "gloss": "to increase — as in 증가"
+     "char": "共",
+     "reading": "공",
+     "gloss": "together — as in 공동, 공유"
     },
     {
-     "char": "進",
-     "reading": "진",
-     "gloss": "to advance — as in 진행, 진출"
+     "char": "助",
+     "reading": "조",
+     "gloss": "to help — as in 보조, 원조"
     }
    ],
    "notes": [],
    "surfaces": []
   },
-  "역내": {
-   "headword": "역내",
-   "hanja": "域內",
-   "meaning": "within the region",
+  "사안": {
+   "headword": "사안",
+   "hanja": "事案",
+   "meaning": "a matter, an issue",
    "characters": [
     {
-     "char": "域",
-     "reading": "역",
-     "gloss": "region — as in 지역, 광역"
-    }
-   ],
-   "notes": [],
-   "surfaces": []
-  },
-  "경제통합": {
-   "headword": "경제통합",
-   "hanja": "經濟統合",
-   "meaning": "economic integration",
-   "characters": [],
-   "notes": [],
-   "surfaces": []
-  },
-  "집중적": {
-   "headword": "집중적",
-   "hanja": "集中的",
-   "meaning": "intensive, concentrated",
-   "characters": [
-    {
-     "char": "集",
-     "reading": "집",
-     "gloss": "to gather — as in 집회 “a rally”"
-    },
-    {
-     "char": "中",
-     "reading": "중",
-     "gloss": "middle — as in 중심, 집중"
+     "char": "事",
+     "reading": "사",
+     "gloss": "affair — as in 사건, 사고"
     }
    ],
    "notes": [],
