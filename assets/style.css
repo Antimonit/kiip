@@ -820,7 +820,7 @@ table.has-en { table-layout: fixed; width: 100%; }
   background: var(--rule-soft); font-weight: 600;
   white-space: nowrap; text-align: center;
 }
-.table-wrap td:first-child { white-space: nowrap; color: var(--ink-soft); }
+.table-wrap td:first-child { color: var(--ink-soft); }
 
 /* a cell merged down its rows sits in the middle of what it covers, the way
    the bracket it stands for does */
