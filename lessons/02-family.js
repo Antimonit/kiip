@@ -96,31 +96,10 @@ KIIP.chapter({
    "text": "01 한국의 가족은 어떤 특징을 가지고 있을까?"
   },
   {
-   "type": "chart",
-   "caption": "가구 유형별 비율(통계청, 2022) — 핵가족과 1인 가구의 비율이 높다.",
-   "unit": "%",
-   "rows": [
-    [
-     "1인 가구",
-     34.5
-    ],
-    [
-     "2인 가구",
-     28.8
-    ],
-    [
-     "3인 가구",
-     19.2
-    ],
-    [
-     "4인 가구",
-     13.8
-    ],
-    [
-     "5인 이상 가구",
-     3.8
-    ]
-   ]
+   "type": "figure",
+   "text": "가구 유형별 비율(통계청, 2022) 핵가족과 1인 가구의 비율이 높다.",
+   "image": "figures/02-family/household-chart.jpg",
+   "alt": "A pie chart of households by size: one person 34.5%, two 28.8%, three 19.2%, four 13.8%, five or more 3.8%"
   },
   {
    "type": "heading",

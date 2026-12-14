@@ -5,7 +5,7 @@ Source: 2.html (Google Docs HTML export)
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
-               MARGIN, TABLE, CELL, CHART, GLOSSARY)
+               MARGIN, TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=2, slug="02-family",
@@ -30,12 +30,9 @@ CHAPTER = dict(
               ["심화", "역사", "8. 사회변동", "저출산 현상, 고령화 사회"],
               ["심화", "법", "17. 가족문제와 법", "가족과 친족, 이혼"]]),
         SECTION("part", "01 한국의 가족은 어떤 특징을 가지고 있을까?"),
-        CHART("가구 유형별 비율(통계청, 2022) — 핵가족과 1인 가구의 비율이 높다.", "%", [["1인 가구",
-              34.5],
-              ["2인 가구", 28.8],
-              ["3인 가구", 19.2],
-              ["4인 가구", 13.8],
-              ["5인 이상 가구", 3.8]]),
+        FIGURE("가구 유형별 비율(통계청, 2022) 핵가족과 1인 가구의 비율이 높다.", image="household-chart.jpg",
+               alt="A pie chart of households by size: one person 34.5%, two "
+                   "28.8%, three 19.2%, four 13.8%, five or more 3.8%"),
         HEADING(4, "가족 형태의 변화"),
         GLOSSARY(("연령", "나이", "연령",
                   dict(en="age")),

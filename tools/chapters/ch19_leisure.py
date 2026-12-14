@@ -7,7 +7,7 @@ and any error in it is mine.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, LABELS, FIGURE, TABLE,
-               CELL, GLOSSARY, CHART)
+               CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=19, slug="19-leisure",
@@ -137,12 +137,13 @@ CHAPTER = dict(
         PARAGRAPH("또한 {스마트기기}를 활용한 {모바일메신저}, {웹서핑}, 인터넷 방송 시청, SNS활동, "
           "게임, {웹툰} 읽기 등은 물론 직접 온라인 {콘텐츠}를 "
           "{만들어내는|만들어내다} 방식의 여가활동을 즐기는 사람도 더욱 늘어날 것이다."),
-        CHART("스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사(2022))(단위: %) — "
-              "스마트 기기를 활용한 여가활동 유형, 스마트 기기 활용자(사례수=9,165)", "%",
-              [("모바일 메신저", 23.1), ("웹서핑", 19.3), ("인터넷 방송 시청", 11.0),
-               ("SNS 활동", 10.0), ("게임", 9.1), ("드라마/영화보기", 6.2),
-               ("음악 감상", 6.0), ("TV 시청", 3.9), ("웹소설/웹툰 읽기", 3.2),
-               ("쇼핑", 2.5), ("사진 촬영", 1.4), ("인터넷 강의", 1.1)]),
+        FIGURE("스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사(2022))",
+               image="smart-chart.jpg", wide=True,
+               alt="A bar chart of leisure activities on smart devices, in %: "
+                   "mobile messenger 23.1, web surfing 19.3, internet broadcasts "
+                   "11.0, SNS 10.0, games 9.1, dramas and films 6.2, music 6.0, "
+                   "TV 3.9, web novels and webtoons 3.2, shopping 2.5, photos "
+                   "1.4, online lectures 1.1"),
 
         SECTION("aside", "알아두면 좋아요"),
         HEADING(3, "문화가 있는 날을 아세요?", translation=

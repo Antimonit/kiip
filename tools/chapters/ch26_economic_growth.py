@@ -5,7 +5,7 @@ Transcribed from the photos of pp. 140-143.
 """
 
 from . import (SECTION, HEADING, PARAGRAPH, BULLET, SOURCE, FIGURE, LABELS,
-               TABLE, CELL, CHART, GLOSSARY)
+               TABLE, CELL, GLOSSARY)
 
 CHAPTER = dict(
     number=26, slug="26-economic-growth",
@@ -212,16 +212,12 @@ CHAPTER = dict(
                   "전자레인지, 부탄가스 등이 있다."),
         PARAGRAPH("특히, 한국산 김은 세계 점유율 1위를 차지하고 있으며, 동전의 {원자재}인 "
                   "‘{소전}’도 세계의 50%를 점유하고 있다."),
-        CHART("우리나라 세계수출 1위 품목 수 (2018년 HS 6단위 기준) — 괄호 안은 세계 순위", "개",
-              [["2015년 (14위)", 68],
-               ["2016년 (12위)", 71],
-               ["2017년 (12위)", 75],
-               ["2018년 (13위)", 63]]),
-        CHART("우리나라 세계수출 1위 주요 품목 (2018년)", "개",
-              [["화학제품", 27],
-               ["철강", 12],
-               ["섬유제품", 5],
-               ["가죽·고무·신발·여행용품", 4]]),
+        FIGURE(None, image="export-charts.jpg", wide=True,
+               alt="Two charts. Korea's number of products ranked first in "
+                   "world exports: 68 in 2015 (14th), 71 in 2016 (12th), 75 in "
+                   "2017 (12th), 63 in 2018 (13th). Main products in 2018: "
+                   "chemicals 27, steel 12, textiles 5, leather, rubber, shoes "
+                   "and travel goods 4"),
         SOURCE("[출처] 한국무역협회, 국제무역통상연구원(2020)"),
         PARAGRAPH("★ 자신의 고향 나라에서 한국으로 수출하거나 한국에서 자신의 고향으로 "
                   "수입하는 제품에 대해 이야기해 봅시다.",

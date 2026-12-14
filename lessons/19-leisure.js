@@ -1311,59 +1311,11 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사(2022))(단위: %) — 스마트 기기를 활용한 여가활동 유형, 스마트 기기 활용자(사례수=9,165)",
-   "unit": "%",
-   "rows": [
-    [
-     "모바일 메신저",
-     23.1
-    ],
-    [
-     "웹서핑",
-     19.3
-    ],
-    [
-     "인터넷 방송 시청",
-     11.0
-    ],
-    [
-     "SNS 활동",
-     10.0
-    ],
-    [
-     "게임",
-     9.1
-    ],
-    [
-     "드라마/영화보기",
-     6.2
-    ],
-    [
-     "음악 감상",
-     6.0
-    ],
-    [
-     "TV 시청",
-     3.9
-    ],
-    [
-     "웹소설/웹툰 읽기",
-     3.2
-    ],
-    [
-     "쇼핑",
-     2.5
-    ],
-    [
-     "사진 촬영",
-     1.4
-    ],
-    [
-     "인터넷 강의",
-     1.1
-    ]
-   ]
+   "type": "figure",
+   "text": "스마트기기를 활용한 여가활동(문화체육관광부, 국민여가활동조사(2022))",
+   "image": "figures/19-leisure/smart-chart.jpg",
+   "alt": "A bar chart of leisure activities on smart devices, in %: mobile messenger 23.1, web surfing 19.3, internet broadcasts 11.0, SNS 10.0, games 9.1, dramas and films 6.2, music 6.0, TV 3.9, web novels and webtoons 3.2, shopping 2.5, photos 1.4, online lectures 1.1",
+   "wide": true
   },
   {
    "type": "section",

@@ -1915,50 +1915,11 @@ KIIP.chapter({
    ]
   },
   {
-   "type": "chart",
-   "caption": "우리나라 세계수출 1위 품목 수 (2018년 HS 6단위 기준) — 괄호 안은 세계 순위",
-   "unit": "개",
-   "rows": [
-    [
-     "2015년 (14위)",
-     68
-    ],
-    [
-     "2016년 (12위)",
-     71
-    ],
-    [
-     "2017년 (12위)",
-     75
-    ],
-    [
-     "2018년 (13위)",
-     63
-    ]
-   ]
-  },
-  {
-   "type": "chart",
-   "caption": "우리나라 세계수출 1위 주요 품목 (2018년)",
-   "unit": "개",
-   "rows": [
-    [
-     "화학제품",
-     27
-    ],
-    [
-     "철강",
-     12
-    ],
-    [
-     "섬유제품",
-     5
-    ],
-    [
-     "가죽·고무·신발·여행용품",
-     4
-    ]
-   ]
+   "type": "figure",
+   "text": "",
+   "image": "figures/26-economic-growth/export-charts.jpg",
+   "alt": "Two charts. Korea's number of products ranked first in world exports: 68 in 2015 (14th), 71 in 2016 (12th), 75 in 2017 (12th), 63 in 2018 (13th). Main products in 2018: chemicals 27, steel 12, textiles 5, leather, rubber, shoes and travel goods 4",
+   "wide": true
   },
   {
    "type": "source",
