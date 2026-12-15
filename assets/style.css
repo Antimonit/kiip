@@ -188,7 +188,9 @@ a.ext { overflow-wrap: anywhere; }
 .pager-way { font-family: var(--ui); }
 .pager-name { font-family: var(--ko); word-break: keep-all; }
 
-.pager-top { margin: -0.5rem 0 1.5rem; font-size: 0.8rem; }
+.pager-top { margin: -1.1rem 0 0.9rem; font-size: 0.8rem; }
+/* tall enough to tap, without moving the line */
+.pager-top .pager-link { min-height: 2.75rem; }
 .pager-top .pager-name { display: none; }
 .pager-top .pager-gap { flex: 0; }
 
@@ -529,9 +531,9 @@ a.entry:hover { background: var(--raised); }
   position: absolute;
   top: 1px;
   left: 3px;
-  font-size: 0.58em;
+  font-size: 0.95em;
   line-height: 1.2;
-  color: var(--ink-faint);
+  color: var(--ink-soft);
   font-family: var(--ui);
 }
 
@@ -712,8 +714,11 @@ h5.sub-title { font-size: calc(0.97rem * var(--scale)); color: var(--ink-soft); 
   color: var(--ink-faint);
   background: none;
   border: 0;
+  /* a tall hit area for a finger, pulled back by the margin so the label
+     sits where it did */
+  min-height: 2.5rem;
   padding: 0.1rem 0;
-  margin: 0 0 0.6rem;
+  margin: -0.6rem 0 0;
   cursor: pointer;
 }
 
@@ -979,6 +984,9 @@ table.has-en { table-layout: fixed; width: 100%; }
 }
 
 .figure-img.is-wide { max-width: 100%; max-height: none; }
+
+.figure-zoom { display: block; width: fit-content; max-width: 100%; cursor: zoom-in; }
+.figure-zoom:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .figure figcaption {
   font-family: var(--ko);
