@@ -128,6 +128,9 @@ a { color: var(--accent); }
 a.ext { overflow-wrap: anywhere; }
 
 .wrap { max-width: 66rem; margin: 0 auto; padding: 0 1.5rem 6rem; }
+/* a chapter is one column of text, so its page, masthead rule included,
+   is only as wide as that column */
+.wrap.is-reading { max-width: calc(var(--measure) + 3rem); }
 
 .masthead {
   border-bottom: 1px solid var(--rule);
