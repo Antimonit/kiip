@@ -27,6 +27,25 @@ KIIP.chapter({
      "annotation": "품목"
     },
     "입니다."
+   ],
+   "translation": "Below are some of the main goods Korea exports to countries around the world.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 세계 여러 나라로 ",
+      {
+       "word": "수출",
+       "annotation": "수출"
+      },
+      "하는 한국의 주요 ",
+      {
+       "word": "품목",
+       "annotation": "품목"
+      },
+      "입니다."
+     ],
+     "translation": "Below are some of the main goods Korea exports to countries around the world."
+    }
    ]
   },
   {
@@ -64,7 +83,8 @@ KIIP.chapter({
      "annotation": "생산"
     },
     "한 물건 중 어떤 것을 사용해 봤습니까?"
-   ]
+   ],
+   "titleTranslation": "Which things made in Korea have you used?"
   },
   {
    "type": "heading",
@@ -82,7 +102,8 @@ KIIP.chapter({
      "annotation": "식품"
     },
     "의 특징(장·단점)은 무엇입니까?"
-   ]
+   ],
+   "titleTranslation": "What were the Korean products or foods you used like (their good and bad points)?"
   },
   {
    "type": "section",
@@ -94,7 +115,16 @@ KIIP.chapter({
    "spans": [
     "한국의 경제 성장 과정을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain how Korea’s economy grew.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 경제 성장 과정을 설명할 수 있다."
+     ],
+     "translation": "Explain how Korea’s economy grew."
+    }
+   ]
   },
   {
    "type": "bullet",
@@ -106,7 +136,21 @@ KIIP.chapter({
     },
     "에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the economic exchange between Korea and other countries.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국과 다른 나라와의 ",
+      {
+       "word": "경제 교류",
+       "annotation": "경제 교류"
+      },
+      "에 대해 설명할 수 있다."
+     ],
+     "translation": "Explain the economic exchange between Korea and other countries."
+    }
+   ]
   },
   {
    "type": "section",

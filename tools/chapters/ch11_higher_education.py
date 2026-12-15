@@ -16,17 +16,27 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("한국에서는 수능이나 중요한 시험을 보는 사람들에게 시험을 잘 보라는 의미로 보통 아래와 같은 선물을 " "건넵니다."),
+        PARAGRAPH("한국에서는 수능이나 중요한 시험을 보는 사람들에게 시험을 잘 보라는 의미로 보통 아래와 같은 선물을 " "건넵니다.",
+                  "In Korea, people sitting the 수능 (the university entrance "
+                  "exam) or another important exam are usually given gifts "
+                  "like the ones below, to wish them luck in the exam."),
         FIGURE(None, image="gifts.jpg", wide=True,
                alt="Four photographs: two hands pulling apart a stick of white "
                    "yeot toffee, round white rice cakes in a dish, a dinner "
                    "fork, and a box of tissues"),
-        HEADING(4, "01 각 선물의 의미는 무엇이라고 생각합니까?"),
-        HEADING(4, "02 자신의 고향 나라에서는 시험을 잘 보라는 의미로 어떤 선물을 건넵니까?"),
+        HEADING(4, "01 각 선물의 의미는 무엇이라고 생각합니까?",
+                translation="What do you think each gift means?"),
+        HEADING(4, "02 자신의 고향 나라에서는 시험을 잘 보라는 의미로 어떤 선물을 건넵니까?",
+                translation="In your home country, what gifts do people give "
+                            "to wish someone luck in an exam?"),
         MARGIN("찍다", "풀다"),
         SECTION("goals", "학습목표"),
-        BULLET("한국 입시 제도의 특징을 설명할 수 있다.", ordered=True),
-        BULLET("한국 고등 교육 기관의 종류와 특징을 설명할 수 있다.", ordered=True),
+        BULLET("한국 입시 제도의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the features of Korea's entrance exam "
+                           "system."),
+        BULLET("한국 고등 교육 기관의 종류와 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the types and features of higher "
+                           "education institutions in Korea."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["기본", "교육",
               "10. 초·중등 교육", "교육 제도, 초·중등 교육 기관"]]),

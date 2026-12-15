@@ -15,7 +15,9 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 세계 여러 나라의 대표적인 {명절} 모습입니다."),
+        PARAGRAPH("다음은 세계 여러 나라의 대표적인 {명절} 모습입니다.",
+                  "Below are scenes from major traditional holidays in "
+                  "countries around the world."),
         FIGURE("한국 추석", image="chuseok.jpg",
                alt="Hands holding out a white dish of dark half-moon rice "
                    "cakes laid on pine needles, over the skirt of a blue and "
@@ -32,12 +34,21 @@ CHAPTER = dict(
                alt="A large round red lantern standing lit on a red base in "
                    "the dark"),
         LABELS("{한국 추석}", "{필리핀 만성절}", "{미국 추수감사절}", "{중국 중추절}"),
-        HEADING(4, "01 자신의 고향 나라의 대표적인 명절은 무엇입니까?"),
-        HEADING(4, "02 한국에서 설날이나 추석을 보내면서 기억에 남는 일은 무엇입니까?"),
+        HEADING(4, "01 자신의 고향 나라의 대표적인 명절은 무엇입니까?",
+                translation="What are the main traditional holidays in your "
+                            "home country?"),
+        HEADING(4, "02 한국에서 설날이나 추석을 보내면서 기억에 남는 일은 무엇입니까?",
+                translation="What do you remember most from spending 설날 "
+                            "(Lunar New Year) or 추석 (the autumn harvest "
+                            "festival) in Korea?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 대표적인 명절인 설날에 대해 설명할 수 있다.", ordered=True),
-        BULLET("한국의 대표적인 명절인 추석에 대해 설명할 수 있다.", ordered=True),
+        BULLET("한국의 대표적인 명절인 설날에 대해 설명할 수 있다.", ordered=True,
+               translation="Explain 설날 (Lunar New Year), one of Korea's main "
+                           "traditional holidays."),
+        BULLET("한국의 대표적인 명절인 추석에 대해 설명할 수 있다.", ordered=True,
+               translation="Explain 추석 (the autumn harvest festival), one of "
+                           "Korea's main traditional holidays."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

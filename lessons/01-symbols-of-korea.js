@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 대한민국 여권 사진입니다."
+   ],
+   "translation": "Below is a photograph of a Republic of Korea passport.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 대한민국 여권 사진입니다."
+     ],
+     "translation": "Below is a photograph of a Republic of Korea passport."
+    }
    ]
   },
   {
@@ -28,12 +37,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 3,
-   "text": "01 여권에서 찾을 수 있는 한국의 상징은 무엇입니까?"
+   "text": "01 여권에서 찾을 수 있는 한국의 상징은 무엇입니까?",
+   "titleTranslation": "What symbols of Korea can you find on the passport?"
   },
   {
    "type": "heading",
    "level": 3,
-   "text": "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다."
+   "text": "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다.",
+   "titleTranslation": "Let's talk about times you have seen or heard Korea's national flag, national flower or national anthem."
   },
   {
    "type": "section",
@@ -50,14 +61,37 @@ KIIP.chapter({
     },
     " 국가명과 그 의미를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain Korea's official name and what it means.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 ",
+      {
+       "word": "공식",
+       "annotation": "공식"
+      },
+      " 국가명과 그 의미를 설명할 수 있다."
+     ],
+     "translation": "Explain Korea's official name and what it means."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국의 상징과 한글의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the symbols of Korea and the features of Hangeul, the Korean alphabet.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 상징과 한글의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the symbols of Korea and the features of Hangeul, the Korean alphabet."
+    }
+   ]
   },
   {
    "type": "section",

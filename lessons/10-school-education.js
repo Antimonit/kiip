@@ -44,6 +44,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국에서 볼 수 있는 초등학교와 중학교의 모습입니다."
+   ],
+   "translation": "Below are classrooms in a primary school and a middle school in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에서 볼 수 있는 초등학교와 중학교의 모습입니다."
+     ],
+     "translation": "Below are classrooms in a primary school and a middle school in Korea."
+    }
    ]
   },
   {
@@ -55,7 +64,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 각 교실의 모습에서 다른 점은 무엇입니까?"
+   "text": "01 각 교실의 모습에서 다른 점은 무엇입니까?",
+   "titleTranslation": "How do the two classrooms differ?"
   },
   {
    "type": "figure",
@@ -66,7 +76,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "02 한국 학교의 모습과 본인 출신국의 학교 모습은 어떤 점이 다릅니까?"
+   "text": "02 한국 학교의 모습과 본인 출신국의 학교 모습은 어떤 점이 다릅니까?",
+   "titleTranslation": "How do schools in Korea differ from schools in your home country?"
   },
   {
    "type": "section",
@@ -78,14 +89,32 @@ KIIP.chapter({
    "spans": [
     "한국 교육 제도의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of Korea's education system.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 교육 제도의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the features of Korea's education system."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국 초·중등 교육 기관의 종류와 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the types of primary and secondary school in Korea and their features.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 초·중등 교육 기관의 종류와 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the types of primary and secondary school in Korea and their features."
+    }
+   ]
   },
   {
    "type": "section",

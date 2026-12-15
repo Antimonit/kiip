@@ -16,19 +16,30 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         PARAGRAPH("다음은 사회통합프로그램 수업 교실 모습입니다. 학생들이 스마트폰 사용 규칙을 "
-          "정하자는 {의견}이 나왔습니다."),
+          "정하자는 {의견}이 나왔습니다.",
+                  "Below is a classroom on the Social Integration "
+                  "Programme (KIIP). The students have suggested setting "
+                  "rules on using smartphones."),
         FIGURE(None, image="warmup.jpg",
                alt="A drawing of four students at two desks in a classroom, "
                    "talking; the whiteboard behind them reads 교실 내 "
                    "스마트폰 사용 찬반 토론, with a phone marked ○ and a "
                    "phone marked ✕"),
-        HEADING(4, "01 교실에서 스마트폰 사용 관련 규칙은 어떻게 결정하는 것이 좋을까요?"),
+        HEADING(4, "01 교실에서 스마트폰 사용 관련 규칙은 어떻게 결정하는 것이 좋을까요?",
+                translation="What would be a good way to decide the rules on "
+                            "using smartphones in the classroom?"),
         HEADING(4, "02 어떤 {조직}이나 {단체}에서 함께 생활하는 사람과 {갈등}이 생겼을 때, 이를 "
-             "{민주적}으로 해결하기 위해서는 어떻게 해야 합니까?"),
+             "{민주적}으로 해결하기 위해서는 어떻게 해야 합니까?",
+                translation="When a conflict arises with people you share "
+                            "life with in an organisation or group, what "
+                            "should you do to resolve it democratically?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("민주주의와 주권의 의미를 설명할 수 있다.", ordered=True),
-        BULLET("권력 분립의 필요성과 방식을 설명할 수 있다.", ordered=True),
+        BULLET("민주주의와 주권의 의미를 설명할 수 있다.", ordered=True,
+               translation="Explain what democracy and sovereignty mean."),
+        BULLET("권력 분립의 필요성과 방식을 설명할 수 있다.", ordered=True,
+               translation="Explain why the separation of powers is needed "
+                           "and how it works."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

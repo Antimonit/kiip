@@ -14,16 +14,25 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 대한민국 여권 사진입니다."),
+        PARAGRAPH("다음은 대한민국 여권 사진입니다.",
+                  "Below is a photograph of a Republic of Korea passport."),
         FIGURE("차세대 전자여권", image="passport.jpg",
                alt="The navy-blue cover of the new Korean passport, with the "
                    "national emblem and the words 대한민국 여권, Republic of "
                    "Korea, Passport"),
-        HEADING(3, "01 여권에서 찾을 수 있는 한국의 상징은 무엇입니까?"),
-        HEADING(3, "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다."),
+        HEADING(3, "01 여권에서 찾을 수 있는 한국의 상징은 무엇입니까?",
+                translation="What symbols of Korea can you find on the "
+                            "passport?"),
+        HEADING(3, "02 한국의 국기, 국화, 국가에 대해 보거나 들은 경험에 대해 이야기해 봅시다.",
+                translation="Let's talk about times you have seen or heard "
+                            "Korea's national flag, national flower or "
+                            "national anthem."),
         SECTION("goals", "학습목표"),
-        BULLET("한국의 {공식} 국가명과 그 의미를 설명할 수 있다.", ordered=True),
-        BULLET("한국의 상징과 한글의 특징을 설명할 수 있다.", ordered=True),
+        BULLET("한국의 {공식} 국가명과 그 의미를 설명할 수 있다.", ordered=True,
+               translation="Explain Korea's official name and what it means."),
+        BULLET("한국의 상징과 한글의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the symbols of Korea and the features of "
+                           "Hangeul, the Korean alphabet."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["심화", "국민",
               "1. 대한민국의 정체성과 헌법", "대한민국의 정체성"]]),

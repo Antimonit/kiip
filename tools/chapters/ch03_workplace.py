@@ -14,17 +14,27 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국의 {일터}와 관련된 다양한 모습입니다."),
+        PARAGRAPH("다음은 한국의 {일터}와 관련된 다양한 모습입니다.",
+                  "Below are various scenes from workplaces in Korea."),
         FIGURE(None, image="workplace-scenes.jpg",
                alt="Four photographs: three factory workers in work jackets "
                    "talking, a courier carrying boxes up a stairwell, an office "
                    "tower with its windows lit at night, and colleagues "
                    "clinking beer glasses over a meal"),
-        HEADING(4, "01 한국 일터와 관련된 여러 가지 모습 중에서 본인의 고향과 비슷한 점, 다른 점은 무엇입니까?"),
-        HEADING(4, "02 본인은 한국의 어떤 직장에서 일을 해 보고 싶습니까? 그 이유는 무엇입니까?"),
+        HEADING(4, "01 한국 일터와 관련된 여러 가지 모습 중에서 본인의 고향과 비슷한 점, 다른 점은 무엇입니까?",
+                translation="Of these scenes from Korean workplaces, what is "
+                            "similar to your home country and what is "
+                            "different?"),
+        HEADING(4, "02 본인은 한국의 어떤 직장에서 일을 해 보고 싶습니까? 그 이유는 무엇입니까?",
+                translation="What kind of workplace in Korea would you like "
+                            "to work in? Why?"),
         SECTION("goals", "학습목표"),
-        BULLET("한국 사회의 직장 생활 특징을 설명할 수 있다.", ordered=True),
-        BULLET("한국 사회의 직장 문화를 이해하고 직장 관련 어려움에 대한 해결 방안을 탐색할 수 있다.", ordered=True),
+        BULLET("한국 사회의 직장 생활 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the features of working life in Korean "
+                           "society."),
+        BULLET("한국 사회의 직장 문화를 이해하고 직장 관련 어려움에 대한 해결 방안을 탐색할 수 있다.", ordered=True,
+               translation="Understand workplace culture in Korean society "
+                           "and explore ways to deal with problems at work."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["기본", "경제", "29. 취업하기",
               "한국의 일자리 현황, 취업하기 위한 방법"],

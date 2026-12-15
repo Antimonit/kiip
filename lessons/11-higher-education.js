@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "한국에서는 수능이나 중요한 시험을 보는 사람들에게 시험을 잘 보라는 의미로 보통 아래와 같은 선물을 건넵니다."
+   ],
+   "translation": "In Korea, people sitting the 수능 (the university entrance exam) or another important exam are usually given gifts like the ones below, to wish them luck in the exam.",
+   "sentences": [
+    {
+     "spans": [
+      "한국에서는 수능이나 중요한 시험을 보는 사람들에게 시험을 잘 보라는 의미로 보통 아래와 같은 선물을 건넵니다."
+     ],
+     "translation": "In Korea, people sitting the 수능 (the university entrance exam) or another important exam are usually given gifts like the ones below, to wish them luck in the exam."
+    }
    ]
   },
   {
@@ -29,12 +38,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 각 선물의 의미는 무엇이라고 생각합니까?"
+   "text": "01 각 선물의 의미는 무엇이라고 생각합니까?",
+   "titleTranslation": "What do you think each gift means?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신의 고향 나라에서는 시험을 잘 보라는 의미로 어떤 선물을 건넵니까?"
+   "text": "02 자신의 고향 나라에서는 시험을 잘 보라는 의미로 어떤 선물을 건넵니까?",
+   "titleTranslation": "In your home country, what gifts do people give to wish someone luck in an exam?"
   },
   {
    "type": "margin",
@@ -63,14 +74,32 @@ KIIP.chapter({
    "spans": [
     "한국 입시 제도의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of Korea's entrance exam system.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 입시 제도의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the features of Korea's entrance exam system."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국 고등 교육 기관의 종류와 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the types and features of higher education institutions in Korea.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 고등 교육 기관의 종류와 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the types and features of higher education institutions in Korea."
+    }
+   ]
   },
   {
    "type": "section",

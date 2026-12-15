@@ -32,6 +32,30 @@ KIIP.chapter({
      "annotation": "재한외국인 처우 기본법"
     },
     "’의 일부 내용을 쉽게 풀어쓴 것입니다."
+   ],
+   "translation": "Below is part of the ‘재한외국인 처우 기본법’ (Framework Act on the Treatment of Foreigners in Korea), which sets out how foreigners living in Korea are to be treated, put into plain words.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에서 생활하는 외국인에 대한 ",
+      {
+       "word": "대우",
+       "annotation": "대우"
+      },
+      "를 ",
+      {
+       "word": "규정",
+       "annotation": "규정"
+      },
+      "해 놓은 ‘",
+      {
+       "word": "재한외국인 처우 기본법",
+       "annotation": "재한외국인 처우 기본법"
+      },
+      "’의 일부 내용을 쉽게 풀어쓴 것입니다."
+     ],
+     "translation": "Below is part of the ‘재한외국인 처우 기본법’ (Framework Act on the Treatment of Foreigners in Korea), which sets out how foreigners living in Korea are to be treated, put into plain words."
+    }
    ]
   },
   {
@@ -43,7 +67,8 @@ KIIP.chapter({
      "word": "재한외국인 처우 기본법",
      "annotation": "재한외국인 처우 기본법"
     }
-   ]
+   ],
+   "titleTranslation": "Framework Act on the Treatment of Foreigners in Korea"
   },
   {
    "type": "bullet",
@@ -64,6 +89,36 @@ KIIP.chapter({
      "annotation": "이바지하다"
     },
     " 것을 목적으로 한다."
+   ],
+   "translation": "Article 1 (Purpose) This Act sets out the treatment foreigners living in Korea receive, and related matters. Its purpose is to help foreigners adapt to Korean society and make full use of their abilities, and to build an environment where Korean nationals and foreigners understand and respect each other, so contributing to Korea’s development and to social integration.",
+   "sentences": [
+    {
+     "spans": [
+      "제1조 (목적) 이 법은 한국에서 생활하는 외국인이 받게 되는 ",
+      {
+       "word": "대우",
+       "annotation": "대우"
+      },
+      " 등에 관한 내용을 정해 놓았다. "
+     ],
+     "translation": "Article 1 (Purpose) This Act sets out the treatment foreigners living in Korea receive, and related matters."
+    },
+    {
+     "spans": [
+      "이를 통해 외국인이 한국 사회에 적응하여 자신의 능력을 충분히 ",
+      {
+       "word": "발휘",
+       "annotation": "발휘"
+      },
+      "할 수 있도록 하고, 한국 국민과 외국인이 서로를 이해하고 존중하는 환경을 만들어 한국의 발전과 사회 통합에 ",
+      {
+       "word": "이바지하는",
+       "annotation": "이바지하다"
+      },
+      " 것을 목적으로 한다."
+     ],
+     "translation": "Its purpose is to help foreigners adapt to Korean society and make full use of their abilities, and to build an environment where Korean nationals and foreigners understand and respect each other, so contributing to Korea’s development and to social integration."
+    }
    ]
   },
   {
@@ -85,6 +140,30 @@ KIIP.chapter({
      "annotation": "인권"
     },
     " 보호를 위한 교육 등을 위해 노력해야 한다."
+   ],
+   "translation": "Article 10 (Protecting the human rights of foreigners living in Korea) The state and local governments must work to prevent unfair discrimination against foreigners living in Korea or their children, and to provide education and the like to protect human rights.",
+   "sentences": [
+    {
+     "spans": [
+      "제10조 (한국에서 생활하는 외국인의 ",
+      {
+       "word": "인권",
+       "annotation": "인권"
+      },
+      " 보호) 국가와 지방자치단체는 한국에서 생활하는 외국인 또는 그 자녀에 대한 ",
+      {
+       "word": "불합리한",
+       "annotation": "불합리하다"
+      },
+      " 차별을 막고 ",
+      {
+       "word": "인권",
+       "annotation": "인권"
+      },
+      " 보호를 위한 교육 등을 위해 노력해야 한다."
+     ],
+     "translation": "Article 10 (Protecting the human rights of foreigners living in Korea) The state and local governments must work to prevent unfair discrimination against foreigners living in Korea or their children, and to provide education and the like to protect human rights."
+    }
    ]
   },
   {
@@ -96,6 +175,20 @@ KIIP.chapter({
      "annotation": "사회적응"
     },
     " 지원) 국가와 지방자치단체는 외국인이 한국에서 생활하는 데 필요한 기본적인 지식에 관한 교육, 정보 제공, 상담 등을 지원할 수 있다."
+   ],
+   "translation": "Article 11 (Helping foreigners living in Korea adapt to society) The state and local governments may support foreigners with education in the basic knowledge needed to live in Korea, with information, with counselling and so on.",
+   "sentences": [
+    {
+     "spans": [
+      "제11조 (한국에서 생활하는 외국인의 ",
+      {
+       "word": "사회적응",
+       "annotation": "사회적응"
+      },
+      " 지원) 국가와 지방자치단체는 외국인이 한국에서 생활하는 데 필요한 기본적인 지식에 관한 교육, 정보 제공, 상담 등을 지원할 수 있다."
+     ],
+     "translation": "Article 11 (Helping foreigners living in Korea adapt to society) The state and local governments may support foreigners with education in the basic knowledge needed to live in Korea, with information, with counselling and so on."
+    }
    ]
   },
   {
@@ -114,12 +207,14 @@ KIIP.chapter({
      "annotation": "구체적"
     },
     "인 내용을 찾아볼까요?"
-   ]
+   ],
+   "titleTranslation": "How can this Act help foreigners living in Korea? Can you find the details in the articles of the law given on the left?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 왼쪽과 같은 내용을 법으로 만들어 놓은 이유는 무엇입니까?"
+   "text": "02 왼쪽과 같은 내용을 법으로 만들어 놓은 이유는 무엇입니까?",
+   "titleTranslation": "Why have things like those on the left been made into law?"
   },
   {
    "type": "section",
@@ -131,14 +226,32 @@ KIIP.chapter({
    "spans": [
     "입법부의 의미와 국회의 구성을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain what the legislature is and how the 국회 (National Assembly) is made up.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "입법부의 의미와 국회의 구성을 설명할 수 있다."
+     ],
+     "translation": "Explain what the legislature is and how the 국회 (National Assembly) is made up."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "국회가 하는 일을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain what the 국회 does.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "국회가 하는 일을 설명할 수 있다."
+     ],
+     "translation": "Explain what the 국회 does."
+    }
+   ]
   },
   {
    "type": "section",

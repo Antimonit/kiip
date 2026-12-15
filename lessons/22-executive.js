@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국에서 생활하면서 경험할 수 있는 여러 가지 상황입니다."
+   ],
+   "translation": "Below are some situations you may come across while living in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에서 생활하면서 경험할 수 있는 여러 가지 상황입니다."
+     ],
+     "translation": "Below are some situations you may come across while living in Korea."
+    }
    ]
   },
   {
@@ -29,7 +38,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 각각의 상황에 놓여 있는 사람이라면 한국의 어떤 정부 기관으로부터 도움을 받을 수 있습니까?"
+   "text": "01 각각의 상황에 놓여 있는 사람이라면 한국의 어떤 정부 기관으로부터 도움을 받을 수 있습니까?",
+   "titleTranslation": "If you were the person in each situation, which Korean government body could you get help from?"
   },
   {
    "type": "heading",
@@ -42,7 +52,8 @@ KIIP.chapter({
      "annotation": "행정 기관"
     },
     "을 이용해 본 경험을 이야기해 볼까요?"
-   ]
+   ],
+   "titleTranslation": "Let’s talk about times you have used a government office, in your home country and in Korea."
   },
   {
    "type": "section",
@@ -54,7 +65,16 @@ KIIP.chapter({
    "spans": [
     "행정부의 의미와 정부의 구성을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain what the executive is and how the government is made up.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "행정부의 의미와 정부의 구성을 설명할 수 있다."
+     ],
+     "translation": "Explain what the executive is and how the government is made up."
+    }
+   ]
   },
   {
    "type": "bullet",
@@ -66,7 +86,21 @@ KIIP.chapter({
     },
     "과 정부의 역할을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the powers of the president and the role of the government.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "대통령의 ",
+      {
+       "word": "권한",
+       "annotation": "권한"
+      },
+      "과 정부의 역할을 설명할 수 있다."
+     ],
+     "translation": "Explain the powers of the president and the role of the government."
+    }
+   ]
   },
   {
    "type": "section",

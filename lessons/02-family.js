@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국의 다양한 가족의 모습입니다."
+   ],
+   "translation": "Below are pictures of different kinds of family in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국의 다양한 가족의 모습입니다."
+     ],
+     "translation": "Below are pictures of different kinds of family in Korea."
+    }
    ]
   },
   {
@@ -28,12 +37,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 한국에서 많이 본 가족은 어떤 모습입니까?"
+   "text": "01 한국에서 많이 본 가족은 어떤 모습입니까?",
+   "titleTranslation": "What kind of family have you seen most often in Korea?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 현재 본인의 가족은 어떤 가족의 모습과 가장 비슷합니까? (본인의 고향에 있는 가족, 한국에 있는 가족)"
+   "text": "02 현재 본인의 가족은 어떤 가족의 모습과 가장 비슷합니까? (본인의 고향에 있는 가족, 한국에 있는 가족)",
+   "titleTranslation": "Which of these families is your own family most like now? (Your family back home, or your family in Korea)"
   },
   {
    "type": "section",
@@ -45,14 +56,32 @@ KIIP.chapter({
    "spans": [
     "한국 가족 형태의 변화와 가족 문화의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain how the shape of the Korean family has changed and the features of Korean family culture.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 가족 형태의 변화와 가족 문화의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain how the shape of the Korean family has changed and the features of Korean family culture."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국 사회의 가족 및 친척 관계와 호칭을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain family and relatives in Korean society, and what family members call one another.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 사회의 가족 및 친척 관계와 호칭을 설명할 수 있다."
+     ],
+     "translation": "Explain family and relatives in Korean society, and what family members call one another."
+    }
+   ]
   },
   {
    "type": "section",

@@ -14,21 +14,33 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 일상생활에서 경제 활동과 관련된 선택 상황입니다."),
+        PARAGRAPH("다음은 일상생활에서 경제 활동과 관련된 선택 상황입니다.",
+                  "Below is a choice about economic activity that comes up "
+                  "in everyday life."),
         LABELS("버스 — 비용: 1,200원, 소요시간: 30분",
                "택시 — 비용: 5,000원, 소요시간: 10분"),
         FIGURE(None, image="warmup.jpg",
                alt="A drawing of a schoolgirl at a desk, chin in hand, "
                    "thinking of a blue bus (1,200 won, 30 minutes) and an "
                    "orange taxi (5,000 won, 10 minutes)"),
-        HEADING(4, "01 이와 같은 상황에서 나라면 어떤 방법을 선택할까요? 그 이유는 무엇입니까?"),
+        HEADING(4, "01 이와 같은 상황에서 나라면 어떤 방법을 선택할까요? 그 이유는 무엇입니까?",
+                translation="In a situation like this, which would you "
+                            "choose? Why?"),
         HEADING(4, "02 자신의 고향 나라와 한국에서 생활하면서 이처럼 {경제적} 선택을 해야 했던 "
-                   "경험을 이야기해 볼까요?"),
+                   "경험을 이야기해 볼까요?",
+                translation="Let’s talk about times you have had to make an "
+                            "economic choice like this, living in your home "
+                            "country and in Korea."),
 
         SECTION("goals", "학습목표"),
-        BULLET("일상생활 경제 활동의 의미와 {물가}의 개념에 대해 설명할 수 있다.", ordered=True),
+        BULLET("일상생활 경제 활동의 의미와 {물가}의 개념에 대해 설명할 수 있다.", ordered=True,
+               translation="Explain what economic activity in everyday life "
+                           "means, and the idea of 물가 (the general level of "
+                           "prices)."),
         BULLET("한국의 {화폐}와 {결제} {수단}에 대해 이해하고, {합리적}인 경제 활동에 대해 "
-               "설명할 수 있다.", ordered=True),
+               "설명할 수 있다.", ordered=True,
+               translation="Understand Korea’s money and ways of paying, and "
+                           "explain sensible economic activity."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"],

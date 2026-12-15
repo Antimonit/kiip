@@ -14,7 +14,9 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국에서 볼 수 있는 여러 가지 {시장}의 모습입니다."),
+        PARAGRAPH("다음은 한국에서 볼 수 있는 여러 가지 {시장}의 모습입니다.",
+                  "Below are the different kinds of market you can find in "
+                  "Korea."),
         FIGURE(None, image="markets.jpg", wide=True,
                alt="Four photographs: a covered traditional market lane lined "
                    "with fruit and vegetable stalls, a shopper pushing a red "
@@ -22,12 +24,19 @@ CHAPTER = dict(
                    "control at a wall of television shopping screens, and a "
                    "hand holding a smartphone open on a shopping app"),
         LABELS("전통 시장", "대형 마트", "텔레비전 홈쇼핑", "온라인 쇼핑"),
-        HEADING(4, "01 사진 중에서 자신이 한국에서 이용해 본 시장은 어디입니까?"),
-        HEADING(4, "02 자신이 가장 자주 이용하는 시장과 그 이유는 무엇입니까?"),
+        HEADING(4, "01 사진 중에서 자신이 한국에서 이용해 본 시장은 어디입니까?",
+                translation="Which of the markets in the photographs have "
+                            "you used in Korea?"),
+        HEADING(4, "02 자신이 가장 자주 이용하는 시장과 그 이유는 무엇입니까?",
+                translation="Which market do you use most often, and why?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("다양한 {장보기} 방법을 알고, 이를 일상생활에서 활용할 수 있다.", ordered=True),
-        BULLET("{소비자}의 권리와 책임에 대해 설명할 수 있다.", ordered=True),
+        BULLET("다양한 {장보기} 방법을 알고, 이를 일상생활에서 활용할 수 있다.", ordered=True,
+               translation="Know the different ways of doing your shopping, "
+                           "and use them in everyday life."),
+        BULLET("{소비자}의 권리와 책임에 대해 설명할 수 있다.", ordered=True,
+               translation="Explain the rights and responsibilities of "
+                           "consumers."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"],

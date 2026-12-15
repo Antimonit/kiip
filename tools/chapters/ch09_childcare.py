@@ -17,17 +17,29 @@ CHAPTER = dict(
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{영아} 0-2세", "{유아} 3-5세"),
-        PARAGRAPH("다음은 한국의 출산 및 보육 제도 관련 사진입니다."),
+        PARAGRAPH("다음은 한국의 출산 및 보육 제도 관련 사진입니다.",
+                  "Below are photographs to do with Korea's childbirth and "
+                  "childcare systems."),
         FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four photographs: a pregnant woman in headphones resting on a "
                    "bed, a newborn baby lying on a blanket, a father playing with "
                    "building blocks with a small girl on a mat at home, and a "
                    "teacher smiling over children eating at a table"),
-        HEADING(4, "01 한국에서 본인이나 주변의 가족(지인)이 이와 같은 상황과 관련하여 어떤 지원을 받았습니까?"),
-        HEADING(4, "02 자신의 고향 나라에서 임신, 출산, 보육과 관련하여 이루어지고 있는 지원에 대해 말해 봅시다."),
+        HEADING(4, "01 한국에서 본인이나 주변의 가족(지인)이 이와 같은 상황과 관련하여 어떤 지원을 받았습니까?",
+                translation="In Korea, what support have you or your family "
+                            "(or people you know) received in situations "
+                            "like these?"),
+        HEADING(4, "02 자신의 고향 나라에서 임신, 출산, 보육과 관련하여 이루어지고 있는 지원에 대해 말해 봅시다.",
+                translation="Let's talk about the support given in your home "
+                            "country for pregnancy, childbirth and "
+                            "childcare."),
         SECTION("goals", "학습목표"),
-        BULLET("한국의 임신·출산 및 보육 제도에 대하여 알 수 있다.", ordered=True),
-        BULLET("한국의 영유아 보육·교육 기관에 대하여 알 수 있다.", ordered=True),
+        BULLET("한국의 임신·출산 및 보육 제도에 대하여 알 수 있다.", ordered=True,
+               translation="Learn about Korea's systems for pregnancy, "
+                           "childbirth and childcare."),
+        BULLET("한국의 영유아 보육·교육 기관에 대하여 알 수 있다.", ordered=True,
+               translation="Learn about Korea's childcare and education "
+                           "centres for babies and young children."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["심화", "국민",
               "4. 대한민국 국민을 위한 복지", "사회보험"]]),

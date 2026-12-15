@@ -14,17 +14,27 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 A도시의 지역 사회 문제와 관련된 사진입니다."),
+        PARAGRAPH("다음은 A도시의 지역 사회 문제와 관련된 사진입니다.",
+                  "Below is a photograph of a problem in the local community "
+                  "of City A."),
         FIGURE(None, image="rubbish.jpg",
                alt="Overflowing street rubbish skips, with bin bags, boxes and "
                    "litter piled on the pavement around them"),
-        HEADING(4, "01 사진 속에 나타난 A도시의 문제는 무엇이고, 누가 해결해야 합니까?"),
+        HEADING(4, "01 사진 속에 나타난 A도시의 문제는 무엇이고, 누가 해결해야 합니까?",
+                translation="What problem in City A does the photograph show, "
+                            "and who should solve it?"),
         HEADING(4, "02 자신이 살고 있는 지역 사회의 문제에는 어떤 것이 있습니까? 어떤 해결 방법이 "
-             "있을까요?"),
+             "있을까요?",
+                translation="What problems are there in the community where "
+                            "you live? How might they be solved?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("선거의 {원칙}과 종류를 설명할 수 있다.", ordered=True),
-        BULLET("{지방자치제}도와 주민 생활을 설명할 수 있다.", ordered=True),
+        BULLET("선거의 {원칙}과 종류를 설명할 수 있다.", ordered=True,
+               translation="Explain the principles of elections and the kinds "
+                           "of election."),
+        BULLET("{지방자치제}도와 주민 생활을 설명할 수 있다.", ordered=True,
+               translation="Explain local self-government and the life of "
+                           "residents."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

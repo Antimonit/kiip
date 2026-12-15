@@ -15,7 +15,8 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 일상생활에서 나누는 대화의 한 {장면}입니다."),
+        PARAGRAPH("다음은 일상생활에서 나누는 대화의 한 {장면}입니다.",
+                  "Below is a scene from everyday conversation."),
         FIGURE(None, image="warmup.jpg", wide=True,
             alt="A four-panel comic of school pupils in uniform chatting: "
                 "one asks a friend to recommend a K-drama to binge over the "
@@ -23,12 +24,19 @@ CHAPTER = dict(
                 "a boy shows off shoes that are merchandise of his favourite "
                 "actor, and two talk about their baseball team's win and the "
                 "highlights on YouTube"),
-        HEADING(4, "01 자신이 좋아하는 한국의 대중문화는 무엇입니까?"),
-        HEADING(4, "02 자신의 고향 나라에서 인기 있는 대중문화는 무엇입니까?"),
+        HEADING(4, "01 자신이 좋아하는 한국의 대중문화는 무엇입니까?",
+                translation="What Korean popular culture do you like?"),
+        HEADING(4, "02 자신의 고향 나라에서 인기 있는 대중문화는 무엇입니까?",
+                translation="What popular culture is well liked in your home "
+                            "country?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 대중문화 종류와 특징을 설명할 수 있다.", ordered=True),
-        BULLET("세계인이 좋아하는 한국 대중문화를 설명할 수 있다.", ordered=True),
+        BULLET("한국의 대중문화 종류와 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the kinds of popular culture in Korea "
+                           "and their features."),
+        BULLET("세계인이 좋아하는 한국 대중문화를 설명할 수 있다.", ordered=True,
+               translation="Explain the Korean popular culture that people "
+                           "around the world enjoy."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

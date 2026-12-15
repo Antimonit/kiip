@@ -37,6 +37,35 @@ KIIP.chapter({
      "annotation": "면접"
     },
     " 모습입니다."
+   ],
+   "translation": "Below is an interview of applicants to a support programme for foreign workers.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 외국인 ",
+      {
+       "word": "근로자",
+       "annotation": "근로자"
+      },
+      " ",
+      {
+       "word": "지원 사업",
+       "annotation": "지원 사업"
+      },
+      "에 신청한 ",
+      {
+       "word": "지원자",
+       "annotation": "지원자"
+      },
+      "의 ",
+      {
+       "word": "면접",
+       "annotation": "면접"
+      },
+      " 모습입니다."
+     ],
+     "translation": "Below is an interview of applicants to a support programme for foreign workers."
+    }
    ]
   },
   {
@@ -61,12 +90,14 @@ KIIP.chapter({
      "annotation": "지원자"
     },
     "에게 필요한 것은 무엇입니까?"
-   ]
+   ],
+   "titleTranslation": "Have you ever had an interview to get a job? What does an applicant need in a job interview?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 한국에서 취업을 하게 된다면 어떤 일을 하고 싶습니까?"
+   "text": "02 한국에서 취업을 하게 된다면 어떤 일을 하고 싶습니까?",
+   "titleTranslation": "If you found work in Korea, what kind of work would you like to do?"
   },
   {
    "type": "section",
@@ -83,14 +114,37 @@ KIIP.chapter({
     },
     " 상황을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the jobs situation in Korea.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 ",
+      {
+       "word": "일자리",
+       "annotation": "일자리"
+      },
+      " 상황을 설명할 수 있다."
+     ],
+     "translation": "Explain the jobs situation in Korea."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국에서 취업을 하기 위한 방법을 이해하고 활용할 수 있다."
    ],
-   "ordered": true
+   "translation": "Understand and use the ways of finding work in Korea.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국에서 취업을 하기 위한 방법을 이해하고 활용할 수 있다."
+     ],
+     "translation": "Understand and use the ways of finding work in Korea."
+    }
+   ]
   },
   {
    "type": "section",

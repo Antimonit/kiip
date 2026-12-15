@@ -33,6 +33,20 @@ KIIP.chapter({
      "annotation": "의례"
     },
     "와 관련된 사진입니다."
+   ],
+   "translation": "Below are photographs of Korea's main rites.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국의 대표적인 ",
+      {
+       "word": "의례",
+       "annotation": "의례"
+      },
+      "와 관련된 사진입니다."
+     ],
+     "translation": "Below are photographs of Korea's main rites."
+    }
    ]
   },
   {
@@ -74,12 +88,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 한국에서 생활하면서 사진에 나온 의례 중에 직접 경험해 보았거나 TV, 영화 등을 통해 본 것이 있습니까?"
+   "text": "01 한국에서 생활하면서 사진에 나온 의례 중에 직접 경험해 보았거나 TV, 영화 등을 통해 본 것이 있습니까?",
+   "titleTranslation": "While living in Korea, have you taken part in any of the rites in the photographs, or seen them on TV, in films or elsewhere?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신의 고향 나라와 한국의 의례 사이의 공통점과 차이점은 무엇입니까?"
+   "text": "02 자신의 고향 나라와 한국의 의례 사이의 공통점과 차이점은 무엇입니까?",
+   "titleTranslation": "What do the rites of your home country and of Korea have in common, and how do they differ?"
   },
   {
    "type": "section",
@@ -91,14 +107,32 @@ KIIP.chapter({
    "spans": [
     "한국의 결혼식, 돌잔치, 성년식 문화를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain Korean customs for weddings, first-birthday parties (돌잔치) and coming-of-age ceremonies.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 결혼식, 돌잔치, 성년식 문화를 설명할 수 있다."
+     ],
+     "translation": "Explain Korean customs for weddings, first-birthday parties (돌잔치) and coming-of-age ceremonies."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국의 장례식, 제사 문화를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain Korean customs for funerals and ancestral rites (제사).",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 장례식, 제사 문화를 설명할 수 있다."
+     ],
+     "translation": "Explain Korean customs for funerals and ancestral rites (제사)."
+    }
+   ]
   },
   {
    "type": "section",

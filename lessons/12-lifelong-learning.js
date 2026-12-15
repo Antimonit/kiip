@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "우리 주변에는 다양한 교육 프로그램을 제공하는 기관이 있습니다."
+   ],
+   "translation": "Around us there are institutions that offer a wide range of education programmes.",
+   "sentences": [
+    {
+     "spans": [
+      "우리 주변에는 다양한 교육 프로그램을 제공하는 기관이 있습니다."
+     ],
+     "translation": "Around us there are institutions that offer a wide range of education programmes."
+    }
    ]
   },
   {
@@ -29,12 +38,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 사진에 제시된 프로그램과 관련된 경험이 있습니까? 혹은 주변에서 배우는 사람을 본 적이 있습니까?"
+   "text": "01 사진에 제시된 프로그램과 관련된 경험이 있습니까? 혹은 주변에서 배우는 사람을 본 적이 있습니까?",
+   "titleTranslation": "Have you any experience of the programmes in the photographs? Or have you seen someone around you learning one?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 앞으로 한국에서 배워 보고 싶은 분야와 그 이유는 무엇입니까?"
+   "text": "02 앞으로 한국에서 배워 보고 싶은 분야와 그 이유는 무엇입니까?",
+   "titleTranslation": "What would you like to learn in Korea in future, and why?"
   },
   {
    "type": "section",
@@ -46,14 +57,32 @@ KIIP.chapter({
    "spans": [
     "평생 교육과 평생 교육 기관에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain lifelong learning and the institutions that provide it.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "평생 교육과 평생 교육 기관에 대해 설명할 수 있다."
+     ],
+     "translation": "Explain lifelong learning and the institutions that provide it."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "이주민을 위한 교육 기관과 프로그램을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the education institutions and programmes for immigrants.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "이주민을 위한 교육 기관과 프로그램을 설명할 수 있다."
+     ],
+     "translation": "Explain the education institutions and programmes for immigrants."
+    }
+   ]
   },
   {
    "type": "section",

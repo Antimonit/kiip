@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국에서 대중교통수단을 이용할 때 볼 수 있는 모습입니다."
+   ],
+   "translation": "Below are things you can see when using public transport in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에서 대중교통수단을 이용할 때 볼 수 있는 모습입니다."
+     ],
+     "translation": "Below are things you can see when using public transport in Korea."
+    }
    ]
   },
   {
@@ -35,7 +44,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 사진에 제시된 기기나 서비스를 이용한 경험이 있습니까? 그 장점은 무엇입니까?"
+   "text": "01 사진에 제시된 기기나 서비스를 이용한 경험이 있습니까? 그 장점은 무엇입니까?",
+   "titleTranslation": "Have you used the devices or services shown in the photographs? What are their advantages?"
   },
   {
    "type": "figure",
@@ -53,7 +63,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "02 평소에 자주 이용하는 교통수단은 어떤 것이고 그 이유는 무엇입니까?"
+   "text": "02 평소에 자주 이용하는 교통수단은 어떤 것이고 그 이유는 무엇입니까?",
+   "titleTranslation": "Which means of transport do you usually use, and why?"
   },
   {
    "type": "section",
@@ -65,14 +76,32 @@ KIIP.chapter({
    "spans": [
     "한국에서 사람들이 많이 이용하는 교통수단과 이용 방법을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the means of transport people in Korea use most and how to use them.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국에서 사람들이 많이 이용하는 교통수단과 이용 방법을 설명할 수 있다."
+     ],
+     "translation": "Explain the means of transport people in Korea use most and how to use them."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국에서 많이 사용하는 통신수단과 사용 방법을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the means of communication most used in Korea and how to use them.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국에서 많이 사용하는 통신수단과 사용 방법을 설명할 수 있다."
+     ],
+     "translation": "Explain the means of communication most used in Korea and how to use them."
+    }
+   ]
   },
   {
    "type": "section",

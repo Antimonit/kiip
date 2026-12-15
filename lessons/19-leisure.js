@@ -27,6 +27,25 @@ KIIP.chapter({
      "annotation": "주요"
     },
     " 활동입니다."
+   ],
+   "translation": "Below are the main activities Koreans enjoy in their free time.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국인이 ",
+      {
+       "word": "여가",
+       "annotation": "여가"
+      },
+      " 시간에 즐기는 ",
+      {
+       "word": "주요",
+       "annotation": "주요"
+      },
+      " 활동입니다."
+     ],
+     "translation": "Below are the main activities Koreans enjoy in their free time."
+    }
    ]
   },
   {
@@ -81,12 +100,14 @@ KIIP.chapter({
      "annotation": "벗어나다"
     },
     " 자유로운 시간에 무엇을 합니까?"
-   ]
+   ],
+   "titleTranslation": "In Korea, what do you do in your free time, away from work, housework, study and so on?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신의 고향 나라에서는 여가 활동으로 주로 무엇을 합니까?"
+   "text": "02 자신의 고향 나라에서는 여가 활동으로 주로 무엇을 합니까?",
+   "titleTranslation": "In your home country, what do people mainly do for leisure?"
   },
   {
    "type": "section",
@@ -98,14 +119,32 @@ KIIP.chapter({
    "spans": [
     "한국의 여가문화 종류와 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the kinds of leisure culture in Korea and their features.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 여가문화 종류와 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the kinds of leisure culture in Korea and their features."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "여가활동에 능동적으로 참여할 수 있다."
    ],
-   "ordered": true
+   "translation": "Take an active part in leisure activities.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "여가활동에 능동적으로 참여할 수 있다."
+     ],
+     "translation": "Take an active part in leisure activities."
+    }
+   ]
   },
   {
    "type": "section",

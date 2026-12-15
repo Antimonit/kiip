@@ -33,6 +33,20 @@ KIIP.chapter({
      "annotation": "종교단체"
     },
     " 사진입니다."
+   ],
+   "translation": "Below are photographs of various religious organisations in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에 있는 다양한 ",
+      {
+       "word": "종교단체",
+       "annotation": "종교단체"
+      },
+      " 사진입니다."
+     ],
+     "translation": "Below are photographs of various religious organisations in Korea."
+    }
    ]
   },
   {
@@ -82,12 +96,14 @@ KIIP.chapter({
      "annotation": "종교단체"
     },
     "에 가 보았거나 들어 본 경험이 있습니까?"
-   ]
+   ],
+   "titleTranslation": "Have you been to, or heard of, any of the religious organisations in the photographs?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 출신국과 한국 종교생활의 공통점과 차이점은 무엇입니까?"
+   "text": "02 출신국과 한국 종교생활의 공통점과 차이점은 무엇입니까?",
+   "titleTranslation": "What does religious life in your home country have in common with religious life in Korea, and how does it differ?"
   },
   {
    "type": "section",
@@ -99,14 +115,32 @@ KIIP.chapter({
    "spans": [
     "한국의 다양한 종교의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of the various religions in Korea.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 다양한 종교의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the features of the various religions in Korea."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "다양한 종교를 존중하는 태도를 함양할 수 있다."
    ],
-   "ordered": true
+   "translation": "Develop an attitude of respect for different religions.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "다양한 종교를 존중하는 태도를 함양할 수 있다."
+     ],
+     "translation": "Develop an attitude of respect for different religions."
+    }
+   ]
   },
   {
    "type": "section",

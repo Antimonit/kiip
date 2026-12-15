@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국의 도시와 농촌의 모습입니다."
+   ],
+   "translation": "Below are pictures of a city and the countryside in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국의 도시와 농촌의 모습입니다."
+     ],
+     "translation": "Below are pictures of a city and the countryside in Korea."
+    }
    ]
   },
   {
@@ -28,7 +37,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 두 사진을 통해 알 수 있는 도시와 농촌의 차이점은 무엇입니까?"
+   "text": "01 두 사진을 통해 알 수 있는 도시와 농촌의 차이점은 무엇입니까?",
+   "titleTranslation": "From the two photographs, what differences can you see between the city and the countryside?"
   },
   {
    "type": "figure",
@@ -39,7 +49,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "02 본인은 도시와 농촌 중 어느 쪽 풍경에 더 익숙합니까? 그 이유는 무엇입니까?"
+   "text": "02 본인은 도시와 농촌 중 어느 쪽 풍경에 더 익숙합니까? 그 이유는 무엇입니까?",
+   "titleTranslation": "Which are you more used to, city or country scenery? Why?"
   },
   {
    "type": "section",
@@ -51,14 +62,32 @@ KIIP.chapter({
    "spans": [
     "한국 도시의 특징과 변화를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of Korean cities and how they have changed.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 도시의 특징과 변화를 설명할 수 있다."
+     ],
+     "translation": "Explain the features of Korean cities and how they have changed."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국 농촌의 특징과 변화를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of the Korean countryside and how it has changed.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 농촌의 특징과 변화를 설명할 수 있다."
+     ],
+     "translation": "Explain the features of the Korean countryside and how it has changed."
+    }
+   ]
   },
   {
    "type": "section",

@@ -13,18 +13,27 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 외국인 {근로자} {지원 사업}에 신청한 {지원자}의 {면접} 모습입니다."),
+        PARAGRAPH("다음은 외국인 {근로자} {지원 사업}에 신청한 {지원자}의 {면접} 모습입니다.",
+                  "Below is an interview of applicants to a support "
+                  "programme for foreign workers."),
         FIGURE(None, image="interview.jpg",
                alt="Two men in dark jackets on a yellow sofa, smiling, facing "
                    "two interviewers across a low table with papers on it, in "
                    "an office with a notice board and a whiteboard"),
         HEADING(4, "01 {취업}을 위해 면접을 해 본 경험이 있습니까? 취업과 관련된 면접에서 "
-                   "지원자에게 필요한 것은 무엇입니까?"),
-        HEADING(4, "02 한국에서 취업을 하게 된다면 어떤 일을 하고 싶습니까?"),
+                   "지원자에게 필요한 것은 무엇입니까?",
+                translation="Have you ever had an interview to get a job? "
+                            "What does an applicant need in a job interview?"),
+        HEADING(4, "02 한국에서 취업을 하게 된다면 어떤 일을 하고 싶습니까?",
+                translation="If you found work in Korea, what kind of work "
+                            "would you like to do?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 {일자리} 상황을 설명할 수 있다.", ordered=True),
-        BULLET("한국에서 취업을 하기 위한 방법을 이해하고 활용할 수 있다.", ordered=True),
+        BULLET("한국의 {일자리} 상황을 설명할 수 있다.", ordered=True,
+               translation="Explain the jobs situation in Korea."),
+        BULLET("한국에서 취업을 하기 위한 방법을 이해하고 활용할 수 있다.", ordered=True,
+               translation="Understand and use the ways of finding work in "
+                           "Korea."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"],

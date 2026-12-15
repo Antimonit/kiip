@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 A도시의 지역 사회 문제와 관련된 사진입니다."
+   ],
+   "translation": "Below is a photograph of a problem in the local community of City A.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 A도시의 지역 사회 문제와 관련된 사진입니다."
+     ],
+     "translation": "Below is a photograph of a problem in the local community of City A."
+    }
    ]
   },
   {
@@ -28,12 +37,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 사진 속에 나타난 A도시의 문제는 무엇이고, 누가 해결해야 합니까?"
+   "text": "01 사진 속에 나타난 A도시의 문제는 무엇이고, 누가 해결해야 합니까?",
+   "titleTranslation": "What problem in City A does the photograph show, and who should solve it?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신이 살고 있는 지역 사회의 문제에는 어떤 것이 있습니까? 어떤 해결 방법이 있을까요?"
+   "text": "02 자신이 살고 있는 지역 사회의 문제에는 어떤 것이 있습니까? 어떤 해결 방법이 있을까요?",
+   "titleTranslation": "What problems are there in the community where you live? How might they be solved?"
   },
   {
    "type": "section",
@@ -50,7 +61,21 @@ KIIP.chapter({
     },
     "과 종류를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the principles of elections and the kinds of election.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "선거의 ",
+      {
+       "word": "원칙",
+       "annotation": "원칙"
+      },
+      "과 종류를 설명할 수 있다."
+     ],
+     "translation": "Explain the principles of elections and the kinds of election."
+    }
+   ]
   },
   {
    "type": "bullet",
@@ -61,7 +86,20 @@ KIIP.chapter({
     },
     "도와 주민 생활을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain local self-government and the life of residents.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "지방자치제",
+       "annotation": "지방자치제"
+      },
+      "도와 주민 생활을 설명할 수 있다."
+     ],
+     "translation": "Explain local self-government and the life of residents."
+    }
+   ]
   },
   {
    "type": "section",

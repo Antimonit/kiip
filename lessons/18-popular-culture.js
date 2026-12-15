@@ -22,6 +22,20 @@ KIIP.chapter({
      "annotation": "장면"
     },
     "입니다."
+   ],
+   "translation": "Below is a scene from everyday conversation.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 일상생활에서 나누는 대화의 한 ",
+      {
+       "word": "장면",
+       "annotation": "장면"
+      },
+      "입니다."
+     ],
+     "translation": "Below is a scene from everyday conversation."
+    }
    ]
   },
   {
@@ -34,12 +48,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 자신이 좋아하는 한국의 대중문화는 무엇입니까?"
+   "text": "01 자신이 좋아하는 한국의 대중문화는 무엇입니까?",
+   "titleTranslation": "What Korean popular culture do you like?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신의 고향 나라에서 인기 있는 대중문화는 무엇입니까?"
+   "text": "02 자신의 고향 나라에서 인기 있는 대중문화는 무엇입니까?",
+   "titleTranslation": "What popular culture is well liked in your home country?"
   },
   {
    "type": "section",
@@ -51,14 +67,32 @@ KIIP.chapter({
    "spans": [
     "한국의 대중문화 종류와 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the kinds of popular culture in Korea and their features.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 대중문화 종류와 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the kinds of popular culture in Korea and their features."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "세계인이 좋아하는 한국 대중문화를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the Korean popular culture that people around the world enjoy.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "세계인이 좋아하는 한국 대중문화를 설명할 수 있다."
+     ],
+     "translation": "Explain the Korean popular culture that people around the world enjoy."
+    }
+   ]
   },
   {
    "type": "section",

@@ -22,6 +22,20 @@ KIIP.chapter({
      "annotation": "한식당"
     },
     "의 개수와 변화를 나타낸 것입니다."
+   ],
+   "translation": "Below are the numbers of Korean restaurants in different regions of the world, and how they have changed.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 세계 여러 지역에 있는 ",
+      {
+       "word": "한식당",
+       "annotation": "한식당"
+      },
+      "의 개수와 변화를 나타낸 것입니다."
+     ],
+     "translation": "Below are the numbers of Korean restaurants in different regions of the world, and how they have changed."
+    }
    ]
   },
   {
@@ -42,12 +56,14 @@ KIIP.chapter({
      "annotation": "한식당"
     },
     "에서 먹어 본 한국 음식은 무엇입니까? 한국에 와서 한국 음식을 처음 먹어 보았다면 가장 맛있게 먹은 음식은 무엇입니까?"
-   ]
+   ],
+   "titleTranslation": "What Korean food have you eaten at a Korean restaurant in your home country? If you first tried Korean food after coming to Korea, which dish did you enjoy most?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신의 고향 나라 음식과 한국 음식의 공통점과 차이점은 무엇입니까?"
+   "text": "02 자신의 고향 나라 음식과 한국 음식의 공통점과 차이점은 무엇입니까?",
+   "titleTranslation": "What do the food of your home country and Korean food have in common, and how do they differ?"
   },
   {
    "type": "section",
@@ -59,14 +75,32 @@ KIIP.chapter({
    "spans": [
     "한국의 음식 종류와 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the kinds of Korean food and their features.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 음식 종류와 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the kinds of Korean food and their features."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한복과 한옥의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of 한복 (traditional dress) and 한옥 (traditional houses).",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한복과 한옥의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the features of 한복 (traditional dress) and 한옥 (traditional houses)."
+    }
+   ]
   },
   {
    "type": "section",

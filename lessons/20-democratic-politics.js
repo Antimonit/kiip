@@ -22,6 +22,26 @@ KIIP.chapter({
      "annotation": "의견"
     },
     "이 나왔습니다."
+   ],
+   "translation": "Below is a classroom on the Social Integration Programme (KIIP). The students have suggested setting rules on using smartphones.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 사회통합프로그램 수업 교실 모습입니다. "
+     ],
+     "translation": "Below is a classroom on the Social Integration Programme (KIIP)."
+    },
+    {
+     "spans": [
+      "학생들이 스마트폰 사용 규칙을 정하자는 ",
+      {
+       "word": "의견",
+       "annotation": "의견"
+      },
+      "이 나왔습니다."
+     ],
+     "translation": "The students have suggested setting rules on using smartphones."
+    }
    ]
   },
   {
@@ -33,7 +53,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 교실에서 스마트폰 사용 관련 규칙은 어떻게 결정하는 것이 좋을까요?"
+   "text": "01 교실에서 스마트폰 사용 관련 규칙은 어떻게 결정하는 것이 좋을까요?",
+   "titleTranslation": "What would be a good way to decide the rules on using smartphones in the classroom?"
   },
   {
    "type": "heading",
@@ -61,7 +82,8 @@ KIIP.chapter({
      "annotation": "민주적"
     },
     "으로 해결하기 위해서는 어떻게 해야 합니까?"
-   ]
+   ],
+   "titleTranslation": "When a conflict arises with people you share life with in an organisation or group, what should you do to resolve it democratically?"
   },
   {
    "type": "section",
@@ -73,14 +95,32 @@ KIIP.chapter({
    "spans": [
     "민주주의와 주권의 의미를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain what democracy and sovereignty mean.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "민주주의와 주권의 의미를 설명할 수 있다."
+     ],
+     "translation": "Explain what democracy and sovereignty mean."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "권력 분립의 필요성과 방식을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain why the separation of powers is needed and how it works.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "권력 분립의 필요성과 방식을 설명할 수 있다."
+     ],
+     "translation": "Explain why the separation of powers is needed and how it works."
+    }
+   ]
   },
   {
    "type": "section",

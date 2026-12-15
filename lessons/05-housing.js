@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국에서 볼 수 있는 집의 모습입니다."
+   ],
+   "translation": "Below are kinds of homes you can see in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에서 볼 수 있는 집의 모습입니다."
+     ],
+     "translation": "Below are kinds of homes you can see in Korea."
+    }
    ]
   },
   {
@@ -28,12 +37,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 한국에서 많이 본 집의 모습은 어떤 것 입니까?"
+   "text": "01 한국에서 많이 본 집의 모습은 어떤 것 입니까?",
+   "titleTranslation": "What kind of home have you seen most often in Korea?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 지금 본인이 살고 있는 집은 어떤 점이 좋고, 어떤 점이 불편합니까?"
+   "text": "02 지금 본인이 살고 있는 집은 어떤 점이 좋고, 어떤 점이 불편합니까?",
+   "titleTranslation": "What is good about the home you live in now, and what is inconvenient?"
   },
   {
    "type": "section",
@@ -50,14 +61,37 @@ KIIP.chapter({
     },
     "와 주거 문화의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the common types of home in Korea and the features of Korean housing culture.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국에서 많이 볼 수 있는 집의 ",
+      {
+       "word": "형태",
+       "annotation": "형태"
+      },
+      "와 주거 문화의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the common types of home in Korea and the features of Korean housing culture."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국인의 거주 형태와 집 구하는 방법을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain how Koreans hold their homes (owning, 전세 or monthly rent) and how to find a home.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국인의 거주 형태와 집 구하는 방법을 설명할 수 있다."
+     ],
+     "translation": "Explain how Koreans hold their homes (owning, 전세 or monthly rent) and how to find a home."
+    }
+   ]
   },
   {
    "type": "section",

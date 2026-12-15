@@ -15,7 +15,9 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국인이 {여가} 시간에 즐기는 {주요} 활동입니다."),
+        PARAGRAPH("다음은 한국인이 {여가} 시간에 즐기는 {주요} 활동입니다.",
+                  "Below are the main activities Koreans enjoy in their free "
+                  "time."),
         FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four photographs: a family on a sofa watching television "
                    "from behind, cinema-goers in red seats seen from above, two "
@@ -23,12 +25,19 @@ CHAPTER = dict(
                    "and two older men playing badminton in a park"),
         LABELS("{텔레비전 시청}", "{영화 관람}", "{등산}", "{배드민턴}"),
         HEADING(4, "01 한국에서 직장 일이나 {가정} 일, 공부 등에서 {벗어난|벗어나다} 자유로운 시간에 "
-             "무엇을 합니까?"),
-        HEADING(4, "02 자신의 고향 나라에서는 여가 활동으로 주로 무엇을 합니까?"),
+             "무엇을 합니까?",
+                translation="In Korea, what do you do in your free time, "
+                            "away from work, housework, study and so on?"),
+        HEADING(4, "02 자신의 고향 나라에서는 여가 활동으로 주로 무엇을 합니까?",
+                translation="In your home country, what do people mainly do "
+                            "for leisure?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 여가문화 종류와 특징을 설명할 수 있다.", ordered=True),
-        BULLET("여가활동에 능동적으로 참여할 수 있다.", ordered=True),
+        BULLET("한국의 여가문화 종류와 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the kinds of leisure culture in Korea "
+                           "and their features."),
+        BULLET("여가활동에 능동적으로 참여할 수 있다.", ordered=True,
+               translation="Take an active part in leisure activities."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

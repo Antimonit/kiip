@@ -22,6 +22,20 @@ KIIP.chapter({
      "annotation": "높임말"
     },
     "과 관련된 표현입니다."
+   ],
+   "translation": "Below are some honorific expressions (높임말) that people often get wrong in everyday life.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 일상생활에서 종종 실수하는 ",
+      {
+       "word": "높임말",
+       "annotation": "높임말"
+      },
+      "과 관련된 표현입니다."
+     ],
+     "translation": "Below are some honorific expressions (높임말) that people often get wrong in everyday life."
+    }
    ]
   },
   {
@@ -48,12 +62,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 한국에서 높임말을 사용하면서 실수했던 경험이 있습니까?"
+   "text": "01 한국에서 높임말을 사용하면서 실수했던 경험이 있습니까?",
+   "titleTranslation": "Have you ever made a mistake using honorifics in Korea?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 한국에서 높임말을 배울 때 어떤 점이 어려웠습니까?"
+   "text": "02 한국에서 높임말을 배울 때 어떤 점이 어려웠습니까?",
+   "titleTranslation": "What did you find hard when learning honorifics in Korea?"
   },
   {
    "type": "section",
@@ -65,14 +81,32 @@ KIIP.chapter({
    "spans": [
     "한국의 전통 가치인 효와 예절의 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of filial piety (효) and etiquette (예절), Korea's traditional values.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 전통 가치인 효와 예절의 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the features of filial piety (효) and etiquette (예절), Korea's traditional values."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국에서 공동체와 연고를 중시하는 이유를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain why community and personal ties (연고) are valued in Korea.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국에서 공동체와 연고를 중시하는 이유를 설명할 수 있다."
+     ],
+     "translation": "Explain why community and personal ties (연고) are valued in Korea."
+    }
+   ]
   },
   {
    "type": "section",

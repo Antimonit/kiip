@@ -27,6 +27,25 @@ KIIP.chapter({
      "annotation": "재판"
     },
     "하는 모습입니다."
+   ],
+   "translation": "The picture below shows a trial in a court.",
+   "sentences": [
+    {
+     "spans": [
+      "다음 그림은 ",
+      {
+       "word": "법원",
+       "annotation": "법원"
+      },
+      "에서 ",
+      {
+       "word": "재판",
+       "annotation": "재판"
+      },
+      "하는 모습입니다."
+     ],
+     "translation": "The picture below shows a trial in a court."
+    }
    ]
   },
   {
@@ -38,7 +57,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 재판에서 누가 어떤 일을 할까요?"
+   "text": "01 재판에서 누가 어떤 일을 할까요?",
+   "titleTranslation": "In a trial, who does what?"
   },
   {
    "type": "heading",
@@ -51,7 +71,8 @@ KIIP.chapter({
      "annotation": "다툼"
     },
     "이 있을 때, 어디에 도움을 구할 수 있을까요?"
-   ]
+   ],
+   "titleTranslation": "When people have a dispute, where can they go for help?"
   },
   {
    "type": "section",
@@ -63,7 +84,16 @@ KIIP.chapter({
    "spans": [
     "사법부의 의미와 구성에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain what the judiciary is and how it is made up.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "사법부의 의미와 구성에 대해 설명할 수 있다."
+     ],
+     "translation": "Explain what the judiciary is and how it is made up."
+    }
+   ]
   },
   {
    "type": "bullet",
@@ -75,7 +105,21 @@ KIIP.chapter({
     },
     "한 재판을 위한 노력을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the role of the courts and what is done to keep trials fair.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "법원의 역할과 ",
+      {
+       "word": "공정",
+       "annotation": "공정"
+      },
+      "한 재판을 위한 노력을 설명할 수 있다."
+     ],
+     "translation": "Explain the role of the courts and what is done to keep trials fair."
+    }
+   ]
   },
   {
    "type": "section",

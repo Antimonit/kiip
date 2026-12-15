@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 우리가 일상생활에서 갑자기 겪을 수 있는 상황입니다."
+   ],
+   "translation": "Below are situations that can suddenly happen to us in everyday life.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 우리가 일상생활에서 갑자기 겪을 수 있는 상황입니다."
+     ],
+     "translation": "Below are situations that can suddenly happen to us in everyday life."
+    }
    ]
   },
   {
@@ -29,7 +38,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 각 상황이 발생하면 자신의 고향 나라에서는 어떻게 대처합니까?"
+   "text": "01 각 상황이 발생하면 자신의 고향 나라에서는 어떻게 대처합니까?",
+   "titleTranslation": "When each of these happens in your home country, what do people do?"
   },
   {
    "type": "margin",
@@ -42,7 +52,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "02 각 상황에 적절히 대처하기 위해 알고 싶은 점이나 궁금한 점은 무엇입니까?"
+   "text": "02 각 상황에 적절히 대처하기 위해 알고 싶은 점이나 궁금한 점은 무엇입니까?",
+   "titleTranslation": "To deal properly with each situation, what would you like to know, or what are you unsure about?"
   },
   {
    "type": "section",
@@ -54,14 +65,32 @@ KIIP.chapter({
    "spans": [
     "한국의 의료 기관 종류와 이용 방법을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the kinds of medical institutions in Korea and how to use them.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 의료 기관 종류와 이용 방법을 설명할 수 있다."
+     ],
+     "translation": "Explain the kinds of medical institutions in Korea and how to use them."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "안전한 생활을 위한 생활 수칙과 대처 요령을 알고 실천할 수 있다."
    ],
-   "ordered": true
+   "translation": "Know and follow the rules for living safely and what to do when something happens.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "안전한 생활을 위한 생활 수칙과 대처 요령을 알고 실천할 수 있다."
+     ],
+     "translation": "Know and follow the rules for living safely and what to do when something happens."
+    }
+   ]
   },
   {
    "type": "section",

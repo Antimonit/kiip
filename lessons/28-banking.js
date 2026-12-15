@@ -22,6 +22,20 @@ KIIP.chapter({
      "annotation": "은행"
     },
     "에서 볼 수 있는 모습입니다."
+   ],
+   "translation": "Below are scenes you can see at a bank.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 ",
+      {
+       "word": "은행",
+       "annotation": "은행"
+      },
+      "에서 볼 수 있는 모습입니다."
+     ],
+     "translation": "Below are scenes you can see at a bank."
+    }
    ]
   },
   {
@@ -71,7 +85,8 @@ KIIP.chapter({
      "annotation": "장면"
     },
     "은 무엇을 하는 모습입니까? 이 중 자신이 한국에서 해 본 것은 무엇입니까?"
-   ]
+   ],
+   "titleTranslation": "What is happening in each scene? Which of these have you done in Korea?"
   },
   {
    "type": "heading",
@@ -89,7 +104,8 @@ KIIP.chapter({
      "annotation": "차이점"
     },
     "은 무엇입니까?"
-   ]
+   ],
+   "titleTranslation": "What is the same and what is different about dealing with a bank in your home country and in Korea?"
   },
   {
    "type": "section",
@@ -105,7 +121,20 @@ KIIP.chapter({
     },
     "의 종류와 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the kinds of financial institution and what each is like.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "금융기관",
+       "annotation": "금융기관"
+      },
+      "의 종류와 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the kinds of financial institution and what each is like."
+    }
+   ]
   },
   {
    "type": "bullet",
@@ -116,7 +145,20 @@ KIIP.chapter({
     },
     " 하는 방법을 알고 이를 활용할 수 있다."
    ],
-   "ordered": true
+   "translation": "Know how to carry out financial transactions, and put that to use.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "금융 거래",
+       "annotation": "금융 거래"
+      },
+      " 하는 방법을 알고 이를 활용할 수 있다."
+     ],
+     "translation": "Know how to carry out financial transactions, and put that to use."
+    }
+   ]
   },
   {
    "type": "section",

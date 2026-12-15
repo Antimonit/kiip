@@ -13,19 +13,27 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음 그림은 {법원}에서 {재판}하는 모습입니다."),
+        PARAGRAPH("다음 그림은 {법원}에서 {재판}하는 모습입니다.",
+                  "The picture below shows a trial in a court."),
         FIGURE(None, image="courtroom.jpg",
                alt="A drawing of a courtroom: three judges in robes at the "
                    "raised bench under the court emblem, the Korean flag "
                    "beside them, a man in glasses at a desk on the left, a "
                    "woman standing with a paper at a desk on the right, and "
                    "a man seated with his back to us in front"),
-        HEADING(4, "01 재판에서 누가 어떤 일을 할까요?"),
-        HEADING(4, "02 사람들 사이에 {다툼}이 있을 때, 어디에 도움을 구할 수 있을까요?"),
+        HEADING(4, "01 재판에서 누가 어떤 일을 할까요?",
+                translation="In a trial, who does what?"),
+        HEADING(4, "02 사람들 사이에 {다툼}이 있을 때, 어디에 도움을 구할 수 있을까요?",
+                translation="When people have a dispute, where can they go "
+                            "for help?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("사법부의 의미와 구성에 대해 설명할 수 있다.", ordered=True),
-        BULLET("법원의 역할과 {공정}한 재판을 위한 노력을 설명할 수 있다.", ordered=True),
+        BULLET("사법부의 의미와 구성에 대해 설명할 수 있다.", ordered=True,
+               translation="Explain what the judiciary is and how it is made "
+                           "up."),
+        BULLET("법원의 역할과 {공정}한 재판을 위한 노력을 설명할 수 있다.", ordered=True,
+               translation="Explain the role of the courts and what is done "
+                           "to keep trials fair."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

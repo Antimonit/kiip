@@ -13,17 +13,28 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국의 다양한 가족의 모습입니다."),
+        PARAGRAPH("다음은 한국의 다양한 가족의 모습입니다.",
+                  "Below are pictures of different kinds of family in Korea."),
         FIGURE(None, image="families.jpg",
                alt="Four photographs: three generations sitting together on "
                    "a sofa, parents walking with two children across a "
                    "field, a young couple cheering among moving boxes, and a "
                    "woman alone on a sofa in a quiet living room"),
-        HEADING(4, "01 한국에서 많이 본 가족은 어떤 모습입니까?"),
-        HEADING(4, "02 현재 본인의 가족은 어떤 가족의 모습과 가장 비슷합니까? (본인의 고향에 있는 가족, 한국에 있는 " "가족)"),
+        HEADING(4, "01 한국에서 많이 본 가족은 어떤 모습입니까?",
+                translation="What kind of family have you seen most often in "
+                            "Korea?"),
+        HEADING(4, "02 현재 본인의 가족은 어떤 가족의 모습과 가장 비슷합니까? (본인의 고향에 있는 가족, 한국에 있는 " "가족)",
+                translation="Which of these families is your own family most "
+                            "like now? (Your family back home, or your "
+                            "family in Korea)"),
         SECTION("goals", "학습목표"),
-        BULLET("한국 가족 형태의 변화와 가족 문화의 특징을 설명할 수 있다.", ordered=True),
-        BULLET("한국 사회의 가족 및 친척 관계와 호칭을 설명할 수 있다.", ordered=True),
+        BULLET("한국 가족 형태의 변화와 가족 문화의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain how the shape of the Korean family has "
+                           "changed and the features of Korean family "
+                           "culture."),
+        BULLET("한국 사회의 가족 및 친척 관계와 호칭을 설명할 수 있다.", ordered=True,
+               translation="Explain family and relatives in Korean society, "
+                           "and what family members call one another."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["기본", "법", "33. 가족과 법",
               "부부로 인정받기 위한 절차, 부부의 권리와 의무"],

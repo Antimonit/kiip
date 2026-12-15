@@ -13,24 +13,34 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국에서 대중교통수단을 이용할 때 볼 수 있는 모습입니다."),
+        PARAGRAPH("다음은 한국에서 대중교통수단을 이용할 때 볼 수 있는 모습입니다.",
+                  "Below are things you can see when using public transport "
+                  "in Korea."),
         FIGURE("환승(단말기)", image="transfer-reader.jpg",
                alt="A passenger holding a phone to the card reader on a pole "
                    "beside the driver of a bus"),
         FIGURE("지하철 앱", image="subway-app.jpg", wide=True,
                alt="A subway route map in an app, with a black pin at the "
                    "start and a red pin at the destination"),
-        HEADING(4, "01 사진에 제시된 기기나 서비스를 이용한 경험이 있습니까? 그 장점은 무엇입니까?"),
+        HEADING(4, "01 사진에 제시된 기기나 서비스를 이용한 경험이 있습니까? 그 장점은 무엇입니까?",
+                translation="Have you used the devices or services shown in "
+                            "the photographs? What are their advantages?"),
         FIGURE("대중교통안 무선인터넷 사용", image="bus-wifi.jpg", wide=True,
                alt="A notice for the bus public Wi-Fi, PublicWifi@BUS_Secure, "
                    "with set-up steps for Android and iPhone"),
         FIGURE("버스도착 안내", image="bus-arrival.jpg",
                alt="An electronic board at a bus stop listing bus numbers and "
                    "the minutes until each arrives"),
-        HEADING(4, "02 평소에 자주 이용하는 교통수단은 어떤 것이고 그 이유는 무엇입니까?"),
+        HEADING(4, "02 평소에 자주 이용하는 교통수단은 어떤 것이고 그 이유는 무엇입니까?",
+                translation="Which means of transport do you usually use, and "
+                            "why?"),
         SECTION("goals", "학습목표"),
-        BULLET("한국에서 사람들이 많이 이용하는 교통수단과 이용 방법을 설명할 수 있다.", ordered=True),
-        BULLET("한국에서 많이 사용하는 통신수단과 사용 방법을 설명할 수 있다.", ordered=True),
+        BULLET("한국에서 사람들이 많이 이용하는 교통수단과 이용 방법을 설명할 수 있다.", ordered=True,
+               translation="Explain the means of transport people in Korea "
+                           "use most and how to use them."),
+        BULLET("한국에서 많이 사용하는 통신수단과 사용 방법을 설명할 수 있다.", ordered=True,
+               translation="Explain the means of communication most used in "
+                           "Korea and how to use them."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["기본", "지리",
               "46. 수도권 47. 경상 지역 48. 전라 지역 49. 충청 지역 50. 강원, 제주 지역",

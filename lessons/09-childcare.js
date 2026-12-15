@@ -36,6 +36,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국의 출산 및 보육 제도 관련 사진입니다."
+   ],
+   "translation": "Below are photographs to do with Korea's childbirth and childcare systems.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국의 출산 및 보육 제도 관련 사진입니다."
+     ],
+     "translation": "Below are photographs to do with Korea's childbirth and childcare systems."
+    }
    ]
   },
   {
@@ -48,12 +57,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 한국에서 본인이나 주변의 가족(지인)이 이와 같은 상황과 관련하여 어떤 지원을 받았습니까?"
+   "text": "01 한국에서 본인이나 주변의 가족(지인)이 이와 같은 상황과 관련하여 어떤 지원을 받았습니까?",
+   "titleTranslation": "In Korea, what support have you or your family (or people you know) received in situations like these?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신의 고향 나라에서 임신, 출산, 보육과 관련하여 이루어지고 있는 지원에 대해 말해 봅시다."
+   "text": "02 자신의 고향 나라에서 임신, 출산, 보육과 관련하여 이루어지고 있는 지원에 대해 말해 봅시다.",
+   "titleTranslation": "Let's talk about the support given in your home country for pregnancy, childbirth and childcare."
   },
   {
    "type": "section",
@@ -65,14 +76,32 @@ KIIP.chapter({
    "spans": [
     "한국의 임신·출산 및 보육 제도에 대하여 알 수 있다."
    ],
-   "ordered": true
+   "translation": "Learn about Korea's systems for pregnancy, childbirth and childcare.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 임신·출산 및 보육 제도에 대하여 알 수 있다."
+     ],
+     "translation": "Learn about Korea's systems for pregnancy, childbirth and childcare."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국의 영유아 보육·교육 기관에 대하여 알 수 있다."
    ],
-   "ordered": true
+   "translation": "Learn about Korea's childcare and education centres for babies and young children.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 영유아 보육·교육 기관에 대하여 알 수 있다."
+     ],
+     "translation": "Learn about Korea's childcare and education centres for babies and young children."
+    }
+   ]
   },
   {
    "type": "section",

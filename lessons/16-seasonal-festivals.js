@@ -22,6 +22,20 @@ KIIP.chapter({
      "annotation": "명절"
     },
     " 모습입니다."
+   ],
+   "translation": "Below are scenes from major traditional holidays in countries around the world.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 세계 여러 나라의 대표적인 ",
+      {
+       "word": "명절",
+       "annotation": "명절"
+      },
+      " 모습입니다."
+     ],
+     "translation": "Below are scenes from major traditional holidays in countries around the world."
+    }
    ]
   },
   {
@@ -80,12 +94,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 자신의 고향 나라의 대표적인 명절은 무엇입니까?"
+   "text": "01 자신의 고향 나라의 대표적인 명절은 무엇입니까?",
+   "titleTranslation": "What are the main traditional holidays in your home country?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 한국에서 설날이나 추석을 보내면서 기억에 남는 일은 무엇입니까?"
+   "text": "02 한국에서 설날이나 추석을 보내면서 기억에 남는 일은 무엇입니까?",
+   "titleTranslation": "What do you remember most from spending 설날 (Lunar New Year) or 추석 (the autumn harvest festival) in Korea?"
   },
   {
    "type": "section",
@@ -97,14 +113,32 @@ KIIP.chapter({
    "spans": [
     "한국의 대표적인 명절인 설날에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain 설날 (Lunar New Year), one of Korea's main traditional holidays.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 대표적인 명절인 설날에 대해 설명할 수 있다."
+     ],
+     "translation": "Explain 설날 (Lunar New Year), one of Korea's main traditional holidays."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국의 대표적인 명절인 추석에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain 추석 (the autumn harvest festival), one of Korea's main traditional holidays.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 대표적인 명절인 추석에 대해 설명할 수 있다."
+     ],
+     "translation": "Explain 추석 (the autumn harvest festival), one of Korea's main traditional holidays."
+    }
+   ]
   },
   {
    "type": "section",

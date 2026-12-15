@@ -20,18 +20,27 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국의 도시와 농촌의 모습입니다."),
+        PARAGRAPH("다음은 한국의 도시와 농촌의 모습입니다.",
+                  "Below are pictures of a city and the countryside in Korea."),
         FIGURE(None, image="city.jpg",
                alt="Rows of high-rise flats along a wide river crossed by a "
                    "cable-stayed bridge"),
-        HEADING(4, "01 두 사진을 통해 알 수 있는 도시와 농촌의 차이점은 무엇입니까?"),
+        HEADING(4, "01 두 사진을 통해 알 수 있는 도시와 농촌의 차이점은 무엇입니까?",
+                translation="From the two photographs, what differences can "
+                            "you see between the city and the countryside?"),
         FIGURE(None, image="countryside.jpg",
                alt="Terraced rice fields with a winding lane and a few farm "
                    "buildings, below wooded mountains"),
-        HEADING(4, "02 본인은 도시와 농촌 중 어느 쪽 풍경에 더 익숙합니까? 그 이유는 무엇입니까?"),
+        HEADING(4, "02 본인은 도시와 농촌 중 어느 쪽 풍경에 더 익숙합니까? 그 이유는 무엇입니까?",
+                translation="Which are you more used to, city or country "
+                            "scenery? Why?"),
         SECTION("goals", "학습목표"),
-        BULLET("한국 도시의 특징과 변화를 설명할 수 있다.", ordered=True),
-        BULLET("한국 농촌의 특징과 변화를 설명할 수 있다.", ordered=True),
+        BULLET("한국 도시의 특징과 변화를 설명할 수 있다.", ordered=True,
+               translation="Explain the features of Korean cities and how "
+                           "they have changed."),
+        BULLET("한국 농촌의 특징과 변화를 설명할 수 있다.", ordered=True,
+               translation="Explain the features of the Korean countryside "
+                           "and how it has changed."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["기본", "경제", "26. 경제 성장",
               "대한민국 경제 성장과정"],

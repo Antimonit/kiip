@@ -17,19 +17,29 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 우리가 일상생활에서 갑자기 겪을 수 있는 상황입니다."),
+        PARAGRAPH("다음은 우리가 일상생활에서 갑자기 겪을 수 있는 상황입니다.",
+                  "Below are situations that can suddenly happen to us in "
+                  "everyday life."),
         FIGURE(None, image="situations.jpg", wide=True,
                alt="Four photographs: a worker in a hi-vis vest spraying a fire "
                    "extinguisher at flames, a woman ill in bed holding her head "
                    "with a phone in her hand, a worker in a white protective suit "
                    "spraying disinfectant outside a building, and a woman "
                    "crouching under a table with her hands over her head"),
-        HEADING(4, "01 각 상황이 발생하면 자신의 고향 나라에서는 어떻게 대처합니까?"),
+        HEADING(4, "01 각 상황이 발생하면 자신의 고향 나라에서는 어떻게 대처합니까?",
+                translation="When each of these happens in your home country, "
+                            "what do people do?"),
         MARGIN("구급차/응급차"),
-        HEADING(4, "02 각 상황에 적절히 대처하기 위해 알고 싶은 점이나 궁금한 점은 무엇입니까?"),
+        HEADING(4, "02 각 상황에 적절히 대처하기 위해 알고 싶은 점이나 궁금한 점은 무엇입니까?",
+                translation="To deal properly with each situation, what would "
+                            "you like to know, or what are you unsure about?"),
         SECTION("goals", "학습목표"),
-        BULLET("한국의 의료 기관 종류와 이용 방법을 설명할 수 있다.", ordered=True),
-        BULLET("안전한 생활을 위한 생활 수칙과 대처 요령을 알고 실천할 수 있다.", ordered=True),
+        BULLET("한국의 의료 기관 종류와 이용 방법을 설명할 수 있다.", ordered=True,
+               translation="Explain the kinds of medical institutions in "
+                           "Korea and how to use them."),
+        BULLET("안전한 생활을 위한 생활 수칙과 대처 요령을 알고 실천할 수 있다.", ordered=True,
+               translation="Know and follow the rules for living safely and "
+                           "what to do when something happens."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["심화", "국민",
               "4. 대한민국 국민을 위한 복지", "사회보험"]]),

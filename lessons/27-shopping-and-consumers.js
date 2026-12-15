@@ -22,6 +22,20 @@ KIIP.chapter({
      "annotation": "시장"
     },
     "의 모습입니다."
+   ],
+   "translation": "Below are the different kinds of market you can find in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에서 볼 수 있는 여러 가지 ",
+      {
+       "word": "시장",
+       "annotation": "시장"
+      },
+      "의 모습입니다."
+     ],
+     "translation": "Below are the different kinds of market you can find in Korea."
+    }
    ]
   },
   {
@@ -51,12 +65,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 사진 중에서 자신이 한국에서 이용해 본 시장은 어디입니까?"
+   "text": "01 사진 중에서 자신이 한국에서 이용해 본 시장은 어디입니까?",
+   "titleTranslation": "Which of the markets in the photographs have you used in Korea?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 자신이 가장 자주 이용하는 시장과 그 이유는 무엇입니까?"
+   "text": "02 자신이 가장 자주 이용하는 시장과 그 이유는 무엇입니까?",
+   "titleTranslation": "Which market do you use most often, and why?"
   },
   {
    "type": "section",
@@ -73,7 +89,21 @@ KIIP.chapter({
     },
     " 방법을 알고, 이를 일상생활에서 활용할 수 있다."
    ],
-   "ordered": true
+   "translation": "Know the different ways of doing your shopping, and use them in everyday life.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "다양한 ",
+      {
+       "word": "장보기",
+       "annotation": "장보기"
+      },
+      " 방법을 알고, 이를 일상생활에서 활용할 수 있다."
+     ],
+     "translation": "Know the different ways of doing your shopping, and use them in everyday life."
+    }
+   ]
   },
   {
    "type": "bullet",
@@ -84,7 +114,20 @@ KIIP.chapter({
     },
     "의 권리와 책임에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the rights and responsibilities of consumers.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "소비자",
+       "annotation": "소비자"
+      },
+      "의 권리와 책임에 대해 설명할 수 있다."
+     ],
+     "translation": "Explain the rights and responsibilities of consumers."
+    }
+   ]
   },
   {
    "type": "section",

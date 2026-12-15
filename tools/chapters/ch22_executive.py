@@ -13,7 +13,9 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국에서 생활하면서 경험할 수 있는 여러 가지 상황입니다."),
+        PARAGRAPH("다음은 한국에서 생활하면서 경험할 수 있는 여러 가지 상황입니다.",
+                  "Below are some situations you may come across while "
+                  "living in Korea."),
         FIGURE(None, image="warmup.jpg",
                wide=True,
                alt="Four drawings: a man kneeling with a hurt knee, thinking of "
@@ -23,13 +25,23 @@ CHAPTER = dict(
                    "certificate; a mother with her son, thinking of a school, "
                    "school books and children playing"),
         HEADING(4, "01 각각의 상황에 놓여 있는 사람이라면 한국의 어떤 정부 기관으로부터 도움을 받을 수 "
-             "있습니까?"),
+             "있습니까?",
+                translation="If you were the person in each situation, which "
+                            "Korean government body could you get help "
+                            "from?"),
         HEADING(4, "02 자신의 고향 나라와 한국에서 각각 {행정 기관}을 이용해 본 경험을 이야기해 "
-             "볼까요?"),
+             "볼까요?",
+                translation="Let’s talk about times you have used a "
+                            "government office, in your home country and in "
+                            "Korea."),
 
         SECTION("goals", "학습목표"),
-        BULLET("행정부의 의미와 정부의 구성을 설명할 수 있다.", ordered=True),
-        BULLET("대통령의 {권한}과 정부의 역할을 설명할 수 있다.", ordered=True),
+        BULLET("행정부의 의미와 정부의 구성을 설명할 수 있다.", ordered=True,
+               translation="Explain what the executive is and how the "
+                           "government is made up."),
+        BULLET("대통령의 {권한}과 정부의 역할을 설명할 수 있다.", ordered=True,
+               translation="Explain the powers of the president and the role "
+                           "of the government."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

@@ -13,7 +13,9 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 세계 여러 나라로 {수출}하는 한국의 주요 {품목}입니다."),
+        PARAGRAPH("다음은 세계 여러 나라로 {수출}하는 한국의 주요 {품목}입니다.",
+                  "Below are some of the main goods Korea exports to "
+                  "countries around the world."),
         FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four photographs, each labelled: a flat-screen television "
                    "showing two footballers, two smartphones lying on a table, "
@@ -21,12 +23,18 @@ CHAPTER = dict(
                    "above, and sheets of dried laver tied in a bundle on a "
                    "wooden board"),
         LABELS("TV 디스플레이", "스마트폰", "자동차", "김"),
-        HEADING(4, "01 한국에서 {생산}한 물건 중 어떤 것을 사용해 봤습니까?"),
-        HEADING(4, "02 사용해 본 한국 {제품}이나 {식품}의 특징(장·단점)은 무엇입니까?"),
+        HEADING(4, "01 한국에서 {생산}한 물건 중 어떤 것을 사용해 봤습니까?",
+                translation="Which things made in Korea have you used?"),
+        HEADING(4, "02 사용해 본 한국 {제품}이나 {식품}의 특징(장·단점)은 무엇입니까?",
+                translation="What were the Korean products or foods you used "
+                            "like (their good and bad points)?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 경제 성장 과정을 설명할 수 있다.", ordered=True),
-        BULLET("한국과 다른 나라와의 {경제 교류}에 대해 설명할 수 있다.", ordered=True),
+        BULLET("한국의 경제 성장 과정을 설명할 수 있다.", ordered=True,
+               translation="Explain how Korea’s economy grew."),
+        BULLET("한국과 다른 나라와의 {경제 교류}에 대해 설명할 수 있다.", ordered=True,
+               translation="Explain the economic exchange between Korea and "
+                           "other countries."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"],

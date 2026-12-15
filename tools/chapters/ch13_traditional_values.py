@@ -15,17 +15,27 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 일상생활에서 종종 실수하는 {높임말}과 관련된 표현입니다."),
+        PARAGRAPH("다음은 일상생활에서 종종 실수하는 {높임말}과 관련된 표현입니다.",
+                  "Below are some honorific expressions (높임말) that people "
+                  "often get wrong in everyday life."),
         TABLE(["틀린 표현 (X)", "올바른 표현 (O)"],
               [["사장님, 밥 먹었어?", "사장님, 식사하셨어요?"],
                ["시어머니께서 오시는 중이시다.", "시어머니께서 오시는 중이다."],
                ["선생님 옷이 예쁘세요.", "선생님 옷이 예뻐요."]]),
-        HEADING(4, "01 한국에서 높임말을 사용하면서 실수했던 경험이 있습니까?"),
-        HEADING(4, "02 한국에서 높임말을 배울 때 어떤 점이 어려웠습니까?"),
+        HEADING(4, "01 한국에서 높임말을 사용하면서 실수했던 경험이 있습니까?",
+                translation="Have you ever made a mistake using honorifics "
+                            "in Korea?"),
+        HEADING(4, "02 한국에서 높임말을 배울 때 어떤 점이 어려웠습니까?",
+                translation="What did you find hard when learning honorifics "
+                            "in Korea?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 전통 가치인 효와 예절의 특징을 설명할 수 있다.", ordered=True),
-        BULLET("한국에서 공동체와 연고를 중시하는 이유를 설명할 수 있다.", ordered=True),
+        BULLET("한국의 전통 가치인 효와 예절의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the features of filial piety (효) and "
+                           "etiquette (예절), Korea's traditional values."),
+        BULLET("한국에서 공동체와 연고를 중시하는 이유를 설명할 수 있다.", ordered=True,
+               translation="Explain why community and personal ties (연고) are "
+                           "valued in Korea."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

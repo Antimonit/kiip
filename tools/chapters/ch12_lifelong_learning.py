@@ -16,18 +16,29 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("우리 주변에는 다양한 교육 프로그램을 제공하는 기관이 있습니다."),
+        PARAGRAPH("우리 주변에는 다양한 교육 프로그램을 제공하는 기관이 있습니다.",
+                  "Around us there are institutions that offer a wide range "
+                  "of education programmes."),
         FIGURE(None, image="programmes.jpg", wide=True,
                alt="Four photographs: older people working at computers in a "
                    "library, young people in aprons cooking together in a "
                    "teaching kitchen, two women at a table working on a craft "
                    "with a small glass dish, and a barista pulling an espresso "
                    "at a coffee machine"),
-        HEADING(4, "01 사진에 제시된 프로그램과 관련된 경험이 있습니까? 혹은 주변에서 배우는 사람을 본 적이 있습니까?"),
-        HEADING(4, "02 앞으로 한국에서 배워 보고 싶은 분야와 그 이유는 무엇입니까?"),
+        HEADING(4, "01 사진에 제시된 프로그램과 관련된 경험이 있습니까? 혹은 주변에서 배우는 사람을 본 적이 있습니까?",
+                translation="Have you any experience of the programmes in "
+                            "the photographs? Or have you seen someone "
+                            "around you learning one?"),
+        HEADING(4, "02 앞으로 한국에서 배워 보고 싶은 분야와 그 이유는 무엇입니까?",
+                translation="What would you like to learn in Korea in "
+                            "future, and why?"),
         SECTION("goals", "학습목표"),
-        BULLET("평생 교육과 평생 교육 기관에 대해 설명할 수 있다.", ordered=True),
-        BULLET("이주민을 위한 교육 기관과 프로그램을 설명할 수 있다.", ordered=True),
+        BULLET("평생 교육과 평생 교육 기관에 대해 설명할 수 있다.", ordered=True,
+               translation="Explain lifelong learning and the institutions "
+                           "that provide it."),
+        BULLET("이주민을 위한 교육 기관과 프로그램을 설명할 수 있다.", ordered=True,
+               translation="Explain the education institutions and "
+                           "programmes for immigrants."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["심화", "역사", "8. 사회 변동",
               "저출산 현상, 고령화 사회"]]),

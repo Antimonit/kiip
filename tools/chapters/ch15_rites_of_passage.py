@@ -16,7 +16,8 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{통과의례}"),
-        PARAGRAPH("다음은 한국의 대표적인 {의례}와 관련된 사진입니다."),
+        PARAGRAPH("다음은 한국의 대표적인 {의례}와 관련된 사진입니다.",
+                  "Below are photographs of Korea's main rites."),
         FIGURE(None, image="rites.jpg", wide=True,
                alt="Four photographs: a bride and groom smiling under falling "
                    "petals at a wedding, a small child in traditional dress "
@@ -26,12 +27,22 @@ CHAPTER = dict(
                    "chestnuts and fruit at an ancestral rite"),
         LABELS("{결혼식}", "{돌잔치}", "{장례식}", "{제사}"),
         HEADING(4, "01 한국에서 생활하면서 사진에 나온 의례 중에 직접 경험해 보았거나 TV, 영화 등을 "
-             "통해 본 것이 있습니까?"),
-        HEADING(4, "02 자신의 고향 나라와 한국의 의례 사이의 공통점과 차이점은 무엇입니까?"),
+             "통해 본 것이 있습니까?",
+                translation="While living in Korea, have you taken part in "
+                            "any of the rites in the photographs, or seen "
+                            "them on TV, in films or elsewhere?"),
+        HEADING(4, "02 자신의 고향 나라와 한국의 의례 사이의 공통점과 차이점은 무엇입니까?",
+                translation="What do the rites of your home country and of "
+                            "Korea have in common, and how do they differ?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 결혼식, 돌잔치, 성년식 문화를 설명할 수 있다.", ordered=True),
-        BULLET("한국의 장례식, 제사 문화를 설명할 수 있다.", ordered=True),
+        BULLET("한국의 결혼식, 돌잔치, 성년식 문화를 설명할 수 있다.", ordered=True,
+               translation="Explain Korean customs for weddings, "
+                           "first-birthday parties (돌잔치) and coming-of-age "
+                           "ceremonies."),
+        BULLET("한국의 장례식, 제사 문화를 설명할 수 있다.", ordered=True,
+               translation="Explain Korean customs for funerals and "
+                           "ancestral rites (제사)."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

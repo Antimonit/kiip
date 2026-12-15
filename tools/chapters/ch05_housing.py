@@ -20,16 +20,25 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국에서 볼 수 있는 집의 모습입니다."),
+        PARAGRAPH("다음은 한국에서 볼 수 있는 집의 모습입니다.",
+                  "Below are kinds of homes you can see in Korea."),
         FIGURE(None, image="houses.jpg",
                alt="Four photographs: a two-storey Western-style detached "
                    "house, a tiled-roof hanok, a white low-rise block of "
                    "flats, and high-rise apartment towers"),
-        HEADING(4, "01 한국에서 많이 본 집의 모습은 어떤 것 입니까?"),
-        HEADING(4, "02 지금 본인이 살고 있는 집은 어떤 점이 좋고, 어떤 점이 불편합니까?"),
+        HEADING(4, "01 한국에서 많이 본 집의 모습은 어떤 것 입니까?",
+                translation="What kind of home have you seen most often in "
+                            "Korea?"),
+        HEADING(4, "02 지금 본인이 살고 있는 집은 어떤 점이 좋고, 어떤 점이 불편합니까?",
+                translation="What is good about the home you live in now, and "
+                            "what is inconvenient?"),
         SECTION("goals", "학습목표"),
-        BULLET("한국에서 많이 볼 수 있는 집의 {형태}와 주거 문화의 특징을 설명할 수 있다.", ordered=True),
-        BULLET("한국인의 거주 형태와 집 구하는 방법을 설명할 수 있다.", ordered=True),
+        BULLET("한국에서 많이 볼 수 있는 집의 {형태}와 주거 문화의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the common types of home in Korea and the "
+                           "features of Korean housing culture."),
+        BULLET("한국인의 거주 형태와 집 구하는 방법을 설명할 수 있다.", ordered=True,
+               translation="Explain how Koreans hold their homes (owning, 전세 "
+                           "or monthly rent) and how to find a home."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["기본", "법", "34. 재산과 법",
               "부동산과 등기부 등본, 부동산 거래 과정"]]),

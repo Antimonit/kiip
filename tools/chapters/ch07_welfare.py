@@ -16,17 +16,27 @@ CHAPTER = dict(
 
     blocks=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 한국에서 생활하면서 겪을 수 있는 상황을 나타낸 것입니다"),
+        PARAGRAPH("다음은 한국에서 생활하면서 겪을 수 있는 상황을 나타낸 것입니다",
+                  "Below are situations you might face while living in Korea."),
         FIGURE(None, image="situations.jpg",
                alt="Four photographs: a worker hurt in a fall from a ladder, an "
                    "office worker leaving with a box of his things, an older man "
                    "in a wheelchair, and an elderly man walking with a stick, "
                    "helped by another"),
-        HEADING(4, "01 자신의 고향 나라에서는 이런 경우 어떻게 대응합니까?"),
-        HEADING(4, "02 본인은 한국에서 이와 같은 상황에 대비하여 무엇을 준비하고 있습니까?"),
+        HEADING(4, "01 자신의 고향 나라에서는 이런 경우 어떻게 대응합니까?",
+                translation="How are cases like these handled in your home "
+                            "country?"),
+        HEADING(4, "02 본인은 한국에서 이와 같은 상황에 대비하여 무엇을 준비하고 있습니까?",
+                translation="What are you doing in Korea to prepare for "
+                            "situations like these?"),
         SECTION("goals", "학습목표"),
-        BULLET("최소한의 인간다운 삶을 보장하는 한국의 사회 복지 제도를 설명할 수 있다.", ordered=True),
-        BULLET("외국인 대상 복지 서비스를 이해하고 이용할 수 있다.", ordered=True),
+        BULLET("최소한의 인간다운 삶을 보장하는 한국의 사회 복지 제도를 설명할 수 있다.", ordered=True,
+               translation="Explain Korea's social welfare system, which "
+                           "guarantees everyone a minimum decent standard of "
+                           "living."),
+        BULLET("외국인 대상 복지 서비스를 이해하고 이용할 수 있다.", ordered=True,
+               translation="Understand and use the welfare services for "
+                           "foreigners."),
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"], [["심화", "국민",
               "4. 대한민국 국민을 위한 복지", "사회보험, 공공부조"]]),

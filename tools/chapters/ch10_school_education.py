@@ -15,20 +15,28 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{초등학교} 6년", "{중학교} + {고등학교} 3+3년", "고등 — 대학교 + 대학원"),
-        PARAGRAPH("다음은 한국에서 볼 수 있는 초등학교와 중학교의 모습입니다."),
+        PARAGRAPH("다음은 한국에서 볼 수 있는 초등학교와 중학교의 모습입니다.",
+                  "Below are classrooms in a primary school and a middle "
+                  "school in Korea."),
         FIGURE(None, image="primary-class.jpg",
                alt="Primary school pupils at their desks in a classroom lined "
                    "with bookshelves, smiling towards the teacher, one with "
                    "her hand up"),
-        HEADING(4, "01 각 교실의 모습에서 다른 점은 무엇입니까?"),
+        HEADING(4, "01 각 교실의 모습에서 다른 점은 무엇입니까?",
+                translation="How do the two classrooms differ?"),
         FIGURE(None, image="middle-class.jpg",
                alt="Pupils in school uniform blazers and ties writing at "
                    "their desks in rows"),
-        HEADING(4, "02 한국 학교의 모습과 본인 출신국의 학교 모습은 어떤 점이 다릅니까?"),
+        HEADING(4, "02 한국 학교의 모습과 본인 출신국의 학교 모습은 어떤 점이 다릅니까?",
+                translation="How do schools in Korea differ from schools in "
+                            "your home country?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국 교육 제도의 특징을 설명할 수 있다.", ordered=True),
-        BULLET("한국 초·중등 교육 기관의 종류와 특징을 설명할 수 있다.", ordered=True),
+        BULLET("한국 교육 제도의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the features of Korea's education system."),
+        BULLET("한국 초·중등 교육 기관의 종류와 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the types of primary and secondary school "
+                           "in Korea and their features."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

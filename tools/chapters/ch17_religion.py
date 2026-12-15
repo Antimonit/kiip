@@ -16,7 +16,9 @@ CHAPTER = dict(
     append=[
         SECTION("warmup", "생각해 봅시다"),
         MARGIN("{무신론자}"),
-        PARAGRAPH("다음은 한국에 있는 다양한 {종교단체} 사진입니다."),
+        PARAGRAPH("다음은 한국에 있는 다양한 {종교단체} 사진입니다.",
+                  "Below are photographs of various religious organisations "
+                  "in Korea."),
         FIGURE(None, image="buildings.jpg", wide=True,
                alt="Four photographs: a Buddhist temple courtyard with a stone "
                    "pagoda before a tiled hall under mountains, a red-brick "
@@ -25,12 +27,21 @@ CHAPTER = dict(
                    "sky, and a mosque with two white minarets and Arabic "
                    "lettering over its arched entrance"),
         LABELS("{절}", "{교회}", "{성당}", "{모스크}"),
-        HEADING(4, "01 사진에 나와 있는 종교단체에 가 보았거나 들어 본 경험이 있습니까?"),
-        HEADING(4, "02 출신국과 한국 종교생활의 공통점과 차이점은 무엇입니까?"),
+        HEADING(4, "01 사진에 나와 있는 종교단체에 가 보았거나 들어 본 경험이 있습니까?",
+                translation="Have you been to, or heard of, any of the "
+                            "religious organisations in the photographs?"),
+        HEADING(4, "02 출신국과 한국 종교생활의 공통점과 차이점은 무엇입니까?",
+                translation="What does religious life in your home country "
+                            "have in common with religious life in Korea, "
+                            "and how does it differ?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 다양한 종교의 특징을 설명할 수 있다.", ordered=True),
-        BULLET("다양한 종교를 존중하는 태도를 함양할 수 있다.", ordered=True),
+        BULLET("한국의 다양한 종교의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the features of the various religions in "
+                           "Korea."),
+        BULLET("다양한 종교를 존중하는 태도를 함양할 수 있다.", ordered=True,
+               translation="Develop an attitude of respect for different "
+                           "religions."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

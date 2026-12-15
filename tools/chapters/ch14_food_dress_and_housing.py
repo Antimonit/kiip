@@ -15,7 +15,9 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 세계 여러 지역에 있는 {한식당}의 개수와 변화를 나타낸 것입니다."),
+        PARAGRAPH("다음은 세계 여러 지역에 있는 {한식당}의 개수와 변화를 나타낸 것입니다.",
+                  "Below are the numbers of Korean restaurants in different "
+                  "regions of the world, and how they have changed."),
         FIGURE("전 세계 한식당 운영 현황(농림축산식품부·한식진흥원, 2017) — 90개 국가에서 "
                "33,499개의 한식당이 운영되고 있음. 전 세계 한식당 중 아시아 대륙에 약 84%인 "
                "28,151개가 있으며, 북중미 3,850개(11.5%), 유럽 864개(2.6%) 순임",
@@ -30,12 +32,23 @@ CHAPTER = dict(
                    "South America 80, 132 and 157 (0.5%); the Middle East 18, "
                    "33 and 57 (0.2%); Africa 48, 47 and 28 (0.1%)"),
         HEADING(4, "01 자신의 고향 나라에 있는 한식당에서 먹어 본 한국 음식은 무엇입니까? "
-             "한국에 와서 한국 음식을 처음 먹어 보았다면 가장 맛있게 먹은 음식은 무엇입니까?"),
-        HEADING(4, "02 자신의 고향 나라 음식과 한국 음식의 공통점과 차이점은 무엇입니까?"),
+             "한국에 와서 한국 음식을 처음 먹어 보았다면 가장 맛있게 먹은 음식은 무엇입니까?",
+                translation="What Korean food have you eaten at a Korean "
+                            "restaurant in your home country? If you first "
+                            "tried Korean food after coming to Korea, which "
+                            "dish did you enjoy most?"),
+        HEADING(4, "02 자신의 고향 나라 음식과 한국 음식의 공통점과 차이점은 무엇입니까?",
+                translation="What do the food of your home country and "
+                            "Korean food have in common, and how do they "
+                            "differ?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("한국의 음식 종류와 특징을 설명할 수 있다.", ordered=True),
-        BULLET("한복과 한옥의 특징을 설명할 수 있다.", ordered=True),
+        BULLET("한국의 음식 종류와 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the kinds of Korean food and their "
+                           "features."),
+        BULLET("한복과 한옥의 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the features of 한복 (traditional dress) "
+                           "and 한옥 (traditional houses)."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", 2), "제목", "관련 내용"],

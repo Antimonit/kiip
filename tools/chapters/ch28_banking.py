@@ -14,7 +14,8 @@ CHAPTER = dict(
 
     append=[
         SECTION("warmup", "생각해 봅시다"),
-        PARAGRAPH("다음은 {은행}에서 볼 수 있는 모습입니다."),
+        PARAGRAPH("다음은 {은행}에서 볼 수 있는 모습입니다.",
+                  "Below are scenes you can see at a bank."),
         FIGURE(None, image="warmup.jpg", wide=True,
                alt="Four drawings of customers at a bank counter, each with "
                    "a speech bubble: banknotes and coins with a bankbook "
@@ -24,13 +25,22 @@ CHAPTER = dict(
                    "a won sign (exchange)"),
         LABELS("{예금}", "{대출}", "{송금}", "{환전}"),
         HEADING(4, "01 각각의 {장면}은 무엇을 하는 모습입니까? 이 중 자신이 한국에서 해 본 것은 "
-                   "무엇입니까?"),
+                   "무엇입니까?",
+                translation="What is happening in each scene? Which of these "
+                            "have you done in Korea?"),
         HEADING(4, "02 자신의 고향 나라와 한국에서 은행 관련 일을 할 때의 {공통점}과 {차이점}은 "
-                   "무엇입니까?"),
+                   "무엇입니까?",
+                translation="What is the same and what is different about "
+                            "dealing with a bank in your home country and in "
+                            "Korea?"),
 
         SECTION("goals", "학습목표"),
-        BULLET("{금융기관}의 종류와 특징을 설명할 수 있다.", ordered=True),
-        BULLET("{금융 거래} 하는 방법을 알고 이를 활용할 수 있다.", ordered=True),
+        BULLET("{금융기관}의 종류와 특징을 설명할 수 있다.", ordered=True,
+               translation="Explain the kinds of financial institution and "
+                           "what each is like."),
+        BULLET("{금융 거래} 하는 방법을 알고 이를 활용할 수 있다.", ordered=True,
+               translation="Know how to carry out financial transactions, "
+                           "and put that to use."),
 
         SECTION("related", "관련 단원 확인하기"),
         TABLE([CELL("영역", columns=2), "제목", "관련 내용"],

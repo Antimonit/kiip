@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 한국에서 생활하면서 겪을 수 있는 상황을 나타낸 것입니다"
+   ],
+   "translation": "Below are situations you might face while living in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국에서 생활하면서 겪을 수 있는 상황을 나타낸 것입니다"
+     ],
+     "translation": "Below are situations you might face while living in Korea."
+    }
    ]
   },
   {
@@ -28,12 +37,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 자신의 고향 나라에서는 이런 경우 어떻게 대응합니까?"
+   "text": "01 자신의 고향 나라에서는 이런 경우 어떻게 대응합니까?",
+   "titleTranslation": "How are cases like these handled in your home country?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 본인은 한국에서 이와 같은 상황에 대비하여 무엇을 준비하고 있습니까?"
+   "text": "02 본인은 한국에서 이와 같은 상황에 대비하여 무엇을 준비하고 있습니까?",
+   "titleTranslation": "What are you doing in Korea to prepare for situations like these?"
   },
   {
    "type": "section",
@@ -45,14 +56,32 @@ KIIP.chapter({
    "spans": [
     "최소한의 인간다운 삶을 보장하는 한국의 사회 복지 제도를 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain Korea's social welfare system, which guarantees everyone a minimum decent standard of living.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "최소한의 인간다운 삶을 보장하는 한국의 사회 복지 제도를 설명할 수 있다."
+     ],
+     "translation": "Explain Korea's social welfare system, which guarantees everyone a minimum decent standard of living."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "외국인 대상 복지 서비스를 이해하고 이용할 수 있다."
    ],
-   "ordered": true
+   "translation": "Understand and use the welfare services for foreigners.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "외국인 대상 복지 서비스를 이해하고 이용할 수 있다."
+     ],
+     "translation": "Understand and use the welfare services for foreigners."
+    }
+   ]
   },
   {
    "type": "section",

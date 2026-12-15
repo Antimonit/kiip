@@ -17,6 +17,15 @@ KIIP.chapter({
    "type": "paragraph",
    "spans": [
     "다음은 일상생활에서 경제 활동과 관련된 선택 상황입니다."
+   ],
+   "translation": "Below is a choice about economic activity that comes up in everyday life.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 일상생활에서 경제 활동과 관련된 선택 상황입니다."
+     ],
+     "translation": "Below is a choice about economic activity that comes up in everyday life."
+    }
    ]
   },
   {
@@ -39,7 +48,8 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 이와 같은 상황에서 나라면 어떤 방법을 선택할까요? 그 이유는 무엇입니까?"
+   "text": "01 이와 같은 상황에서 나라면 어떤 방법을 선택할까요? 그 이유는 무엇입니까?",
+   "titleTranslation": "In a situation like this, which would you choose? Why?"
   },
   {
    "type": "heading",
@@ -52,7 +62,8 @@ KIIP.chapter({
      "annotation": "경제적"
     },
     " 선택을 해야 했던 경험을 이야기해 볼까요?"
-   ]
+   ],
+   "titleTranslation": "Let’s talk about times you have had to make an economic choice like this, living in your home country and in Korea."
   },
   {
    "type": "section",
@@ -69,7 +80,21 @@ KIIP.chapter({
     },
     "의 개념에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain what economic activity in everyday life means, and the idea of 물가 (the general level of prices).",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "일상생활 경제 활동의 의미와 ",
+      {
+       "word": "물가",
+       "annotation": "물가"
+      },
+      "의 개념에 대해 설명할 수 있다."
+     ],
+     "translation": "Explain what economic activity in everyday life means, and the idea of 물가 (the general level of prices)."
+    }
+   ]
   },
   {
    "type": "bullet",
@@ -96,7 +121,36 @@ KIIP.chapter({
     },
     "인 경제 활동에 대해 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Understand Korea’s money and ways of paying, and explain sensible economic activity.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국의 ",
+      {
+       "word": "화폐",
+       "annotation": "화폐"
+      },
+      "와 ",
+      {
+       "word": "결제",
+       "annotation": "결제"
+      },
+      " ",
+      {
+       "word": "수단",
+       "annotation": "수단"
+      },
+      "에 대해 이해하고, ",
+      {
+       "word": "합리적",
+       "annotation": "합리적"
+      },
+      "인 경제 활동에 대해 설명할 수 있다."
+     ],
+     "translation": "Understand Korea’s money and ways of paying, and explain sensible economic activity."
+    }
+   ]
   },
   {
    "type": "section",

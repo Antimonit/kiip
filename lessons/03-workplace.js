@@ -22,6 +22,20 @@ KIIP.chapter({
      "annotation": "일터"
     },
     "와 관련된 다양한 모습입니다."
+   ],
+   "translation": "Below are various scenes from workplaces in Korea.",
+   "sentences": [
+    {
+     "spans": [
+      "다음은 한국의 ",
+      {
+       "word": "일터",
+       "annotation": "일터"
+      },
+      "와 관련된 다양한 모습입니다."
+     ],
+     "translation": "Below are various scenes from workplaces in Korea."
+    }
    ]
   },
   {
@@ -33,12 +47,14 @@ KIIP.chapter({
   {
    "type": "heading",
    "level": 4,
-   "text": "01 한국 일터와 관련된 여러 가지 모습 중에서 본인의 고향과 비슷한 점, 다른 점은 무엇입니까?"
+   "text": "01 한국 일터와 관련된 여러 가지 모습 중에서 본인의 고향과 비슷한 점, 다른 점은 무엇입니까?",
+   "titleTranslation": "Of these scenes from Korean workplaces, what is similar to your home country and what is different?"
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "02 본인은 한국의 어떤 직장에서 일을 해 보고 싶습니까? 그 이유는 무엇입니까?"
+   "text": "02 본인은 한국의 어떤 직장에서 일을 해 보고 싶습니까? 그 이유는 무엇입니까?",
+   "titleTranslation": "What kind of workplace in Korea would you like to work in? Why?"
   },
   {
    "type": "section",
@@ -50,14 +66,32 @@ KIIP.chapter({
    "spans": [
     "한국 사회의 직장 생활 특징을 설명할 수 있다."
    ],
-   "ordered": true
+   "translation": "Explain the features of working life in Korean society.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 사회의 직장 생활 특징을 설명할 수 있다."
+     ],
+     "translation": "Explain the features of working life in Korean society."
+    }
+   ]
   },
   {
    "type": "bullet",
    "spans": [
     "한국 사회의 직장 문화를 이해하고 직장 관련 어려움에 대한 해결 방안을 탐색할 수 있다."
    ],
-   "ordered": true
+   "translation": "Understand workplace culture in Korean society and explore ways to deal with problems at work.",
+   "ordered": true,
+   "sentences": [
+    {
+     "spans": [
+      "한국 사회의 직장 문화를 이해하고 직장 관련 어려움에 대한 해결 방안을 탐색할 수 있다."
+     ],
+     "translation": "Understand workplace culture in Korean society and explore ways to deal with problems at work."
+    }
+   ]
   },
   {
    "type": "section",
