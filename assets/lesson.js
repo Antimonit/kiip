@@ -502,7 +502,14 @@
         img.alt = b.alt || b.text;
         if (b.alt) img.lang = "en";     // the description is English
         img.loading = "lazy";
-        fig.appendChild(img);
+        /* the picture opens full size on its own, where a phone can zoom
+           into a map or a chart that is too small in the column */
+        var zoom = el("a", "figure-zoom");
+        zoom.href = b.image;
+        zoom.target = "_blank";
+        zoom.rel = "noopener";
+        zoom.appendChild(img);
+        fig.appendChild(zoom);
         if (b.text) fig.appendChild(el("figcaption", null, b.text));
         host.appendChild(fig);
         return;
