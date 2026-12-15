@@ -186,15 +186,18 @@ a.ext { overflow-wrap: anywhere; }
 .pager-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .pager-text { display: flex; flex-direction: column; min-width: 0; }
 .pager-way { font-family: var(--ui); }
-.pager-name { font-family: var(--ko); }
+.pager-name { font-family: var(--ko); word-break: keep-all; }
 
 .pager-top { margin: -0.5rem 0 1.5rem; font-size: 0.8rem; }
 .pager-top .pager-name { display: none; }
 .pager-top .pager-gap { flex: 0; }
 
-.pager-foot { margin-top: 3rem; }
+/* the two cards sit side by side while each has room for a title on a line
+   or two, and stack once they would not; the column decides, not the
+   screen, since the column is narrower than the screen */
+.pager-foot { margin-top: 3rem; flex-wrap: wrap; }
 .pager-foot .pager-link {
-  flex: 1; padding: 0.8rem 1rem;
+  flex: 1 1 15rem; padding: 0.8rem 1rem;
   border: 1px solid var(--rule); border-radius: 6px; background: var(--raised);
 }
 .pager-foot .pager-link.is-next { justify-content: flex-end; }
@@ -205,9 +208,6 @@ a.ext { overflow-wrap: anywhere; }
 }
 .pager-foot .pager-name { font-size: 0.95rem; color: var(--ink); }
 .pager-foot .pager-arrow { color: var(--ink-faint); }
-@media (max-width: 30rem) {
-  .pager-foot { flex-direction: column; }
-}
 
 /* --- index page ---------------------------------------------------- */
 
