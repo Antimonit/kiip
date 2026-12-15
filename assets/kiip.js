@@ -22,7 +22,7 @@ window.KIIP = (function () {
   var EN_CLASSES = {
     "en": 1, "en-title": 1, "part-en": 1, "pager-way": 1, "usage": 1,
     "surfaces": 1, "gloss-tr": 1, "cell-tr": 1, "split-toggle": 1,
-    "sect-notes": 1, "anno-card": 1, "part-link-en": 1, "colour-key": 1
+    "sect-notes": 1, "anno-card": 1, "part-link-en": 1
   };
 
   return {
