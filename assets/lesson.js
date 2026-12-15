@@ -224,6 +224,11 @@
   /* Every section gets the same header shape — a title and, when the data
      supplies one, the section's topic. Whether those sit on one line, and
      whether the title reads as a chip or a heading, is left to CSS. */
+  /* The three sections the book prints on a chapter's first page, each in
+     a box of its own, frame the chapter rather than belong to it; they are
+     kept together in one panel ahead of the first article. */
+  var OPENING = { warmup: 1, goals: 1, related: 1 };
+
   function openSection(b) {
     var sec = el("section", "sect sect-" + b.kind);
     var header = el("header", "sect-head");
@@ -234,7 +239,16 @@
       header.appendChild(topic);
     }
     sec.appendChild(header);
-    docEl.appendChild(sec);
+    if (OPENING[b.kind]) {
+      var panel = docEl.lastElementChild;
+      if (!panel || !panel.classList.contains("opener")) {
+        panel = el("div", "opener");
+        docEl.appendChild(panel);
+      }
+      panel.appendChild(sec);
+    } else {
+      docEl.appendChild(sec);
+    }
     host = sec;
     if (b.translation) host.appendChild(translationBlock(b.translation));
   }
@@ -528,6 +542,7 @@
 
   if (lesson.chapterGlossary && lesson.chapterGlossary.length) {
     var first = docEl.querySelector("section");
+    if (first) first = first.closest(".opener") || first;
     var box2 = el("div", "glossbox");
     lesson.chapterGlossary.forEach(function (key) {
       var a = lesson.annotations[key] || {};

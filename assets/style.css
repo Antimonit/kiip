@@ -558,7 +558,35 @@ a.entry:hover { background: var(--raised); }
 /* generated commentary, not textbook content */
 /* the unit table is set centred on the page, unlike the tables in an
    article, which run to the left with their prose */
-.sect-related { --cell-align: center; }
+/* 생각해 봅시다 · 학습목표 · 관련 단원 확인하기 — the chapter's first page,
+   one panel ahead of the articles, quieter than they are. Each is a band
+   of the panel, labelled rather than headed. */
+.opener {
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 0.3rem 1.6rem;
+  margin-bottom: var(--section-gap);
+}
+.opener > .sect + .sect { border-top: 1px solid var(--rule-soft); }
+
+.sect-warmup,
+.sect-goals,
+.sect-related {
+  --scale: 0.92;
+  --aux-scale: 0.92;
+  --lead: 1.9;
+  --flow: 0.8rem;
+  --pad: 1.2rem 0;
+  --section-gap: 0;
+  --title-size: 0.9rem;
+  --title-color: var(--accent);
+  --title-rule: 0;
+  --title-pad: 0;
+  --title-gap: 0.7rem;
+}
+
+.sect-related { --cell-align: center; --aux-scale: 0.85; }
 
 .sect-notes {
   --scale: 0.88;
@@ -1128,4 +1156,5 @@ button.anno.is-glossed[aria-expanded="true"] {
 
 @media (max-width: 34rem) {
   .sect-review, .sect-discuss { --pad: 1.3rem 1.2rem 1rem; }
+  .opener { padding: 0.2rem 1.1rem; }
 }
