@@ -220,6 +220,7 @@
 
   var docEl = document.querySelector("[data-doc]");
   var host = docEl;
+  var hostKind = null;       // the kind of section being filled
 
   /* Every section gets the same header shape — a title and, when the data
      supplies one, the section's topic. Whether those sit on one line, and
@@ -250,6 +251,7 @@
       docEl.appendChild(sec);
     }
     host = sec;
+    hostKind = b.kind;
     if (b.translation) host.appendChild(translationBlock(b.translation));
   }
 
@@ -285,6 +287,15 @@
         return;
 
       case "heading": {
+        /* A numbered 생각해 봅시다 question is a line to read, not a
+           heading over prose, so its English waits for side by side like
+           the paragraph above it. */
+        if (hostKind === "warmup" && b.level >= 4 && b.titleTranslation) {
+          host.appendChild(paired({ spans: b.spans || [b.text],
+                                    translation: b.titleTranslation,
+                                    role: "question" }));
+          return;
+        }
         var h = el(b.level <= 2 ? "h4" : "h5",
                    "sub-title sub-level-" + b.level, b.spans ? "" : b.text);
         if (b.spans) fillSpans(h, b.spans);

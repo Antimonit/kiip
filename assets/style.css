@@ -626,6 +626,16 @@ h5.sub-title { font-size: calc(0.97rem * var(--scale)); color: var(--ink-soft); 
 .ko-para.is-prompt,
 .para-pair.is-prompt { font-weight: 600; margin-top: 1.6rem; }
 
+/* a 생각해 봅시다 question, set like the small heading it is in the book */
+.para-pair.is-question {
+  font-weight: 600;
+  font-size: calc(0.97rem * var(--scale));
+  color: var(--ink-soft);
+  line-height: 1.7;
+  margin: calc(1.2rem * var(--scale)) 0 calc(0.6rem * var(--scale));
+}
+.para-pair.is-question .en { font-weight: 400; }
+
 /* A translated paragraph is rows of sentence pairs. Left alone the rows are
    inline, so the Korean reads as a paragraph and the English is not
    rendered; side by side turns each row into two columns. */
