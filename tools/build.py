@@ -230,6 +230,11 @@ def align_translations(blocks, unaligned, authored=None):
             elif targets:
                 break
 
+        # English written into the chapter is keyed on the line it renders,
+        # which for a section whose heading became its topic is the topic
+        key = next((k for k in (b.get("text"), b.get("topic"))
+                    if k and k in authored), None)
+
         if b.get("translation"):
             paras = [p.strip() for p in b["translation"].split("\n\n") if p.strip()]
             if not paras:
@@ -249,8 +254,8 @@ def align_translations(blocks, unaligned, authored=None):
             else:
                 title, body = None, paras
             body = [strip_quotes(p) for p in body]
-        elif b.get("text") in authored:
-            entry = authored[b["text"]]
+        elif key:
+            entry = authored[key]
             title = entry.get("title")
             body = list(entry["paragraphs"])
         else:
@@ -270,11 +275,11 @@ def align_translations(blocks, unaligned, authored=None):
             regrouped = regroup_translation(body, targets)
             if regrouped:
                 body = regrouped
-            elif b.get("text") in authored:
+            elif key:
                 # the Doc's translation does not answer this section paragraph
                 # for paragraph — usually because it stops part-way through —
                 # so the one written into the chapter stands in for it
-                entry = authored[b["text"]]
+                entry = authored[key]
                 if len(entry["paragraphs"]) == len(targets):
                     title = entry.get("title") or title
                     body = list(entry["paragraphs"])

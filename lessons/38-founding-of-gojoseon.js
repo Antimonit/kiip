@@ -1733,7 +1733,8 @@ KIIP.chapter({
    "type": "section",
    "kind": "discuss",
    "text": "이야기 나누기",
-   "topic": "[『삼국유사』에 기록된 단군의 고조선 건국 이야기]"
+   "topic": "[『삼국유사』에 기록된 단군의 고조선 건국 이야기]",
+   "titleTranslation": "The story of 단군’s founding of 고조선 as recorded in the 삼국유사"
   },
   {
    "type": "paragraph",
@@ -1784,18 +1785,119 @@ KIIP.chapter({
      "annotation": "펼치다"
     },
     " 인간 세상을 다스렸다. 그러던 어느 날 인간 세계를 다스리던 환웅에게 곰과 호랑이가 찾아와서 말했다."
+   ],
+   "translation": "환인, who governed heaven, had a son called 환웅. 환웅 was always looking down on the earth and wished to govern the human world. At last 환웅 came down to Taebaek-san on the Korean peninsula, leading the gods who had charge of the rain, the clouds and the wind. Thereafter 환웅 governed the human world, spreading the ideal of 홍익인간, ‘to benefit humankind widely’. Then one day a bear and a tiger came to 환웅, who was governing the human world, and spoke.",
+   "sentences": [
+    {
+     "spans": [
+      "하늘을 다스리는 ",
+      {
+       "word": "환인",
+       "annotation": "환인"
+      },
+      "에게는 환웅이라는 아들이 있었다. "
+     ],
+     "translation": "환인, who governed heaven, had a son called 환웅."
+    },
+    {
+     "spans": [
+      "환웅은 늘 땅을 ",
+      {
+       "word": "굽어보며",
+       "annotation": "굽어보다"
+      },
+      " 인간 세상을 다스리고 싶어 했다. "
+     ],
+     "translation": "환웅 was always looking down on the earth and wished to govern the human world."
+    },
+    {
+     "spans": [
+      {
+       "word": "마침내",
+       "annotation": "마침내"
+      },
+      " 환웅은 비, 구름, 바람을 각각 ",
+      {
+       "word": "맡은",
+       "annotation": "맡다"
+      },
+      " 신들을 이끌고 한반도의 ",
+      {
+       "word": "태백산",
+       "annotation": "태백산"
+      },
+      "에 내려왔다. "
+     ],
+     "translation": "At last 환웅 came down to Taebaek-san on the Korean peninsula, leading the gods who had charge of the rain, the clouds and the wind."
+    },
+    {
+     "spans": [
+      "이후 환웅은 ‘",
+      {
+       "word": "널리",
+       "annotation": "널리"
+      },
+      " 인간을 ",
+      {
+       "word": "이롭게",
+       "annotation": "이롭다"
+      },
+      " 한다.’라는 ",
+      {
+       "word": "홍익인간",
+       "annotation": "홍익인간"
+      },
+      "의 뜻을 ",
+      {
+       "word": "펼치며",
+       "annotation": "펼치다"
+      },
+      " 인간 세상을 다스렸다. "
+     ],
+     "translation": "Thereafter 환웅 governed the human world, spreading the ideal of 홍익인간, ‘to benefit humankind widely’."
+    },
+    {
+     "spans": [
+      "그러던 어느 날 인간 세계를 다스리던 환웅에게 곰과 호랑이가 찾아와서 말했다."
+     ],
+     "translation": "Then one day a bear and a tiger came to 환웅, who was governing the human world, and spoke."
+    }
    ]
   },
   {
    "type": "paragraph",
    "spans": [
     "“저희는 사람이 되고 싶습니다. 사람이 되게 해 주세요.”"
+   ],
+   "translation": "“We wish to become human. Please make us human.”",
+   "sentences": [
+    {
+     "spans": [
+      "“저희는 사람이 되고 싶습니다. "
+     ],
+     "translation": "“We wish to become human."
+    },
+    {
+     "spans": [
+      "사람이 되게 해 주세요.”"
+     ],
+     "translation": "Please make us human.”"
+    }
    ]
   },
   {
    "type": "paragraph",
    "spans": [
     "그러자 환웅이 곰과 호랑이에게 쑥과 마늘을 주며 대답하였다."
+   ],
+   "translation": "At that 환웅 gave the bear and the tiger mugwort and garlic and answered.",
+   "sentences": [
+    {
+     "spans": [
+      "그러자 환웅이 곰과 호랑이에게 쑥과 마늘을 주며 대답하였다."
+     ],
+     "translation": "At that 환웅 gave the bear and the tiger mugwort and garlic and answered."
+    }
    ]
   },
   {
@@ -1807,6 +1909,26 @@ KIIP.chapter({
      "annotation": "동굴"
     },
     "에서 이것을 먹고 지내라. 그러면 사람이 될 수 있을 것이다.”"
+   ],
+   "translation": "“Live in a cave for a hundred days eating this. Then you will be able to become human.”",
+   "sentences": [
+    {
+     "spans": [
+      "“100일 동안 ",
+      {
+       "word": "동굴",
+       "annotation": "동굴"
+      },
+      "에서 이것을 먹고 지내라. "
+     ],
+     "translation": "“Live in a cave for a hundred days eating this."
+    },
+    {
+     "spans": [
+      "그러면 사람이 될 수 있을 것이다.”"
+     ],
+     "translation": "Then you will be able to become human.”"
+    }
    ]
   },
   {
@@ -1838,6 +1960,63 @@ KIIP.chapter({
      "annotation": "무럭무럭"
     },
     " 자란 단군왕검은 청동기 문화를 바탕으로 나라(고조선)을 세웠다."
+   ],
+   "translation": "The bear and the tiger went into a cave as 환웅 had said and lived on mugwort and garlic. But the tiger could not bear it, and part-way through came out of the cave and ran away. The bear, who bore it well to the end, turned into a woman and married 환웅. A healthy child was born to the two, and that child is 단군왕검. 단군왕검, who grew up strong, founded a country (고조선) on the basis of Bronze Age culture.",
+   "sentences": [
+    {
+     "spans": [
+      "곰과 호랑이는 환웅의 말대로 동굴에 들어가서 쑥과 마늘을 먹으며 지냈다. "
+     ],
+     "translation": "The bear and the tiger went into a cave as 환웅 had said and lived on mugwort and garlic."
+    },
+    {
+     "spans": [
+      "하지만 호랑이는 그것을 ",
+      {
+       "word": "견디지",
+       "annotation": "견디다"
+      },
+      " 못하고 ",
+      {
+       "word": "도중",
+       "annotation": "도중"
+      },
+      "에 동굴을 나와 ",
+      {
+       "word": "도망치고",
+       "annotation": "도망치다"
+      },
+      " 말았다. "
+     ],
+     "translation": "But the tiger could not bear it, and part-way through came out of the cave and ran away."
+    },
+    {
+     "spans": [
+      "끝까지 잘 견뎌 낸 곰은 여자로 ",
+      {
+       "word": "변하여",
+       "annotation": "변하다"
+      },
+      " 환웅과 결혼하였다. "
+     ],
+     "translation": "The bear, who bore it well to the end, turned into a woman and married 환웅."
+    },
+    {
+     "spans": [
+      "둘 사이에 건강한 아이가 태어났는데 그 아이가 바로 단군왕검이다. "
+     ],
+     "translation": "A healthy child was born to the two, and that child is 단군왕검."
+    },
+    {
+     "spans": [
+      {
+       "word": "무럭무럭",
+       "annotation": "무럭무럭"
+      },
+      " 자란 단군왕검은 청동기 문화를 바탕으로 나라(고조선)을 세웠다."
+     ],
+     "translation": "단군왕검, who grew up strong, founded a country (고조선) on the basis of Bronze Age culture."
+    }
    ]
   },
   {
