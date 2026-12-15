@@ -559,4 +559,10 @@ CHAPTER = dict(
                    "시내버스, the bus that stays within the city."],
         ),
     },
+
+    extraNotes=[
+        "관련 단원 확인하기 on p. 28 prints 47. 경상 지역 and 49. 충청 지역; in "
+        "the book 47 is 충청 and 49 is 경상. It is set as printed, and the links "
+        "go by the region's name.",
+    ],
 )

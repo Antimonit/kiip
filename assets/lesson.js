@@ -619,6 +619,77 @@
     });
   })();
 
+  /* --- related chapters ------------------------------------------
+     관련 단원 확인하기 names chapters of the 기본 book, which is this one,
+     and of the 심화 book, which is not here. A 기본 row's title links to
+     its chapter. The 기본/심화 cell is often merged down over two rows,
+     so the table is read as a grid, merged cells repeated where they
+     cover. */
+
+  (function linkRelated() {
+    // by title first, spaces ignored, since the book's numbers here are
+    // not always right (chapter 4 prints 47 for 경상 and 49 for 충청); the
+    // number is the fallback for a title worded differently
+    var byNumber = {}, byTitle = {};
+    function bare(t) { return t.replace(/\s+/g, ""); }
+    KIIP.all().forEach(function (c) {
+      byNumber[c.number] = c;
+      byTitle[bare(c.title)] = c;
+    });
+    function chapter(text) {
+      var m = /^(\d+)\.\s*(.*)$/.exec(text);
+      return m && (byTitle[bare(m[2])] || byNumber[+m[1]]);
+    }
+
+    function grid(rows) {
+      var carry = [], out = [];
+      rows.forEach(function (tr) {
+        var cells = [], tds = tr.cells, i = 0, col = 0;
+        while (i < tds.length || (carry[col] && carry[col].left > 0)) {
+          if (carry[col] && carry[col].left > 0) {
+            cells[col] = carry[col].td;
+            carry[col].left -= 1;
+            col += 1;
+            continue;
+          }
+          var td = tds[i++];
+          for (var k = 0; k < td.colSpan; k++) {
+            cells[col + k] = td;
+            if (td.rowSpan > 1) carry[col + k] = { td: td, left: td.rowSpan - 1 };
+          }
+          col += td.colSpan;
+        }
+        out.push(cells);
+      });
+      return out;
+    }
+
+    docEl.querySelectorAll(".sect-related table").forEach(function (t) {
+      var head = t.tHead && grid([t.tHead.rows[0]])[0];
+      var titleAt = head ? head.findIndex(function (th) {
+        return th.textContent.trim() === "제목";
+      }) : -1;
+      if (titleAt < 0) return;
+      grid(Array.prototype.slice.call(t.tBodies[0].rows)).forEach(function (cells) {
+        var book = cells[0] && cells[0].textContent.trim();
+        var td = cells[titleAt];
+        if (book !== "기본" || !td || td.querySelector("a")) return;
+        // a cell may name several chapters: "46. 수도권 47. 경상 지역 …"
+        var parts = td.textContent.trim().split(/\s+(?=\d+\.\s)/);
+        if (!parts.some(chapter)) return;
+        td.textContent = "";
+        parts.forEach(function (p, i) {
+          if (i) td.appendChild(document.createTextNode(" "));
+          var to = chapter(p);
+          if (!to) return td.appendChild(document.createTextNode(p));
+          var a = el("a", "related-link", p);
+          a.href = "lesson.html?ch=" + encodeURIComponent(to.slug);
+          td.appendChild(a);
+        });
+      });
+    });
+  })();
+
   /* --- English: side by side, one control per article ---------------
      An article is everything under one heading: its prose, the lists and
      the quoted boxes in it, and the question it closes with. They are

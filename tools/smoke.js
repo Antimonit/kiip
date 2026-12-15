@@ -370,6 +370,13 @@ async function checkChapter(file) {
 
   problems.push(...new Set(langProblems(w)));
 
+  // a related-chapter link leads to a chapter that is built
+  const slugs = new Set(w.KIIP.all().map(function (c) { return c.slug; }));
+  d.querySelectorAll(".sect-related a.related-link").forEach(function (a) {
+    const to = (a.getAttribute("href").match(/ch=([^&]+)/) || [])[1];
+    if (!slugs.has(decodeURIComponent(to))) problems.push("related link to nowhere: " + a.textContent);
+  });
+
   // a figure has its picture, and a caption it has is not empty
   d.querySelectorAll("figure.figure").forEach(function (f) {
     if (!f.querySelector(".figure-img")) problems.push("a figure with no picture");
