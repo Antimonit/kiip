@@ -529,6 +529,60 @@ KIIP.chapter({
      },
      " 화려강산 대한사람 대한으로 길이 보전하세"
     ]
+   ],
+   "translations": [
+    "Verse 1: Until the waters of the East Sea run dry and 백두산 is worn away, may heaven protect us — long live our country!",
+    "Verse 2: As the pine on 남산 over there stands as if clad in armour, unchanged by wind and frost, so is our spirit.",
+    "Verse 3: The autumn sky is wide and empty, high and without a cloud; the bright moon is our heart, single and true.",
+    "Verse 4: With this spirit and this heart let us give all our loyalty, and love our country in sorrow and in joy.",
+    "Refrain (after each verse): 무궁화 over three thousand 리 of splendid rivers and mountains — people of Korea, let us keep Korea as Korea for ever."
+   ],
+   "sentences": [
+    [
+     {
+      "spans": [
+       "1절: 동해물과 백두산이 마르고 닳도록 하느님이 보우하사 우리나라 만세"
+      ],
+      "translation": "Verse 1: Until the waters of the East Sea run dry and 백두산 is worn away, may heaven protect us — long live our country!"
+     }
+    ],
+    [
+     {
+      "spans": [
+       "2절: 남산 위에 저 소나무 철갑을 두른 듯 바람서리 불변함은 우리 기상일세"
+      ],
+      "translation": "Verse 2: As the pine on 남산 over there stands as if clad in armour, unchanged by wind and frost, so is our spirit."
+     }
+    ],
+    [
+     {
+      "spans": [
+       "3절: 가을 하늘 공활한데 높고 구름 없이 밝은 달은 우리 가슴 일편단심일세"
+      ],
+      "translation": "Verse 3: The autumn sky is wide and empty, high and without a cloud; the bright moon is our heart, single and true."
+     }
+    ],
+    [
+     {
+      "spans": [
+       "4절: 이 기상과 이 맘으로 충성을 다하여 괴로우나 즐거우나 나라 사랑하세"
+      ],
+      "translation": "Verse 4: With this spirit and this heart let us give all our loyalty, and love our country in sorrow and in joy."
+     }
+    ],
+    [
+     {
+      "spans": [
+       "후렴(각 절마다): 무궁화 ",
+       {
+        "word": "삼천리",
+        "annotation": "삼천리"
+       },
+       " 화려강산 대한사람 대한으로 길이 보전하세"
+      ],
+      "translation": "Refrain (after each verse): 무궁화 over three thousand 리 of splendid rivers and mountains — people of Korea, let us keep Korea as Korea for ever."
+     }
+    ]
    ]
   },
   {

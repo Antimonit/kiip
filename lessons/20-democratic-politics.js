@@ -727,6 +727,42 @@ KIIP.chapter({
     [
      "② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다."
     ]
+   ],
+   "translations": [
+    "Constitution of the Republic of Korea, Chapter 1, Article 1",
+    "① The Republic of Korea is a democratic republic.",
+    "② The sovereignty of the Republic of Korea rests with the people, and all power comes from the people."
+   ],
+   "sentences": [
+    [
+     {
+      "spans": [
+       "대한민국헌법 제1장 제1조"
+      ],
+      "translation": "Constitution of the Republic of Korea, Chapter 1, Article 1"
+     }
+    ],
+    [
+     {
+      "spans": [
+       "① 대한민국은 ",
+       {
+        "word": "민주공화국",
+        "annotation": "민주공화국"
+       },
+       "이다."
+      ],
+      "translation": "① The Republic of Korea is a democratic republic."
+     }
+    ],
+    [
+     {
+      "spans": [
+       "② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다."
+      ],
+      "translation": "② The sovereignty of the Republic of Korea rests with the people, and all power comes from the people."
+     }
+    ]
    ]
   },
   {

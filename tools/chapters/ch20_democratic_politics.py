@@ -89,7 +89,14 @@ CHAPTER = dict(
           "따라 국민을 위한 민주 정치를 하고자 한다는 점을 분명히 한 것으로 볼 수 있다."),
         VERSE("대한민국헌법 제1장 제1조",
               "① 대한민국은 {민주공화국}이다.",
-              "② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다."),
+              "② 대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다.",
+              translation="Constitution of the Republic of Korea, Chapter 1, "
+                          "Article 1" "\n\n"
+                          "① The Republic of Korea is a democratic republic."
+                          "\n\n"
+                          "② The sovereignty of the Republic of Korea rests "
+                          "with the people, and all power comes from the "
+                          "people."),
         FIGURE("한국의 헌법 제1조", image="constitution.jpg",
                alt="The text of Article 1 of the Constitution set over a "
                    "photograph of an open book, a judge's gavel and a pair "

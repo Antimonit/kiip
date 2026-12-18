@@ -54,17 +54,34 @@ CHAPTER = dict(
         PARAGRAPH("공정한 선거를 위해 한국 헌법에서는 보통·평등·직접·비밀선거라는 선거의 4대 {원칙}을 "
           "규정하고 있다."),
         BULLET("{보통 선거}: 선거에 참여할 수 있는 나이인 18세가 되면 한국 국민 누구나 참여할 수 "
-          "있다."),
+          "있다.",
+          translation="Universal suffrage: any Korean national can take part "
+                      "once they turn 18, the age at which one may take part "
+                      "in elections."),
         BULLET("{평등 선거}: 성별·재산·{학력}·권력 등의 {조건}에 관계없이 {공평}하게 1인 1표씩 "
-          "투표한다."),
+          "투표한다.",
+          translation="Equal suffrage: everyone votes fairly, one person one "
+                      "vote, regardless of conditions such as sex, wealth, "
+                      "education or power."),
         BULLET("{직접 선거}: {투표권}을 가진 사람이 다른 사람을 거치지 않고 직접 투표하여 자신의 "
-          "대표를 뽑는다."),
-        BULLET("{비밀 선거}: 어떤 후보나 정당에 투표했는지 다른 사람이 알지 못하게 한다."),
-        HEADING(4, "민주선거 원칙의 반의어"),
-        BULLET("보통선거↔{제한선거}"),
-        BULLET("평등선거↔{차등선거}"),
-        BULLET("직접선거↔{간접선거}"),
-        BULLET("비밀선거↔{공개선거}"),
+          "대표를 뽑는다.",
+          translation="Direct suffrage: those who have the right to vote "
+                      "choose their representatives by voting themselves, not "
+                      "through someone else."),
+        BULLET("{비밀 선거}: 어떤 후보나 정당에 투표했는지 다른 사람이 알지 못하게 한다.",
+          translation="The secret ballot: other people are kept from knowing "
+                      "which candidate or party someone voted for."),
+        HEADING(4, "민주선거 원칙의 반의어",
+          translation="The opposites of the principles of democratic "
+                      "elections"),
+        BULLET("보통선거↔{제한선거}",
+          translation="universal suffrage ↔ restricted suffrage"),
+        BULLET("평등선거↔{차등선거}",
+          translation="equal suffrage ↔ weighted suffrage"),
+        BULLET("직접선거↔{간접선거}",
+          translation="direct suffrage ↔ indirect suffrage"),
+        BULLET("비밀선거↔{공개선거}",
+          translation="secret ballot ↔ open voting"),
 
         HEADING(2, "선거의 종류"),
         PARAGRAPH("한국에서 실시되는 주요 선거의 종류는 다음과 같다."),

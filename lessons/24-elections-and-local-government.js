@@ -223,6 +223,19 @@ KIIP.chapter({
      "annotation": "보통 선거"
     },
     ": 선거에 참여할 수 있는 나이인 18세가 되면 한국 국민 누구나 참여할 수 있다."
+   ],
+   "translation": "Universal suffrage: any Korean national can take part once they turn 18, the age at which one may take part in elections.",
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "보통 선거",
+       "annotation": "보통 선거"
+      },
+      ": 선거에 참여할 수 있는 나이인 18세가 되면 한국 국민 누구나 참여할 수 있다."
+     ],
+     "translation": "Universal suffrage: any Korean national can take part once they turn 18, the age at which one may take part in elections."
+    }
    ]
   },
   {
@@ -248,6 +261,34 @@ KIIP.chapter({
      "annotation": "공평"
     },
     "하게 1인 1표씩 투표한다."
+   ],
+   "translation": "Equal suffrage: everyone votes fairly, one person one vote, regardless of conditions such as sex, wealth, education or power.",
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "평등 선거",
+       "annotation": "평등 선거"
+      },
+      ": 성별·재산·",
+      {
+       "word": "학력",
+       "annotation": "학력"
+      },
+      "·권력 등의 ",
+      {
+       "word": "조건",
+       "annotation": "조건"
+      },
+      "에 관계없이 ",
+      {
+       "word": "공평",
+       "annotation": "공평"
+      },
+      "하게 1인 1표씩 투표한다."
+     ],
+     "translation": "Equal suffrage: everyone votes fairly, one person one vote, regardless of conditions such as sex, wealth, education or power."
+    }
    ]
   },
   {
@@ -263,6 +304,24 @@ KIIP.chapter({
      "annotation": "투표권"
     },
     "을 가진 사람이 다른 사람을 거치지 않고 직접 투표하여 자신의 대표를 뽑는다."
+   ],
+   "translation": "Direct suffrage: those who have the right to vote choose their representatives by voting themselves, not through someone else.",
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "직접 선거",
+       "annotation": "직접 선거"
+      },
+      ": ",
+      {
+       "word": "투표권",
+       "annotation": "투표권"
+      },
+      "을 가진 사람이 다른 사람을 거치지 않고 직접 투표하여 자신의 대표를 뽑는다."
+     ],
+     "translation": "Direct suffrage: those who have the right to vote choose their representatives by voting themselves, not through someone else."
+    }
    ]
   },
   {
@@ -273,12 +332,26 @@ KIIP.chapter({
      "annotation": "비밀 선거"
     },
     ": 어떤 후보나 정당에 투표했는지 다른 사람이 알지 못하게 한다."
+   ],
+   "translation": "The secret ballot: other people are kept from knowing which candidate or party someone voted for.",
+   "sentences": [
+    {
+     "spans": [
+      {
+       "word": "비밀 선거",
+       "annotation": "비밀 선거"
+      },
+      ": 어떤 후보나 정당에 투표했는지 다른 사람이 알지 못하게 한다."
+     ],
+     "translation": "The secret ballot: other people are kept from knowing which candidate or party someone voted for."
+    }
    ]
   },
   {
    "type": "heading",
    "level": 4,
-   "text": "민주선거 원칙의 반의어"
+   "text": "민주선거 원칙의 반의어",
+   "titleTranslation": "The opposites of the principles of democratic elections"
   },
   {
    "type": "bullet",
@@ -287,6 +360,19 @@ KIIP.chapter({
     {
      "word": "제한선거",
      "annotation": "제한선거"
+    }
+   ],
+   "translation": "universal suffrage ↔ restricted suffrage",
+   "sentences": [
+    {
+     "spans": [
+      "보통선거↔",
+      {
+       "word": "제한선거",
+       "annotation": "제한선거"
+      }
+     ],
+     "translation": "universal suffrage ↔ restricted suffrage"
     }
    ]
   },
@@ -298,6 +384,19 @@ KIIP.chapter({
      "word": "차등선거",
      "annotation": "차등선거"
     }
+   ],
+   "translation": "equal suffrage ↔ weighted suffrage",
+   "sentences": [
+    {
+     "spans": [
+      "평등선거↔",
+      {
+       "word": "차등선거",
+       "annotation": "차등선거"
+      }
+     ],
+     "translation": "equal suffrage ↔ weighted suffrage"
+    }
    ]
   },
   {
@@ -308,6 +407,19 @@ KIIP.chapter({
      "word": "간접선거",
      "annotation": "간접선거"
     }
+   ],
+   "translation": "direct suffrage ↔ indirect suffrage",
+   "sentences": [
+    {
+     "spans": [
+      "직접선거↔",
+      {
+       "word": "간접선거",
+       "annotation": "간접선거"
+      }
+     ],
+     "translation": "direct suffrage ↔ indirect suffrage"
+    }
    ]
   },
   {
@@ -317,6 +429,19 @@ KIIP.chapter({
     {
      "word": "공개선거",
      "annotation": "공개선거"
+    }
+   ],
+   "translation": "secret ballot ↔ open voting",
+   "sentences": [
+    {
+     "spans": [
+      "비밀선거↔",
+      {
+       "word": "공개선거",
+       "annotation": "공개선거"
+      }
+     ],
+     "translation": "secret ballot ↔ open voting"
     }
    ]
   },
